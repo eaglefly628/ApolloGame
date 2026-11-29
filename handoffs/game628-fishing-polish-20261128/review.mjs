@@ -13,7 +13,7 @@ try {
     await page.clock.install({time:new Date('2026-11-28T12:00:00')});
     await page.goto('http://127.0.0.1:'+port+'/?view='+view);
     await page.waitForFunction(()=>window.fishingPreview?.()?.view?.phase==='idle');
-    await page.clock.pauseAt(new Date(await page.evaluate(()=>Date.now()+50)));
+    await page.clock.pauseAt(new Date('2026-11-28T12:10:00'));
     await page.keyboard.press('KeyF');
     const rows=[];
     let previous=-1;
