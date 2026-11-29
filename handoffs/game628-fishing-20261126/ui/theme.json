@@ -1,0 +1,15 @@
+{
+  "bg0": "#f3e5cf",
+  "bg1": "#fff3de",
+  "bg2": "#edddbf",
+  "text": "#33251c",
+  "sub": "#684c37",
+  "dim": "#71523c",
+  "line": "#b99369",
+  "jade": "#913c29",
+  "jadeLine": "#a54c32",
+  "gold": "#8a4a33",
+  "fontSerif": "Songti SC, Noto Serif SC, serif",
+  "texture": "",
+  "panelTexture": ""
+}

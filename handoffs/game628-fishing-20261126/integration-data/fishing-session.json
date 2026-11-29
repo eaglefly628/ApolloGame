@@ -1,0 +1,3695 @@
+{
+  "schema": 1,
+  "meta": {
+    "tickRate": 60
+  },
+  "capabilities": [
+    "t3-flow",
+    "t2-keybind",
+    "t2-effect-apply",
+    "t2-event-when",
+    "e1-timer",
+    "f1-resource",
+    "f2-flag",
+    "w1-random"
+  ],
+  "entities": {
+    "fishing-flow": {
+      "GameFlow": {
+        "id": "fishing",
+        "current": "closed",
+        "states": [
+          {
+            "id": "closed",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.enter.requested",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.requested",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.reason.early",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.reason.missed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.reason.line-break",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.reason.timeout",
+                "value": false
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.progress",
+                "value": 0,
+                "op": "set"
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.tension",
+                "value": 0,
+                "op": "set"
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": true
+              }
+            ],
+            "transitions": [
+              {
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "to": "closed",
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.enter.requested",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.requested",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.enter.requested"
+                },
+                "to": "idle",
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.enter.requested",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.requested",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.ready",
+                    "value": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "idle",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.progress",
+                "value": 0,
+                "op": "set"
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.tension",
+                "value": 0,
+                "op": "set"
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.reason.early",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.reason.missed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.reason.line-break",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.reason.timeout",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "to": "casting",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.input"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.rounds",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "casting",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.cancelled",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "waiting",
+                "after": 42
+              }
+            ]
+          },
+          {
+            "id": "waiting",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.cancelled",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.input"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.early",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "bite",
+                "after": 180
+              }
+            ]
+          },
+          {
+            "id": "bite",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.cancelled",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "hooked",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.input"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "after": 120,
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.missed",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hooked",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.progress",
+                "value": 0,
+                "op": "set"
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.tension",
+                "value": 0,
+                "op": "set"
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.cancelled",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "fight-ready",
+                "after": 18
+              }
+            ]
+          },
+          {
+            "id": "fight-ready",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.cancelled",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "catch",
+                "when": {
+                  "kind": "resource",
+                  "id": "fishing.progress",
+                  "cmp": "gte",
+                  "value": 4
+                },
+                "do": [
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.caught",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "resource",
+                  "id": "fishing.tension",
+                  "cmp": "gte",
+                  "value": 3
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.line-break",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "timer",
+                  "id": "fishing.fight-deadline",
+                  "cmp": "gte",
+                  "value": 900
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.timeout",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "pull",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.input"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "to": "fight-struggle",
+                "after": 48,
+                "do": [
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.tension",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "fight-struggle",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.cancelled",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "catch",
+                "when": {
+                  "kind": "resource",
+                  "id": "fishing.progress",
+                  "cmp": "gte",
+                  "value": 4
+                },
+                "do": [
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.caught",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "resource",
+                  "id": "fishing.tension",
+                  "cmp": "gte",
+                  "value": 3
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.line-break",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "timer",
+                  "id": "fishing.fight-deadline",
+                  "cmp": "gte",
+                  "value": 900
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.timeout",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "strain",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.input"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "to": "fight-ready",
+                "after": 45
+              }
+            ]
+          },
+          {
+            "id": "pull",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.progress",
+                "value": 1,
+                "op": "add"
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.tension",
+                "value": -1,
+                "op": "add"
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.cancelled",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "catch",
+                "when": {
+                  "kind": "resource",
+                  "id": "fishing.progress",
+                  "cmp": "gte",
+                  "value": 4
+                },
+                "do": [
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.caught",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "resource",
+                  "id": "fishing.tension",
+                  "cmp": "gte",
+                  "value": 3
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.line-break",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "timer",
+                  "id": "fishing.fight-deadline",
+                  "cmp": "gte",
+                  "value": 900
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.timeout",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "fight-struggle",
+                "after": 12
+              }
+            ]
+          },
+          {
+            "id": "strain",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": false
+              },
+              {
+                "kind": "modify-resource",
+                "targetId": "fishing.tension",
+                "value": 1,
+                "op": "add"
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.cancelled",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "resource",
+                  "id": "fishing.tension",
+                  "cmp": "gte",
+                  "value": 3
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.line-break",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "escape",
+                "when": {
+                  "kind": "timer",
+                  "id": "fishing.fight-deadline",
+                  "cmp": "gte",
+                  "value": 900
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.reason.timeout",
+                    "value": true
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.escaped",
+                    "value": 1,
+                    "op": "add"
+                  }
+                ]
+              },
+              {
+                "to": "fight-struggle",
+                "after": 12
+              }
+            ]
+          },
+          {
+            "id": "catch",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "to": "idle",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.input"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "escape",
+            "onEnter": [
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.input",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.idle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.casting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.waiting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.bite",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.hooked",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-ready",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.fight-struggle",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.pull",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.strain",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.catch",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.escape",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.fighting",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.cast-active",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.result",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.phase.closed",
+                "value": false
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.active",
+                "value": true
+              },
+              {
+                "kind": "set-flag",
+                "targetId": "fishing.exit.ready",
+                "value": false
+              }
+            ],
+            "transitions": [
+              {
+                "to": "closed",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.exit.requested"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  },
+                  {
+                    "kind": "modify-resource",
+                    "targetId": "fishing.exits",
+                    "value": 1,
+                    "op": "add"
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.closed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.idle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.casting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.waiting",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.bite",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.hooked",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-ready",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.fight-struggle",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.pull",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.strain",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.catch",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.phase.escape",
+                    "value": true
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.early",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.missed",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.line-break",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.timeout",
+                    "value": false
+                  },
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.exit.reason.cancelled",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "to": "idle",
+                "when": {
+                  "kind": "flag",
+                  "id": "fishing.input"
+                },
+                "do": [
+                  {
+                    "kind": "set-flag",
+                    "targetId": "fishing.input",
+                    "value": false
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "entered": false,
+        "elapsed": 0
+      }
+    },
+    "fishing-input": {
+      "Flag": {
+        "id": "fishing.input",
+        "active": false
+      }
+    },
+    "fishing-action": {
+      "KeyBinding": {
+        "key": "fishing.action",
+        "signal": "fishing.action",
+        "source": "player",
+        "phase": "action"
+      }
+    },
+    "fishing-action-effect": {
+      "Effect": {
+        "onSignal": "fishing.action",
+        "kind": "set-flag",
+        "targetId": "fishing.input",
+        "value": true
+      }
+    },
+    "fishing-deadline": {
+      "Timer": {
+        "id": "fishing.fight-deadline",
+        "elapsed": 900,
+        "duration": 900,
+        "loop": false
+      }
+    },
+    "fishing-hook-event": {
+      "EventWhen": {
+        "signal": "fishing.hooked",
+        "when": {
+          "kind": "flag",
+          "id": "fishing.phase.hooked"
+        },
+        "mode": "edge",
+        "armed": false
+      }
+    },
+    "fishing-reset-deadline": {
+      "Effect": {
+        "onSignal": "fishing.hooked",
+        "kind": "reset-timer",
+        "targetEntity": "fishing-deadline",
+        "value": 900
+      }
+    },
+    "fishing-seed": {
+      "RandomSeed": {
+        "seed": 628,
+        "sequence": 0
+      }
+    },
+    "fishing-phase-idle": {
+      "Flag": {
+        "id": "fishing.phase.idle",
+        "active": false
+      }
+    },
+    "fishing-phase-casting": {
+      "Flag": {
+        "id": "fishing.phase.casting",
+        "active": false
+      }
+    },
+    "fishing-phase-waiting": {
+      "Flag": {
+        "id": "fishing.phase.waiting",
+        "active": false
+      }
+    },
+    "fishing-phase-bite": {
+      "Flag": {
+        "id": "fishing.phase.bite",
+        "active": false
+      }
+    },
+    "fishing-phase-hooked": {
+      "Flag": {
+        "id": "fishing.phase.hooked",
+        "active": false
+      }
+    },
+    "fishing-phase-fight-ready": {
+      "Flag": {
+        "id": "fishing.phase.fight-ready",
+        "active": false
+      }
+    },
+    "fishing-phase-fight-struggle": {
+      "Flag": {
+        "id": "fishing.phase.fight-struggle",
+        "active": false
+      }
+    },
+    "fishing-phase-pull": {
+      "Flag": {
+        "id": "fishing.phase.pull",
+        "active": false
+      }
+    },
+    "fishing-phase-strain": {
+      "Flag": {
+        "id": "fishing.phase.strain",
+        "active": false
+      }
+    },
+    "fishing-phase-catch": {
+      "Flag": {
+        "id": "fishing.phase.catch",
+        "active": false
+      }
+    },
+    "fishing-phase-escape": {
+      "Flag": {
+        "id": "fishing.phase.escape",
+        "active": false
+      }
+    },
+    "fishing-fighting": {
+      "Flag": {
+        "id": "fishing.fighting",
+        "active": false
+      }
+    },
+    "fishing-cast-active": {
+      "Flag": {
+        "id": "fishing.cast-active",
+        "active": false
+      }
+    },
+    "fishing-result": {
+      "Flag": {
+        "id": "fishing.result",
+        "active": false
+      }
+    },
+    "fishing-progress": {
+      "Resource": {
+        "id": "fishing.progress",
+        "current": 0,
+        "min": 0,
+        "max": 4
+      }
+    },
+    "fishing-tension": {
+      "Resource": {
+        "id": "fishing.tension",
+        "current": 0,
+        "min": 0,
+        "max": 3
+      }
+    },
+    "fishing-caught": {
+      "Resource": {
+        "id": "fishing.caught",
+        "current": 0,
+        "min": 0,
+        "max": 999
+      }
+    },
+    "fishing-escaped": {
+      "Resource": {
+        "id": "fishing.escaped",
+        "current": 0,
+        "min": 0,
+        "max": 999
+      }
+    },
+    "fishing-rounds": {
+      "Resource": {
+        "id": "fishing.rounds",
+        "current": 0,
+        "min": 0,
+        "max": 999
+      }
+    },
+    "fishing-reason-early": {
+      "Flag": {
+        "id": "fishing.reason.early",
+        "active": false
+      }
+    },
+    "fishing-reason-missed": {
+      "Flag": {
+        "id": "fishing.reason.missed",
+        "active": false
+      }
+    },
+    "fishing-reason-line-break": {
+      "Flag": {
+        "id": "fishing.reason.line-break",
+        "active": false
+      }
+    },
+    "fishing-reason-timeout": {
+      "Flag": {
+        "id": "fishing.reason.timeout",
+        "active": false
+      }
+    },
+    "fishing-key-action": {
+      "KeyBinding": {
+        "key": "fishing.action",
+        "signal": "fishing.action",
+        "phase": "down",
+        "source": "player"
+      }
+    },
+    "fishing-phase-closed": {
+      "Flag": {
+        "id": "fishing.phase.closed",
+        "active": true
+      }
+    },
+    "fishing-active": {
+      "Flag": {
+        "id": "fishing.active",
+        "active": false
+      }
+    },
+    "fishing-exit-ready": {
+      "Flag": {
+        "id": "fishing.exit.ready",
+        "active": true
+      }
+    },
+    "fishing-enter-requested": {
+      "Flag": {
+        "id": "fishing.enter.requested",
+        "active": false
+      }
+    },
+    "fishing-exit-requested": {
+      "Flag": {
+        "id": "fishing.exit.requested",
+        "active": false
+      }
+    },
+    "fishing-cancelled": {
+      "Resource": {
+        "id": "fishing.cancelled",
+        "current": 0,
+        "min": 0,
+        "max": 999999
+      }
+    },
+    "fishing-exits": {
+      "Resource": {
+        "id": "fishing.exits",
+        "current": 0,
+        "min": 0,
+        "max": 999999
+      }
+    },
+    "fishing-exit-phase-closed": {
+      "Flag": {
+        "id": "fishing.exit.phase.closed",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-idle": {
+      "Flag": {
+        "id": "fishing.exit.phase.idle",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-casting": {
+      "Flag": {
+        "id": "fishing.exit.phase.casting",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-waiting": {
+      "Flag": {
+        "id": "fishing.exit.phase.waiting",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-bite": {
+      "Flag": {
+        "id": "fishing.exit.phase.bite",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-hooked": {
+      "Flag": {
+        "id": "fishing.exit.phase.hooked",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-fight-ready": {
+      "Flag": {
+        "id": "fishing.exit.phase.fight-ready",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-fight-struggle": {
+      "Flag": {
+        "id": "fishing.exit.phase.fight-struggle",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-pull": {
+      "Flag": {
+        "id": "fishing.exit.phase.pull",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-strain": {
+      "Flag": {
+        "id": "fishing.exit.phase.strain",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-catch": {
+      "Flag": {
+        "id": "fishing.exit.phase.catch",
+        "active": false
+      }
+    },
+    "fishing-exit-phase-escape": {
+      "Flag": {
+        "id": "fishing.exit.phase.escape",
+        "active": false
+      }
+    },
+    "fishing-exit-reason-early": {
+      "Flag": {
+        "id": "fishing.exit.reason.early",
+        "active": false
+      }
+    },
+    "fishing-exit-reason-missed": {
+      "Flag": {
+        "id": "fishing.exit.reason.missed",
+        "active": false
+      }
+    },
+    "fishing-exit-reason-line-break": {
+      "Flag": {
+        "id": "fishing.exit.reason.line-break",
+        "active": false
+      }
+    },
+    "fishing-exit-reason-timeout": {
+      "Flag": {
+        "id": "fishing.exit.reason.timeout",
+        "active": false
+      }
+    },
+    "fishing-exit-reason-cancelled": {
+      "Flag": {
+        "id": "fishing.exit.reason.cancelled",
+        "active": false
+      }
+    },
+    "fishing-exit-progress": {
+      "Resource": {
+        "id": "fishing.exit.progress",
+        "current": 0,
+        "min": 0,
+        "max": 4
+      }
+    },
+    "fishing-exit-copy-progress": {
+      "Effect": {
+        "onSignal": "fishing.exit.accepted",
+        "kind": "modify-resource",
+        "targetId": "fishing.exit.progress",
+        "op": "set",
+        "value": 0,
+        "valueFrom": {
+          "resourceId": "fishing.progress"
+        }
+      }
+    },
+    "fishing-exit-tension": {
+      "Resource": {
+        "id": "fishing.exit.tension",
+        "current": 0,
+        "min": 0,
+        "max": 3
+      }
+    },
+    "fishing-exit-copy-tension": {
+      "Effect": {
+        "onSignal": "fishing.exit.accepted",
+        "kind": "modify-resource",
+        "targetId": "fishing.exit.tension",
+        "op": "set",
+        "value": 0,
+        "valueFrom": {
+          "resourceId": "fishing.tension"
+        }
+      }
+    },
+    "fishing-exit-caught": {
+      "Resource": {
+        "id": "fishing.exit.caught",
+        "current": 0,
+        "min": 0,
+        "max": 999
+      }
+    },
+    "fishing-exit-copy-caught": {
+      "Effect": {
+        "onSignal": "fishing.exit.accepted",
+        "kind": "modify-resource",
+        "targetId": "fishing.exit.caught",
+        "op": "set",
+        "value": 0,
+        "valueFrom": {
+          "resourceId": "fishing.caught"
+        }
+      }
+    },
+    "fishing-exit-escaped": {
+      "Resource": {
+        "id": "fishing.exit.escaped",
+        "current": 0,
+        "min": 0,
+        "max": 999
+      }
+    },
+    "fishing-exit-copy-escaped": {
+      "Effect": {
+        "onSignal": "fishing.exit.accepted",
+        "kind": "modify-resource",
+        "targetId": "fishing.exit.escaped",
+        "op": "set",
+        "value": 0,
+        "valueFrom": {
+          "resourceId": "fishing.escaped"
+        }
+      }
+    },
+    "fishing-exit-rounds": {
+      "Resource": {
+        "id": "fishing.exit.rounds",
+        "current": 0,
+        "min": 0,
+        "max": 999
+      }
+    },
+    "fishing-exit-copy-rounds": {
+      "Effect": {
+        "onSignal": "fishing.exit.accepted",
+        "kind": "modify-resource",
+        "targetId": "fishing.exit.rounds",
+        "op": "set",
+        "value": 0,
+        "valueFrom": {
+          "resourceId": "fishing.rounds"
+        }
+      }
+    },
+    "fishing-exit-cancelled": {
+      "Resource": {
+        "id": "fishing.exit.cancelled",
+        "current": 0,
+        "min": 0,
+        "max": 999999
+      }
+    },
+    "fishing-exit-copy-cancelled": {
+      "Effect": {
+        "onSignal": "fishing.exit.accepted",
+        "kind": "modify-resource",
+        "targetId": "fishing.exit.cancelled",
+        "op": "set",
+        "value": 0,
+        "valueFrom": {
+          "resourceId": "fishing.cancelled"
+        }
+      }
+    },
+    "fishing-enter-action": {
+      "KeyBinding": {
+        "key": "fishing.enter",
+        "signal": "fishing.enter",
+        "phase": "action",
+        "source": "player"
+      }
+    },
+    "fishing-enter-down": {
+      "KeyBinding": {
+        "key": "fishing.enter",
+        "signal": "fishing.enter",
+        "phase": "down",
+        "source": "player"
+      }
+    },
+    "fishing-enter-request": {
+      "Effect": {
+        "onSignal": "fishing.enter",
+        "kind": "set-flag",
+        "targetId": "fishing.enter.requested",
+        "value": true
+      }
+    },
+    "fishing-exit-action": {
+      "KeyBinding": {
+        "key": "fishing.exit",
+        "signal": "fishing.exit",
+        "phase": "action",
+        "source": "player"
+      }
+    },
+    "fishing-exit-down": {
+      "KeyBinding": {
+        "key": "fishing.exit",
+        "signal": "fishing.exit",
+        "phase": "down",
+        "source": "player"
+      }
+    },
+    "fishing-exit-request": {
+      "Effect": {
+        "onSignal": "fishing.exit",
+        "kind": "set-flag",
+        "targetId": "fishing.exit.requested",
+        "value": true
+      }
+    },
+    "fishing-exit-accepted": {
+      "EventWhen": {
+        "signal": "fishing.exit.accepted",
+        "mode": "edge",
+        "armed": false,
+        "when": {
+          "kind": "and",
+          "of": [
+            {
+              "kind": "flag",
+              "id": "fishing.active"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.exit.requested"
+            }
+          ]
+        }
+      }
+    },
+    "fishing-exit-reason-event-early": {
+      "EventWhen": {
+        "signal": "fishing.exit.reason.early",
+        "mode": "edge",
+        "armed": false,
+        "when": {
+          "kind": "and",
+          "of": [
+            {
+              "kind": "flag",
+              "id": "fishing.active"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.exit.requested"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.reason.early"
+            }
+          ]
+        }
+      }
+    },
+    "fishing-exit-reason-copy-early": {
+      "Effect": {
+        "onSignal": "fishing.exit.reason.early",
+        "kind": "set-flag",
+        "targetId": "fishing.exit.reason.early",
+        "value": true
+      }
+    },
+    "fishing-exit-reason-event-missed": {
+      "EventWhen": {
+        "signal": "fishing.exit.reason.missed",
+        "mode": "edge",
+        "armed": false,
+        "when": {
+          "kind": "and",
+          "of": [
+            {
+              "kind": "flag",
+              "id": "fishing.active"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.exit.requested"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.reason.missed"
+            }
+          ]
+        }
+      }
+    },
+    "fishing-exit-reason-copy-missed": {
+      "Effect": {
+        "onSignal": "fishing.exit.reason.missed",
+        "kind": "set-flag",
+        "targetId": "fishing.exit.reason.missed",
+        "value": true
+      }
+    },
+    "fishing-exit-reason-event-line-break": {
+      "EventWhen": {
+        "signal": "fishing.exit.reason.line-break",
+        "mode": "edge",
+        "armed": false,
+        "when": {
+          "kind": "and",
+          "of": [
+            {
+              "kind": "flag",
+              "id": "fishing.active"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.exit.requested"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.reason.line-break"
+            }
+          ]
+        }
+      }
+    },
+    "fishing-exit-reason-copy-line-break": {
+      "Effect": {
+        "onSignal": "fishing.exit.reason.line-break",
+        "kind": "set-flag",
+        "targetId": "fishing.exit.reason.line-break",
+        "value": true
+      }
+    },
+    "fishing-exit-reason-event-timeout": {
+      "EventWhen": {
+        "signal": "fishing.exit.reason.timeout",
+        "mode": "edge",
+        "armed": false,
+        "when": {
+          "kind": "and",
+          "of": [
+            {
+              "kind": "flag",
+              "id": "fishing.active"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.exit.requested"
+            },
+            {
+              "kind": "flag",
+              "id": "fishing.reason.timeout"
+            }
+          ]
+        }
+      }
+    },
+    "fishing-exit-reason-copy-timeout": {
+      "Effect": {
+        "onSignal": "fishing.exit.reason.timeout",
+        "kind": "set-flag",
+        "targetId": "fishing.exit.reason.timeout",
+        "value": true
+      }
+    },
+    "fishing-closed-timer": {
+      "EventWhen": {
+        "signal": "fishing.closed.timer",
+        "mode": "level",
+        "armed": false,
+        "when": {
+          "kind": "flag",
+          "id": "fishing.phase.closed"
+        }
+      }
+    },
+    "fishing-closed-timer-reset": {
+      "Effect": {
+        "onSignal": "fishing.closed.timer",
+        "kind": "reset-timer",
+        "targetEntity": "fishing-deadline",
+        "value": 900
+      }
+    },
+    "fishing-closed-input-reset": {
+      "Effect": {
+        "onSignal": "fishing.closed.timer",
+        "kind": "set-flag",
+        "targetId": "fishing.input",
+        "value": false,
+        "order": 100
+      }
+    }
+  }
+}

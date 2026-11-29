@@ -1,0 +1,366 @@
+{
+  "type": "Screen",
+  "id": "fishing-screen",
+  "props": {
+    "bg": "sunken"
+  },
+  "children": [
+    {
+      "type": "Panel",
+      "id": "fishing-header",
+      "props": {
+        "bare": true
+      },
+      "layout": {
+        "direction": "row",
+        "justify": "between",
+        "align": "center",
+        "padding": 12,
+        "gap": 8
+      },
+      "children": [
+        {
+          "type": "Panel",
+          "id": "fishing-brand",
+          "props": {
+            "bare": true
+          },
+          "layout": {
+            "direction": "column",
+            "gap": 2
+          },
+          "children": [
+            {
+              "type": "Label",
+              "id": "fishing-title",
+              "props": {
+                "text": "池畔慢钓",
+                "size": 20,
+                "color": "text",
+                "bold": true,
+                "font": "serif"
+              }
+            },
+            {
+              "type": "Label",
+              "id": "fishing-brand-label",
+              "props": {
+                "text": "GAME 628 · 生活玩法",
+                "size": 10,
+                "color": "text"
+              }
+            }
+          ]
+        },
+        {
+          "type": "Panel",
+          "id": "fishing-records",
+          "props": {
+            "bare": true
+          },
+          "layout": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center"
+          },
+          "children": [
+            {
+              "type": "Label",
+              "id": "fishing-caught",
+              "props": {
+                "text": "钓获 ",
+                "size": 12,
+                "color": "text",
+                "bind": "fishing.caught"
+              }
+            },
+            {
+              "type": "Label",
+              "id": "fishing-escaped",
+              "props": {
+                "text": "脱钩 ",
+                "size": 12,
+                "color": "text",
+                "bind": "fishing.escaped"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Panel",
+      "id": "fishing-stage",
+      "props": {
+        "bare": true
+      },
+      "layout": {
+        "flex": 1,
+        "minHeight": 220
+      }
+    },
+    {
+      "type": "Panel",
+      "id": "fishing-hud-bounds",
+      "props": {
+        "bare": true
+      },
+      "layout": {
+        "maxWidth": 760,
+        "direction": "column"
+      },
+      "children": [
+        {
+          "type": "Panel",
+          "id": "fishing-hud",
+          "props": {
+            "bg": "panel"
+          },
+          "layout": {
+            "direction": "column",
+            "gap": 8,
+            "padding": 12
+          },
+          "children": [
+            {
+              "type": "Panel",
+              "id": "fishing-status",
+              "props": {
+                "bare": true
+              },
+              "layout": {
+                "minHeight": 40,
+                "direction": "column",
+                "justify": "center"
+              },
+              "children": [
+                {
+                  "type": "Label",
+                  "id": "fishing-status-idle",
+                  "props": {
+                    "text": "岸边歇一会儿，抛一竿吧。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.idle"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-casting",
+                  "props": {
+                    "text": "鱼线抛出去了，等浮漂落稳。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.casting"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-waiting",
+                  "props": {
+                    "text": "静静等鱼，别急着提竿。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.waiting"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-bite",
+                  "props": {
+                    "text": "咬钩了！现在提竿。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.bite"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-hooked",
+                  "props": {
+                    "text": "钩住了，等鱼松劲再收线。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.hooked"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-fight-ready",
+                  "props": {
+                    "text": "鱼松劲了 · 现在收线。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.fight-ready"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-fight-struggle",
+                  "props": {
+                    "text": "鱼在挣扎 · 停手，别硬拉。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.fight-struggle"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-pull",
+                  "props": {
+                    "text": "收回一段鱼线，稳住节奏。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.pull"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-strain",
+                  "props": {
+                    "text": "鱼线绷紧了，缓一下！",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.strain"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-catch",
+                  "props": {
+                    "text": "上鱼了！再按一次，继续试钓。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.catch"
+                },
+                {
+                  "type": "Label",
+                  "id": "fishing-status-escape",
+                  "props": {
+                    "text": "鱼溜走了。再按一次，重新抛竿。",
+                    "size": 16,
+                    "color": "text",
+                    "bold": true
+                  },
+                  "visibleWhen": "fishing.phase.escape"
+                }
+              ]
+            },
+            {
+              "type": "Panel",
+              "id": "fishing-meters",
+              "props": {
+                "bare": true
+              },
+              "layout": {
+                "direction": "row",
+                "gap": 12
+              },
+              "children": [
+                {
+                  "type": "ProgressBar",
+                  "id": "fishing-progress",
+                  "props": {
+                    "value": 0,
+                    "max": 4,
+                    "tone": "ok",
+                    "label": "收线进度",
+                    "showValue": true,
+                    "bind": "fishing.progress"
+                  },
+                  "layout": {
+                    "flex": 1,
+                    "minWidth": 0
+                  }
+                },
+                {
+                  "type": "ProgressBar",
+                  "id": "fishing-tension",
+                  "props": {
+                    "value": 0,
+                    "max": 3,
+                    "tone": "danger",
+                    "label": "鱼线张力",
+                    "showValue": true,
+                    "bind": "fishing.tension"
+                  },
+                  "layout": {
+                    "flex": 1,
+                    "minWidth": 0
+                  }
+                }
+              ]
+            },
+            {
+              "type": "Panel",
+              "id": "fishing-actions",
+              "props": {
+                "bare": true
+              },
+              "layout": {
+                "direction": "row",
+                "gap": 8
+              },
+              "children": [
+                {
+                  "type": "Button",
+                  "id": "fishing-action",
+                  "props": {
+                    "label": "钓鱼动作 · F",
+                    "kind": "ghost",
+                    "action": "fishing.action"
+                  },
+                  "layout": {
+                    "minHeight": 46,
+                    "press3d": true,
+                    "fx": [
+                      {
+                        "kind": "sheen-hover"
+                      }
+                    ],
+                    "flex": 2,
+                    "minWidth": 0
+                  }
+                },
+                {
+                  "type": "Button",
+                  "id": "fishing-exit",
+                  "props": {
+                    "label": "退出钓鱼",
+                    "kind": "ghost",
+                    "action": "fishing.exit"
+                  },
+                  "layout": {
+                    "flex": 1,
+                    "minWidth": 0,
+                    "minHeight": 46
+                  }
+                }
+              ]
+            },
+            {
+              "type": "Label",
+              "id": "fishing-instructions",
+              "props": {
+                "text": "抛竿 → 等鱼 → 提竿；松劲收线，挣扎停手。",
+                "size": 12,
+                "color": "text"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

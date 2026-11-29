@@ -1,0 +1,5 @@
+dist/
+dist-integration-20261128/
+session-dist/
+ui/.audit-tmp/
+ui/evidence*/
