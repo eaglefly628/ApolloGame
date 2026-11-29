@@ -1,0 +1,43 @@
+{
+  "status": "draft",
+  "baseSha256": "438d5350d81bea94b246cb7a5b67660c6996826c732249883e22717f52792a56",
+  "sources": [
+    {
+      "id": "fishing-idle-112870901",
+      "sha256": "a32670597059895b68a11722893190dd4980cac001b22cb485c4166215e5c4c0"
+    },
+    {
+      "id": "fishing-cast-112870902",
+      "sha256": "aa07c26798dd878b5c3c420e25c4f21956892a6f63791250c7c51f66380d00fa"
+    }
+  ],
+  "outputSha256": "a92e1065e769a1ab01dd6f97e03650a34895566d5dea6331a3bdd1f7d6f38c92",
+  "tracks": 65,
+  "checks": [
+    {
+      "name": "fish-hold",
+      "duration": 3.5,
+      "wristTravelM": 0.017587839712980835
+    },
+    {
+      "name": "fish-cast",
+      "duration": 1.28,
+      "wristTravelM": 0.5328867514047447
+    },
+    {
+      "name": "fish-set",
+      "duration": 0.48,
+      "wristTravelM": 0.3789624343206758
+    },
+    {
+      "name": "fish-reel",
+      "duration": 0.4,
+      "wristTravelM": 0.11853852870380537
+    },
+    {
+      "name": "fish-land",
+      "duration": 1.25,
+      "wristTravelM": 0.5330887165649281
+    }
+  ]
+}

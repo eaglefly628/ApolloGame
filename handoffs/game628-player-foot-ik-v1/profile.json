@@ -1,0 +1,23 @@
+{
+  "version": "G628-PLAYER-FOOT-IK-v2",
+  "modelKey": "street-player-performances-martial",
+  "plantY": 0,
+  "stepDistanceM": 0.3,
+  "startDistanceM": 0.055,
+  "firstStepDistanceM": 0.27,
+  "leadM": 0.095,
+  "liftM": 0.053,
+  "stopGraceS": 0.062,
+  "settleS": 0.2,
+  "ankleRollRadians": 0.37,
+  "maxRootDeltaM": 0.45,
+  "kneeMarginM": 0.025,
+  "turnStepDistanceM": 0.185,
+  "turnLiftM": 0.036,
+  "swingSeparationM": 0.215,
+  "bodyTurnRate": 6.8,
+  "turnAngleRad": 0.9,
+  "turnRollRadians": 0.51,
+  "maxSwingClockMps": 1.7,
+  "swingKneeRadPerS": 8.8
+}

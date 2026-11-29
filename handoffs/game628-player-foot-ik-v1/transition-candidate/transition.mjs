@@ -1,7 +1,8 @@
 import { Box3, Quaternion, Vector3 } from 'three';
 import { solveTwoBone } from '../../game628-cat-turn-20261121/apollo-two-bone.mjs';
 
-import { bindShoe, firmLanding, orientShoe, shoePitch, soleSections, stanceTarget, stopTarget, supportPivot } from './heel-contact.mjs';
+import { bindShoe, firmLanding, independentStance, orientShoe, shoePitch, soleSections, stanceTarget, stopTarget, supportPivot } from './heel-contact.mjs';
+import { soleSupportHeight } from '../foot-inspector/pavement.mjs';
 
 const clamp = value => Math.min(1, Math.max(0, value));
 const smooth = value => { const t = clamp(value); return t * t * (3 - 2 * t); };
@@ -44,7 +45,9 @@ export class FootTransition {
     this.nodes = [contact.hips, ...this.legs.flatMap(leg => [leg.upper, leg.knee, leg.foot])];
     this.age = 0;
     this.firmContact = firmContact;
-    this.balanceStop = firmContact === 'balanced-stop';
+    this.landingRevision = ['right-heel-first', 'continuous-landing', 'monotone-landing'].includes(firmContact) ? firmContact : undefined;
+    this.independentFeet = firmContact === 'independent-feet' || Boolean(this.landingRevision);
+    this.balanceStop = firmContact === 'balanced-stop' || this.independentFeet;
     this.recoveryStep = firmContact === 'recovery-step' || this.balanceStop;
     if (firmContact) this.shoes = this.legs.map((leg, i) => bindShoe(leg.foot, contact.shoes[i]));
   }
@@ -61,6 +64,26 @@ export class FootTransition {
   heights() {
     const baseY = this.contact.model.matrixWorld.elements[13];
     return this.contact.shoes.map(shoe => this.box.setFromObject(shoe, true).min.y - baseY);
+  }
+
+  limitDescent(shoe, before, target, previous, rootY, sampleSurface) {
+    const constrain = pose => {
+      const floor = soleSupportHeight(shoe, pose.rotation, rootY, sampleSurface);
+      const parts = soleSections(shoe, pose.rotation);
+      const correction = pose.height - before - (pose.soleShift ?? 0);
+      const rise = Math.max(...parts.map((height, i) => height + correction - previous.sections[i]));
+      return { floor, ceiling: pose.height - rise };
+    };
+    const preferred = constrain(target);
+    if (target.height <= preferred.ceiling) return target;
+    const contactEpsilon = .000001;
+    if (preferred.ceiling >= preferred.floor - contactEpsilon) {
+      return { ...target, height: Math.max(preferred.floor, preferred.ceiling) };
+    }
+    // Keep the last orientation when the new pitch would lift one point or bury the other.
+    const held = { ...target, ...orientShoe(shoe, target.height, previous.rotation) };
+    const { ceiling, floor } = constrain(held);
+    return { ...held, height: Math.max(floor, Math.min(held.height, ceiling)) };
   }
 
   project(before, desired, stance) {
@@ -174,7 +197,13 @@ export class FootTransition {
     });
   }
 
-  apply(clip, dt, observe = false, phase) {
+  usesIndependentSupport(clip, phase) {
+    const approach = ['continuous-landing', 'monotone-landing'].includes(this.landingRevision) ? .365 : .425;
+    return this.independentFeet && clip === 'walk' && this.clip === 'walk' && (this.age >= .32 || phase >= approach);
+  }
+
+  apply(clip, dt, observe = false, phase, sampleSurface) {
+    const independent = Boolean(sampleSurface && this.usesIndependentSupport(clip, phase));
     if (clip !== this.clip) {
       this.mode = this.clip === 'idle' && clip === 'walk' ? 'start' :
         this.clip === 'walk' && clip === 'idle' ? 'stop' : undefined;
@@ -187,6 +216,7 @@ export class FootTransition {
     } else this.age += dt;
 
     if (clip !== 'walk' && clip !== 'idle') {
+      this.previousWalkSoles = undefined;
       this.last = undefined;
       this.velocity = undefined;
       this.lastPitch = undefined;
@@ -194,7 +224,8 @@ export class FootTransition {
     }
     const before = this.heights();
     const recoveryEnd = this.recovery ? Math.max(...this.recovery.map(foot => foot.start + foot.duration)) + .06 : .32;
-    const active = this.age < recoveryEnd && this.mode;
+    const active = this.age < recoveryEnd && this.mode && !independent;
+    this.supportTargets = undefined;
     if (active === 'stop' && this.recovery) {
       const stance = this.recoveryTargets(before);
       this.project(before, stance.map(target => target.height), stance);
@@ -217,8 +248,29 @@ export class FootTransition {
       this.project(before, desired, stance || undefined);
     } else if (this.shoes && clip === 'walk' && Number.isFinite(phase)) {
       const heelFirst = this.firmContact === 'heel-first' || this.recoveryStep;
-      const stance = this.shoes.map((shoe, i) => stanceTarget(shoe, phase, i, before[i], heelFirst));
+      const stance = this.shoes.map((shoe, i) => {
+        const revision = independent ? this.landingRevision : undefined;
+        const target = stanceTarget(shoe, phase, i, before[i], heelFirst, independent, revision);
+        if (!independent) return target;
+        const contact = independentStance(phase, i, revision);
+        const rootY = this.contact.model.matrixWorld.elements[13];
+        const surface = contact.weight ? soleSupportHeight(shoe, target.rotation, rootY, sampleSurface) : null;
+        const height = contact.phase === 'support'
+          ? target.height * (1 - contact.weight) : target.height;
+        const pose = { ...target, height: height + (surface ?? 0) * contact.weight, contact: contact.phase, surface,
+          capDescent: contact.capDescent };
+        const previous = this.previousWalkSoles?.[i];
+        return contact.capDescent && previous
+          ? this.limitDescent(shoe, before[i], pose, previous, rootY, sampleSurface) : pose;
+      });
+      if (independent) this.supportTargets = stance.map(({ contact, surface, height, capDescent }) =>
+        ({ contact, surface, height, capDescent }));
       this.project(before, stance.map(target => target.height), stance);
+    }
+    if (this.landingRevision === 'monotone-landing') {
+      this.previousWalkSoles = clip === 'walk' ? this.shoes.map(shoe => ({
+        sections: soleSections(shoe), rotation: rotation(shoe.foot),
+      })) : undefined;
     }
     const heights = this.saved ? this.heights() : before;
     if (dt > .0001 && this.last) this.velocity = heights.map((height, i) => (height - this.last[i]) / dt);

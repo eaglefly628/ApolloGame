@@ -1,0 +1,42 @@
+{
+  "chunks": [
+    {
+      "id": "block-west-2",
+      "minX": -55.0,
+      "maxX": -33.0,
+      "url": "/blocks/block-west-2.json"
+    },
+    {
+      "id": "block-west-1",
+      "minX": -33.0,
+      "maxX": -11.0,
+      "url": "/blocks/block-west-1.json"
+    },
+    {
+      "id": "block-center",
+      "minX": -11.0,
+      "maxX": 11.0,
+      "url": "/blocks/block-center.json"
+    },
+    {
+      "id": "block-east-1",
+      "minX": 11.0,
+      "maxX": 33.0,
+      "url": "/blocks/block-east-1.json"
+    },
+    {
+      "id": "block-east-2",
+      "minX": 33.0,
+      "maxX": 55.0,
+      "url": "/blocks/block-east-2.json"
+    }
+  ],
+  "assets": {
+    "grocery": "/art/road-stores/grocery.glb",
+    "bakery": "/art/road-stores/bakery.glb",
+    "noodles": "/art/road-stores/noodles.glb",
+    "catcafe": "/art/road-stores/catcafe.glb",
+    "repair": "/art/road-stores/repair.glb",
+    "alley": "/art/road-stores/alley.glb"
+  }
+}
