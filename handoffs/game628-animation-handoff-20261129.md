@@ -10,11 +10,11 @@
 
 ```sh
 npm ci
-node_modules/.bin/vite build --config handoffs/game628-fishing-polish-20261128/vite.config.mjs
-node_modules/.bin/vite preview --config handoffs/game628-fishing-polish-20261128/vite.config.mjs --host 127.0.0.1 --port 20874 --strictPort
+npx vite build --config handoffs/game628-fishing-polish-20261128/vite.config.mjs
+npx vite preview --config handoffs/game628-fishing-polish-20261128/vite.config.mjs --host 127.0.0.1 --port 20874 --strictPort
 ```
 
-浏览器打开 [河口试玩](http://127.0.0.1:20874/) 并按 **F**。运行 `node handoffs/game628-fishing-polish-20261128/verify.mjs` 复验，附加 `--front` 可用正斜侧镜头。验证脚本使用已安装的 Chrome，记录等待位移、咬钩最低高度、回浮高度和最终钓获。换端口时给验证脚本设置 `APOLLO_FISHING_PREVIEW_URL`。
+浏览器打开 [河口试玩](http://127.0.0.1:20874/) 并按 **F**。运行 `node handoffs/game628-fishing-polish-20261128/verify.mjs` 复验，附加 `--front` 可用正斜侧镜头。验证脚本使用已安装的 Chrome，记录等待位移、咬钩最低高度、回浮高度和最终钓获。换端口时给验证脚本设置 `APOLLO_FISHING_PREVIEW_URL`。本轮在远端基线的隔离工作树上，两个机位都通过了等待、咬钩和完整钓获。
 
 `bake.mjs` 是可选的重烘焙入口，需要带原始目录结构的授权动作库 `APOLLO_MOTION_LIBRARY` 和跑步主角资产。动作源的 ID 和 SHA-256 见 `motion.json`。持竿和出竿使用 Fishing Idle / Fishing Cast，提竿、收线及上鱼从同一骨架派生。直接使用经过核验的成品 GLB 可跳过重烘焙。`assemble.mjs` 需要场景席的 estuary 场景及玩法席的 `logic/fishing.json`、`ui/layout.json`、`ui/theme.json`。已有合成数据可直接用于独立预览。
 
