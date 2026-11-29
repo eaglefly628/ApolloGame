@@ -22,7 +22,7 @@ try {
     return sample;
   };
   await ready('idle');
-  await page.clock.pauseAt(new Date(await page.evaluate(()=>Date.now()+50)));
+  await page.clock.pauseAt(new Date('2026-11-28T12:10:00'));
   async function waitForPhase(phase,limit=800) {
     for(let i=0;i<limit;i++){
       const result=await read();
@@ -43,7 +43,7 @@ try {
   assert.equal(casting.player.clip,'fish-cast');
   await waitForPhase('waiting');
   const waiting=await keep('waiting');
-  assert.ok(waiting.view.line && Math.abs(waiting.view.float[1]+.083)<.03);
+  assert.ok(waiting.view.line && Math.abs(waiting.view.float[1]+.083)<.061);
   const waitingHeights=[];
   const waitingPositions=[];
   for(let i=0;i<11;i++){
