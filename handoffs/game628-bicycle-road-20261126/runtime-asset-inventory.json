@@ -1,0 +1,103 @@
+{
+  "usage": "授权项目成员的开发复跑，发布席核对素材权利后再决定分发",
+  "files": [
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/crowd-street.json",
+      "use": "街区接线清单",
+      "bytes": 694410,
+      "sha256": "70e4d22a1b0f464c1b715dfc2c1f6d0f842ab31527a79c48cc9e82555f34a91b",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-center.json",
+      "use": "分块场景清单",
+      "bytes": 495,
+      "sha256": "6c4a97bfdd0390ee1d3fb4e64e2ff4df1ebcdcdc889ab9f54b6b5e4c4fc76b6a",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-east-1.json",
+      "use": "分块场景清单",
+      "bytes": 501,
+      "sha256": "dd2b601a5b68a2d35a9682426bca029d3764ba2f47021ff655e6c4d112a426ba",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-east-2.json",
+      "use": "分块场景清单",
+      "bytes": 501,
+      "sha256": "640f337507096c695b7607ada710361518cb0f870a4efb6b8cbdaa7b595f01a5",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-west-1.json",
+      "use": "分块场景清单",
+      "bytes": 507,
+      "sha256": "c9af4cb60470f7a886859ec7855c2f5dc3ffad20659d37ad6aff954907c9eb85",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-west-2.json",
+      "use": "分块场景清单",
+      "bytes": 507,
+      "sha256": "b2cb7f0bd01caa0e248d4e761ba810af3a9e2a4ec1fa4ea5b9888b0401e609d7",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/alley.glb",
+      "use": "沿街店铺网格",
+      "bytes": 3132568,
+      "sha256": "e87174419f66714810a06c8fa8612deba47476777a21ed6b8fe7b27219eb0a02",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/bakery.glb",
+      "use": "沿街店铺网格",
+      "bytes": 7151740,
+      "sha256": "b1b1ee3a3d00015b22bd43aa9787d5e6a6060a78d52d12d80f981e409b6f46f6",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/catcafe.glb",
+      "use": "沿街店铺网格",
+      "bytes": 7589476,
+      "sha256": "b4643f632c2cb019001170e6fd12ae929a84d4ac7280f9b45c12525d3c020348",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/grocery.glb",
+      "use": "沿街店铺网格",
+      "bytes": 9327152,
+      "sha256": "bfaa7f659fe57e40cf7c044672f39a628a392da1dee97f2548259a4bc626099b",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/noodles.glb",
+      "use": "沿街店铺网格",
+      "bytes": 9003348,
+      "sha256": "227e7efcc95cefc2d1ce7accb57426166bfef5ee318448a7499ca579fb116fcc",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/repair.glb",
+      "use": "沿街店铺网格",
+      "bytes": 8092100,
+      "sha256": "f6d405c37889268a0ae49f6216d3828bd1ce3e5a1d892807735afa91ec5b20b9",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/street-core.glb",
+      "use": "基础街道网格",
+      "bytes": 6945232,
+      "sha256": "fa920ff1e5f64b32af44b8f6fdf4150145f8511397f517bdc5cadf1f13996aa9",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分"
+    },
+    {
+      "path": "handoffs/game628-player-foot-ik-v1/touchdown-candidate/traveler-martial-preview.glb",
+      "use": "最终接地走路资产及跑步烘焙的基础角色",
+      "bytes": 2217136,
+      "sha256": "e648c938c7bd140d75c4ee4a22ed4de3d40a09338fc9118418602f02109ae220",
+      "source": "11 月 26 日足底接触候选，从既有旅行者骨架和步行动作派生"
+    }
+  ]
+}
