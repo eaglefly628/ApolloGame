@@ -20,9 +20,9 @@ node_modules/.bin/vite preview --config handoffs/game628-fishing-polish-20261128
 
 ## 步行、跑步、自行车和 F2
 
-- `game628-player-foot-ik-v1/` 含后续逐足接地、鞋沿及脚底探针的项目侧实现。延续 PR #8 的代码路径。跑步和自行车候选复用它的场景配置。
+- `game628-player-foot-ik-v1/` 含后续逐足接地、鞋沿及脚底探针的项目侧实现，含逐帧检查器和可重采样脚本。延续 PR #8 的代码路径。跑步和自行车候选复用它的场景配置。
 - `game628-player-run-20261126/` 含 Shift、走跑互切相位、跑步腾空和重定向配方。依赖街景及其角色数据。Jog Forward 动作源的 ID 和 SHA-256 见 `run-asset.json`。
-- `game628-bicycle-curb-20261127/` 含最新骑乘控制、同轴掉头、路缘停车和骑行姿态。`game628-bicycle-road-20261126/` 含店铺提前加载器和索引。完整启动依赖街景快照、街区及店铺资产，详见两个目录的 `serve.py` 和 `stream-index.json`。旧骑行版本留在原位置。
+- `game628-bicycle-curb-20261127/` 含最新骑乘控制、同轴掉头、路缘停车和骑行姿态。`game628-bicycle-road-20261126/` 含店铺提前加载器和索引。完整启动依赖街景快照、街区及店铺资产，详见两个目录的 `serve.py` 和 `stream-index.json`。本轮纯几何复测涵盖两侧路缘和两个初始方向，共四种。旧骑行版本留在原位置。
 - `game628-remediation-f2-20261125/` 含 18873 两街与面包房基线的接地注入、同相位负对照、F1 两种外观键的探针。应由场景席在冻结基线上接线。共享 ModelPool 已演进，注入锚点需要随目标版本核对。上一轮的成果只覆盖当时的场景构建。依赖冻结 18873 的 GLB 和场景清单，脸型专测另需 F1 实际模型。18878 上两套外观接地观测曾通过。
 
 ## 发布席最小包清单
@@ -41,4 +41,4 @@ node_modules/.bin/vite preview --config handoffs/game628-fishing-polish-20261128
 
 F2 用以上两个输入就能独立测量。先创建 `handoffs/game628-remediation-f2-20261125/evidence/`，再运行 `node --experimental-strip-types handoffs/game628-remediation-f2-20261125/measure.mjs`。本轮用同相位复跑，起步由 −16.253 mm 到 0.000 mm，停步由 −14.552 mm 到 0.000 mm。
 
-全量步行、跑骑候选的构建当前依赖行人席尚未随 PR #8 上传的 `handoffs/game628-pedestrian-life-20261121/pedestrian-response.ts`。恢复该依赖后还需确认目标引擎和场景版本的注入锚点。完整跑骑还需场景席确认骑行 `crowd-street.json`、`blocks/`、`storefronts/` 与步行服务引用的场景底包。完整 F2 仍由场景席交集成素材。主试玩和现有服务的发布流程由对应席位负责。
+全量步行、跑骑候选的构建当前依赖行人席尚未随 PR #8 上传的 `handoffs/game628-pedestrian-life-20261121/pedestrian-response.ts`。恢复该依赖后还需确认目标引擎和场景版本的注入锚点。完整跑骑还需场景席确认骑行 `crowd-street.json`、`blocks/`、`storefronts/` 与步行服务引用的场景底包。逐文件字节与 SHA-256 见 `game628-bicycle-road-20261126/runtime-asset-inventory.json`。完整 F2 仍由场景席交集成素材。主试玩和现有服务的发布流程由对应席位负责。

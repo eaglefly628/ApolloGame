@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game 628 · 足底碰撞逐帧检查</title>
+<style>
+:root { color-scheme: dark; font: 15px system-ui, sans-serif; background: #112122; color: #eef5f1; }
+body { margin: 0; }
+main { max-width: 1440px; margin: auto; padding: 18px 22px; }
+h1 { font-size: 22px; margin: 0 0 12px; }
+.controls,.legend { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 13px; margin: 10px 0; }
+button { font: inherit; color: inherit; padding: 6px 10px; border-radius: 6px; border: 1px solid #65807c; background: #233938; }
+button:not(:disabled) { cursor: pointer; }
+button:disabled { opacity: .5; }
+.stage { background: #0a1213; border: 1px solid #456360; border-radius: 8px; overflow: hidden; }
+canvas { width: 100%; display: block; }
+iframe { display: block; border: 0; width: 100%; height: min(73vh, 710px); }
+[hidden] { display: none !important; }
+input[type=range] { flex: 1 1 240px; min-width: 150px; }
+output { font-variant-numeric: tabular-nums; color: #c0e2d7; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; text-align: left; }
+th,td { padding: 5px 9px; border-bottom: 1px solid #39514d; }
+.table { overflow-x: auto; }
+p { margin: 8px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Game 628 · 足底碰撞逐帧检查</h1>
+<div class="controls">
+<button id="example" type="button">示例录制</button>
+<button id="live" type="button">回到游戏</button>
+<button id="record" type="button" disabled>开始录制</button>
+<button id="pause" type="button" disabled>停止并逐帧</button>
+<output id="status" role="status"></output>
+</div>
+<div class="stage">
+<iframe id="game" title="Game 628 游客街景" hidden allow="fullscreen"></iframe>
+<canvas id="view" width="1120" height="560" aria-label="街景录制和足底碰撞调试图"></canvas>
+</div>
+<section id="review">
+<div class="controls">
+<button id="previous" type="button" aria-label="上一帧">上一帧</button>
+<input id="seek" type="range" aria-label="录制帧位置" min="0" max="0" value="0">
+<button id="next" type="button" aria-label="下一帧">下一帧</button>
+<label><input id="zoom" type="checkbox" checked>放大脚下</label>
+<label><input id="overlay" type="checkbox" checked>显示线框</label>
+<button id="export" type="button">下载本帧数据</button>
+</div>
+<p id="phase"></p>
+<div class="legend">
+<span style="color:#a8adff">紫蓝 · 玩家碰撞轮廓</span>
+<span style="color:#ffe26d">黄虚线 · IK 参考地平面</span>
+<span style="color:#69f2ae">绿点／线 · 石板射线命中</span>
+<span style="color:#ff8dd1">粉 · 左鞋包围盒</span>
+<span style="color:#72dfff">蓝 · 右鞋包围盒</span>
+</div>
+<div class="table"><table aria-label="当前帧足底高度">
+<thead><tr><th>测点</th><th>鞋底 Y</th><th>石板 Y</th><th>间隙</th><th>命中网格</th></tr></thead>
+<tbody id="samples"></tbody></table></div>
+</section>
+</main>
+<script type="module" src="/foot-inspector/inspect.mjs"></script>
+</body>
+</html>
