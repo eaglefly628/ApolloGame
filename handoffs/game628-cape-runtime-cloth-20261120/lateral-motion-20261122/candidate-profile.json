@@ -1,0 +1,257 @@
+{
+  "canonicalContract": {
+    "path": "handoffs/game628-cape-runtime-engine-20261120/CONTRACT.json",
+    "sha256": "d4fb612b2dc0bb91e7b96496ab426004690a5851272b8617a782371501fecaf6"
+  },
+  "units": "meters",
+  "axes": "Y-up,+Z-forward",
+  "material": {
+    "fabric": "velvet",
+    "color": 6169657
+  },
+  "revision": "lateral-stability-20261122",
+  "cloth": {
+    "style": "plain",
+    "damping": 7,
+    "bendCompliance": 0.028,
+    "wind": {
+      "z": 0
+    }
+  },
+  "body": {
+    "slim": {
+      "widthM": 0.252,
+      "heightM": 0.48,
+      "qualityByTier": {
+        "normal": {
+          "quality": "medium",
+          "iterations": 8
+        },
+        "low": {
+          "quality": "low",
+          "iterations": 8
+        },
+        "off": null
+      },
+      "attachment": {
+        "left": {
+          "node": "shirt-body",
+          "offsetM": [
+            0.126,
+            0.165,
+            -0.1089
+          ]
+        },
+        "right": {
+          "node": "shirt-body",
+          "offsetM": [
+            -0.126,
+            0.165,
+            -0.1089
+          ]
+        },
+        "maxStepMeters": 0.25
+      },
+      "proxyBindings": [
+        {
+          "id": "back-left",
+          "shape": "capsule",
+          "radius": 0.095,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              0.08568,
+              -0.07300000000000001,
+              -0.0049
+            ]
+          }
+        },
+        {
+          "id": "back-middle",
+          "shape": "capsule",
+          "radius": 0.095,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              0,
+              -0.07300000000000001,
+              -0.0049
+            ]
+          }
+        },
+        {
+          "id": "back-right",
+          "shape": "capsule",
+          "radius": 0.095,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              -0.08568,
+              -0.07300000000000001,
+              -0.0049
+            ]
+          }
+        }
+      ]
+    },
+    "regular": {
+      "widthM": 0.33,
+      "heightM": 0.48,
+      "qualityByTier": {
+        "normal": {
+          "quality": "medium",
+          "iterations": 8
+        },
+        "low": {
+          "quality": "low",
+          "iterations": 8
+        },
+        "off": null
+      },
+      "attachment": {
+        "left": {
+          "node": "shirt-body",
+          "offsetM": [
+            0.165,
+            0.165,
+            -0.144
+          ]
+        },
+        "right": {
+          "node": "shirt-body",
+          "offsetM": [
+            -0.165,
+            0.165,
+            -0.144
+          ]
+        },
+        "maxStepMeters": 0.25
+      },
+      "proxyBindings": [
+        {
+          "id": "back-left",
+          "shape": "capsule",
+          "radius": 0.125,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              0.11220000000000001,
+              -0.10300000000000001,
+              -0.01
+            ]
+          }
+        },
+        {
+          "id": "back-middle",
+          "shape": "capsule",
+          "radius": 0.125,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              0,
+              -0.10300000000000001,
+              -0.01
+            ]
+          }
+        },
+        {
+          "id": "back-right",
+          "shape": "capsule",
+          "radius": 0.125,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              -0.11220000000000001,
+              -0.10300000000000001,
+              -0.01
+            ]
+          }
+        }
+      ]
+    },
+    "full": {
+      "widthM": 0.414,
+      "heightM": 0.48,
+      "qualityByTier": {
+        "normal": {
+          "quality": "medium",
+          "iterations": 8
+        },
+        "low": {
+          "quality": "low",
+          "iterations": 8
+        },
+        "off": null
+      },
+      "attachment": {
+        "left": {
+          "node": "shirt-body",
+          "offsetM": [
+            0.207,
+            0.165,
+            -0.20205
+          ]
+        },
+        "right": {
+          "node": "shirt-body",
+          "offsetM": [
+            -0.207,
+            0.165,
+            -0.20205
+          ]
+        },
+        "maxStepMeters": 0.25
+      },
+      "proxyBindings": [
+        {
+          "id": "back-left",
+          "shape": "capsule",
+          "radius": 0.15,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              0.14076,
+              -0.128,
+              -0.04705
+            ]
+          }
+        },
+        {
+          "id": "back-middle",
+          "shape": "capsule",
+          "radius": 0.15,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              0,
+              -0.128,
+              -0.04705
+            ]
+          }
+        },
+        {
+          "id": "back-right",
+          "shape": "capsule",
+          "radius": 0.15,
+          "halfHeight": 0.136,
+          "attachment": {
+            "node": "shirt-body",
+            "offsetM": [
+              -0.14076,
+              -0.128,
+              -0.04705
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
