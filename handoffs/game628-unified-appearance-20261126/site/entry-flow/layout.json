@@ -1,0 +1,362 @@
+{
+  "type": "Panel",
+  "id": "entry-ui",
+  "props": {
+    "bare": true
+  },
+  "layout": {
+    "direction": "row",
+    "gap": 8
+  },
+  "children": [
+    {
+      "type": "Panel",
+      "id": "home-card",
+      "props": {
+        "edge": "gold"
+      },
+      "layout": {
+        "direction": "column",
+        "padding": 16,
+        "gap": 10
+      },
+      "visibleWhen": "panel-home",
+      "children": [
+        {
+          "type": "Label",
+          "id": "title-text",
+          "props": {
+            "text": "小生活",
+            "size": 61,
+            "font": "serif",
+            "bold": true,
+            "color": "text"
+          }
+        },
+        {
+          "type": "Label",
+          "id": "place",
+          "props": {
+            "text": "梧桐街",
+            "size": 15,
+            "font": "ui",
+            "bold": false,
+            "color": "text"
+          }
+        },
+        {
+          "type": "Button",
+          "id": "start",
+          "props": {
+            "label": "点击进入游戏",
+            "kind": "primary",
+            "action": "start"
+          },
+          "layout": {
+            "flex": 1,
+            "minHeight": 42
+          }
+        },
+        {
+          "id": "avatar-workshop",
+          "type": "Button",
+          "props": {
+            "label": "全身编辑工作台",
+            "kind": "quiet",
+            "action": "avatar-workshop"
+          }
+        }
+      ]
+    },
+    {
+      "type": "Panel",
+      "id": "face-card",
+      "props": {
+        "skin": "/entry-flow/workshop-paper.svg",
+        "skinSlice": 14
+      },
+      "layout": {
+        "direction": "column",
+        "padding": 16,
+        "gap": 10
+      },
+      "visibleWhen": "panel-face",
+      "children": [
+        {
+          "type": "Label",
+          "id": "face-note",
+          "props": {
+            "text": "选好角色外观，一起去梧桐街。",
+            "size": 14,
+            "font": "ui",
+            "bold": false,
+            "color": "text"
+          }
+        },
+        {
+          "type": "Panel",
+          "id": "face-actions",
+          "props": {
+            "bare": true
+          },
+          "layout": {
+            "direction": "row",
+            "gap": 8
+          },
+          "children": [
+            {
+              "type": "Button",
+              "id": "back",
+              "props": {
+                "label": "返回标题",
+                "kind": "quiet",
+                "action": "back"
+              },
+              "layout": {
+                "flex": 1,
+                "minHeight": 42
+              }
+            },
+            {
+              "type": "Button",
+              "id": "confirm",
+              "props": {
+                "label": "确认角色",
+                "kind": "primary",
+                "action": "confirm",
+                "skin": "/entry-flow/button-brick.svg",
+                "skinSlice": 9
+              },
+              "layout": {
+                "flex": 1,
+                "minHeight": 42,
+                "press3d": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Panel",
+      "id": "street-card",
+      "props": {
+        "edge": "gold"
+      },
+      "layout": {
+        "direction": "column",
+        "padding": 16,
+        "gap": 10
+      },
+      "visibleWhen": "panel-street",
+      "children": [
+        {
+          "type": "Label",
+          "id": "instructions",
+          "props": {
+            "text": "WASD / 方向键行走 · Esc 打开菜单",
+            "size": 14,
+            "font": "ui",
+            "bold": false,
+            "color": "text"
+          },
+          "visibleWhen": "street-ready"
+        },
+        {
+          "type": "Panel",
+          "id": "street-actions",
+          "props": {
+            "bare": true
+          },
+          "layout": {
+            "direction": "row",
+            "gap": 8
+          },
+          "children": [
+            {
+              "type": "Button",
+              "id": "menu",
+              "props": {
+                "label": "菜单",
+                "kind": "quiet",
+                "action": "menu"
+              },
+              "layout": {
+                "flex": 1,
+                "minHeight": 42
+              }
+            },
+            {
+              "type": "Button",
+              "id": "settings",
+              "props": {
+                "label": "设置",
+                "kind": "quiet",
+                "action": "settings"
+              },
+              "layout": {
+                "flex": 1,
+                "minHeight": 42
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Panel",
+      "id": "menu-card",
+      "props": {
+        "edge": "gold"
+      },
+      "layout": {
+        "direction": "column",
+        "padding": 16,
+        "gap": 10
+      },
+      "visibleWhen": "panel-menu",
+      "children": [
+        {
+          "type": "Label",
+          "id": "menu-title",
+          "props": {
+            "text": "游戏菜单",
+            "size": 30,
+            "font": "serif",
+            "bold": true,
+            "color": "text"
+          }
+        },
+        {
+          "type": "Button",
+          "id": "continue",
+          "props": {
+            "label": "继续游戏",
+            "kind": "primary",
+            "action": "continue"
+          },
+          "layout": {
+            "flex": 1,
+            "minHeight": 42
+          }
+        },
+        {
+          "type": "Button",
+          "id": "menu-settings",
+          "props": {
+            "label": "设置",
+            "kind": "quiet",
+            "action": "settings"
+          },
+          "layout": {
+            "flex": 1,
+            "minHeight": 42
+          }
+        },
+        {
+          "type": "Button",
+          "id": "menu-title-return",
+          "props": {
+            "label": "返回标题",
+            "kind": "quiet",
+            "action": "title"
+          },
+          "layout": {
+            "flex": 1,
+            "minHeight": 42
+          }
+        }
+      ]
+    },
+    {
+      "type": "Panel",
+      "id": "settings-card",
+      "props": {
+        "edge": "gold"
+      },
+      "layout": {
+        "direction": "column",
+        "padding": 16,
+        "gap": 10
+      },
+      "visibleWhen": "panel-settings",
+      "children": [
+        {
+          "type": "Label",
+          "id": "settings-title",
+          "props": {
+            "text": "设置",
+            "size": 30,
+            "font": "serif",
+            "bold": true,
+            "color": "text"
+          }
+        },
+        {
+          "type": "Slider",
+          "id": "gain",
+          "props": {
+            "label": "音效音量",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "value": 65,
+            "action": "gain"
+          }
+        },
+        {
+          "type": "Button",
+          "id": "sound",
+          "props": {
+            "label": "试听音效",
+            "kind": "quiet",
+            "action": "sound"
+          },
+          "layout": {
+            "flex": 1,
+            "minHeight": 42
+          }
+        },
+        {
+          "type": "Panel",
+          "id": "settings-links",
+          "props": {
+            "bare": true
+          },
+          "layout": {
+            "direction": "row",
+            "gap": 8
+          },
+          "children": [
+            {
+              "type": "Button",
+              "id": "resume-settings",
+              "props": {
+                "label": "返回游戏",
+                "kind": "primary",
+                "action": "resume-settings"
+              },
+              "layout": {
+                "flex": 1,
+                "minHeight": 42
+              }
+            },
+            {
+              "type": "Button",
+              "id": "settings-title-return",
+              "props": {
+                "label": "返回标题",
+                "kind": "quiet",
+                "action": "title"
+              },
+              "layout": {
+                "flex": 1,
+                "minHeight": 42
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
