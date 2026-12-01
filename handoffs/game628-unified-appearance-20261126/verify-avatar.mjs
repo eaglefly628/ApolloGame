@@ -83,6 +83,7 @@ async function runStreet(name,expectLook,body){
   reports.push({name,front,back});
   await button('菜单').click();
   await button('返回标题').click();
+  return {front,back};
 }
 try{
   await page.goto(new URL('?avatar-probe=1',url).href);
@@ -130,8 +131,12 @@ try{
   await select('beard',3);
   await verify('beard',3);
   await shot('custom-editor');
-  await runStreet('custom',{starter:0,hair:5,brows:2,nose:1,glasses:4,moustache:2,beard:3,headShape:2},'0210');
+  const customLook={starter:0,hair:5,brows:2,nose:1,glasses:4,moustache:2,beard:3,headShape:2};
+  const custom=await runStreet('custom',customLook,'0210');
   await page.reload();
+  const reopened=new URL(page.url());
+  assert.equal(reopened.origin,new URL(url).origin);
+  assert.equal(reopened.searchParams.has('face'),false);
   await openEditor();
   await click('tab-body');
   await verify('starter',0);
@@ -144,6 +149,13 @@ try{
   await page.setViewportSize({width:390,height:844});
   await shot('narrow-restore');
   await page.setViewportSize({width:1280,height:820});
+  const restored=await runStreet('restored',customLook,'0210');
+  for(const street of ['front','back']){
+    assert.equal(restored[street].model,custom[street].model);
+    assert.deepEqual(restored[street].mesh.look,custom[street].mesh.look);
+    assert.deepEqual([...restored[street].mesh.meshes].sort(),[...custom[street].mesh.meshes].sort());
+  }
+  await openEditor();
   await page.locator('#preview').evaluate(node=>{
     node.src='/prototype?scene=reference-walk&face=v1.0121&entryAttempt=legacy-check';
   });
