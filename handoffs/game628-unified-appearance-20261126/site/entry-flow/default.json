@@ -1,0 +1,963 @@
+{
+  "manifest": {
+    "capabilities": [
+      "t2-keybind",
+      "t2-effect-apply",
+      "t3-flow"
+    ],
+    "entities": {
+      "intent": {
+        "State": {
+          "fsmId": "entry-intent",
+          "current": "idle"
+        }
+      },
+      "panel-home": {
+        "Flag": {
+          "id": "panel-home",
+          "active": true
+        }
+      },
+      "panel-face": {
+        "Flag": {
+          "id": "panel-face",
+          "active": false
+        }
+      },
+      "panel-street": {
+        "Flag": {
+          "id": "panel-street",
+          "active": false
+        }
+      },
+      "panel-menu": {
+        "Flag": {
+          "id": "panel-menu",
+          "active": false
+        }
+      },
+      "panel-settings": {
+        "Flag": {
+          "id": "panel-settings",
+          "active": false
+        }
+      },
+      "face-ready": {
+        "Flag": {
+          "id": "face-ready",
+          "active": false
+        }
+      },
+      "street-ready": {
+        "Flag": {
+          "id": "street-ready",
+          "active": false
+        }
+      },
+      "input-Escape": {
+        "KeyBinding": {
+          "key": "Escape",
+          "signal": "entry.intent.Escape",
+          "phase": "action"
+        }
+      },
+      "effect-Escape": {
+        "Effect": {
+          "onSignal": "entry.intent.Escape",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "Escape"
+        }
+      },
+      "input-back": {
+        "KeyBinding": {
+          "key": "back",
+          "signal": "entry.intent.back",
+          "phase": "action"
+        }
+      },
+      "effect-back": {
+        "Effect": {
+          "onSignal": "entry.intent.back",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "back"
+        }
+      },
+      "input-cancel": {
+        "KeyBinding": {
+          "key": "cancel",
+          "signal": "entry.intent.cancel",
+          "phase": "action"
+        }
+      },
+      "effect-cancel": {
+        "Effect": {
+          "onSignal": "entry.intent.cancel",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "cancel"
+        }
+      },
+      "input-confirm": {
+        "KeyBinding": {
+          "key": "confirm",
+          "signal": "entry.intent.confirm",
+          "phase": "action"
+        }
+      },
+      "effect-confirm": {
+        "Effect": {
+          "onSignal": "entry.intent.confirm",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "confirm"
+        }
+      },
+      "input-continue": {
+        "KeyBinding": {
+          "key": "continue",
+          "signal": "entry.intent.continue",
+          "phase": "action"
+        }
+      },
+      "effect-continue": {
+        "Effect": {
+          "onSignal": "entry.intent.continue",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "continue"
+        }
+      },
+      "input-menu": {
+        "KeyBinding": {
+          "key": "menu",
+          "signal": "entry.intent.menu",
+          "phase": "action"
+        }
+      },
+      "effect-menu": {
+        "Effect": {
+          "onSignal": "entry.intent.menu",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "menu"
+        }
+      },
+      "input-resume-settings": {
+        "KeyBinding": {
+          "key": "resume-settings",
+          "signal": "entry.intent.resume-settings",
+          "phase": "action"
+        }
+      },
+      "effect-resume-settings": {
+        "Effect": {
+          "onSignal": "entry.intent.resume-settings",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "resume-settings"
+        }
+      },
+      "input-settings": {
+        "KeyBinding": {
+          "key": "settings",
+          "signal": "entry.intent.settings",
+          "phase": "action"
+        }
+      },
+      "effect-settings": {
+        "Effect": {
+          "onSignal": "entry.intent.settings",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "settings"
+        }
+      },
+      "input-start": {
+        "KeyBinding": {
+          "key": "start",
+          "signal": "entry.intent.start",
+          "phase": "action"
+        }
+      },
+      "effect-start": {
+        "Effect": {
+          "onSignal": "entry.intent.start",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "start"
+        }
+      },
+      "input-title": {
+        "KeyBinding": {
+          "key": "title",
+          "signal": "entry.intent.title",
+          "phase": "action"
+        }
+      },
+      "effect-title": {
+        "Effect": {
+          "onSignal": "entry.intent.title",
+          "kind": "set-state",
+          "targetId": "entry-intent",
+          "value": "title"
+        }
+      },
+      "input-face-ready": {
+        "KeyBinding": {
+          "key": "entry.face-ready",
+          "signal": "entry.face-ready",
+          "phase": "action"
+        }
+      },
+      "effect-face-ready": {
+        "Effect": {
+          "onSignal": "entry.face-ready",
+          "kind": "set-flag",
+          "targetId": "face-ready",
+          "value": true
+        }
+      },
+      "input-street-ready": {
+        "KeyBinding": {
+          "key": "entry.street-ready",
+          "signal": "entry.street-ready",
+          "phase": "action"
+        }
+      },
+      "effect-street-ready": {
+        "Effect": {
+          "onSignal": "entry.street-ready",
+          "kind": "set-flag",
+          "targetId": "street-ready",
+          "value": true
+        }
+      },
+      "entry": {
+        "GameFlow": {
+          "id": "entry",
+          "current": "home",
+          "states": [
+            {
+              "id": "home",
+              "transitions": [
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "start"
+                  },
+                  "to": "face",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-home",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-face",
+                      "value": true
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "face-ready",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "street-ready",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "not",
+                    "of": {
+                      "kind": "state",
+                      "fsmId": "entry-intent",
+                      "equals": "idle"
+                    }
+                  },
+                  "to": "home",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "face",
+              "transitions": [
+                {
+                  "when": {
+                    "kind": "and",
+                    "of": [
+                      {
+                        "kind": "state",
+                        "fsmId": "entry-intent",
+                        "equals": "confirm"
+                      },
+                      {
+                        "kind": "flag",
+                        "id": "face-ready",
+                        "equals": true
+                      }
+                    ]
+                  },
+                  "to": "street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-face",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": true
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "face-ready",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "street-ready",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "back"
+                  },
+                  "to": "home",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-face",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-home",
+                      "value": true
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "face-ready",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "street-ready",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "Escape"
+                  },
+                  "to": "home",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-face",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-home",
+                      "value": true
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "face-ready",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "street-ready",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "not",
+                    "of": {
+                      "kind": "state",
+                      "fsmId": "entry-intent",
+                      "equals": "idle"
+                    }
+                  },
+                  "to": "face",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "street",
+              "transitions": [
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "menu"
+                  },
+                  "to": "menu",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-menu",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "settings"
+                  },
+                  "to": "settings-street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-settings",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "Escape"
+                  },
+                  "to": "menu",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-menu",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "cancel"
+                  },
+                  "to": "home",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-home",
+                      "value": true
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "face-ready",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "street-ready",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "not",
+                    "of": {
+                      "kind": "state",
+                      "fsmId": "entry-intent",
+                      "equals": "idle"
+                    }
+                  },
+                  "to": "street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "menu",
+              "transitions": [
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "continue"
+                  },
+                  "to": "street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-menu",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "settings"
+                  },
+                  "to": "settings-menu",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-menu",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-settings",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "title"
+                  },
+                  "to": "home",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-menu",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-home",
+                      "value": true
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "face-ready",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "street-ready",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "Escape"
+                  },
+                  "to": "street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-menu",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "not",
+                    "of": {
+                      "kind": "state",
+                      "fsmId": "entry-intent",
+                      "equals": "idle"
+                    }
+                  },
+                  "to": "menu",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "settings-menu",
+              "transitions": [
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "Escape"
+                  },
+                  "to": "menu",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-settings",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-menu",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "resume-settings"
+                  },
+                  "to": "street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-settings",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "title"
+                  },
+                  "to": "home",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-settings",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-home",
+                      "value": true
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "face-ready",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "street-ready",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "not",
+                    "of": {
+                      "kind": "state",
+                      "fsmId": "entry-intent",
+                      "equals": "idle"
+                    }
+                  },
+                  "to": "settings-menu",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "settings-street",
+              "transitions": [
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "Escape"
+                  },
+                  "to": "street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-settings",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "resume-settings"
+                  },
+                  "to": "street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-settings",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-street",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "state",
+                    "fsmId": "entry-intent",
+                    "equals": "title"
+                  },
+                  "to": "home",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-settings",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "panel-home",
+                      "value": true
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "face-ready",
+                      "value": false
+                    },
+                    {
+                      "kind": "set-flag",
+                      "targetId": "street-ready",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "when": {
+                    "kind": "not",
+                    "of": {
+                      "kind": "state",
+                      "fsmId": "entry-intent",
+                      "equals": "idle"
+                    }
+                  },
+                  "to": "settings-street",
+                  "do": [
+                    {
+                      "kind": "set-state",
+                      "targetId": "entry-intent",
+                      "value": "idle"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "views": {
+    "home": {
+      "screen": "home",
+      "focus": "start"
+    },
+    "face": {
+      "screen": "face",
+      "focus": "back"
+    },
+    "street": {
+      "screen": "street",
+      "focus": "preview"
+    },
+    "menu": {
+      "screen": "street",
+      "overlay": "menu",
+      "focus": "continue"
+    },
+    "settings-menu": {
+      "screen": "street",
+      "overlay": "settings",
+      "focus": "gain"
+    },
+    "settings-street": {
+      "screen": "street",
+      "overlay": "settings",
+      "focus": "gain"
+    }
+  },
+  "appearance": {
+    "scene": "face-studio",
+    "states": [
+      "state-eyes",
+      "state-brows",
+      "state-nose",
+      "state-mouth"
+    ]
+  }
+}

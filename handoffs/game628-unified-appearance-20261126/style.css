@@ -1,0 +1,163 @@
+:root{color-scheme:light;font-family:system-ui,sans-serif;background:#f4e8d6}
+*{box-sizing:border-box}
+body{margin:0}
+#entry{min-height:100dvh;display:grid}
+#entry:not([data-screen="street"]):not([data-screen="face"]){background:linear-gradient(90deg,#3c2b1d73,#3c2b1d15),url('./title-street.jpg') center/cover}
+#entry[data-screen="home"]{align-items:center}
+#chrome{width:min(100%,470px);padding:clamp(16px,5vw,48px);margin-left:clamp(0px,8vw,115px)}
+#entry[data-screen="face"],#entry[data-screen="street"]{grid-template-rows:minmax(200px,1fr) auto;height:100dvh}
+#entry[data-screen="face"] #chrome,#entry[data-screen="street"] #chrome{margin:0 auto;padding:8px 12px;width:min(100%,650px)}
+#scene{position:relative;min-height:0}
+iframe{display:block;border:0;width:100%;height:100%;background:#e7d8bd}
+#entry[data-overlay="true"] #chrome{position:fixed;inset:0;display:grid;place-content:center;width:100%;padding:20px;background:#21170cdb;max-height:100dvh;overflow:auto}
+#entry[data-overlay="true"] #chrome>div{width:min(370px,calc(100vw - 40px))}
+:focus-visible{outline:3px solid #a14123;outline-offset:2px}
+@media(max-width:560px){#chrome{margin-left:0}}
+
+/* Safe area belongs to the HUD. The world viewport stays full width. */
+#entry {
+  --safe-start: max(12px, env(safe-area-inset-left, 0px));
+  --safe-end: max(12px, env(safe-area-inset-right, 0px));
+  --safe-top: max(12px, env(safe-area-inset-top, 0px));
+  --safe-bottom: max(8px, env(safe-area-inset-bottom, 0px));
+  --entry-max: 470px;
+  --hud-max: 650px;
+  --dialog-max: 370px;
+}
+#entry[data-screen="home"] #chrome {
+  width: min(var(--entry-max), calc(100% - var(--safe-start) - var(--safe-end)));
+  margin-inline-start: max(var(--safe-start), min(8vw, 115px));
+  margin-block: var(--safe-top) var(--safe-bottom);
+}
+#entry[data-screen="face"],#entry[data-screen="street"] {
+  grid-template-rows: minmax(0,1fr) auto;
+  min-height: 0;
+}
+#entry[data-screen="face"] #chrome,#entry[data-screen="street"] #chrome {
+  width: min(var(--hud-max), calc(100% - var(--safe-start) - var(--safe-end) + 24px));
+  padding-inline: var(--safe-start) var(--safe-end);
+  padding-bottom: var(--safe-bottom);
+}
+#entry[data-overlay="true"] #chrome {
+  width: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: max(20px,var(--safe-top)) max(20px,var(--safe-end)) max(20px,var(--safe-bottom)) max(20px,var(--safe-start));
+}
+#entry[data-overlay="true"] #chrome > div {
+  flex: 0 0 auto;
+  margin-block: auto;
+  width: min(var(--dialog-max),100%);
+}
+@media (max-width:560px) {
+  #entry[data-screen="home"] #chrome {
+    margin-inline: auto;
+  }
+}
+@media (min-aspect-ratio:2/1) and (min-width:1100px) {
+  #entry[data-screen="home"] #chrome {
+    margin-inline: auto;
+  }
+}
+
+/* Game 628 · printed shop sign and warm paper. Layout remains in LayoutNode. */
+#entry[data-screen="home"] {
+  background-image:linear-gradient(90deg,#38271c66,transparent 56%),url('./title-street.jpg');
+  background-color:#624d37;
+  background-position:center;
+}
+#entry #home-card,#entry #menu-card,#entry #settings-card {
+  background:#fff3de!important;
+  border:1px solid #a98156!important;
+  border-radius:12px!important;
+  box-shadow:0 13px 32px #27150744,inset 0 0 0 4px #f1e1c5,inset 0 0 0 5px #d4b48a;
+  padding:24px!important;
+}
+#entry #home-card { padding:30px 27px 26px!important;gap:14px!important }
+#entry #place {
+  color:#604436!important;
+  letter-spacing:.34em;
+  padding-bottom:8px;
+  border-bottom:1px solid #d4b48a;
+  align-self:flex-start;
+}
+#entry #title-text {
+  font-family:Songti SC,Noto Serif SC,serif!important;
+  line-height:1.18;
+  letter-spacing:.06em;
+  text-wrap:nowrap;
+  margin:5px 0 12px;
+  color:#38251a!important;
+  font-size:clamp(42px,8vw,68px)!important;
+}
+#entry :is(#start,#confirm,#continue,#resume-settings):not(:disabled) {
+  background:#963e2b!important;color:#fff8e8!important;border-color:#763320!important;border-style:solid!important;border-width:1px!important;
+  box-shadow:0 2px 0 #6e291b;
+  min-height:46px!important;font-size:15px!important;
+}
+#entry :is(#start,#confirm,#continue,#resume-settings):not(:disabled):hover {
+  background:#7f3223!important;
+}
+#entry :is(#menu-title,#settings-title) {
+  font-family:Songti SC,Noto Serif SC,serif!important;
+  border-bottom:1px solid #d4b48a;padding-bottom:10px;
+}
+#entry #gain {padding:7px 0;gap:7px}
+#entry #gain span {font-size:14px!important}
+#entry #sound {border:1px solid #b99369!important;color:#51362a!important}
+#entry #street-card,#entry #face-card {box-shadow:inset 0 0 0 2px #f3e5cf}
+@media (max-width:560px) {
+  #entry[data-screen="home"] {background-position:57% center}
+  #entry #home-card {padding:22px!important}
+}
+
+#entry #continue:not(:disabled) {background:#565b32!important;border-color:#404523!important;box-shadow:0 2px 0 #3b401f}
+#entry #continue:not(:disabled):hover {background:#464b28!important}
+#entry #settings-links {border-top:1px solid #d4b48a;padding-top:10px}
+
+#entry[data-screen="face"] #face-card {
+  background:#fff3de!important;
+  border-color:#a98156!important;
+  gap:8px!important;
+  padding:10px 14px 12px!important;
+}
+@media(max-height:570px) {
+  #entry[data-screen="face"] {min-height:520px}
+}
+
+#entry[data-screen="face"] {background:#e4ccb0}
+#entry[data-screen="face"] #face-card {
+  background:#fff3de!important;
+  border-width:14px!important;
+  padding:4px 9px 5px!important;
+  box-shadow:none;
+}
+#entry[data-screen="face"] #confirm,
+#entry[data-screen="face"] #confirm:hover {
+  background:none!important;
+  border-width:9px!important;
+  box-shadow:none;
+}
+@media(prefers-reduced-motion:reduce) {
+  #entry[data-screen="face"] #confirm,#entry[data-screen="face"] #confirm::after {
+    animation:none!important;
+    transition:none!important;
+  }
+}
+
+/* Matte ink, softly lit from the upper window. No fixed shine stripe. */
+#entry :is(#start,#continue,#resume-settings):not(:disabled) {
+  background-image:radial-gradient(ellipse at 26% 0%,#ffdab62a,transparent 72%)!important;
+}
+#entry :is(#start,#continue,#resume-settings):not(:disabled):hover {
+  background-image:radial-gradient(ellipse at 26% 0%,#ffdab640,transparent 80%)!important;
+}
+
+/* While the editor owns the action bar, the shell provides only load/error recovery. */
+#entry[data-screen="face"][data-face-ready="true"] {
+  grid-template-rows: minmax(0,1fr);
+  min-height: 0;
+}
+#entry[data-screen="face"][data-face-ready="true"] #chrome { display: none; }
