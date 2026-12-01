@@ -1,0 +1,45 @@
+{
+  "revision": "freepats/spanish-classical-guitar/6f4eb1b092acc88f5448cea1a0001bd07b971af8",
+  "paths": [
+    [
+      "F3",
+      "samples/F3.flac"
+    ],
+    [
+      "G3",
+      "samples/G3.flac"
+    ],
+    [
+      "A3",
+      "samples/A3.flac"
+    ],
+    [
+      "B3",
+      "samples/B3.flac"
+    ],
+    [
+      "C4",
+      "samples/C4.flac"
+    ],
+    [
+      "D4",
+      "samples/D4.flac"
+    ],
+    [
+      "E4",
+      "samples/E4.flac"
+    ],
+    [
+      "F#4",
+      "samples/F#4.flac"
+    ],
+    [
+      "G4",
+      "samples/G4.flac"
+    ],
+    [
+      "A4",
+      "samples/A4.flac"
+    ]
+  ]
+}
