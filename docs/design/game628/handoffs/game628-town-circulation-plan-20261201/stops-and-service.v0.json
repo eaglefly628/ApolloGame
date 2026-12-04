@@ -1,0 +1,220 @@
+{
+  "planningVersion": "v0",
+  "status": "trial_proposal",
+  "game": "game628",
+  "distanceUnit": "scene_meter",
+  "clock": {
+    "source": "town_simulation_clock",
+    "timeUnit": "minute",
+    "serviceDayKey": "townDayIndex",
+    "minutesPerDay": 1440,
+    "trialRealSecondsPerTownMinute": 4
+  },
+  "stops": [
+    {
+      "id": "wutong-east",
+      "displayName": "梧桐街东站",
+      "englishName": "Wutong East",
+      "district": "front-east",
+      "anchor": {
+        "basis": "front_street_west_origin",
+        "trialDistanceMeters": 115
+      },
+      "boardingPointId": "wutong-east-boarding",
+      "alightingPointId": "wutong-east-alighting",
+      "pedestrianExitId": "walk-wutong-to-riverside",
+      "boardingDirection": "eastbound",
+      "alightingDirection": "westbound"
+    },
+    {
+      "id": "riverside-park",
+      "displayName": "河边公园站",
+      "englishName": "Riverside Park",
+      "district": "riverside-entrance",
+      "anchor": {
+        "basis": "outbound_road_from_wutong_east",
+        "trialDistanceMeters": 180
+      },
+      "boardingPointId": "riverside-park-boarding",
+      "alightingPointId": "riverside-park-alighting",
+      "pedestrianExitId": "walk-wutong-to-riverside",
+      "boardingDirection": "westbound",
+      "alightingDirection": "eastbound"
+    }
+  ],
+  "routes": [
+    {
+      "id": "wutong-riverside-loop",
+      "displayName": "梧桐街—河边公园环线",
+      "vehicleType": "electric_bus",
+      "maxActiveVehicles": 1,
+      "stopOrder": [
+        "wutong-east",
+        "riverside-park",
+        "wutong-east"
+      ],
+      "legs": [
+        {
+          "id": "wutong-to-riverside",
+          "fromStopId": "wutong-east",
+          "toStopId": "riverside-park",
+          "direction": "eastbound",
+          "distanceMeters": 180,
+          "trialRideSecondsRange": [
+            35,
+            40
+          ],
+          "traversedChunks": [
+            "front-east",
+            "east-connector",
+            "riverside-entrance"
+          ]
+        },
+        {
+          "id": "riverside-to-wutong",
+          "fromStopId": "riverside-park",
+          "toStopId": "wutong-east",
+          "direction": "westbound",
+          "distanceMeters": 180,
+          "trialRideSecondsRange": [
+            35,
+            40
+          ],
+          "traversedChunks": [
+            "riverside-entrance",
+            "east-connector",
+            "front-east"
+          ]
+        }
+      ],
+      "service": {
+        "firstOriginDepartureMinute": 450,
+        "lastOriginDepartureMinute": 1300,
+        "headwayMinutes": 25,
+        "departureCount": 35,
+        "preboardMinutesAtOrigin": 3,
+        "stopVisits": [
+          {
+            "stopId": "wutong-east",
+            "arrivalOffsetMinutes": -3,
+            "departureOffsetMinutes": 0,
+            "canBoard": true,
+            "canAlight": false
+          },
+          {
+            "stopId": "riverside-park",
+            "arrivalOffsetMinutes": 10,
+            "departureOffsetMinutes": 12,
+            "canBoard": true,
+            "canAlight": true
+          },
+          {
+            "stopId": "wutong-east",
+            "arrivalOffsetMinutes": 22,
+            "departureOffsetMinutes": null,
+            "canBoard": false,
+            "canAlight": true
+          }
+        ]
+      }
+    }
+  ],
+  "walkingLinks": [
+    {
+      "id": "walk-wutong-to-riverside",
+      "endpoints": [
+        "wutong-east",
+        "riverside-park"
+      ],
+      "bidirectional": true,
+      "availableOutsideBusHours": true,
+      "trialDistanceMeters": 180,
+      "trialWalkSeconds": 150
+    }
+  ],
+  "streetLayout": {
+    "orientation": "west_to_east",
+    "chainageOrigin": "both_streets_west_end",
+    "trialStreetLengthMeters": 120,
+    "chunks": [
+      {
+        "id": "front-west",
+        "trialChainageRangeMeters": [
+          0,
+          35
+        ]
+      },
+      {
+        "id": "front-central",
+        "trialChainageRangeMeters": [
+          35,
+          80
+        ]
+      },
+      {
+        "id": "front-east",
+        "trialChainageRangeMeters": [
+          80,
+          120
+        ]
+      },
+      {
+        "id": "back-west",
+        "trialChainageRangeMeters": [
+          0,
+          35
+        ]
+      },
+      {
+        "id": "back-central",
+        "trialChainageRangeMeters": [
+          35,
+          80
+        ]
+      },
+      {
+        "id": "back-east",
+        "trialChainageRangeMeters": [
+          80,
+          120
+        ]
+      },
+      {
+        "id": "east-connector",
+        "distanceBasis": "route_distance_from_wutong_east"
+      },
+      {
+        "id": "riverside-entrance",
+        "distanceBasis": "route_distance_from_wutong_east"
+      }
+    ],
+    "corridors": [
+      {
+        "id": "west-corridor",
+        "connects": [
+          "front-west",
+          "back-west"
+        ],
+        "open": false
+      },
+      {
+        "id": "central-corridor",
+        "connects": [
+          "front-central",
+          "back-central"
+        ],
+        "trialChainageMeters": 52,
+        "open": true
+      },
+      {
+        "id": "east-corridor",
+        "connects": [
+          "front-east",
+          "back-east"
+        ],
+        "trialChainageMeters": 105,
+        "open": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "ticket": "G628-TOWN-RESIDENT-SCHEDULES",
+  "version": "v0.1",
+  "status": "expected-before-scene-integration",
+  "cameraModesToReplay": ["16:9", "21:9", "showroom-window-open", "crossing-or-door-transition"],
+  "maxRenderedPeople": 6,
+  "cases": [
+    {
+      "id": "morning-bakery",
+      "townDayIndex": 1,
+      "time": "07:05",
+      "playerPlace": "bakery-door",
+      "candidates": {
+        "resident-03": "bakery-counter",
+        "resident-08": "bakery-customer",
+        "resident-06": "bakery-prep",
+        "resident-15": "sewing-eaves",
+        "resident-23": "front-middle-walk",
+        "resident-12": "post-sorting"
+      },
+      "priority": ["resident-08", "resident-03"],
+      "initialOrdinaryLeases": ["resident-06", "resident-15", "resident-23"],
+      "expectedWaitingOrder": ["resident-12"],
+      "queueAsOf": {"resident-12": "07:05"},
+      "waitEntrance": "central-doorways",
+      "event": "向启明确认老样子，目击桂兰留在柜台。另跑迟到分支，桂兰接手，启明照常离店接首班。"
+    },
+    {
+      "id": "afternoon-shopfront-station",
+      "townDayIndex": 1,
+      "time": "14:08",
+      "playerPlace": "front-east-walk",
+      "candidates": {
+        "resident-07": "catcafe",
+        "resident-09": "bus-driver-seat",
+        "resident-19": "bike-repair",
+        "resident-05": "bike-pickup",
+        "resident-10": "east-stop-service",
+        "resident-12": "east-stop-service",
+        "resident-26": "bike-pickup"
+      },
+      "priority": ["resident-09", "resident-07"],
+      "initialOrdinaryLeases": ["resident-19", "resident-05", "resident-10"],
+      "expectedWaitingOrder": ["resident-26", "resident-12"],
+      "queueAsOf": {"resident-26": "14:06", "resident-12": "14:07"},
+      "waitEntrance": "east-frontages",
+      "releaseExample": {"exiting": "resident-05", "next": "resident-26", "whileVisitInWindow": true},
+      "event": "猫咖橱窗、修车铺和公交车门同时可见。在两位候补有效期内，让米拉走过实体出口，菲比从入口接入，尼可继续候补。"
+    },
+    {
+      "id": "dusk-park",
+      "townDayIndex": 1,
+      "time": "18:31",
+      "playerPlace": "riverside-park",
+      "candidates": {
+        "resident-08": "bus-driver-seat",
+        "resident-11": "park-bench",
+        "resident-18": "park-walk",
+        "resident-23": "park-stretch",
+        "resident-27": "park-meet",
+        "resident-21": "park-walk",
+        "resident-22": "park-quiet"
+      },
+      "priority": ["resident-08", "resident-11"],
+      "initialOrdinaryLeases": ["resident-18", "resident-23", "resident-27"],
+      "expectedWaitingOrder": ["resident-21", "resident-22"],
+      "queueAsOf": {"resident-21": "18:30", "resident-22": "18:31"},
+      "waitEntrance": "park-approach",
+      "event": "18:32 河边公园返程发车。看车带着司机离开画面或被实际遮挡，候补按序从公共步道进入。吴水生仅有步道相遇。"
+    }
+  ],
+  "crossChecks": [
+    "同一时刻检查窄与宽视口。任何帧的窗内、窗外、车内、过场与玩家合计最多六人，居民 ID 无重复。",
+    "公交按原始站表在日次 1、2 由启明早段接班，在日次 3、4 由诺拉接班，35 圈每圈只有一名司机。",
+    "在中巷、东巷、东接驳路、公园和面包房内外来回切换。同一居民连贯走出入口或离开视野，全程无镜头内弹出或闪灭。",
+    "满额且关键角色尚在合法入口外时，应出现预约／等候反馈。普通候补轮到前可继续执行相应蹲点或到期按日程离开。",
+    "快速睡到下一清晨、跨区卸载、关闭模型 API、重登后复查同一身份、驾驶归属、实时位置和原有关系记忆。"
+  ]
+}

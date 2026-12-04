@@ -1,0 +1,916 @@
+{
+  "ticket": "G628-TOWN-RESIDENT-SCHEDULES",
+  "version": "v0.1",
+  "status": "planning-import",
+  "placesFile": "places.v0.1.json",
+  "rosterFile": "../../town-residents.md",
+  "population": {
+    "namedNpc": 30,
+    "players": 1
+  },
+  "clockSource": "town_simulation_clock",
+  "dayKey": "townDayIndex",
+  "rotation": {
+    "oneBasedDayPattern": [
+      "early-duty",
+      "early-duty",
+      "early-off",
+      "early-off"
+    ],
+    "variantReplacesStays": true
+  },
+  "transitDuty": {
+    "routeId": "wutong-riverside-loop",
+    "cycleIndexBase": 0,
+    "cycleRanges": {
+      "early": [
+        0,
+        11
+      ],
+      "middle": [
+        11,
+        25
+      ],
+      "late": [
+        25,
+        35
+      ]
+    },
+    "owners": {
+      "early-duty": {
+        "early": "resident-08",
+        "middle": "resident-09",
+        "late": "resident-08"
+      },
+      "early-off": {
+        "early": "resident-09",
+        "middle": "resident-08",
+        "late": "resident-09"
+      }
+    },
+    "deriveStart": "first owned cycle's wutong-east preboard opening",
+    "deriveEnd": "last owned cycle's wutong-east return",
+    "actualHandoff": "stationary wutong-east; alight and release driver before new driver attaches"
+  },
+  "stayColumns": [
+    "arriveTownTime",
+    "departTownTime",
+    "placeId",
+    "activityOrDriverBlockId",
+    "optionalViaCorridorId"
+  ],
+  "arrivalRule": "前站离开后沿图前往本站；可写显式巷道。窗口是计划，实际进门与会面需到场。",
+  "player": {
+    "id": "player",
+    "kind": "player-controlled",
+    "entry": {
+      "place": "home-player",
+      "townDayIndex": 1,
+      "time": "06:50"
+    },
+    "tutorialWalk": [
+      "home-player",
+      "central-corridor",
+      "bakery-door",
+      "wutong-east",
+      "riverside-park"
+    ]
+  },
+  "residents": [
+    {
+      "id": "resident-01",
+      "name": "顾晓蔓",
+      "englishName": "Daisy",
+      "canonHomeArea": "前街楼上",
+      "home": "home-resident-01",
+      "primaryPlaces": [
+        "fruit-stall"
+      ],
+      "stays": [
+        ["00:00", "05:58", "home-resident-01", "在家"],
+        ["06:10", "06:55", "front-unload", "收货"],
+        ["07:00", "11:45", "fruit-stall", "摆摊"],
+        ["12:05", "12:40", "noodle-shop", "午饭"],
+        ["13:00", "17:45", "fruit-stall", "看摊"],
+        ["17:55", "24:00", "home-resident-01", "回家"]
+      ],
+      "activityAreas": [
+        "front"
+      ]
+    },
+    {
+      "id": "resident-02",
+      "name": "邱志宁",
+      "englishName": "Arthur",
+      "canonHomeArea": "前街楼上",
+      "home": "home-resident-02",
+      "primaryPlaces": [
+        "noodle-shop"
+      ],
+      "stays": [
+        ["00:00", "06:05", "home-resident-02", "在家"],
+        ["06:30", "07:30", "front-unload", "挑当天菜"],
+        ["07:52", "10:45", "noodle-shop", "后场备汤"],
+        ["11:00", "21:45", "noodle-shop", "看店"],
+        ["22:00", "24:00", "home-resident-02", "回家"]
+      ],
+      "activityAreas": [
+        "front"
+      ]
+    },
+    {
+      "id": "resident-03",
+      "name": "许桂兰",
+      "englishName": "Mabel",
+      "canonHomeArea": "前街楼上",
+      "home": "home-resident-03",
+      "primaryPlaces": [
+        "bakery-counter",
+        "chess-table"
+      ],
+      "stays": [
+        ["00:00", "06:12", "home-resident-03", "在家"],
+        ["06:20", "06:55", "bakery-prep", "备货"],
+        ["07:00", "13:30", "bakery-counter", "营业与当班交接"],
+        ["13:48", "15:00", "chess-table", "找伯安下棋", "central-corridor"],
+        ["15:18", "24:00", "home-resident-03", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ],
+      "placeSlots": {
+        "bakery-prep": "produce"
+      }
+    },
+    {
+      "id": "resident-04",
+      "name": "叶万春",
+      "englishName": "Walter",
+      "canonHomeArea": "前街楼上",
+      "home": "home-resident-04",
+      "primaryPlaces": [
+        "grocery",
+        "back-bench"
+      ],
+      "stays": [
+        ["00:00", "07:29", "home-resident-04", "在家"],
+        ["07:40", "17:00", "grocery", "看店与交接"],
+        ["17:42", "18:25", "back-bench", "收工聊闲天", "central-corridor"],
+        ["19:05", "24:00", "home-resident-04", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ]
+    },
+    {
+      "id": "resident-05",
+      "name": "米拉",
+      "englishName": "Mira",
+      "canonHomeArea": "后街",
+      "home": "home-resident-05",
+      "primaryPlaces": [
+        "bike-pickup",
+        "catcafe"
+      ],
+      "stays": [
+        ["00:00", "08:26", "home-resident-05", "在家"],
+        ["09:00", "10:00", "front-unload", "拿货", "central-corridor"],
+        ["10:22", "12:00", "catcafe-door", "送货和报到"],
+        ["12:19", "13:39", "home-resident-05", "在家休息或处理私事"],
+        ["13:55", "14:18", "bike-pickup", "等露米交还送货车"],
+        ["14:27", "14:55", "catcafe-door", "还车卸货"],
+        ["15:14", "16:11", "home-resident-05", "在家休息或处理私事"],
+        ["16:30", "20:45", "catcafe", "照料猫和客人"],
+        ["21:04", "24:00", "home-resident-05", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ],
+      "placeSlots": {
+        "bike-pickup": "delivery"
+      }
+    },
+    {
+      "id": "resident-06",
+      "name": "伊芙",
+      "englishName": "Eve",
+      "canonHomeArea": "后街",
+      "home": "home-resident-06",
+      "primaryPlaces": [
+        "bakery-prep",
+        "community-library"
+      ],
+      "stays": [
+        ["00:00", "06:36", "home-resident-06", "在家"],
+        ["06:50", "08:25", "bakery-prep", "当班备餐，向桂兰交接", "central-corridor"],
+        ["08:37", "14:04", "home-resident-06", "在家休息或处理私事"],
+        ["14:10", "15:15", "community-library", "找吉他谱"],
+        ["15:28", "24:00", "home-resident-06", "回家"]
+      ],
+      "variantStays": {
+        "early-off": [
+          ["00:00", "08:19", "home-resident-06", "在家"],
+          ["08:30", "09:10", "chess-table", "在后街休息"],
+          ["09:16", "14:04", "home-resident-06", "在家休息或处理私事"],
+          ["14:10", "15:15", "community-library", "找吉他谱"],
+          ["15:28", "24:00", "home-resident-06", "回家"]
+        ]
+      },
+      "activityAreas": [
+        "back",
+        "front"
+      ],
+      "placeSlots": {
+        "bakery-prep": "assistant"
+      }
+    },
+    {
+      "id": "resident-07",
+      "name": "苏曼",
+      "englishName": "Sylvie",
+      "canonHomeArea": "前街楼上",
+      "home": "home-resident-07",
+      "primaryPlaces": [
+        "catcafe",
+        "catcafe-window"
+      ],
+      "stays": [
+        ["00:00", "12:09", "home-resident-07", "在家"],
+        ["12:20", "12:55", "catcafe", "开店准备"],
+        ["13:00", "20:50", "catcafe", "值店"],
+        ["20:55", "21:25", "catcafe", "盘点收工"],
+        ["21:38", "24:00", "home-resident-07", "回家"]
+      ],
+      "activityAreas": [
+        "front"
+      ]
+    },
+    {
+      "id": "resident-08",
+      "name": "周启明",
+      "englishName": "Leon",
+      "canonHomeArea": "后街",
+      "home": "home-resident-08",
+      "primaryPlaces": [
+        "bakery-customer",
+        "wutong-east",
+        "bus-driver-seat",
+        "back-east-walk"
+      ],
+      "stays": [
+        ["00:00", "06:56", "home-resident-08", "在家"],
+        ["07:04", "07:11", "bakery-customer", "早餐首单", "central-corridor"],
+        ["07:25", "@early.start", "wutong-east", "签到等车"],
+        ["@early.start", "@early.end", "bus-driver-seat", "early"],
+        ["12:20", "13:05", "noodle-shop", "午饭"],
+        ["14:05", "15:00", "back-east-walk", "短歇遛狗", "east-corridor"],
+        ["15:17", "17:23", "home-resident-08", "在家休息或处理私事"],
+        ["17:45", "@late.start", "wutong-east", "晚段签到", "east-corridor"],
+        ["@late.start", "@late.end", "bus-driver-seat", "late"],
+        ["22:29", "24:00", "home-resident-08", "回家"]
+      ],
+      "variantStays": {
+        "early-off": [
+          ["00:00", "06:57", "home-resident-08", "在家"],
+          ["07:15", "08:10", "back-east-walk", "轮休遛狗"],
+          ["08:17", "08:35", "front-east-walk", "从东巷去前街遛狗", "east-corridor"],
+          ["09:00", "09:45", "back-bench", "歇脚", "east-corridor"],
+          ["09:58", "11:33", "home-resident-08", "在家休息或处理私事"],
+          ["11:55", "@middle.start", "wutong-east", "午段签到", "east-corridor"],
+          ["@middle.start", "@middle.end", "bus-driver-seat", "middle"],
+          ["18:10", "19:00", "noodle-shop", "收工吃饭"],
+          ["19:18", "24:00", "home-resident-08", "回家"]
+        ]
+      },
+      "firstOrder": {
+        "variants": [
+          "early-duty"
+        ],
+        "at": "07:05",
+        "deadline": "07:11",
+        "place": "bakery-customer",
+        "coversIfUnserved": "resident-03",
+        "leavesOn": "recorded-handover-or-store-cover",
+        "proceedTo": "wutong-east",
+        "arriveBy": "07:25",
+        "walkMetersPerSecond": 1.6,
+        "greetingCondition": "该镇内日首单记录的实际交付者为玩家"
+      },
+      "activityAreas": [
+        "back",
+        "connector",
+        "front",
+        "park"
+      ]
+    },
+    {
+      "id": "resident-09",
+      "name": "诺拉",
+      "englishName": "Nora",
+      "canonHomeArea": "后街",
+      "home": "home-resident-09",
+      "primaryPlaces": [
+        "wutong-east",
+        "bus-driver-seat"
+      ],
+      "stays": [
+        ["00:00", "10:06", "home-resident-09", "在家"],
+        ["10:20", "11:05", "back-bench", "散步"],
+        ["11:54", "@middle.start", "wutong-east", "午段签到", "east-corridor"],
+        ["@middle.start", "@middle.end", "bus-driver-seat", "middle"],
+        ["18:10", "18:50", "noodle-shop", "收工吃饭"],
+        ["19:13", "24:00", "home-resident-09", "回家"]
+      ],
+      "variantStays": {
+        "early-off": [
+          ["00:00", "07:06", "home-resident-09", "在家"],
+          ["07:20", "@early.start", "wutong-east", "早段签到", "east-corridor"],
+          ["@early.start", "@early.end", "bus-driver-seat", "early"],
+          ["12:20", "13:10", "noodle-shop", "午饭"],
+          ["14:00", "15:15", "back-bench", "中段轮休", "east-corridor"],
+          ["15:24", "17:34", "home-resident-09", "在家休息或处理私事"],
+          ["17:45", "@late.start", "wutong-east", "晚段签到", "east-corridor"],
+          ["@late.start", "@late.end", "bus-driver-seat", "late"],
+          ["22:14", "24:00", "home-resident-09", "回家"]
+        ]
+      },
+      "activityAreas": [
+        "back",
+        "connector",
+        "front",
+        "park"
+      ]
+    },
+    {
+      "id": "resident-10",
+      "name": "冯少川",
+      "englishName": "Ellis",
+      "canonHomeArea": "站旁宿舍",
+      "home": "home-resident-10",
+      "primaryPlaces": [
+        "east-stop-service",
+        "station-office"
+      ],
+      "stays": [
+        ["00:00", "06:44", "home-resident-10", "在家"],
+        ["06:55", "07:15", "station-office", "查看交接簿"],
+        ["07:22", "11:50", "east-stop-service", "站牌服务"],
+        ["12:00", "12:45", "station-office", "午间清点失物"],
+        ["13:00", "16:30", "east-stop-service", "站牌服务"],
+        ["17:20", "18:00", "park-entry", "公园站交接"],
+        ["18:48", "24:00", "home-resident-10", "回家"]
+      ],
+      "activityAreas": [
+        "front",
+        "park"
+      ],
+      "placeSlots": {
+        "east-stop-service": "staff"
+      }
+    },
+    {
+      "id": "resident-11",
+      "name": "魏东帆",
+      "englishName": "Warren",
+      "canonHomeArea": "河边住宅",
+      "home": "home-resident-11",
+      "primaryPlaces": [
+        "park-entry",
+        "park-bench"
+      ],
+      "stays": [
+        ["00:00", "05:48", "home-resident-11", "在家"],
+        ["06:00", "07:30", "park-walk", "清晨巡护"],
+        ["07:40", "11:40", "park-entry", "园门巡护"],
+        ["12:00", "13:15", "park-bench", "午休和巡查长椅"],
+        ["13:30", "17:40", "park-entry", "园门巡护"],
+        ["18:15", "18:50", "park-bench", "复看长椅并记录"],
+        ["19:05", "24:00", "home-resident-11", "回家"]
+      ],
+      "activityAreas": [
+        "park"
+      ]
+    },
+    {
+      "id": "resident-12",
+      "name": "尼可",
+      "englishName": "Nico",
+      "canonHomeArea": "后街",
+      "home": "home-resident-12",
+      "primaryPlaces": [
+        "post-sorting",
+        "sewing-eaves",
+        "grocery",
+        "east-stop-service",
+        "park-entry"
+      ],
+      "stays": [
+        ["00:00", "06:35", "home-resident-12", "在家"],
+        ["06:45", "08:20", "post-sorting", "分拣"],
+        ["09:00", "09:35", "sewing-eaves", "送后街门牌"],
+        ["09:41", "12:36", "home-resident-12", "在家休息或处理私事"],
+        ["12:55", "13:18", "grocery", "交西段包裹", "central-corridor"],
+        ["13:36", "13:44", "chess-table", "交后街包裹", "central-corridor"],
+        ["14:05", "14:18", "east-stop-service", "交东站件", "east-corridor"],
+        ["15:05", "15:30", "park-entry", "交公园件"],
+        ["16:45", "24:00", "home-resident-12", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front",
+        "park"
+      ],
+      "placeSlots": {
+        "east-stop-service": "courier"
+      }
+    },
+    {
+      "id": "resident-13",
+      "name": "梁成栋",
+      "englishName": "Oscar",
+      "canonHomeArea": "后街",
+      "home": "home-resident-13",
+      "primaryPlaces": [
+        "noticeboard",
+        "bike-pickup"
+      ],
+      "stays": [
+        ["00:00", "08:12", "home-resident-13", "在家"],
+        ["08:45", "10:30", "noticeboard", "换布告", "central-corridor"],
+        ["10:50", "12:52", "home-resident-13", "在家休息或处理私事"],
+        ["13:15", "13:50", "bike-pickup", "找露米看看旧招牌"],
+        ["14:18", "15:00", "noticeboard", "补写公告"],
+        ["15:30", "24:00", "home-resident-13", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ],
+      "placeSlots": {
+        "bike-pickup": "visitor"
+      }
+    },
+    {
+      "id": "resident-14",
+      "name": "茉莉",
+      "englishName": "Jasmine",
+      "canonHomeArea": "前街楼上",
+      "home": "home-resident-14",
+      "primaryPlaces": [
+        "flower-shop",
+        "community-planters"
+      ],
+      "stays": [
+        ["00:00", "07:13", "home-resident-14", "在家"],
+        ["07:25", "11:50", "flower-shop", "理花、记订货"],
+        ["11:56", "13:05", "home-resident-14", "在家休息或处理私事"],
+        ["13:25", "15:00", "community-planters", "养本地花", "central-corridor"],
+        ["15:25", "17:35", "flower-shop", "整理花材", "central-corridor"],
+        ["17:48", "24:00", "home-resident-14", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ]
+    },
+    {
+      "id": "resident-15",
+      "name": "韩素琴",
+      "englishName": "June",
+      "canonHomeArea": "后街",
+      "home": "home-resident-15",
+      "primaryPlaces": [
+        "sewing-eaves",
+        "grocery"
+      ],
+      "stays": [
+        ["00:00", "06:38", "home-resident-15", "在家"],
+        ["06:48", "07:40", "sewing-eaves", "开档屋檐交接或缝补"],
+        ["08:00", "16:00", "sewing-eaves", "缝纫和改窗帘"],
+        ["16:06", "17:03", "home-resident-15", "在家休息或处理私事"],
+        ["17:20", "17:45", "grocery", "买家用品", "central-corridor"],
+        ["18:17", "24:00", "home-resident-15", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ]
+    },
+    {
+      "id": "resident-16",
+      "name": "陈伯安",
+      "englishName": "Edwin",
+      "canonHomeArea": "后街",
+      "home": "home-resident-16",
+      "primaryPlaces": [
+        "chess-table",
+        "edwin-parlor"
+      ],
+      "stays": [
+        ["00:00", "09:20", "home-resident-16", "在家"],
+        ["09:30", "10:20", "chess-table", "整理棋谱"],
+        ["10:26", "12:24", "home-resident-16", "在家休息或处理私事"],
+        ["12:30", "16:30", "chess-table", "摆棋和等桂兰"],
+        ["16:46", "24:00", "home-resident-16", "回家"]
+      ],
+      "appointment": {
+        "trigger": "confirmed-invitation",
+        "window": [
+          "18:00",
+          "20:00"
+        ],
+        "place": "edwin-parlor",
+        "whenUnavailable": "按约前在屋外棋桌改约，经玩家确认才更新约定"
+      },
+      "activityAreas": [
+        "back"
+      ]
+    },
+    {
+      "id": "resident-17",
+      "name": "西莉亚",
+      "englishName": "Celia",
+      "canonHomeArea": "站旁住宅",
+      "home": "home-resident-17",
+      "primaryPlaces": [
+        "radio-room",
+        "east-stop-service",
+        "catcafe-door"
+      ],
+      "stays": [
+        ["00:00", "07:47", "home-resident-17", "在家"],
+        ["08:00", "11:40", "radio-room", "编广播简讯"],
+        ["11:46", "15:24", "home-resident-17", "在家休息或处理私事"],
+        ["15:30", "16:00", "east-stop-service", "问少川的失物记录"],
+        ["16:06", "16:59", "home-resident-17", "在家休息或处理私事"],
+        ["17:10", "18:05", "catcafe-door", "在前街取口述新闻"],
+        ["18:25", "19:50", "radio-room", "编晚间节目"],
+        ["20:03", "24:00", "home-resident-17", "回家"]
+      ],
+      "activityAreas": [
+        "front"
+      ],
+      "placeSlots": {
+        "east-stop-service": "interview"
+      }
+    },
+    {
+      "id": "resident-18",
+      "name": "薇拉",
+      "englishName": "Vera",
+      "canonHomeArea": "后街",
+      "home": "home-resident-18",
+      "primaryPlaces": [
+        "back-east-walk",
+        "park-walk"
+      ],
+      "stays": [
+        ["00:00", "06:27", "home-resident-18", "在家"],
+        ["06:40", "07:25", "back-east-walk", "在东巷拍街景"],
+        ["07:31", "16:47", "home-resident-18", "在家休息或处理私事"],
+        ["17:40", "18:50", "park-walk", "沿步道拍晚光", "east-corridor"],
+        ["19:40", "24:00", "home-resident-18", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "park"
+      ],
+      "placeSlots": {
+        "park-walk": "camera-side"
+      }
+    },
+    {
+      "id": "resident-19",
+      "name": "露米",
+      "englishName": "Lumi",
+      "canonHomeArea": "前街楼上",
+      "home": "home-resident-19",
+      "primaryPlaces": [
+        "bike-repair",
+        "bakery-customer",
+        "back-bike-test"
+      ],
+      "stays": [
+        ["00:00", "08:49", "home-resident-19", "在家"],
+        ["09:00", "11:50", "bike-repair", "修当天取的车"],
+        ["12:05", "12:35", "bakery-customer", "买午餐"],
+        ["12:50", "17:10", "bike-repair", "检修并交还米拉的车"],
+        ["17:25", "18:05", "back-bike-test", "收工试车", "east-corridor"],
+        ["18:27", "24:00", "home-resident-19", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ]
+    },
+    {
+      "id": "resident-20",
+      "name": "焦砚",
+      "englishName": "Rowan",
+      "canonHomeArea": "后街",
+      "home": "home-resident-20",
+      "primaryPlaces": [
+        "community-library"
+      ],
+      "stays": [
+        ["00:00", "08:29", "home-resident-20", "在家"],
+        ["08:40", "11:40", "community-library", "整理由归还的书"],
+        ["11:46", "13:14", "home-resident-20", "在家休息或处理私事"],
+        ["13:20", "18:30", "community-library", "看书屋和整理话题"],
+        ["18:42", "24:00", "home-resident-20", "回家"]
+      ],
+      "activityAreas": [
+        "back"
+      ]
+    },
+    {
+      "id": "resident-21",
+      "name": "吴水生",
+      "englishName": "Amos",
+      "canonHomeArea": "河边住宅",
+      "home": "home-resident-21",
+      "primaryPlaces": [
+        "park-walk",
+        "noodle-shop",
+        "fishing-water"
+      ],
+      "stays": [
+        ["00:00", "05:54", "home-resident-21", "在家"],
+        ["06:05", "07:20", "park-walk", "和早巡人碰面，聊以前怎么钓"],
+        ["07:29", "09:50", "home-resident-21", "在家休息或处理私事"],
+        ["10:50", "13:00", "noodle-shop", "面馆吃午饭"],
+        ["14:00", "17:46", "home-resident-21", "在家休息或处理私事"],
+        ["17:55", "18:55", "park-walk", "沿步道歇脚，聊浮漂"],
+        ["19:10", "24:00", "home-resident-21", "回家"]
+      ],
+      "deferredActivity": {
+        "requiresPlace": "fishing-water",
+        "activeNow": "park-walk",
+        "substitute": "散步或聊天，钓鱼等正式地点开放"
+      },
+      "activityAreas": [
+        "front",
+        "park"
+      ],
+      "placeSlots": {
+        "park-walk": "bench-side"
+      }
+    },
+    {
+      "id": "resident-22",
+      "name": "艾拉",
+      "englishName": "Ayla",
+      "canonHomeArea": "河边住宅",
+      "home": "home-resident-22",
+      "primaryPlaces": [
+        "park-quiet",
+        "community-library"
+      ],
+      "stays": [
+        ["00:00", "06:02", "home-resident-22", "在家"],
+        ["06:15", "08:10", "park-quiet", "听鸟记声"],
+        ["08:18", "11:50", "home-resident-22", "在家休息或处理私事"],
+        ["12:55", "15:15", "community-library", "查图鉴", "east-corridor"],
+        ["16:20", "17:57", "home-resident-22", "在家休息或处理私事", "east-corridor"],
+        ["18:05", "18:58", "park-quiet", "听傍晚的鸟"],
+        ["19:12", "24:00", "home-resident-22", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "park"
+      ]
+    },
+    {
+      "id": "resident-23",
+      "name": "凯",
+      "englishName": "Kai",
+      "canonHomeArea": "后街",
+      "home": "home-resident-23",
+      "primaryPlaces": [
+        "front-middle-walk",
+        "park-stretch"
+      ],
+      "stays": [
+        ["00:00", "06:29", "home-resident-23", "在家"],
+        ["06:40", "06:49", "back-middle-walk", "晨跑热身"],
+        ["06:56", "07:08", "front-middle-walk", "中巷口晨跑折返", "central-corridor"],
+        ["07:22", "07:30", "front-east-walk", "前街跑完东段"],
+        ["07:37", "07:42", "back-east-walk", "由东巷回后街", "east-corridor"],
+        ["07:57", "17:11", "home-resident-23", "在家休息或处理私事"],
+        ["18:12", "18:50", "park-stretch", "河边步道伸展", "east-corridor"],
+        ["19:50", "24:00", "home-resident-23", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front",
+        "park"
+      ]
+    },
+    {
+      "id": "resident-24",
+      "name": "柯静",
+      "englishName": "Celine",
+      "canonHomeArea": "后街",
+      "home": "home-resident-24",
+      "primaryPlaces": [
+        "fruit-stall",
+        "community-kitchen"
+      ],
+      "stays": [
+        ["00:00", "07:50", "home-resident-24", "在家"],
+        ["08:20", "09:30", "fruit-stall", "收熟水果", "central-corridor"],
+        ["10:00", "11:25", "community-kitchen", "切洗备料", "central-corridor"],
+        ["11:31", "16:34", "home-resident-24", "在家休息或处理私事"],
+        ["16:40", "20:10", "community-kitchen", "准备晚餐"],
+        ["20:22", "24:00", "home-resident-24", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ]
+    },
+    {
+      "id": "resident-25",
+      "name": "贺云舟",
+      "englishName": "Graham",
+      "canonHomeArea": "后街",
+      "home": "home-resident-25",
+      "primaryPlaces": [
+        "carpentry-workshop",
+        "park-bench"
+      ],
+      "stays": [
+        ["00:00", "07:47", "home-resident-25", "在家"],
+        ["08:00", "15:30", "carpentry-workshop", "做和修家具"],
+        ["16:45", "17:25", "park-bench", "送长椅部件并交代轻放", "east-corridor"],
+        ["18:30", "19:10", "carpentry-workshop", "清点和归还工具", "east-corridor"],
+        ["19:22", "24:00", "home-resident-25", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "park"
+      ]
+    },
+    {
+      "id": "resident-26",
+      "name": "菲比",
+      "englishName": "Phoebe",
+      "canonHomeArea": "后街",
+      "home": "home-resident-26",
+      "primaryPlaces": [
+        "community-planters",
+        "bike-pickup"
+      ],
+      "stays": [
+        ["00:00", "07:37", "home-resident-26", "在家"],
+        ["07:50", "12:10", "community-planters", "照料和发苗"],
+        ["12:16", "13:42", "home-resident-26", "在家休息或处理私事"],
+        ["13:55", "14:20", "bike-pickup", "在取车架旁借工具", "east-corridor"],
+        ["14:38", "17:15", "community-planters", "归置工具和补苗", "east-corridor"],
+        ["17:30", "24:00", "home-resident-26", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ],
+      "placeSlots": {
+        "bike-pickup": "borrow-tools"
+      }
+    },
+    {
+      "id": "resident-27",
+      "name": "塔莉",
+      "englishName": "Tali",
+      "canonHomeArea": "河边住宅",
+      "home": "home-resident-27",
+      "primaryPlaces": [
+        "animal-boarding",
+        "park-meet"
+      ],
+      "stays": [
+        ["00:00", "07:27", "home-resident-27", "在家"],
+        ["07:40", "11:50", "animal-boarding", "检查寄养和记观察"],
+        ["11:56", "15:54", "home-resident-27", "在家休息或处理私事"],
+        ["16:00", "17:20", "animal-boarding", "再次照料和交接"],
+        ["18:10", "18:50", "park-meet", "与养宠街坊碰面"],
+        ["19:05", "24:00", "home-resident-27", "回家"]
+      ],
+      "activityAreas": [
+        "park"
+      ]
+    },
+    {
+      "id": "resident-28",
+      "name": "克莱尔",
+      "englishName": "Claire",
+      "canonHomeArea": "前街楼上",
+      "home": "home-resident-28",
+      "primaryPlaces": [
+        "town-bank",
+        "community-library"
+      ],
+      "stays": [
+        ["00:00", "08:32", "home-resident-28", "在家"],
+        ["08:50", "16:50", "town-bank", "银行当班，正式地点随扩展开放"],
+        ["17:25", "18:35", "community-library", "收班后去书屋", "central-corridor"],
+        ["19:03", "24:00", "home-resident-28", "回家"]
+      ],
+      "activityAreas": [
+        "back",
+        "front"
+      ]
+    },
+    {
+      "id": "resident-29",
+      "name": "泽恩",
+      "englishName": "Zane",
+      "canonHomeArea": "后街",
+      "home": "home-resident-29",
+      "primaryPlaces": [
+        "back-bench",
+        "catcafe-window",
+        "noodle-shop"
+      ],
+      "stays": [
+        ["00:00", "17:35", "home-resident-29", "在家"],
+        ["17:45", "18:40", "back-bench", "练琴和试报站节拍"],
+        ["19:05", "20:05", "catcafe-window", "猫咖弹几小节", "east-corridor"],
+        ["20:34", "24:00", "home-resident-29", "回家"]
+      ],
+      "variantStays": {
+        "early-off": [
+          ["00:00", "17:35", "home-resident-29", "在家"],
+          ["17:45", "18:40", "back-bench", "练琴"],
+          ["19:05", "20:05", "noodle-shop", "面馆吃晚饭", "central-corridor"],
+          ["20:34", "24:00", "home-resident-29", "回家"]
+        ]
+      },
+      "activityAreas": [
+        "back",
+        "front"
+      ]
+    },
+    {
+      "id": "resident-30",
+      "name": "陆择远",
+      "englishName": "Luca",
+      "canonHomeArea": "站旁住宅",
+      "home": "home-resident-30",
+      "primaryPlaces": [
+        "town-clinic",
+        "noodle-shop",
+        "park-quiet"
+      ],
+      "stays": [
+        ["00:00", "10:56", "home-resident-30", "在家"],
+        ["11:10", "20:10", "town-clinic", "门诊晚班"],
+        ["20:35", "21:10", "noodle-shop", "喝留好的晚汤"],
+        ["21:35", "24:00", "home-resident-30", "回家"]
+      ],
+      "variantStays": {
+        "early-off": [
+          ["00:00", "07:31", "home-resident-30", "在家"],
+          ["07:45", "15:00", "town-clinic", "门诊早班"],
+          ["16:00", "17:05", "park-quiet", "收班后在公园歇息"],
+          ["18:01", "24:00", "home-resident-30", "回家"]
+        ]
+      },
+      "activityAreas": [
+        "front",
+        "park"
+      ]
+    }
+  ],
+  "presentationBudget": {
+    "maxPeoplePerFrame": 6,
+    "reservedPlayers": 1,
+    "maxNpcPresentationsPerCameraGroup": 5,
+    "reservedPriorityNpcSlots": 2,
+    "cameraPasses": [
+      "street",
+      "corridor",
+      "indoor",
+      "shop-window",
+      "bus-door-or-window",
+      "visible-character-art"
+    ],
+    "entryPriority": [
+      "active-dialogue",
+      "key-duty-or-required-service",
+      "new-ambient-by-wait-sequence-then-resident-id"
+    ],
+    "keepVisibleLeaseUntil": "physical-screen-exit-or-continuous-occluded-connector",
+    "waitingSequence": "townDayIndex+arrivalMinute+stableSequence",
+    "waitingEntranceTimeoutTownMinutes": 12,
+    "overflowMode": "hold-at-verified-entrance-then-resume-route",
+    "identityKey": "residentId"
+  },
+  "blockVisit": {
+    "default": "no-visible-visit-without-scene-binding",
+    "privateAtHome": "offstage",
+    "withoutModelApi": "use-local-routine"
+  }
+}
