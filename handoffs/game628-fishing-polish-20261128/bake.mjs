@@ -4,6 +4,8 @@ import {readFile,writeFile} from 'node:fs/promises';
 import {homedir} from 'node:os';
 import {AnimationMixer,Box3,LoopOnce,Quaternion,Vector3} from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {solveTwoBone} from '../game628-cat-turn-20261121/apollo-two-bone.mjs';
+import {receiveAt,showAt,lowerAt,dropAt,finishAt} from './landing.mjs';
 
 const library = process.env.APOLLO_MOTION_LIBRARY ?? homedir()+'/ApolloAssets/motion-lib-full-frames';
 const catalog = JSON.parse(await readFile(library+'/catalog.json'));
@@ -66,6 +68,36 @@ function raiseBackswing(){
   const parent=handNode.parent.getWorldQuaternion(new Quaternion());
   handNode.quaternion.premultiply(parent.clone().invert().multiply(correction).multiply(parent));
 }
+const leftWrist=player.scene.getObjectByName('LeftHand');
+const leftForearm=leftWrist.parent, leftArm=leftForearm.parent;
+const point=node=>node.getWorldPosition(new Vector3());
+const rotation=node=>node.getWorldQuaternion(new Quaternion());
+const ramp=t=>smooth(Math.max(0,Math.min(1,t)));
+const catchTargets=[
+  [.25,[.13,1.28,.42]], [receiveAt,[.06,1.32,.49]],
+  [showAt,[.29,1.42,.48]], [lowerAt,[.29,1.42,.48]],
+  [dropAt,[.64,.99,.09]], [finishAt,[.42,1.04,.24]],
+];
+function aimAt(node,child,target){
+  const root=point(node);
+  const q=new Quaternion().setFromUnitVectors(point(child).sub(root).normalize(),target.clone().sub(root).normalize());
+  node.quaternion.copy(rotation(node.parent).invert().multiply(q).multiply(rotation(node)));
+  node.updateWorldMatrix(false,true);
+}
+function poseLanding(t){
+  const i=catchTargets.findIndex(([time])=>time>=t);
+  if(i<=0) return;
+  const [start,from]=catchTargets[i-1], [end,to]=catchTargets[i];
+  const target=new Vector3(...from).lerp(new Vector3(...to),ramp((t-start)/(end-start)));
+  const weight=ramp((t-.25)/.34)*(1-ramp((t-dropAt)/(finishAt-dropAt)));
+  target.lerpVectors(point(leftWrist),target,weight);
+  const solved=solveTwoBone(point(leftArm),point(leftForearm),point(leftWrist),target,new Vector3(.87,1.04,-.03));
+  if(!solved) return;
+  const wrist=rotation(leftWrist);
+  aimAt(leftArm,leftForearm,solved.mid);
+  aimAt(leftForearm,leftWrist,solved.end);
+  leftWrist.quaternion.copy(rotation(leftForearm).invert().multiply(wrist));
+}
 const motions=[
   ['fish-hold',3.5,t=>[t,0,0]],
   ['fish-cast',1.28,t=>[
@@ -74,7 +106,7 @@ const motions=[
   ]],
   ['fish-set',.48,t=>[0,1.02,smooth(Math.min(1,t/.15))*(1-smooth(Math.max(0,(t-.19)/.29)))]],
   ['fish-reel',.40,t=>[0,4.9+.52*t/.4,Math.sin(Math.PI*t/.4)**2*.64]],
-  ['fish-land',1.25,t=>[0,.94+.75*Math.min(1,t/.8),smooth(Math.min(1,t/.32))*(1-.32*smooth(Math.max(0,(t-.8)/.45)))]],
+  ['fish-land',finishAt,t=>[0,.94+.75*Math.min(1,t/.8),ramp(t/.38)*(1-ramp((t-.62)/.78))*.44]],
 ];
 const checks=[];
 for (const [name,duration,sample] of motions) {
@@ -87,6 +119,7 @@ for (const [name,duration,sample] of motions) {
     playerHip.position.copy(hips);
     player.scene.updateMatrixWorld(true);
     if(name==='fish-cast') raiseBackswing();
+    if(name==='fish-land') poseLanding(t);
     const floor=Math.min(...soles.map(sole=>box.setFromObject(sole,true).min.y));
     playerHip.getWorldPosition(world); world.y-=floor;
     playerHip.position.copy(playerHip.parent.worldToLocal(world));

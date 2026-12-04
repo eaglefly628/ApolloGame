@@ -1,0 +1,9 @@
+export const receiveAt=.74;
+export const showAt=1.12;
+export const lowerAt=1.91;
+export const dropAt=2.55;
+export const settleAt=2.86;
+export const finishAt=3.20;
+export const bucketBase=[.69,0,.13];
+export const bucketRim=.51;
+export const bucketSurface=.36;
