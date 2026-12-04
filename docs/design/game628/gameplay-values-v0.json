@@ -1,0 +1,98 @@
+{
+  "version": "game628-gameplay-v0.1",
+  "status": "tunable-playtest",
+  "player": {
+    "birthdayNumber": { "min": 1, "max": 31, "initial": "player-choice" },
+    "personality": {
+      "range": [0, 100],
+      "initial": { "carefulness": 50, "curiosity": 50, "sociability": 50 }
+    },
+    "values": {
+      "range": [0, 100],
+      "initial": { "spendVsSave": 50, "ownTimeVsCommunity": 50 }
+    },
+    "attributes": {
+      "range": [0, 100],
+      "initial": { "knowledge": 20, "strength": 20, "endurance": 20 },
+      "activeInFirstSlice": false
+    },
+    "states": {
+      "energy": { "range": [0, 100], "initial": 100, "tiredAtOrBelow": 30 },
+      "mood": { "range": [0, 100], "initial": 65 },
+      "intoxication": { "range": [0, 100], "initial": 0, "activeInFirstSlice": false }
+    },
+    "skills": {
+      "xpRange": [0, 100],
+      "rankThresholds": [0, 10, 30, 60, 100],
+      "initialXp": {
+        "preparation": 0, "service": 0, "bikeRepair": 0, "animalCare": 0,
+        "fishing": 0, "chess": 0, "alcoholTolerance": 0
+      },
+      "activeInFirstSlice": ["preparation", "service"]
+    }
+  },
+  "relations": {
+    "residentCount": 30,
+    "familiarity": { "range": [0, 100], "unknown": 0 },
+    "affection": { "range": [-100, 100], "unknown": 0 },
+    "trust": { "range": [0, 100], "unknown": null, "firstChangeBaseline": 50 },
+    "meaningfulContactFamiliarity": 3,
+    "meaningfulContactLimitPerPairPerTownDay": 1,
+    "fulfilledServiceTrust": 2,
+    "recognizedUsualAffection": 2
+  },
+  "economy": {
+    "currency": "wutong",
+    "balanceRangePerAccount": [0, 9999999],
+    "bankTransferFee": 0,
+    "bankInterestRate": 0,
+    "priorSavings": 280,
+    "initialWallet": 40,
+    "initialBank": 160,
+    "rent": { "amount": 80, "realMonthDueDay": 1, "openingMonthPrepaid": true, "paymentAccount": "bank", "mode": "manual" },
+    "bakery": {
+      "wage": 20,
+      "openedAt": "07:00",
+      "usualOrderAt": "07:05",
+      "takeoverAt": "07:11",
+      "storeStockPerTownDay": { "wholemeal": 6 },
+      "retailPrices": { "wholemeal": 3 },
+      "walkthroughSeparatePickupOrder": true
+    },
+    "bus": { "fare": 2 }
+  },
+  "inventory": {
+    "slots": 16,
+    "maxStack": 10,
+    "initialItems": { "key": 1, "watch": 1, "cup": 1 }
+  },
+  "clock": {
+    "prototypeTimeZone": "Asia/Shanghai",
+    "initialTownDay": 1,
+    "initialTownTime": "06:50",
+    "wakeAt": "06:50",
+    "activeTownMinutePerRealSeconds": 4,
+    "offlineTownSecondsPerRealSecond": 1,
+    "seatedRestTownMinutes": 15
+  },
+  "actionDeltas": {
+    "handoverUsual": { "serviceXp": 2 },
+    "stagePickupOrder": { "preparationXp": 2 },
+    "closeCompletedBakeryShift": { "energy": -6, "mood": 2 },
+    "eatWholemeal": { "energy": 12, "mood": 3, "wholemeal": -1 },
+    "finishSeatedRest": { "energy": 20 },
+    "wakeFromBed": { "energySetTo": 100 }
+  },
+  "acceptance": {
+    "startRealDate": "2026-12-03",
+    "withdrawAmount": 40,
+    "mainRoute": {
+      "afterWithdrawal": { "wallet": 80, "bank": 120 },
+      "afterShift": { "wallet": 100, "bank": 120, "energy": 94, "mood": 67, "preparationXp": 2, "serviceXp": 2, "wholemealStock": 5 },
+      "afterPurchase": { "wallet": 97, "bank": 120, "wholemealCarried": 1, "wholemealStock": 4 },
+      "afterSleepAndReplay": { "wallet": 97, "bank": 120, "wholemealCarried": 1, "energy": 100, "mood": 67, "preparationXp": 2, "serviceXp": 2, "townDay": 2, "townTime": "06:50" },
+      "afterSecondShift": { "wallet": 117, "bank": 120, "energy": 94, "mood": 69, "preparationXp": 4, "serviceXp": 4 }
+    },
+    "missedRouteAfterBus": { "wallet": 78, "bank": 120, "energy": 100, "mood": 65, "preparationXp": 0, "serviceXp": 0, "wholemealStock": 5 }
+  }
+}
