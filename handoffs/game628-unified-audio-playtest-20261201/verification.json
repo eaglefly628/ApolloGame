@@ -1,0 +1,661 @@
+{
+  "build": {
+    "buildId": "G628-unified-audio-4fe35da92858d5",
+    "roots": {
+      "street": "street/handoffs/game628-shop-floor-20261201",
+      "board": "board/handoffs/game628-street-boardclub-20261201",
+      "fishing": "fishing/handoffs/game628-fishing-polish-20261128",
+      "bus": "bus/handoffs/game628-town-circulation-slice-20261201"
+    }
+  },
+  "steps": [
+    {
+      "step": "milk-tea",
+      "paid": 8,
+      "balance": 22,
+      "bag": 1
+    },
+    {
+      "step": "board",
+      "holdem": "本手结算",
+      "gomoku": "human and AI each placed a piece",
+      "events": [
+        {
+          "type": "music",
+          "id": "card-table"
+        },
+        {
+          "type": "effect",
+          "id": "table.card-deal"
+        },
+        {
+          "type": "effect",
+          "id": "table.chip"
+        },
+        {
+          "type": "effect",
+          "id": "table.chip"
+        },
+        {
+          "type": "effect",
+          "id": "table.chip"
+        },
+        {
+          "type": "effect",
+          "id": "table.chip"
+        },
+        {
+          "type": "effect",
+          "id": "table.chip"
+        },
+        {
+          "type": "effect",
+          "id": "table.chip"
+        },
+        {
+          "type": "effect",
+          "id": "table.card-deal"
+        },
+        {
+          "type": "effect",
+          "id": "table.card-deal"
+        },
+        {
+          "type": "effect",
+          "id": "table.card-deal"
+        },
+        {
+          "type": "effect",
+          "id": "table.end"
+        },
+        {
+          "type": "music",
+          "id": ""
+        },
+        {
+          "type": "music",
+          "id": "chess-table"
+        },
+        {
+          "type": "effect",
+          "id": "table.ready"
+        },
+        {
+          "type": "effect",
+          "id": "resident.chess-piece"
+        },
+        {
+          "type": "effect",
+          "id": "resident.chess-piece"
+        }
+      ],
+      "media": [
+        "/games/game628/audio/play-music-20261201/card-table.flac",
+        "/games/game628/audio/play-music-20261201/chess-table.flac"
+      ],
+      "oscillators": 25
+    },
+    {
+      "step": "fishing",
+      "caught": 1,
+      "events": [
+        {
+          "type": "music",
+          "id": "fishing-pond"
+        },
+        {
+          "type": "ambience",
+          "id": "pond"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.cast"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.land"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.bite"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.hook"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.reel-loose"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.reel-loose"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.reel-loose"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.reel-loose"
+        },
+        {
+          "type": "effect",
+          "id": "fishing.catch"
+        }
+      ],
+      "media": [
+        "/games/game628/audio/play-music-20261201/fishing-pond.flac",
+        "/games/game628/audio/ambience/pond.flac"
+      ],
+      "oscillators": 53
+    },
+    {
+      "step": "bus",
+      "destination": "riverside-park",
+      "events": [
+        {
+          "type": "effect",
+          "id": "ui.confirm"
+        },
+        {
+          "type": "effect",
+          "id": "bus.arrive"
+        },
+        {
+          "type": "effect",
+          "id": "bus.door-open"
+        },
+        {
+          "type": "effect",
+          "id": "bus.stop-jingle"
+        },
+        {
+          "type": "ambience",
+          "id": "bus-cabin"
+        },
+        {
+          "type": "effect",
+          "id": "bus.door-close"
+        },
+        {
+          "type": "effect",
+          "id": "bus.depart"
+        },
+        {
+          "type": "effect",
+          "id": "bus.arrive"
+        },
+        {
+          "type": "effect",
+          "id": "bus.door-open"
+        },
+        {
+          "type": "ambience",
+          "id": ""
+        },
+        {
+          "type": "effect",
+          "id": "footstep.stone.1"
+        }
+      ],
+      "media": [
+        "/games/game628/audio/ambience/bus-cabin.flac"
+      ],
+      "oscillators": 27
+    },
+    {
+      "step": "retained-purchase",
+      "balance": 22,
+      "bag": 1,
+      "stock": 2
+    }
+  ],
+  "mainAudio": {
+    "events": [
+      {
+        "type": "effect",
+        "id": "ui.confirm"
+      },
+      {
+        "type": "effect",
+        "id": "ui.confirm"
+      },
+      {
+        "type": "music",
+        "id": "clear"
+      },
+      {
+        "type": "ambience",
+        "id": "clear-ambience"
+      },
+      {
+        "type": "effect",
+        "id": "shop.door-bell"
+      },
+      {
+        "type": "music",
+        "id": "milk-tea"
+      },
+      {
+        "type": "ambience",
+        "id": ""
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.1"
+      },
+      {
+        "type": "effect",
+        "id": "tea.cup-set"
+      },
+      {
+        "type": "effect",
+        "id": "shop.checkout"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "door.close"
+      },
+      {
+        "type": "music",
+        "id": "clear"
+      },
+      {
+        "type": "ambience",
+        "id": "clear-ambience"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "music",
+        "id": ""
+      },
+      {
+        "type": "ambience",
+        "id": ""
+      },
+      {
+        "type": "effect",
+        "id": "scene.indoor"
+      },
+      {
+        "type": "music",
+        "id": "clear"
+      },
+      {
+        "type": "ambience",
+        "id": "clear-ambience"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "music",
+        "id": ""
+      },
+      {
+        "type": "ambience",
+        "id": ""
+      },
+      {
+        "type": "effect",
+        "id": "scene.indoor"
+      },
+      {
+        "type": "music",
+        "id": "clear"
+      },
+      {
+        "type": "ambience",
+        "id": "clear-ambience"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "music",
+        "id": ""
+      },
+      {
+        "type": "ambience",
+        "id": ""
+      },
+      {
+        "type": "effect",
+        "id": "scene.indoor"
+      },
+      {
+        "type": "music",
+        "id": "clear"
+      },
+      {
+        "type": "ambience",
+        "id": "clear-ambience"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "shop.door-bell"
+      },
+      {
+        "type": "music",
+        "id": "milk-tea"
+      },
+      {
+        "type": "ambience",
+        "id": ""
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.3"
+      },
+      {
+        "type": "effect",
+        "id": "tea.cup-set"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      }
+    ],
+    "media": [
+      "/games/game628/audio/activity-20261201/clear.flac",
+      "/games/game628/audio/activity-20261201/clear-ambience.flac",
+      "/games/game628/audio/activity-20261201/milk-tea.flac",
+      "/games/game628/audio/activity-20261201/clear.flac",
+      "/games/game628/audio/activity-20261201/clear-ambience.flac",
+      "/games/game628/audio/activity-20261201/clear.flac",
+      "/games/game628/audio/activity-20261201/clear-ambience.flac",
+      "/games/game628/audio/activity-20261201/clear.flac",
+      "/games/game628/audio/activity-20261201/clear-ambience.flac",
+      "/games/game628/audio/activity-20261201/clear.flac",
+      "/games/game628/audio/activity-20261201/clear-ambience.flac",
+      "/games/game628/audio/activity-20261201/milk-tea.flac"
+    ],
+    "oscillators": 138
+  }
+}

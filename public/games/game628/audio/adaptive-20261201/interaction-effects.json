@@ -1,0 +1,1302 @@
+{
+  "menu.move.1": {
+    "gain": 0.48,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0628,
+        "attack": 0.006,
+        "freq": 510,
+        "freqTo": 574,
+        "gain": 0.235,
+        "wave": "sine"
+      },
+      {
+        "at": 0.012,
+        "dur": 0.04,
+        "attack": 0.004,
+        "freq": 960,
+        "freqTo": 840,
+        "gain": 0.07,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.move.2": {
+    "gain": 0.48,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0725,
+        "attack": 0.006,
+        "freq": 489.6,
+        "freqTo": 551.0,
+        "gain": 0.251,
+        "wave": "sine"
+      },
+      {
+        "at": 0.012,
+        "dur": 0.0462,
+        "attack": 0.004,
+        "freq": 921.6,
+        "freqTo": 806.4,
+        "gain": 0.074,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.move.3": {
+    "gain": 0.48,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0628,
+        "attack": 0.006,
+        "freq": 540.6,
+        "freqTo": 608.4,
+        "gain": 0.213,
+        "wave": "sine"
+      },
+      {
+        "at": 0.012,
+        "dur": 0.04,
+        "attack": 0.004,
+        "freq": 1017.6,
+        "freqTo": 890.4,
+        "gain": 0.063,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.move.4": {
+    "gain": 0.48,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0704,
+        "attack": 0.006,
+        "freq": 520.2,
+        "freqTo": 585.5,
+        "gain": 0.248,
+        "wave": "sine"
+      },
+      {
+        "at": 0.012,
+        "dur": 0.0449,
+        "attack": 0.004,
+        "freq": 979.2,
+        "freqTo": 856.8,
+        "gain": 0.074,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.accept.1": {
+    "gain": 0.6,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.13,
+        "attack": 0.012,
+        "freq": 392,
+        "freqTo": 392,
+        "gain": 0.23,
+        "wave": "sine"
+      },
+      {
+        "at": 0.069,
+        "dur": 0.19,
+        "attack": 0.013,
+        "freq": 523.2,
+        "freqTo": 523.2,
+        "gain": 0.21,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.accept.2": {
+    "gain": 0.6,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.1209,
+        "attack": 0.012,
+        "freq": 397.9,
+        "freqTo": 397.9,
+        "gain": 0.212,
+        "wave": "sine"
+      },
+      {
+        "at": 0.069,
+        "dur": 0.1767,
+        "attack": 0.013,
+        "freq": 531.1,
+        "freqTo": 531.1,
+        "gain": 0.193,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.accept.3": {
+    "gain": 0.6,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.1417,
+        "attack": 0.012,
+        "freq": 388.1,
+        "freqTo": 388.1,
+        "gain": 0.202,
+        "wave": "sine"
+      },
+      {
+        "at": 0.069,
+        "dur": 0.2071,
+        "attack": 0.013,
+        "freq": 518.0,
+        "freqTo": 518.0,
+        "gain": 0.185,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.accept.4": {
+    "gain": 0.6,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.1352,
+        "attack": 0.012,
+        "freq": 394.4,
+        "freqTo": 394.4,
+        "gain": 0.216,
+        "wave": "sine"
+      },
+      {
+        "at": 0.069,
+        "dur": 0.1976,
+        "attack": 0.013,
+        "freq": 526.4,
+        "freqTo": 526.4,
+        "gain": 0.197,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.back.1": {
+    "gain": 0.58,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.09,
+        "attack": 0.008,
+        "freq": 523.2,
+        "freqTo": 493.9,
+        "gain": 0.22,
+        "wave": "sine"
+      },
+      {
+        "at": 0.06,
+        "dur": 0.17,
+        "attack": 0.012,
+        "freq": 392,
+        "freqTo": 392,
+        "gain": 0.21,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.back.2": {
+    "gain": 0.58,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0945,
+        "attack": 0.008,
+        "freq": 515.4,
+        "freqTo": 486.5,
+        "gain": 0.198,
+        "wave": "sine"
+      },
+      {
+        "at": 0.06,
+        "dur": 0.1785,
+        "attack": 0.012,
+        "freq": 386.1,
+        "freqTo": 386.1,
+        "gain": 0.189,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.back.3": {
+    "gain": 0.58,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0855,
+        "attack": 0.008,
+        "freq": 531.1,
+        "freqTo": 501.3,
+        "gain": 0.209,
+        "wave": "sine"
+      },
+      {
+        "at": 0.06,
+        "dur": 0.1615,
+        "attack": 0.012,
+        "freq": 397.9,
+        "freqTo": 397.9,
+        "gain": 0.199,
+        "wave": "sine"
+      }
+    ]
+  },
+  "menu.back.4": {
+    "gain": 0.58,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0828,
+        "attack": 0.008,
+        "freq": 518.0,
+        "freqTo": 488.9,
+        "gain": 0.191,
+        "wave": "sine"
+      },
+      {
+        "at": 0.06,
+        "dur": 0.1564,
+        "attack": 0.012,
+        "freq": 388.1,
+        "freqTo": 388.1,
+        "gain": 0.183,
+        "wave": "sine"
+      }
+    ]
+  },
+  "shop.insufficient.1": {
+    "gain": 0.6,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.075,
+        "attack": 0.012,
+        "freq": 370,
+        "freqTo": 335,
+        "gain": 0.23,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.108,
+        "dur": 0.105,
+        "attack": 0.014,
+        "freq": 330,
+        "freqTo": 299,
+        "gain": 0.21,
+        "wave": "sine"
+      }
+    ]
+  },
+  "shop.insufficient.2": {
+    "gain": 0.6,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0803,
+        "attack": 0.012,
+        "freq": 365.9,
+        "freqTo": 331.3,
+        "gain": 0.207,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.108,
+        "dur": 0.1124,
+        "attack": 0.014,
+        "freq": 326.4,
+        "freqTo": 295.7,
+        "gain": 0.189,
+        "wave": "sine"
+      }
+    ]
+  },
+  "shop.insufficient.3": {
+    "gain": 0.6,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.072,
+        "attack": 0.012,
+        "freq": 373.7,
+        "freqTo": 338.4,
+        "gain": 0.218,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.108,
+        "dur": 0.1008,
+        "attack": 0.014,
+        "freq": 333.3,
+        "freqTo": 302.0,
+        "gain": 0.199,
+        "wave": "sine"
+      }
+    ]
+  },
+  "shop.insufficient.4": {
+    "gain": 0.6,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0735,
+        "attack": 0.012,
+        "freq": 377.4,
+        "freqTo": 341.7,
+        "gain": 0.205,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.108,
+        "dur": 0.1029,
+        "attack": 0.014,
+        "freq": 336.6,
+        "freqTo": 305.0,
+        "gain": 0.187,
+        "wave": "sine"
+      }
+    ]
+  },
+  "shop.purchase.1": {
+    "gain": 0.65,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.085,
+        "attack": 0.007,
+        "freq": 460,
+        "freqTo": 460,
+        "gain": 0.21,
+        "wave": "sine"
+      },
+      {
+        "at": 0.06,
+        "dur": 0.14,
+        "attack": 0.015,
+        "freq": 587.3,
+        "freqTo": 587.3,
+        "gain": 0.22,
+        "wave": "sine"
+      },
+      {
+        "at": 0.14,
+        "dur": 0.2,
+        "attack": 0.02,
+        "freq": 784.0,
+        "freqTo": 784.0,
+        "gain": 0.18,
+        "wave": "sine"
+      }
+    ]
+  },
+  "shop.purchase.2": {
+    "gain": 0.65,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0935,
+        "attack": 0.007,
+        "freq": 465.5,
+        "freqTo": 465.5,
+        "gain": 0.185,
+        "wave": "sine"
+      },
+      {
+        "at": 0.06,
+        "dur": 0.154,
+        "attack": 0.015,
+        "freq": 594.4,
+        "freqTo": 594.4,
+        "gain": 0.194,
+        "wave": "sine"
+      },
+      {
+        "at": 0.14,
+        "dur": 0.22,
+        "attack": 0.02,
+        "freq": 793.4,
+        "freqTo": 793.4,
+        "gain": 0.158,
+        "wave": "sine"
+      }
+    ]
+  },
+  "shop.purchase.3": {
+    "gain": 0.65,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0816,
+        "attack": 0.007,
+        "freq": 456.8,
+        "freqTo": 456.8,
+        "gain": 0.195,
+        "wave": "sine"
+      },
+      {
+        "at": 0.06,
+        "dur": 0.1344,
+        "attack": 0.015,
+        "freq": 583.2,
+        "freqTo": 583.2,
+        "gain": 0.205,
+        "wave": "sine"
+      },
+      {
+        "at": 0.14,
+        "dur": 0.192,
+        "attack": 0.02,
+        "freq": 778.5,
+        "freqTo": 778.5,
+        "gain": 0.167,
+        "wave": "sine"
+      }
+    ]
+  },
+  "shop.purchase.4": {
+    "gain": 0.65,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0893,
+        "attack": 0.007,
+        "freq": 462.3,
+        "freqTo": 462.3,
+        "gain": 0.197,
+        "wave": "sine"
+      },
+      {
+        "at": 0.06,
+        "dur": 0.147,
+        "attack": 0.015,
+        "freq": 590.3,
+        "freqTo": 590.3,
+        "gain": 0.207,
+        "wave": "sine"
+      },
+      {
+        "at": 0.14,
+        "dur": 0.21,
+        "attack": 0.02,
+        "freq": 787.9,
+        "freqTo": 787.9,
+        "gain": 0.169,
+        "wave": "sine"
+      }
+    ]
+  },
+  "object.ceramic-set.1": {
+    "gain": 0.58,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.071,
+        "attack": 0.003,
+        "freq": 394,
+        "freqTo": 305,
+        "gain": 0.36,
+        "wave": "sine"
+      },
+      {
+        "at": 0.006,
+        "dur": 0.115,
+        "attack": 0.007,
+        "freq": 1296,
+        "freqTo": 1228,
+        "gain": 0.15,
+        "wave": "sine"
+      },
+      {
+        "at": 0.012,
+        "dur": 0.065,
+        "attack": 0.004,
+        "freq": 2070,
+        "freqTo": 1980,
+        "gain": 0.045,
+        "wave": "sine"
+      }
+    ]
+  },
+  "object.ceramic-set.2": {
+    "gain": 0.58,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0788,
+        "attack": 0.003,
+        "freq": 358.5,
+        "freqTo": 277.6,
+        "gain": 0.306,
+        "wave": "sine"
+      },
+      {
+        "at": 0.006,
+        "dur": 0.1277,
+        "attack": 0.007,
+        "freq": 1179.4,
+        "freqTo": 1117.5,
+        "gain": 0.128,
+        "wave": "sine"
+      },
+      {
+        "at": 0.012,
+        "dur": 0.0722,
+        "attack": 0.004,
+        "freq": 1883.7,
+        "freqTo": 1801.8,
+        "gain": 0.038,
+        "wave": "sine"
+      }
+    ]
+  },
+  "object.ceramic-set.3": {
+    "gain": 0.58,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0667,
+        "attack": 0.003,
+        "freq": 419.6,
+        "freqTo": 324.8,
+        "gain": 0.335,
+        "wave": "sine"
+      },
+      {
+        "at": 0.006,
+        "dur": 0.1081,
+        "attack": 0.007,
+        "freq": 1380.2,
+        "freqTo": 1307.8,
+        "gain": 0.14,
+        "wave": "sine"
+      },
+      {
+        "at": 0.012,
+        "dur": 0.0611,
+        "attack": 0.004,
+        "freq": 2204.5,
+        "freqTo": 2108.7,
+        "gain": 0.042,
+        "wave": "sine"
+      }
+    ]
+  },
+  "object.ceramic-set.4": {
+    "gain": 0.58,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0731,
+        "attack": 0.003,
+        "freq": 384.1,
+        "freqTo": 297.4,
+        "gain": 0.328,
+        "wave": "sine"
+      },
+      {
+        "at": 0.006,
+        "dur": 0.1185,
+        "attack": 0.007,
+        "freq": 1263.6,
+        "freqTo": 1197.3,
+        "gain": 0.137,
+        "wave": "sine"
+      },
+      {
+        "at": 0.012,
+        "dur": 0.067,
+        "attack": 0.004,
+        "freq": 2018.2,
+        "freqTo": 1930.5,
+        "gain": 0.041,
+        "wave": "sine"
+      }
+    ]
+  },
+  "object.paper-pick.1": {
+    "gain": 0.66,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.13,
+        "attack": 0.014,
+        "freq": 800,
+        "freqTo": 800,
+        "gain": 0.311,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.077,
+        "dur": 0.08,
+        "attack": 0.008,
+        "freq": 270,
+        "freqTo": 371,
+        "gain": 0.142,
+        "wave": "sine"
+      }
+    ]
+  },
+  "object.paper-pick.2": {
+    "gain": 0.66,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.1508,
+        "attack": 0.014,
+        "freq": 752.0,
+        "freqTo": 752.0,
+        "gain": 0.287,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.077,
+        "dur": 0.0928,
+        "attack": 0.008,
+        "freq": 253.8,
+        "freqTo": 348.7,
+        "gain": 0.131,
+        "wave": "sine"
+      }
+    ]
+  },
+  "object.paper-pick.3": {
+    "gain": 0.66,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.1105,
+        "attack": 0.014,
+        "freq": 864.0,
+        "freqTo": 864.0,
+        "gain": 0.35,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.077,
+        "dur": 0.068,
+        "attack": 0.008,
+        "freq": 291.6,
+        "freqTo": 400.7,
+        "gain": 0.16,
+        "wave": "sine"
+      }
+    ]
+  },
+  "object.paper-pick.4": {
+    "gain": 0.66,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.1365,
+        "attack": 0.014,
+        "freq": 824.0,
+        "freqTo": 824.0,
+        "gain": 0.319,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.077,
+        "dur": 0.084,
+        "attack": 0.008,
+        "freq": 278.1,
+        "freqTo": 382.1,
+        "gain": 0.146,
+        "wave": "sine"
+      }
+    ]
+  },
+  "door.wood-open.1": {
+    "gain": 0.63,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.075,
+        "attack": 0.004,
+        "freq": 210,
+        "freqTo": 150,
+        "gain": 0.3,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.041,
+        "dur": 0.195,
+        "attack": 0.06,
+        "freq": 540,
+        "freqTo": 420,
+        "gain": 0.11,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.095,
+        "dur": 0.14,
+        "attack": 0.024,
+        "freq": 138,
+        "freqTo": 102,
+        "gain": 0.15,
+        "wave": "sine"
+      }
+    ]
+  },
+  "door.wood-open.2": {
+    "gain": 0.63,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.084,
+        "attack": 0.004,
+        "freq": 198.4,
+        "freqTo": 141.8,
+        "gain": 0.255,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.041,
+        "dur": 0.2184,
+        "attack": 0.06,
+        "freq": 510.3,
+        "freqTo": 396.9,
+        "gain": 0.093,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.095,
+        "dur": 0.1568,
+        "attack": 0.024,
+        "freq": 130.4,
+        "freqTo": 96.4,
+        "gain": 0.128,
+        "wave": "sine"
+      }
+    ]
+  },
+  "door.wood-open.3": {
+    "gain": 0.63,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0675,
+        "attack": 0.004,
+        "freq": 226.8,
+        "freqTo": 162.0,
+        "gain": 0.285,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.041,
+        "dur": 0.1755,
+        "attack": 0.06,
+        "freq": 583.2,
+        "freqTo": 453.6,
+        "gain": 0.104,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.095,
+        "dur": 0.126,
+        "attack": 0.024,
+        "freq": 149.0,
+        "freqTo": 110.2,
+        "gain": 0.142,
+        "wave": "sine"
+      }
+    ]
+  },
+  "door.wood-open.4": {
+    "gain": 0.63,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0803,
+        "attack": 0.004,
+        "freq": 213.1,
+        "freqTo": 152.2,
+        "gain": 0.282,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.041,
+        "dur": 0.2087,
+        "attack": 0.06,
+        "freq": 548.1,
+        "freqTo": 426.3,
+        "gain": 0.103,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.095,
+        "dur": 0.1498,
+        "attack": 0.024,
+        "freq": 140.1,
+        "freqTo": 103.5,
+        "gain": 0.141,
+        "wave": "sine"
+      }
+    ]
+  },
+  "board.stone.1": {
+    "gain": 0.67,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.071,
+        "attack": 0.003,
+        "freq": 365,
+        "freqTo": 290,
+        "gain": 0.34,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.008,
+        "dur": 0.048,
+        "attack": 0.003,
+        "freq": 1000,
+        "freqTo": 848,
+        "gain": 0.1,
+        "wave": "sine"
+      }
+    ]
+  },
+  "board.stone.2": {
+    "gain": 0.67,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0781,
+        "attack": 0.003,
+        "freq": 332.2,
+        "freqTo": 263.9,
+        "gain": 0.286,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.008,
+        "dur": 0.0528,
+        "attack": 0.003,
+        "freq": 910.0,
+        "freqTo": 771.7,
+        "gain": 0.084,
+        "wave": "sine"
+      }
+    ]
+  },
+  "board.stone.3": {
+    "gain": 0.67,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0653,
+        "attack": 0.003,
+        "freq": 395.7,
+        "freqTo": 314.4,
+        "gain": 0.316,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.008,
+        "dur": 0.0442,
+        "attack": 0.003,
+        "freq": 1084.0,
+        "freqTo": 919.2,
+        "gain": 0.093,
+        "wave": "sine"
+      }
+    ]
+  },
+  "board.stone.4": {
+    "gain": 0.67,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0767,
+        "attack": 0.003,
+        "freq": 355.9,
+        "freqTo": 282.8,
+        "gain": 0.309,
+        "wave": "triangle"
+      },
+      {
+        "at": 0.008,
+        "dur": 0.0518,
+        "attack": 0.003,
+        "freq": 975.0,
+        "freqTo": 826.8,
+        "gain": 0.091,
+        "wave": "sine"
+      }
+    ]
+  },
+  "board.card.1": {
+    "gain": 0.69,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0773,
+        "attack": 0.008,
+        "freq": 800,
+        "freqTo": 800,
+        "gain": 0.261,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.043,
+        "dur": 0.0478,
+        "attack": 0.005,
+        "freq": 240,
+        "freqTo": 180,
+        "gain": 0.216,
+        "wave": "sine"
+      }
+    ]
+  },
+  "board.card.2": {
+    "gain": 0.69,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0958,
+        "attack": 0.008,
+        "freq": 768.0,
+        "freqTo": 768.0,
+        "gain": 0.249,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.043,
+        "dur": 0.0593,
+        "attack": 0.005,
+        "freq": 230.4,
+        "freqTo": 172.8,
+        "gain": 0.206,
+        "wave": "sine"
+      }
+    ]
+  },
+  "board.card.3": {
+    "gain": 0.69,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0689,
+        "attack": 0.008,
+        "freq": 864.0,
+        "freqTo": 864.0,
+        "gain": 0.29,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.043,
+        "dur": 0.0426,
+        "attack": 0.005,
+        "freq": 259.2,
+        "freqTo": 194.4,
+        "gain": 0.24,
+        "wave": "sine"
+      }
+    ]
+  },
+  "board.card.4": {
+    "gain": 0.69,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.089,
+        "attack": 0.008,
+        "freq": 824.0,
+        "freqTo": 824.0,
+        "gain": 0.255,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.043,
+        "dur": 0.0551,
+        "attack": 0.005,
+        "freq": 247.2,
+        "freqTo": 185.4,
+        "gain": 0.211,
+        "wave": "sine"
+      }
+    ]
+  },
+  "bus.door.1": {
+    "gain": 0.63,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.28,
+        "attack": 0.039,
+        "freq": 440,
+        "freqTo": 440,
+        "gain": 0.18,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.035,
+        "dur": 0.24,
+        "attack": 0.052,
+        "freq": 171,
+        "freqTo": 119,
+        "gain": 0.171,
+        "wave": "sine"
+      },
+      {
+        "at": 0.209,
+        "dur": 0.089,
+        "attack": 0.008,
+        "freq": 197,
+        "freqTo": 148,
+        "gain": 0.144,
+        "wave": "triangle"
+      }
+    ]
+  },
+  "bus.door.2": {
+    "gain": 0.63,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.308,
+        "attack": 0.039,
+        "freq": 404.8,
+        "freqTo": 404.8,
+        "gain": 0.174,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.035,
+        "dur": 0.264,
+        "attack": 0.052,
+        "freq": 157.3,
+        "freqTo": 109.5,
+        "gain": 0.165,
+        "wave": "sine"
+      },
+      {
+        "at": 0.209,
+        "dur": 0.0979,
+        "attack": 0.008,
+        "freq": 181.2,
+        "freqTo": 136.2,
+        "gain": 0.139,
+        "wave": "triangle"
+      }
+    ]
+  },
+  "bus.door.3": {
+    "gain": 0.63,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.2492,
+        "attack": 0.039,
+        "freq": 475.2,
+        "freqTo": 475.2,
+        "gain": 0.2,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.035,
+        "dur": 0.2136,
+        "attack": 0.052,
+        "freq": 184.7,
+        "freqTo": 128.5,
+        "gain": 0.19,
+        "wave": "sine"
+      },
+      {
+        "at": 0.209,
+        "dur": 0.0792,
+        "attack": 0.008,
+        "freq": 212.8,
+        "freqTo": 159.8,
+        "gain": 0.16,
+        "wave": "triangle"
+      }
+    ]
+  },
+  "bus.door.4": {
+    "gain": 0.63,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.2912,
+        "attack": 0.039,
+        "freq": 453.2,
+        "freqTo": 453.2,
+        "gain": 0.174,
+        "wave": "sine",
+        "noise": true
+      },
+      {
+        "at": 0.035,
+        "dur": 0.2496,
+        "attack": 0.052,
+        "freq": 176.1,
+        "freqTo": 122.6,
+        "gain": 0.165,
+        "wave": "sine"
+      },
+      {
+        "at": 0.209,
+        "dur": 0.0926,
+        "attack": 0.008,
+        "freq": 202.9,
+        "freqTo": 152.4,
+        "gain": 0.139,
+        "wave": "triangle"
+      }
+    ]
+  },
+  "fish.bite.1": {
+    "gain": 0.71,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.075,
+        "attack": 0.006,
+        "freq": 310,
+        "freqTo": 510,
+        "gain": 0.29,
+        "wave": "sine"
+      },
+      {
+        "at": 0.052,
+        "dur": 0.099,
+        "attack": 0.006,
+        "freq": 685,
+        "freqTo": 745,
+        "gain": 0.22,
+        "wave": "sine"
+      },
+      {
+        "at": 0.109,
+        "dur": 0.09,
+        "attack": 0.009,
+        "freq": 980,
+        "freqTo": 846,
+        "gain": 0.12,
+        "wave": "sine"
+      }
+    ]
+  },
+  "fish.bite.2": {
+    "gain": 0.71,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0825,
+        "attack": 0.006,
+        "freq": 319.3,
+        "freqTo": 525.3,
+        "gain": 0.249,
+        "wave": "sine"
+      },
+      {
+        "at": 0.052,
+        "dur": 0.1089,
+        "attack": 0.006,
+        "freq": 705.6,
+        "freqTo": 767.4,
+        "gain": 0.189,
+        "wave": "sine"
+      },
+      {
+        "at": 0.109,
+        "dur": 0.099,
+        "attack": 0.009,
+        "freq": 1009.4,
+        "freqTo": 871.4,
+        "gain": 0.103,
+        "wave": "sine"
+      }
+    ]
+  },
+  "fish.bite.3": {
+    "gain": 0.71,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0698,
+        "attack": 0.006,
+        "freq": 302.2,
+        "freqTo": 497.2,
+        "gain": 0.27,
+        "wave": "sine"
+      },
+      {
+        "at": 0.052,
+        "dur": 0.0921,
+        "attack": 0.006,
+        "freq": 667.9,
+        "freqTo": 726.4,
+        "gain": 0.205,
+        "wave": "sine"
+      },
+      {
+        "at": 0.109,
+        "dur": 0.0837,
+        "attack": 0.009,
+        "freq": 955.5,
+        "freqTo": 824.9,
+        "gain": 0.112,
+        "wave": "sine"
+      }
+    ]
+  },
+  "fish.bite.4": {
+    "gain": 0.71,
+    "partials": [
+      {
+        "at": 0,
+        "dur": 0.0788,
+        "attack": 0.006,
+        "freq": 313.7,
+        "freqTo": 516.1,
+        "gain": 0.264,
+        "wave": "sine"
+      },
+      {
+        "at": 0.052,
+        "dur": 0.104,
+        "attack": 0.006,
+        "freq": 693.2,
+        "freqTo": 753.9,
+        "gain": 0.2,
+        "wave": "sine"
+      },
+      {
+        "at": 0.109,
+        "dur": 0.0945,
+        "attack": 0.009,
+        "freq": 991.8,
+        "freqTo": 856.2,
+        "gain": 0.109,
+        "wave": "sine"
+      }
+    ]
+  }
+}
