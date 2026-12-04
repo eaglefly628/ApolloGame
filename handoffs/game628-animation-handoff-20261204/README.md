@@ -4,13 +4,12 @@
 
 ## Windows 入口
 
-在已获项目权限的 PC 上使用 Node.js 22、Git、Python 3.11+。发布席按 [USB 清单](usb-inputs.json) 保持仓库相对目录提供已授权文件。清单记录原路径、体积、SHA-256、来源和内复制范围。动作片段的上游原件及许可未确认的素材由权利人处理。
+在已获项目权限的 PC 上使用 Node.js 22、Git、Python 3.11+ 和 Google Chrome。发布席按 [USB 清单](usb-inputs.json) 保持仓库相对目录提供已授权文件。清单记录原路径、体积、SHA-256、来源和内复制范围。动作片段的上游原件及许可未确认的素材由权利人处理。
 
 ```powershell
 git clone --branch codex/game628-animation-handoff-20261204 https://github.com/eaglefly628/ApolloGame.git
 cd ApolloGame
 npm ci
-npx playwright install chromium
 py -3 handoffs/game628-animation-handoff-20261204/restore-inputs.py --source "E:/Game628" --group bus --copy
 npx --no-install vite --config handoffs/game628-bus-rider-animation-20261201/vite.config.mjs --host 127.0.0.1 --port 20907 --strictPort
 ```
