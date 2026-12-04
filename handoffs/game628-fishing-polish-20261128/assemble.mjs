@@ -1,3 +1,4 @@
+import {finishAt} from './landing.mjs';
 import {readFile,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 const read = async relative => JSON.parse(await readFile(new URL(relative,import.meta.url)));
@@ -16,6 +17,10 @@ const adjust = value => {
   }
 };
 adjust(timer);
+const caught=logic.entities['fishing-flow'].GameFlow.states.find(phase=>phase.id==='catch');
+const nextRound=caught.transitions.find(transition=>transition.to==='idle');
+nextRound.after=Math.ceil(finishAt*60);
+
 const eastBank=estuary.manifest.entities;
 delete eastBank['camera-anchor'];
 delete eastBank['camera-focus-offset'];

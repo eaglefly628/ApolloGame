@@ -1,0 +1,15 @@
+{
+  "sourceId": "jog-forward-125710901",
+  "sourceSha256": "45f4ec52a3a053395ca4dc61e24568b1e732eb6494b4c3580f5dd38dd21ca23a",
+  "baseSha256": "e648c938c7bd140d75c4ee4a22ed4de3d40a09338fc9118418602f02109ae220",
+  "outputSha256": "438d5350d81bea94b246cb7a5b67660c6996826c732249883e22717f52792a56",
+  "durationS": 0.8333333134651184,
+  "strideM": 1.777065664841465,
+  "nominalSpeedPerTick": 0.03554131414420026,
+  "strikes": [
+    0.52,
+    0.030000000000000002
+  ],
+  "sampledFlightPeakMm": 73.75174753151725,
+  "rotationTracks": 65
+}

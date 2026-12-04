@@ -1,0 +1,26 @@
+{
+  "curb": 4.87,
+  "farEdge": 12.87,
+  "surfaceY": -0.15,
+  "halfLength": 65,
+  "travelLimit": 53.5,
+  "parking": {
+    "x": 8.1,
+    "z": 5.92
+  },
+  "camera": {
+    "distance": 23.8,
+    "pitch": 0.3,
+    "targetY": 1.35,
+    "targetZ": 4.85
+  },
+  "bus": {
+    "centerX": 5.7,
+    "centerZ": 9.25,
+    "length": 12,
+    "width": 2.55,
+    "height": 3.2
+  },
+  "sidewalkEdge": 4.42,
+  "parkingLimit": 6.1
+}

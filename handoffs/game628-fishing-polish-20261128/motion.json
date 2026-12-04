@@ -11,7 +11,7 @@
       "sha256": "aa07c26798dd878b5c3c420e25c4f21956892a6f63791250c7c51f66380d00fa"
     }
   ],
-  "outputSha256": "a92e1065e769a1ab01dd6f97e03650a34895566d5dea6331a3bdd1f7d6f38c92",
+  "outputSha256": "b8cb9539a316b78e7d6b6f73a4155a4c76af735da7933f1b15fc8a833d88c5ef",
   "tracks": 65,
   "checks": [
     {
@@ -36,8 +36,8 @@
     },
     {
       "name": "fish-land",
-      "duration": 1.25,
-      "wristTravelM": 0.5330887165649281
+      "duration": 3.2,
+      "wristTravelM": 0.2597128408625267
     }
   ]
 }
