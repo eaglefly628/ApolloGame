@@ -1,0 +1,588 @@
+{
+  "archive": "Game628-Home-PC-20261204.zip",
+  "bytes": 17326468,
+  "sha256": "7332c0f04fe116a9a8f8737dc93407e8186a3d4c8db32898ff2873c6e08d13c2",
+  "entries": [
+    {
+      "path": "art/home-ao/low-cabinet-ao.glb",
+      "bytes": 666804,
+      "sha256": "799d9f081e840e92738b9556cb99a344051153fe52020334550fc2553244db33",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-ao/low-cabinet-ao.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-ao/stool-ao.glb",
+      "bytes": 322976,
+      "sha256": "5898334f8bc3de9b02e7b92c64db93634ba39f35f40937f513b2fb030e940046",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-ao/stool-ao.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-ao/v5-sofa-ao.glb",
+      "bytes": 1177220,
+      "sha256": "caa64d05c9029487e52c2270347c146e128eceffbb1eef4b8dea02d1acf702db",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-ao/v5-sofa-ao.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-ao/worktop-ao.glb",
+      "bytes": 783160,
+      "sha256": "210b6c42fbca188f5a4c942040cdf31e4ef6e8122584fdde3faf775318ba7aa8",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-ao/worktop-ao.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-baked-look/baked-oak-workbench.glb",
+      "bytes": 497040,
+      "sha256": "46e6f0775da77d9a82523d6f0286c5c13d257040a0cc6899c6cab21b05f80df9",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-baked-look/baked-oak-workbench.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-baked-look/exterior-card.jpg",
+      "bytes": 387996,
+      "sha256": "a8496857bbf89874d67b89dc56a1fd6bb32cad890f26f47c0b0930de759fec48",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-baked-look/exterior-card.jpg",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-baked-look/floor-oak-baked.svg",
+      "bytes": 34800,
+      "sha256": "53bf70739b6dbb71665120845b70e2d3666ee61c87fd27cac81ccfc9ecc5ebe6",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-baked-look/floor-oak-baked.svg",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-baked-look/left-wall-baked.svg",
+      "bytes": 4910,
+      "sha256": "3e66c98ba226684397a302651c56256c58669e846ddb4e627c48f47fb9cc944b",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-baked-look/left-wall-baked.svg",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-baked-look/quiet-oak-cabinet.glb",
+      "bytes": 399992,
+      "sha256": "3d821acc8267dbb34ce3f909d1cb6a3880218aeb91c584834b90789b3e14f81d",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-baked-look/quiet-oak-cabinet.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-baked-look/woven-cream-sofa.glb",
+      "bytes": 586612,
+      "sha256": "49bceaa440927dbd2bff7fea37a842f574c9298b03f500026410173cf9103479",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-baked-look/woven-cream-sofa.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-cycles/baked-back-left.png",
+      "bytes": 40316,
+      "sha256": "60469ba9283372758736883faef6b98974684ceb2a053ddf481f41c0944d5689",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-cycles/baked-back-left.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-cycles/baked-back-right.png",
+      "bytes": 76394,
+      "sha256": "5d557acafdf8ca8d56edfc5b1caf0bc8de9c6981dc175b40685e7937f2d5cc4e",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-cycles/baked-back-right.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-cycles/baked-back-under.png",
+      "bytes": 26314,
+      "sha256": "bfb9e95c60f5b88aee0a744f480d8a92148f9fd250c3b983df621d99603bbcc4",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-cycles/baked-back-under.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-cycles/baked-left.png",
+      "bytes": 76334,
+      "sha256": "2cb3213202845a29c426bcf18e1bd96969502db0ca5def5a8949bf132f8beb1a",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-cycles/baked-left.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-cycles/baked-right.png",
+      "bytes": 74649,
+      "sha256": "571960c0efc92ff5b7a8301036d9dcfe9795589f35ed636877155db87b84a01f",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-cycles/baked-right.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-cycles/cycles-floor-oak.png",
+      "bytes": 407504,
+      "sha256": "7d6f9aa55d74dabb09fc318d7e3ec645825b66d0e3fc59668f444bf2106272f6",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-cycles/cycles-floor-oak.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-cycles/window-open.glb",
+      "bytes": 161688,
+      "sha256": "e864fe4f4a2d242158eebd4994f9eb8edad278eacace4f4cf6c30bb64b1aeca6",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-cycles/window-open.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-cycles/workbench-relightable.glb",
+      "bytes": 533536,
+      "sha256": "bbedd904a79613d235f964c0db9418f1c6d66da1fd283ebdd16c3a4e07eb0ac7",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-cycles/workbench-relightable.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/exterior-blue-hour.png",
+      "bytes": 588765,
+      "sha256": "01f02bba9981ea5c141afdbfcef276680763930495b183d4a0bcde7590d310c5",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/exterior-blue-hour.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/night-plaster-back-left.png",
+      "bytes": 26701,
+      "sha256": "1bf34d8a7caaaa639288ffb7224bede901d359d1f30a672903f0d9568818e64a",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/night-plaster-back-left.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/night-plaster-back-right.png",
+      "bytes": 47292,
+      "sha256": "e2981a33a27b6453e0cabbb46dc014f3d9e468243e6a05df8e3c048d8400db6d",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/night-plaster-back-right.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/night-plaster-back-under.png",
+      "bytes": 13667,
+      "sha256": "c4f6634b5ced3e54e85b362141f7b2b24f62bc560d0838329272b649ed1ef4b7",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/night-plaster-back-under.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/night-plaster-left-wall.png",
+      "bytes": 47267,
+      "sha256": "08175f05b22fc97e7a0ee36a9ad91ac3f75310ae44a60056119322ba67919f78",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/night-plaster-left-wall.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/night-plaster-right-wall.png",
+      "bytes": 46103,
+      "sha256": "94c4d07f761d97a973831c0f82d7657957b7bc1d95977e49cdfd6eaf1987a86b",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/night-plaster-right-wall.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/oak-daylight.png",
+      "bytes": 61659,
+      "sha256": "b8c99d20b874d402e07729ca0cc0b7bc9119a716849f5bdbd80f8d58a8670668",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/oak-daylight.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/oak-no-sun.png",
+      "bytes": 50260,
+      "sha256": "73a9457fac550dc669d41003e4d5e5f9f2adb60ce019d2fb4faeb8092c7ff8bb",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/oak-no-sun.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-day-night/oak-roughness.png",
+      "bytes": 36964,
+      "sha256": "3c6604ac8a9c8eae07fd93f2c1cab0da42fec8d0d457183eadc0c9fbb30a4626",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-day-night/oak-roughness.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-local-bounce/oak-lamp-bounce.png",
+      "bytes": 4878,
+      "sha256": "8067eac618ee7a7111f2f75ea5b2ab4f9713a9944d370e2a05250de743ef0f57",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-local-bounce/oak-lamp-bounce.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-local-bounce/oak-sofa-receiver.png",
+      "bytes": 71064,
+      "sha256": "61b5ae1c52b9401f90908f1fd22b51adc2aecb732a01a1563c22b7fa32c7b354",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-local-bounce/oak-sofa-receiver.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-normals/home-chalk-plaster-normal.png",
+      "bytes": 296480,
+      "sha256": "ca4305fe83f5d72104dabdc667ba442b378a5a40d25983a3346ce33f778a2cf4",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-normals/home-chalk-plaster-normal.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-normals/home-oak-floor-normal.png",
+      "bytes": 375546,
+      "sha256": "9672c5be9f35f9da0c43925bac9edf266db6b8eb9510bee9a8d9309017e6ad83",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-normals/home-oak-floor-normal.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-normals/low-cabinet-relief.glb",
+      "bytes": 634012,
+      "sha256": "82f5dd89e0a6ce278bb652e964baa375e0491145fff06d435a41d0f55e7019b6",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-normals/low-cabinet-relief.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-normals/stool-relief.glb",
+      "bytes": 317388,
+      "sha256": "027beadef6e9c16db6a461db415db6575af3eda431e0dd44b33c8282198a6ad6",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-normals/stool-relief.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-normals/v5-sink-relief.glb",
+      "bytes": 483020,
+      "sha256": "a8c84bd189c8801c27a41ccd640b8f043048ab71dc9f87cb2417afccdced4afd",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-normals/v5-sink-relief.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-normals/v5-sofa-relief.glb",
+      "bytes": 1139368,
+      "sha256": "c2625e214dbdea7d240fa96430561bcab5476f58572b76104d2e4148c63b8d18",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-normals/v5-sofa-relief.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-normals/worktop-relief.glb",
+      "bytes": 767600,
+      "sha256": "5a1a4cf820fe87669dcdff30e633b6593aea68adc7bf2f53cf9c8ec54d218af4",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-normals/worktop-relief.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-brick-gate-post-v1r1.glb",
+      "bytes": 126816,
+      "sha256": "e9dafd2e19f8c287ea048c137f9e920b54c915720e0062cb26f510230788fa4d",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-brick-gate-post-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-courtyard-tile-v1r1.glb",
+      "bytes": 154400,
+      "sha256": "06181bfba226652b01ec814a99aa7a713f07ece24e6e09d1e3503975eb6b4656",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-courtyard-tile-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-doorway-wall-v2-anchor.glb",
+      "bytes": 16580,
+      "sha256": "27c8ca4b44916d97abc06f287d0d4cfecdec056ef3c89bb06005700b8889c420",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-doorway-wall-v2-anchor.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-green-garden-gate-v1r1.glb",
+      "bytes": 96904,
+      "sha256": "7c276d80182d4851964bcd63f0496de1f216d2cb628ae6bb9f3dc447fe81ca6e",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-green-garden-gate-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-green-house-door-v2r1.glb",
+      "bytes": 62392,
+      "sha256": "ee9f0d1117e041239f996840e18e6a7c44170c3a28c766bf3806036b157d7e6f",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-green-house-door-v2r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-red-brick-planting-bed-v1r1.glb",
+      "bytes": 9948,
+      "sha256": "75070759a27bf847708a9e415e6baf22da848906999f7b23990f5c1d72c76f90",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-red-brick-planting-bed-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-red-brick-wall-long-v1r1.glb",
+      "bytes": 613152,
+      "sha256": "92a66ecb28ab503f9e7e32d6352ab3c440063568d82bdda811a8e92dc8326e53",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-red-brick-wall-long-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-red-brick-wall-short-v1r1.glb",
+      "bytes": 336384,
+      "sha256": "fca3d4a9a5c9ea9f386a52a2a3b29d90c420b1b2b5cb69ee3302f2b9504a701c",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-red-brick-wall-short-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-solid-room-wall-v1r1.glb",
+      "bytes": 9072,
+      "sha256": "b7e011c1fffa9fd3aacc68bf7184045c06d67eb7d7984cc6c5262246883bda79",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-solid-room-wall-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/k/k-home-wood-pergola-v1r1.glb",
+      "bytes": 75932,
+      "sha256": "14512b8e71bd687f4dec74a1206f2fb76fddb71f53e8c0a482534b7bc48942e8",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/k/k-home-wood-pergola-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/street/broadleaf-tree.glb",
+      "bytes": 44056,
+      "sha256": "3f707faf264f7d4cfcc28b356bf92317ba87eef398c9e6be2a675188b55a34b1",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/street/broadleaf-tree.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v2/street/potted-bush.glb",
+      "bytes": 149376,
+      "sha256": "2be54d715825407510413b8bbc9bacc23c29502ce1a3b3a1d19dd193966afee0",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v2/street/potted-bush.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/cozy-back-left.png",
+      "bytes": 43900,
+      "sha256": "c19943e34d5018c8c976aca3a2101bdbd6b38aac0013ff8cd56861dc015facc3",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/cozy-back-left.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/cozy-back-right.png",
+      "bytes": 83897,
+      "sha256": "562509eac21e16d27613f59f1812bb9d331b6da166bdbbc1d0e4672b19aee27e",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/cozy-back-right.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/cozy-back-under.png",
+      "bytes": 29857,
+      "sha256": "9fa16d060961fca254bc80d99e92a2495278863780bb45bb5487dd869d849584",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/cozy-back-under.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/cozy-exterior.png",
+      "bytes": 1348094,
+      "sha256": "11cedafbdfa8d1e307ce11943c18ad0468b0a02245ca917ce6af8f06b0c1a37d",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/cozy-exterior.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/cozy-left.png",
+      "bytes": 90543,
+      "sha256": "d3c443694eee34508a20e4335e8e3fd0d4912fcb718af79b9217665ac62123c7",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/cozy-left.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/cozy-right.png",
+      "bytes": 81849,
+      "sha256": "101873b251a2e060d72710aa51046e0a1953f1b27fb7b7e382f8530f6216a877",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/cozy-right.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/stool.glb",
+      "bytes": 374120,
+      "sha256": "85af2f10dc5c0ea75cf97068d737e84e5f3ab35a7e3fbaf9cf624afaa4d07ae3",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/stool.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/v5-sofa.glb",
+      "bytes": 1177356,
+      "sha256": "b6bad9c24f9b88a49394763c0b569ab13c48d382e3ae534c6b4cbd9266a0f0c7",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/v5-sofa.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5-cozy/worktop.glb",
+      "bytes": 1194336,
+      "sha256": "3c7e430cce5a22be9bcc4e1623afc5b9af5e318b2def7cc21c4536e3672654b6",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5-cozy/worktop.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/daisy-icon.png",
+      "bytes": 28027,
+      "sha256": "97e0a0df7ff847b04803fa3faeb54bea978cf9603d1d968b579f3092df1720b8",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/daisy-icon.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-botanical-painting-v4r1.glb",
+      "bytes": 75332,
+      "sha256": "4239c8f5fe75ca2c434ab802b4c2ac0f8d4d36190d3e1caa66035894e48ca9ef",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-botanical-painting-v4r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-cream-fridge-v1r1.glb",
+      "bytes": 74164,
+      "sha256": "f80c15a12bbe6de33f4e4f7c6bd2d8df28d387747d30e5673ef656980141ff08",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-cream-fridge-v1r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-cream-wood-sofa-v4r1.glb",
+      "bytes": 285936,
+      "sha256": "8b9a65864dfc578c1eea1fdeb04dcf7548f022cd259c9f726454d1e3d2baab39",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-cream-wood-sofa-v4r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-daisy-pot-v3-compactr1.glb",
+      "bytes": 412844,
+      "sha256": "6d11db7a15c163acf7ce918cf72933d6572a5ab2ac76cdf1525632648a2bdf5e",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-daisy-pot-v3-compactr1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-florist-workbench-v3r1.glb",
+      "bytes": 144804,
+      "sha256": "4ecea6592e308890aa71492c4a41b2da0c11eccea72fe570287d2fe09acaa0ec",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-florist-workbench-v3r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-green-pendant-v2r1.glb",
+      "bytes": 45980,
+      "sha256": "c8c72ea676187a281231fdc3e654457b977cda045eff6e5564d3b32184a14d40",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-green-pendant-v2r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-kitchen-counter-v4r1.glb",
+      "bytes": 181028,
+      "sha256": "62a6af1b40213d0268e5a3a1e93ecd1f1e0f0d5e8b79d022f69c5b63f2be89d1",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-kitchen-counter-v4r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-kitchen-range-v2r1.glb",
+      "bytes": 228864,
+      "sha256": "7080ee0fce97059e907836607a4ca34f6b4ff779f070208648f5c9be34022da8",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-kitchen-range-v2r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-kitchen-sink-v4r1.glb",
+      "bytes": 196340,
+      "sha256": "7ce67953cb2b75979ac62c3549ac65e9a279f0f312c9c4a9ee4ae1f207af9538",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-kitchen-sink-v4r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-low-wood-cabinet-v4r1.glb",
+      "bytes": 255576,
+      "sha256": "e707e2239425dacfdcea8e7399ff0f91525a98bd18d91faeb3eebae498bd922d",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-low-wood-cabinet-v4r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-round-wood-stool-v3r1.glb",
+      "bytes": 83368,
+      "sha256": "f7e22804e5d1d0dc2fc433595f964e764078157c09c2577952e72fe443343d46",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-round-wood-stool-v3r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-wide-green-window-v4r2.glb",
+      "bytes": 161788,
+      "sha256": "1f7f1326118bfb5bbc3a8920a86f3e895d81b6379c0728221ef13c84a788cb84",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-wide-green-window-v4r2.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/k-home-woven-rug-v4r1.glb",
+      "bytes": 236200,
+      "sha256": "813b00668762d42b6b776ceeee2df64a6bb389f355c3db1ee049610c68bc72fb",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/k-home-woven-rug-v4r1.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/left-bounce.png",
+      "bytes": 16679,
+      "sha256": "d750449b89222fcb71c32e84fbc315fe1ee123c334cbd2c23bd46395b0af48ca",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-v5/left-bounce.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/slot-outline.png",
+      "bytes": 1465,
+      "sha256": "860ae37e74f448179d69fedb5b1c290450436d96f6ea5e72a16671242f8868ff",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/slot-outline.png",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/window-light-r4/baked-oak-workbench.glb",
+      "bytes": 533612,
+      "sha256": "4815f93e83dbd834556184e7a9eef86ed62d507cd922ce21f2ed8b05b039086b",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/window-light-r4/baked-oak-workbench.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/window-light-r4/floor-oak-baked.svg",
+      "bytes": 48823,
+      "sha256": "2345f46949d0d3299ec35a7793a1cbb94cea5a244f4c460d398c9b6712b6dc56",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/window-light-r4/floor-oak-baked.svg",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-v5/window-light-r4/window-reflected-light.svg",
+      "bytes": 1153,
+      "sha256": "6829e74ddc671abc741ac7fe8daa3b59f0773ba6965c5b438fc1a03b44f07c6a",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/art/home-v5/window-light-r4/window-reflected-light.svg",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-window-light/window-branch.glb",
+      "bytes": 74452,
+      "sha256": "6c5d567c509e66328bd7f00bd88b13e0d0b9898948ff4b38122d44335ce4995a",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-window-light/window-branch.glb",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "art/home-window-light/window-reflected-light.svg",
+      "bytes": 1139,
+      "sha256": "cd1c3f4676fdc01b26a1e88aab9739e78610548baa854e070680fee57d17055a",
+      "source": "handoffs/game628-my-home-r4-integrated-20261126/dist/art/home-window-light/window-reflected-light.svg",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "assets/cannon-es-ChFB__rJ.js",
+      "bytes": 125047,
+      "sha256": "fdf7f60790cb9ba57eccaeab9881ff28cc76410148d9f810777c8a5f1c28da09",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/assets/cannon-es-ChFB__rJ.js",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "assets/index-BSPICvjB.js",
+      "bytes": 2110616,
+      "sha256": "1aeed2b4610deeb2be8c70db370af9d425a62f72b77bd2705c18a73810fb734e",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/assets/index-BSPICvjB.js",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "assets/jolt-physics.wasm-compat-MHpclFmA.js",
+      "bytes": 3565941,
+      "sha256": "52d29306d163e30ed6f2ebd1b3fdbb9351cb566769a83a03e2546bf70c0eab3f",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/assets/jolt-physics.wasm-compat-MHpclFmA.js",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "assets/physics-D-MIBawN.js",
+      "bytes": 7410,
+      "sha256": "b3c3f6ebbc474f45d7e6d9bcf03a92237e287c7409cf1ac82d480d8d59583c58",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/assets/physics-D-MIBawN.js",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    },
+    {
+      "path": "index.html",
+      "bytes": 436,
+      "sha256": "06bf42401bdcbc3f93e0c578946ce05e8c37650943dee9df14ad090ddec17cb7",
+      "source": "handoffs/game628-my-home-v5-local-bounce-20261202/dist/index.html",
+      "scope": "Game 628 internal PC development; retains upstream asset licensing"
+    }
+  ]
+}

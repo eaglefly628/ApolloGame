@@ -1,0 +1,209 @@
+[
+  {
+    "kind": "texture",
+    "key": "home-window-reflection",
+    "src": "/art/home-v5/window-light-r4/window-reflected-light.svg",
+    "width": 768,
+    "height": 280,
+    "bytes": 1153,
+    "sha256": "6829e74ddc671abc741ac7fe8daa3b59f0773ba6965c5b438fc1a03b44f07c6a",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-daisy-pot",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-daisy-pot-v3-compactr1.glb",
+    "bytes": 412844,
+    "sha256": "6d11db7a15c163acf7ce918cf72933d6572a5ab2ac76cdf1525632648a2bdf5e",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-cream-fridge",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-cream-fridge-v1r1.glb",
+    "bytes": 74164,
+    "sha256": "f80c15a12bbe6de33f4e4f7c6bd2d8df28d387747d30e5673ef656980141ff08",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-green-pendant",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-green-pendant-v2r1.glb",
+    "bytes": 45980,
+    "sha256": "c8c72ea676187a281231fdc3e654457b977cda045eff6e5564d3b32184a14d40",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-kitchen-range",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-kitchen-range-v2r1.glb",
+    "bytes": 228864,
+    "sha256": "7080ee0fce97059e907836607a4ca34f6b4ff779f070208648f5c9be34022da8",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-wide-green-window",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-wide-green-window-v4r2.glb",
+    "bytes": 161788,
+    "sha256": "1f7f1326118bfb5bbc3a8920a86f3e895d81b6379c0728221ef13c84a788cb84",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-florist-workbench",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-florist-workbench-v3r1.glb",
+    "bytes": 144804,
+    "sha256": "4ecea6592e308890aa71492c4a41b2da0c11eccea72fe570287d2fe09acaa0ec",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-round-wood-stool",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-round-wood-stool-v3r1.glb",
+    "bytes": 83368,
+    "sha256": "f7e22804e5d1d0dc2fc433595f964e764078157c09c2577952e72fe443343d46",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-cream-wood-sofa",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-cream-wood-sofa-v4r1.glb",
+    "bytes": 285936,
+    "sha256": "8b9a65864dfc578c1eea1fdeb04dcf7548f022cd259c9f726454d1e3d2baab39",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-woven-rug",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-woven-rug-v4r1.glb",
+    "bytes": 236200,
+    "sha256": "813b00668762d42b6b776ceeee2df64a6bb389f355c3db1ee049610c68bc72fb",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-low-wood-cabinet",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-low-wood-cabinet-v4r1.glb",
+    "bytes": 255576,
+    "sha256": "e707e2239425dacfdcea8e7399ff0f91525a98bd18d91faeb3eebae498bd922d",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-kitchen-sink",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-kitchen-sink-v4r1.glb",
+    "bytes": 196340,
+    "sha256": "7ce67953cb2b75979ac62c3549ac65e9a279f0f312c9c4a9ee4ae1f207af9538",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-kitchen-counter",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-kitchen-counter-v4r1.glb",
+    "bytes": 181028,
+    "sha256": "62a6af1b40213d0268e5a3a1e93ecd1f1e0f0d5e8b79d022f69c5b63f2be89d1",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "k-home-botanical-painting",
+    "kind": "model",
+    "src": "/art/home-v5/k-home-botanical-painting-v4r1.glb",
+    "bytes": 75332,
+    "sha256": "4239c8f5fe75ca2c434ab802b4c2ac0f8d4d36190d3e1caa66035894e48ca9ef",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "slot-outline",
+    "kind": "texture",
+    "src": "/art/home-v5/slot-outline.png",
+    "bytes": 1465,
+    "sha256": "860ae37e74f448179d69fedb5b1c290450436d96f6ea5e72a16671242f8868ff",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "kind": "texture",
+    "key": "home-exterior-card",
+    "src": "/art/home-baked-look/exterior-card.jpg",
+    "width": 1536,
+    "height": 666,
+    "bytes": 387996,
+    "sha256": "a8496857bbf89874d67b89dc56a1fd6bb32cad890f26f47c0b0930de759fec48",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "kind": "texture",
+    "key": "home-baked-floor",
+    "src": "/art/home-v5/window-light-r4/floor-oak-baked.svg",
+    "width": 960,
+    "height": 768,
+    "bytes": 48823,
+    "sha256": "2345f46949d0d3299ec35a7793a1cbb94cea5a244f4c460d398c9b6712b6dc56",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "baked-refined-k-home-low-wood-cabinet",
+    "kind": "model",
+    "src": "/art/home-baked-look/quiet-oak-cabinet.glb",
+    "bytes": 399992,
+    "sha256": "3d821acc8267dbb34ce3f909d1cb6a3880218aeb91c584834b90789b3e14f81d",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "baked-refined-k-home-cream-wood-sofa",
+    "kind": "model",
+    "src": "/art/home-baked-look/woven-cream-sofa.glb",
+    "bytes": 586612,
+    "sha256": "49bceaa440927dbd2bff7fea37a842f574c9298b03f500026410173cf9103479",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "key": "baked-refined-v5-soft-oak-workbench",
+    "kind": "model",
+    "src": "/art/home-v5/window-light-r4/baked-oak-workbench.glb",
+    "bytes": 533612,
+    "sha256": "4815f93e83dbd834556184e7a9eef86ed62d507cd922ce21f2ed8b05b039086b",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "kind": "texture",
+    "key": "home-baked-left-wall",
+    "src": "/art/home-baked-look/left-wall-baked.svg",
+    "width": 640,
+    "height": 768,
+    "bytes": 4910,
+    "sha256": "3e66c98ba226684397a302651c56256c58669e846ddb4e627c48f47fb9cc944b",
+    "source": "G628-HOME-R4-ef004cd92750"
+  },
+  {
+    "kind": "model",
+    "key": "p0-home-doorway",
+    "src": "/art/home-v2/k/k-home-doorway-wall-v2-anchor.glb",
+    "bytes": 16580,
+    "sha256": "27c8ca4b44916d97abc06f287d0d4cfecdec056ef3c89bb06005700b8889c420",
+    "source": "K home V2 modules"
+  },
+  {
+    "kind": "model",
+    "key": "p0-home-front-panel",
+    "src": "/art/home-v2/k/k-home-solid-room-wall-v1r1.glb",
+    "bytes": 9072,
+    "sha256": "b7e011c1fffa9fd3aacc68bf7184045c06d67eb7d7984cc6c5262246883bda79",
+    "source": "K home V2 modules"
+  },
+  {
+    "kind": "model",
+    "key": "p0-home-green-door",
+    "src": "/art/home-v2/k/k-home-green-house-door-v2r1.glb",
+    "bytes": 62392,
+    "sha256": "ee9f0d1117e041239f996840e18e6a7c44170c3a28c766bf3806036b157d7e6f",
+    "source": "K home V2 modules"
+  },
+  {
+    "src": "/art/home-v5/daisy-icon.png",
+    "bytes": 28027,
+    "sha256": "97e0a0df7ff847b04803fa3faeb54bea978cf9603d1d968b579f3092df1720b8",
+    "source": "G628-HOME-R4-ef004cd92750",
+    "kind": "preview-layout"
+  }
+]
