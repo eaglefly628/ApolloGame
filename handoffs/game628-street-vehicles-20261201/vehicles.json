@@ -1,0 +1,5 @@
+[
+  {"id": "shop-bicycle", "kind": "bicycle", "x": 8.1, "z": 5.92, "speed": 0.055, "acceleration": 0.0018, "drag": 0.0022, "wheelbase": 1.06, "turnRadius": 1.35, "radius": 0.39, "axles": [-0.59, 0.62], "wheelClearance": 0.24, "direction": -1},
+  {"id": "shop-ebike", "kind": "ebike", "x": 11, "z": 5.92, "speed": 0.072, "acceleration": 0.00255, "drag": 0.00155, "wheelbase": 1.19, "turnRadius": 1.55, "radius": 0.4, "axles": [-0.61, 0.6], "wheelClearance": 0.26, "direction": 1},
+  {"id": "shop-scooter", "kind": "scooter", "x": 5.15, "z": 5.92, "speed": 0.05, "acceleration": 0.0032, "drag": 0.00125, "wheelbase": 0.95, "turnRadius": 1.15, "radius": 0.32, "axles": [-0.49, 0.49], "wheelClearance": 0.19, "direction": -1}
+]

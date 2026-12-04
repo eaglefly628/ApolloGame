@@ -1,0 +1,368 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "path": "handoffs/game628-bakery-weather-integrated-20261125/site/art/street-performers/traveler-martial-preview.glb",
+      "bytes": 2196856,
+      "sha256": "f6a7f769e4f5848acc4e12c7d85ad16b6f853a2e1c3222ded037f73c613f2bc0",
+      "source": "18873 两街与面包房冻结候选；F2 同相位离线测量的原输入",
+      "copyScope": "场景席及资产权利人确认后用于已授权项目成员的离线比较。",
+      "groups": [
+        "f2"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bakery-weather-integrated-20261125/site/scenes/crowd-street.json",
+      "bytes": 1608760,
+      "sha256": "2da087e7ff8eefdab18b02cad79c4835077c191168c04bffd5a432eaa802b3ea",
+      "source": "18873 两街与面包房冻结候选；F2 同相位离线测量的原输入",
+      "copyScope": "场景席及资产权利人确认后用于已授权项目成员的离线比较。",
+      "groups": [
+        "f2"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-center.json",
+      "bytes": 495,
+      "sha256": "6c4a97bfdd0390ee1d3fb4e64e2ff4df1ebcdcdc889ab9f54b6b5e4c4fc76b6a",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-east-1.json",
+      "bytes": 501,
+      "sha256": "dd2b601a5b68a2d35a9682426bca029d3764ba2f47021ff655e6c4d112a426ba",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-east-2.json",
+      "bytes": 501,
+      "sha256": "640f337507096c695b7607ada710361518cb0f870a4efb6b8cbdaa7b595f01a5",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-west-1.json",
+      "bytes": 507,
+      "sha256": "c9af4cb60470f7a886859ec7855c2f5dc3ffad20659d37ad6aff954907c9eb85",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/blocks/block-west-2.json",
+      "bytes": 507,
+      "sha256": "b2cb7f0bd01caa0e248d4e761ba810af3a9e2a4ec1fa4ea5b9888b0401e609d7",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/crowd-street.json",
+      "bytes": 694410,
+      "sha256": "70e4d22a1b0f464c1b715dfc2c1f6d0f842ab31527a79c48cc9e82555f34a91b",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/alley.glb",
+      "bytes": 3132568,
+      "sha256": "e87174419f66714810a06c8fa8612deba47476777a21ed6b8fe7b27219eb0a02",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/bakery.glb",
+      "bytes": 7151740,
+      "sha256": "b1b1ee3a3d00015b22bd43aa9787d5e6a6060a78d52d12d80f981e409b6f46f6",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/catcafe.glb",
+      "bytes": 7589476,
+      "sha256": "b4643f632c2cb019001170e6fd12ae929a84d4ac7280f9b45c12525d3c020348",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/grocery.glb",
+      "bytes": 9327152,
+      "sha256": "bfaa7f659fe57e40cf7c044672f39a628a392da1dee97f2548259a4bc626099b",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/noodles.glb",
+      "bytes": 9003348,
+      "sha256": "227e7efcc95cefc2d1ce7accb57426166bfef5ee318448a7499ca579fb116fcc",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/repair.glb",
+      "bytes": 8092100,
+      "sha256": "f6d405c37889268a0ae49f6216d3828bd1ce3e5a1d892807735afa91ec5b20b9",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bicycle-road-20261126/storefronts/street-core.glb",
+      "bytes": 6945232,
+      "sha256": "fa920ff1e5f64b32af44b8f6fdf4150145f8511397f517bdc5cadf1f13996aa9",
+      "source": "11 月 26 日街区隔离候选，经 assemble.py 从已有街景和店铺数据切分",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/ascending-stairs-123470901.glb",
+      "bytes": 173872,
+      "sha256": "cccfbbc6da0f182d26d5b888308a225e5bf7a8f06c2b91e718e097ad8717c842",
+      "source": "已有动作库片段在公交样例中的运行时导出",
+      "copyScope": "现有授权席位内部复跑须经素材权利确认。第三方动作库原件排除。",
+      "groups": [
+        "bus"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/descending-stairs-123460901.glb",
+      "bytes": 139992,
+      "sha256": "b1e3943cd74c86b4a44f1e83d158ece176374c810b4a7169d5b1d63b2ea74013",
+      "source": "已有动作库片段在公交样例中的运行时导出",
+      "copyScope": "现有授权席位内部复跑须经素材权利确认。第三方动作库原件排除。",
+      "groups": [
+        "bus"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/sit-to-stand-123390901.glb",
+      "bytes": 244312,
+      "sha256": "f91777ff0b62d54f1bb3e58d0669c5cd210b9b34956da3e91a814757b8058ca5",
+      "source": "已有动作库片段在公交样例中的运行时导出",
+      "copyScope": "现有授权席位内部复跑须经素材权利确认。第三方动作库原件排除。",
+      "groups": [
+        "bus",
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/stand-to-sit-123430901.glb",
+      "bytes": 241708,
+      "sha256": "96b42355cf5e70112dad455f026e1d2a14c9613926d45f7281a54385a55ebba3",
+      "source": "已有动作库片段在公交样例中的运行时导出",
+      "copyScope": "现有授权席位内部复跑须经素材权利确认。第三方动作库原件排除。",
+      "groups": [
+        "bus",
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/town-bus.glb",
+      "bytes": 3329788,
+      "sha256": "27a7c76e2ebed698f3b1953e499fc1acac0e77628f600b7f287be7d0aece4bc4",
+      "source": "Game 628 公交动画候选的运行时输出",
+      "copyScope": "现有项目授权成员的 PC 复跑。发布席确认素材使用与内部搬迁权限后纳入 U 盘。",
+      "groups": [
+        "bus"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/traveler.glb",
+      "bytes": 2318488,
+      "sha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3",
+      "source": "Game 628 公交动画候选的运行时输出",
+      "copyScope": "现有项目授权成员的 PC 复跑。发布席确认素材使用与内部搬迁权限后纳入 U 盘。",
+      "groups": [
+        "bus",
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-fishing-polish-20261128/public/art/traveler-fishing.glb",
+      "bytes": 2981164,
+      "sha256": "b8cb9539a316b78e7d6b6f73a4155a4c76af735da7933f1b15fc8a833d88c5ef",
+      "source": "动画席钓鱼原型的运行时角色导出与装配数据",
+      "copyScope": "现有授权席位内部复跑，发布席须核对派生动作及场景数据权限。",
+      "groups": [
+        "fishing"
+      ]
+    },
+    {
+      "path": "handoffs/game628-fishing-polish-20261128/public/prototype.json",
+      "bytes": 79569,
+      "sha256": "0c30c0660e3c53d41ede2432b88cc5c19c9aaff7693afc27338195bf7ba3c474",
+      "source": "动画席钓鱼原型的运行时角色导出与装配数据",
+      "copyScope": "现有授权席位内部复跑，发布席须核对派生动作及场景数据权限。",
+      "groups": [
+        "fishing"
+      ]
+    },
+    {
+      "path": "handoffs/game628-player-foot-ik-v1/touchdown-candidate/traveler-martial-preview.glb",
+      "bytes": 2217136,
+      "sha256": "e648c938c7bd140d75c4ee4a22ed4de3d40a09338fc9118418602f02109ae220",
+      "source": "11 月 26 日足底接触候选，从既有旅行者骨架和步行动作派生",
+      "copyScope": "现有授权席位内部复跑，具体素材权限由发布席逐项确认。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-player-run-20261126/traveler-run.glb",
+      "bytes": 2338768,
+      "sha256": "438d5350d81bea94b246cb7a5b67660c6996826c732249883e22717f52792a56",
+      "source": "游戏 628 跑步动画候选的运行时导出",
+      "copyScope": "现有授权席位内部复跑，发布席须核对派生动作权限。",
+      "groups": [
+        "vehicles"
+      ]
+    },
+    {
+      "path": "handoffs/game628-switch-12-face-20261201/body-envelopes.json",
+      "bytes": 4539,
+      "sha256": "dada2a0ccf9b0d4ecc3ef1553ce43f7ae88c705ad8d144341856fab71cd5b362",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0010.gltf",
+      "bytes": 1118245,
+      "sha256": "a358bae9e9146d153e729d471ddffe5aa31a881e79d866067ab1f2e87c371fba",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0110.gltf",
+      "bytes": 1118255,
+      "sha256": "7eed528484a445c6a68c5dd37c43ceeef105f18da31f5154f63637f2059e5b16",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0210.gltf",
+      "bytes": 1118259,
+      "sha256": "f2565bbebf472bbfe41d41f189d336f12463d21c4409f6ddeb70fb930fcfc773",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-00.bin",
+      "bytes": 69328,
+      "sha256": "5471be09406324e9d0d76f340fe06a2c305f065dec2a93925142c9dc0c4061b8",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-00.gltf",
+      "bytes": 202321,
+      "sha256": "fe6d998de792233f9c40eb7dabc4f5d19b3f67fb23ddb02f495df1259c12d220",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-10.bin",
+      "bytes": 69328,
+      "sha256": "c2ff979923b4d1261618d4a5b446164d947ee8d17181c5ad4bbbae4b9a507c5a",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-10.gltf",
+      "bytes": 202334,
+      "sha256": "b9d8564596ae7f89e6dd88fdd1136fd875c833044d2688a841b159894bd2e6c5",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-20.bin",
+      "bytes": 69328,
+      "sha256": "0d08cac178c6d8925e065fad7904c5067d41992507be670a3f82e6379dcd8036",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-20.gltf",
+      "bytes": 202337,
+      "sha256": "15d29947115eaff432a05b5db977846e0e48db11316f040f09bc8a8a6a2c6b12",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/shared-body.bin",
+      "bytes": 1235752,
+      "sha256": "71985acc71f82dafa0943a7caff55ee225887ec57bb4602136bdbf8479138867",
+      "source": "捏脸席正式体型预览与体型包络交接",
+      "copyScope": "由捏脸席确认并提供给授权项目成员。",
+      "groups": [
+        "body-ik"
+      ]
+    }
+  ]
+}
