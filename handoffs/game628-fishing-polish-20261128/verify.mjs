@@ -10,7 +10,9 @@ try {
   page.on('console',msg=>{ if(msg.type()==='error') errors.push(msg.text()); });
   const front=process.argv.includes('--front');
   await page.clock.install({time:new Date('2026-11-28T12:00:00')});
-  await page.goto('http://127.0.0.1:20874/'+(front?'?view=front':''));
+  const url=new URL(process.env.APOLLO_FISHING_PREVIEW_URL||'http://127.0.0.1:20874/');
+  if(front) url.searchParams.set('view','front');
+  await page.goto(url.href);
   const ready=(id,viewPhase=id)=>page.waitForFunction(({id,viewPhase})=>{
     const result=window.fishingPreview?.();
     return result?.flow.current===id && result?.view?.phase===viewPhase;
