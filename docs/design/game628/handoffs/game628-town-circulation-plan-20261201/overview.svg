@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="720" viewBox="0 0 1260 720" role="img" aria-labelledby="title desc">
+  <title id="title">Game 628 梧桐小镇街区与环线 v0</title>
+  <desc id="desc">东西向前后街以中巷和东巷连通，西巷预留。沿着前街依次经过果蔬杂货、面包房、面馆、猫咖与修车铺。前街东站与河边公园相距暂定一百八十米，电动巴士往返循环，也有步行路。</desc>
+  <defs>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#245671"/>
+    </marker>
+    <style>
+      text{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#233b36}
+      .title{font-size:34px;font-weight:600}.label{font-size:21px;font-weight:600}.body{font-size:17px}
+      .small{font-size:15px;fill:#42625a}.water{font-size:16px;fill:#245671}
+      .walk-label{font-size:16px;fill:#215b45}
+    </style>
+  </defs>
+  <rect width="1260" height="720" fill="#f7f8f2"/>
+  <text x="56" y="64" class="title">梧桐小镇 · 街区与环线 v0</text>
+  <text x="58" y="96" class="small">里程和班表用于首轮试走 · 接驳道压缩绘制</text>
+
+  <g class="small" text-anchor="middle">
+    <text x="76" y="147">西端 0 m</text><text x="271" y="147">35 m</text>
+    <text x="531" y="147">80 m</text><text x="748" y="147">东端 120 m</text>
+  </g>
+  <g stroke="#b9cbc1" stroke-width="1.4" stroke-dasharray="4 7">
+    <path d="M76 158 V548 M271 158 V548 M531 158 V548 M748 158 V548"/>
+  </g>
+
+  <rect x="54" y="172" width="704" height="141" rx="14" fill="#efe4d1"/>
+  <text x="72" y="204" class="label">A 前街 · 商业</text>
+  <g class="body">
+    <text x="72" y="244">果蔬摊、杂货铺</text>
+    <text x="72" y="271" class="small">各有门牌与服务点</text>
+    <text x="294" y="244">面包房、面馆</text>
+    <text x="294" y="271" class="small">买早餐、看短班</text>
+    <text x="554" y="244">猫咖、修车铺</text>
+    <text x="554" y="271" class="small">休息、检修和试骑</text>
+  </g>
+
+  <rect x="54" y="425" width="704" height="123" rx="14" fill="#e0ecdd"/>
+  <text x="72" y="457" class="label">B 后街 · 居住与休闲</text>
+  <g class="body">
+    <text x="72" y="494">住户、院子、缝纫</text>
+    <text x="294" y="494">小屋、伯安家和棋桌</text>
+    <text x="554" y="494">长椅、花圃、住宅步道</text>
+    <text x="294" y="520" class="small">回家、敲门、受邀下棋</text>
+  </g>
+  <path d="M126 313 V425" fill="none" stroke="#84968c" stroke-width="4" stroke-dasharray="8 7"/>
+  <path d="M126 358 l12 18 m-12 0 l12 -18" stroke="#56665e" stroke-width="2"/>
+  <text x="145" y="359" class="small">西巷预留</text>
+  <path d="M373 313 V425 M668 313 V425" fill="none" stroke="#368062" stroke-width="5"/>
+  <text x="387" y="359" class="walk-label">中巷约 52 m</text>
+  <text x="682" y="397" class="walk-label">东巷约 105 m</text>
+
+  <rect x="1006" y="171" width="206" height="377" rx="14" fill="#e0ebdf"/>
+  <text x="1025" y="206" class="label">河边公园</text>
+  <text x="1025" y="238" class="body">入口、步道、长椅</text>
+  <circle cx="720" cy="304" r="9" fill="#245671"/><circle cx="1050" cy="304" r="9" fill="#245671"/>
+  <path d="M734 293 H1037" fill="none" stroke="#245671" stroke-width="3" marker-end="url(#blue-arrow)"/>
+  <path d="M1037 321 H734" fill="none" stroke="#245671" stroke-width="3" marker-end="url(#blue-arrow)"/>
+  <text x="788" y="276" class="water">东行去公园 · 约 35–40 秒</text>
+  <text x="807" y="348" class="water">西行回镇 · 固定停靠</text>
+  <text x="769" y="210" class="label">梧桐街东站</text>
+  <text x="769" y="239" class="small">前街约 115 m</text>
+  <path d="M720 314 V374 H1050 V314" fill="none" stroke="#368062" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="792" y="402" class="walk-label">双向步行 · 暂按 180 m／150 秒</text>
+  <text x="1025" y="444" class="label">河边公园站</text>
+  <text x="1025" y="477" class="small">回程站牌与步行指向</text>
+  <text x="1025" y="506" class="small">池塘及钓位待确认</text>
+
+  <path d="M56 582 H1208" stroke="#c6d2c8" stroke-width="1.5"/>
+  <g class="body">
+    <text x="58" y="619">东站首末班 07:30／21:40</text>
+    <text x="417" y="619">公园首末班 07:42／21:52</text>
+    <text x="788" y="619">每 25 镇内分钟一班</text>
+  </g>
+  <text x="58" y="659" class="small">首轮走查 · 小屋 → 中巷 → 面包房 → 东站 → 公园 → 步行或公交回镇 → 东巷回家</text>
+</svg>
