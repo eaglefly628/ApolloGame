@@ -1,0 +1,67 @@
+[
+  {
+    "id": "milk-tea",
+    "title": "杯边三颗珍珠",
+    "startSeconds": 0.0
+  },
+  {
+    "id": "clear",
+    "title": "阳光挪了半步",
+    "startSeconds": 17.4
+  },
+  {
+    "id": "drizzle",
+    "title": "雨点落在窗沿",
+    "startSeconds": 34.8
+  },
+  {
+    "id": "heavy-snow",
+    "title": "雪把街声收起来",
+    "startSeconds": 52.2
+  },
+  {
+    "id": "lyric-night",
+    "title": "这一盏留到最后",
+    "startSeconds": 69.6
+  },
+  {
+    "id": "bedtime",
+    "title": "把灯调暗",
+    "startSeconds": 87.0
+  },
+  {
+    "id": "wake",
+    "title": "窗帘漏进一点光",
+    "startSeconds": 103.4
+  },
+  {
+    "id": "effects",
+    "title": "UI / 背包",
+    "startSeconds": 119.452
+  },
+  {
+    "id": "effects",
+    "title": "门与脚步",
+    "startSeconds": 122.503
+  },
+  {
+    "id": "effects",
+    "title": "店铺与交易",
+    "startSeconds": 126.677
+  },
+  {
+    "id": "effects",
+    "title": "公交与钓鱼",
+    "startSeconds": 132.038
+  },
+  {
+    "id": "effects",
+    "title": "棋与牌",
+    "startSeconds": 138.479
+  },
+  {
+    "id": "npc",
+    "title": "梧桐街 NPC 抽象音节",
+    "startSeconds": 142.149
+  }
+]

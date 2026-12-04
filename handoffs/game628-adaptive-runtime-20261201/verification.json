@@ -1,0 +1,459 @@
+{
+  "build": {
+    "buildId": "G628-unified-audio-223e4edfd6dbb3",
+    "roots": {
+      "street": "street/handoffs/game628-shop-floor-20261201",
+      "board": "board/handoffs/game628-street-boardclub-20261201",
+      "fishing": "fishing/handoffs/game628-fishing-polish-20261128",
+      "bus": "bus/handoffs/game628-town-circulation-slice-20261201"
+    }
+  },
+  "steps": [
+    "title-to-street",
+    "walk-to-rest",
+    "dialogue-and-restore",
+    "gomoku-and-restore",
+    "fishing-wait-bite-and-restore"
+  ],
+  "starts": [
+    {
+      "at": 0.12,
+      "frames": 1097142
+    },
+    {
+      "at": 0.12,
+      "frames": 1097142
+    },
+    {
+      "at": 0.12,
+      "frames": 1097142
+    },
+    {
+      "at": 0.12,
+      "frames": 1097142
+    },
+    {
+      "at": 0.12,
+      "frames": 1097142
+    }
+  ],
+  "stops": 0,
+  "changes": [
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 0.12,
+      "beat": 0,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "walk",
+      "reason": "street-motion",
+      "at": 0.8342857142857143,
+      "beat": 1,
+      "origin": 0.12,
+      "targets": [
+        0.85,
+        0.72,
+        0.82,
+        0.14,
+        0.56
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 5.8342857142857145,
+      "beat": 8,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "walk",
+      "reason": "street-motion",
+      "at": 6.548571428571429,
+      "beat": 9,
+      "origin": 0.12,
+      "targets": [
+        0.85,
+        0.72,
+        0.82,
+        0.14,
+        0.56
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 7.262857142857143,
+      "beat": 10,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "chat",
+      "reason": "dialogue-open",
+      "at": 7.977142857142858,
+      "beat": 11,
+      "origin": 0.12,
+      "targets": [
+        0.24,
+        0.43,
+        0.05,
+        0.15,
+        0.07
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 8.69142857142857,
+      "beat": 12,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "walk",
+      "reason": "street-motion",
+      "at": 9.405714285714286,
+      "beat": 13,
+      "origin": 0.12,
+      "targets": [
+        0.85,
+        0.72,
+        0.82,
+        0.14,
+        0.56
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 12.977142857142857,
+      "beat": 18,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "walk",
+      "reason": "street-motion",
+      "at": 12.977142857142857,
+      "beat": 18,
+      "origin": 0.12,
+      "targets": [
+        0.85,
+        0.72,
+        0.82,
+        0.14,
+        0.56
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 15.834285714285715,
+      "beat": 22,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "board-entry",
+      "at": 16.54857142857143,
+      "beat": 23,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": false
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "board-lobby",
+      "at": 16.54857142857143,
+      "beat": 23,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": false
+    },
+    {
+      "type": "stem-state",
+      "id": "focus",
+      "reason": "gomoku",
+      "at": 16.54857142857143,
+      "beat": 23,
+      "origin": 0.12,
+      "targets": [
+        0.53,
+        0.56,
+        0,
+        0.62,
+        0.16
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 17.262857142857143,
+      "beat": 24,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "walk",
+      "reason": "street-motion",
+      "at": 17.97714285714286,
+      "beat": 25,
+      "origin": 0.12,
+      "targets": [
+        0.85,
+        0.72,
+        0.82,
+        0.14,
+        0.56
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 24.405714285714286,
+      "beat": 34,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "walk",
+      "reason": "street-motion",
+      "at": 24.405714285714286,
+      "beat": 34,
+      "origin": 0.12,
+      "targets": [
+        0.85,
+        0.72,
+        0.82,
+        0.14,
+        0.56
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 28.691428571428574,
+      "beat": 40,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "walk",
+      "reason": "street-motion",
+      "at": 28.691428571428574,
+      "beat": 40,
+      "origin": 0.12,
+      "targets": [
+        0.85,
+        0.72,
+        0.82,
+        0.14,
+        0.56
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 29.405714285714286,
+      "beat": 41,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "fishing-entry",
+      "at": 29.405714285714286,
+      "beat": 41,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": false
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "fishing-action",
+      "at": 30.12,
+      "beat": 42,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": false
+    },
+    {
+      "type": "stem-state",
+      "id": "focus",
+      "reason": "fishing-waiting",
+      "at": 31.54857142857143,
+      "beat": 44,
+      "origin": 0.12,
+      "targets": [
+        0.53,
+        0.56,
+        0,
+        0.62,
+        0.16
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "focus",
+      "reason": "fishing-bite",
+      "at": 34.40571428571428,
+      "beat": 48,
+      "origin": 0.12,
+      "targets": [
+        0.53,
+        0.56,
+        0,
+        0.62,
+        0.16
+      ],
+      "changed": false
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 34.40571428571428,
+      "beat": 48,
+      "origin": 0.12,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    }
+  ]
+}

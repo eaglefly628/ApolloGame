@@ -1,0 +1,25 @@
+{
+  "build": {
+    "buildId": "G628-unified-audio-5925d61d78c33c",
+    "roots": {
+      "street": "street/handoffs/game628-shop-floor-20261201",
+      "board": "board/handoffs/game628-street-boardclub-20261201",
+      "fishing": "fishing/handoffs/game628-fishing-polish-20261128",
+      "bus": "bus/handoffs/game628-town-circulation-slice-20261201"
+    }
+  },
+  "variants": [
+    "menu.accept.1",
+    "menu.accept.2",
+    "object.ceramic-set.1",
+    "shop.purchase.1",
+    "menu.back.1",
+    "object.ceramic-set.2",
+    "shop.purchase.2",
+    "menu.back.2",
+    "shop.insufficient.1",
+    "menu.back.3",
+    "menu.back.4"
+  ],
+  "oscillators": 112
+}

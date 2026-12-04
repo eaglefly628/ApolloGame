@@ -1,0 +1,12 @@
+{
+  "ui.backpack-open":{"gain":0.61,"partials":[{"at":0,"dur":0.16,"attack":0.014,"gain":0.19,"wave":"sine","freq":380,"freqTo":620},{"at":0.018,"dur":0.13,"attack":0.04,"gain":0.17,"wave":"sine","freq":1400,"noise":true}]},
+  "ui.backpack-close":{"gain":0.59,"partials":[{"at":0,"dur":0.12,"attack":0.011,"gain":0.19,"wave":"sine","freq":550,"freqTo":320},{"at":0.014,"dur":0.12,"attack":0.025,"gain":0.15,"wave":"sine","freq":1200,"noise":true}]},
+  "tea.cup-set":{"gain":0.69,"partials":[{"at":0,"dur":0.08,"attack":0.004,"gain":0.35,"wave":"sine","freq":412,"freqTo":287},{"at":0.01,"dur":0.11,"attack":0.006,"gain":0.16,"wave":"sine","freq":940}]},
+  "tea.pour":{"gain":0.58,"partials":[{"at":0,"dur":0.54,"attack":0.09,"gain":0.28,"wave":"sine","freq":900,"noise":true},{"at":0.11,"dur":0.16,"attack":0.012,"gain":0.16,"wave":"sine","freq":370,"freqTo":260},{"at":0.30,"dur":0.13,"attack":0.012,"gain":0.12,"wave":"sine","freq":470,"freqTo":295}]},
+  "tea.straw":{"gain":0.62,"partials":[{"at":0,"dur":0.09,"attack":0.009,"gain":0.23,"wave":"sine","freq":1200,"noise":true},{"at":0.063,"dur":0.10,"attack":0.008,"gain":0.20,"wave":"sine","freq":590,"freqTo":480}]},
+  "table.card-deal":{"gain":0.68,"partials":[{"at":0,"dur":0.095,"attack":0.015,"gain":0.27,"wave":"sine","freq":1200,"noise":true},{"at":0.067,"dur":0.064,"attack":0.005,"gain":0.23,"wave":"sine","freq":301,"freqTo":209}]},
+  "table.chip":{"gain":0.64,"partials":[{"at":0,"dur":0.089,"attack":0.003,"gain":0.26,"wave":"sine","freq":790,"freqTo":610},{"at":0.041,"dur":0.091,"attack":0.003,"gain":0.21,"wave":"sine","freq":967,"freqTo":890}]},
+  "table.tile":{"gain":0.69,"partials":[{"at":0,"dur":0.10,"attack":0.004,"gain":0.31,"wave":"sine","freq":453,"freqTo":366},{"at":0.008,"dur":0.078,"attack":0.004,"gain":0.13,"wave":"sine","freq":1490,"freqTo":1320}]},
+  "table.ready":{"gain":0.62,"partials":[{"at":0,"dur":0.16,"attack":0.009,"gain":0.25,"wave":"sine","freq":392},{"at":0.10,"dur":0.21,"attack":0.014,"gain":0.21,"wave":"sine","freq":440}]},
+  "table.end":{"gain":0.62,"partials":[{"at":0,"dur":0.19,"attack":0.013,"gain":0.24,"wave":"sine","freq":329.63},{"at":0.13,"dur":0.20,"attack":0.014,"gain":0.19,"wave":"sine","freq":392},{"at":0.25,"dur":0.34,"attack":0.018,"gain":0.22,"wave":"sine","freq":523.25}]}
+}
