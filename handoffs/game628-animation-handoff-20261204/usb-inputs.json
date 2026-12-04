@@ -2,6 +2,26 @@
   "format": 1,
   "files": [
     {
+      "path": "handoffs/game628-bakery-weather-integrated-20261125/site/art/street-performers/traveler-martial-preview.glb",
+      "bytes": 2196856,
+      "sha256": "f6a7f769e4f5848acc4e12c7d85ad16b6f853a2e1c3222ded037f73c613f2bc0",
+      "source": "18873 两街与面包房冻结候选；F2 同相位离线测量的原输入",
+      "copyScope": "场景席及资产权利人确认后用于已授权项目成员的离线比较。",
+      "groups": [
+        "f2"
+      ]
+    },
+    {
+      "path": "handoffs/game628-bakery-weather-integrated-20261125/site/scenes/crowd-street.json",
+      "bytes": 1608760,
+      "sha256": "2da087e7ff8eefdab18b02cad79c4835077c191168c04bffd5a432eaa802b3ea",
+      "source": "18873 两街与面包房冻结候选；F2 同相位离线测量的原输入",
+      "copyScope": "场景席及资产权利人确认后用于已授权项目成员的离线比较。",
+      "groups": [
+        "f2"
+      ]
+    },
+    {
       "path": "handoffs/game628-bicycle-road-20261126/blocks/block-center.json",
       "bytes": 495,
       "sha256": "6c4a97bfdd0390ee1d3fb4e64e2ff4df1ebcdcdc889ab9f54b6b5e4c4fc76b6a",
