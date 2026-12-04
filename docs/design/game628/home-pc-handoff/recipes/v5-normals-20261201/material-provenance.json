@@ -1,0 +1,46 @@
+[
+  {
+    "file": "art/home-normals/worktop-relief.glb",
+    "base": "art/home-cycles/workbench-relightable.glb",
+    "materialNames": [
+      "v5_warm_oak",
+      "v5_warm_oak"
+    ],
+    "sha256": "5a1a4cf820fe87669dcdff30e633b6593aea68adc7bf2f53cf9c8ec54d218af4"
+  },
+  {
+    "file": "art/home-normals/low-cabinet-relief.glb",
+    "base": "art/home-baked-look/quiet-oak-cabinet.glb",
+    "materialNames": [
+      "v5_warm_oak"
+    ],
+    "sha256": "82f5dd89e0a6ce278bb652e964baa375e0491145fff06d435a41d0f55e7019b6"
+  },
+  {
+    "file": "art/home-normals/stool-relief.glb",
+    "base": "art/home-v5/k-home-round-wood-stool-v3r1.glb",
+    "materialNames": [
+      "v5_warm_oak"
+    ],
+    "sha256": "027beadef6e9c16db6a461db415db6575af3eda431e0dd44b33c8282198a6ad6"
+  },
+  {
+    "file": "art/home-normals/v5-sofa-relief.glb",
+    "base": "art/home-baked-look/woven-cream-sofa.glb",
+    "materialNames": [
+      "v5_warm_oak",
+      "cream_linen",
+      "checked_linen"
+    ],
+    "sha256": "c2625e214dbdea7d240fa96430561bcab5476f58572b76104d2e4148c63b8d18"
+  },
+  {
+    "file": "art/home-normals/v5-sink-relief.glb",
+    "base": "art/home-v5/k-home-kitchen-sink-v4r1.glb",
+    "materialNames": [
+      "v5_olive_kitchen",
+      "v5_warm_oak"
+    ],
+    "sha256": "a8c84bd189c8801c27a41ccd640b8f043048ab71dc9f87cb2417afccdced4afd"
+  }
+]

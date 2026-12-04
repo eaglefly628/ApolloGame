@@ -1,0 +1,58 @@
+{
+  "offScene": "021935079953aba194f57cb8d8b99f4a6ce2e820313659358005c25e7e510c47",
+  "onScene": "24aa47f38917f54167a09263a1dae46c6ea48399c1d305539cf76852fe087ef4",
+  "models": [
+    {
+      "entity": "worktop",
+      "base": "art/home-normals/worktop-relief.glb",
+      "file": "art/home-ao/worktop-ao.glb",
+      "baseSha": "5a1a4cf820fe87669dcdff30e633b6593aea68adc7bf2f53cf9c8ec54d218af4",
+      "sha256": "210b6c42fbca188f5a4c942040cdf31e4ef6e8122584fdde3faf775318ba7aa8",
+      "vertices": 1808,
+      "medianAO": 0.479,
+      "below95Percent": 1334,
+      "strength": 0.26,
+      "reachMeters": 0.14,
+      "byteDelta": 15560
+    },
+    {
+      "entity": "low-cabinet",
+      "base": "art/home-normals/low-cabinet-relief.glb",
+      "file": "art/home-ao/low-cabinet-ao.glb",
+      "baseSha": "82f5dd89e0a6ce278bb652e964baa375e0491145fff06d435a41d0f55e7019b6",
+      "sha256": "799d9f081e840e92738b9556cb99a344051153fe52020334550fc2553244db33",
+      "vertices": 3960,
+      "medianAO": 0.799,
+      "below95Percent": 2511,
+      "strength": 0.28,
+      "reachMeters": 0.085,
+      "byteDelta": 32792
+    },
+    {
+      "entity": "v5-sofa",
+      "base": "art/home-normals/v5-sofa-relief.glb",
+      "file": "art/home-ao/v5-sofa-ao.glb",
+      "baseSha": "c2625e214dbdea7d240fa96430561bcab5476f58572b76104d2e4148c63b8d18",
+      "sha256": "caa64d05c9029487e52c2270347c146e128eceffbb1eef4b8dea02d1acf702db",
+      "vertices": 4566,
+      "medianAO": 0.841,
+      "below95Percent": 2669,
+      "strength": 0.26,
+      "reachMeters": 0.11,
+      "byteDelta": 37852
+    },
+    {
+      "entity": "stool",
+      "base": "art/home-normals/stool-relief.glb",
+      "file": "art/home-ao/stool-ao.glb",
+      "baseSha": "027beadef6e9c16db6a461db415db6575af3eda431e0dd44b33c8282198a6ad6",
+      "sha256": "5898334f8bc3de9b02e7b92c64db93634ba39f35f40937f513b2fb030e940046",
+      "vertices": 586,
+      "medianAO": 1.0,
+      "below95Percent": 252,
+      "strength": 0.24,
+      "reachMeters": 0.09,
+      "byteDelta": 5588
+    }
+  ]
+}
