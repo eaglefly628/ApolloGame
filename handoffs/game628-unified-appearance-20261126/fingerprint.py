@@ -32,7 +32,7 @@ def build_identity():
                 with path.open('rb') as stream:
                     files[path.relative_to(ROOT).as_posix()] = file_digest(stream, 'sha256').hexdigest()
     digest = sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()
-    return {'buildId': 'G628-appearance-' + digest[:16], 'sha256': digest, 'files': files}
+    return {'buildId': 'G628-SWITCH-12-FACE-' + digest[:16], 'sha256': digest, 'files': files}
 
 
 if __name__ == '__main__':

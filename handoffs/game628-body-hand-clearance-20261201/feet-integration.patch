@@ -1,0 +1,26 @@
+--- a/feet.mjs
++++ b/feet.mjs
+@@ -0,0 +1 @@
++import {bindBodyArmIK} from '../game628-body-hand-clearance-20261201/hand-ik.mjs';
+@@ -12,0 +14,2 @@
++const armProbe=flag('arm-probe'), armOff=flag('arm-off');
++const freeArmClips=new Set(['idle','walk','run']);
+@@ -18,0 +22 @@
++  let armIK;
+@@ -22 +26 @@
+-    restore(){transition.restore();restoreSolePose(contact);},
++    restore(){armIK?.restore();transition.restore();restoreSolePose(contact);},
+@@ -32,0 +37,13 @@
++      if (modelKey.includes('.v2.') && freeArmClips.has(clip) && (armProbe || !armOff)) {
++        if (armIK === undefined) {
++          try { armIK=bindBodyArmIK(model); }
++          catch (error) { armIK=null; console.warn('[avatar-hand-ik] incompatible rig',error); }
++        }
++        if (armIK) {
++          const started=armProbe?performance.now():0;
++          const arms=armIK({enabled:!armOff,dt});
++          if (armProbe) window.dispatchEvent(new CustomEvent('game628:hand-ik',{
++            detail:{modelKey,clip,phase,arms,ms:performance.now()-started,enabled:!armOff},
++          }));
++        }
++      }

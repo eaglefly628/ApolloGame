@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-00.gltf",
+      "purpose": "固定双手握点验证",
+      "bytes": 202321,
+      "sha256": "fe6d998de792233f9c40eb7dabc4f5d19b3f67fb23ddb02f495df1259c12d220",
+      "source": "11 月 22 日角色工作台交接样例",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-00.bin",
+      "purpose": "固定双手握点验证",
+      "bytes": 69328,
+      "sha256": "5471be09406324e9d0d76f340fe06a2c305f065dec2a93925142c9dc0c4061b8",
+      "source": "11 月 22 日角色工作台交接样例",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-10.gltf",
+      "purpose": "固定双手握点验证",
+      "bytes": 202334,
+      "sha256": "b9d8564596ae7f89e6dd88fdd1136fd875c833044d2688a841b159894bd2e6c5",
+      "source": "11 月 22 日角色工作台交接样例",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-10.bin",
+      "purpose": "固定双手握点验证",
+      "bytes": 69328,
+      "sha256": "c2ff979923b4d1261618d4a5b446164d947ee8d17181c5ad4bbbae4b9a507c5a",
+      "source": "11 月 22 日角色工作台交接样例",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-20.gltf",
+      "purpose": "固定双手握点验证",
+      "bytes": 202337,
+      "sha256": "15d29947115eaff432a05b5db977846e0e48db11316f040f09bc8a8a6a2c6b12",
+      "source": "11 月 22 日角色工作台交接样例",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    },
+    {
+      "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/contact-handoff-20.bin",
+      "purpose": "固定双手握点验证",
+      "bytes": 69328,
+      "sha256": "0d08cac178c6d8925e065fad7904c5067d41992507be670a3f82e6379dcd8036",
+      "source": "11 月 22 日角色工作台交接样例",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/traveler.glb",
+      "purpose": "手部 IK 动画采样",
+      "bytes": 2318488,
+      "sha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3",
+      "source": "12 月 1 日动画席公交动作运行制品",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/stand-to-sit-123430901.glb",
+      "purpose": "手部 IK 动画采样",
+      "bytes": 241708,
+      "sha256": "96b42355cf5e70112dad455f026e1d2a14c9613926d45f7281a54385a55ebba3",
+      "source": "12 月 1 日动画席公交动作运行制品",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    },
+    {
+      "path": "handoffs/game628-bus-rider-animation-20261201/public/art/sit-to-stand-123390901.glb",
+      "purpose": "手部 IK 动画采样",
+      "bytes": 244312,
+      "sha256": "f91777ff0b62d54f1bb3e58d0669c5cd210b9b34956da3e91a814757b8058ca5",
+      "source": "12 月 1 日动画席公交动作运行制品",
+      "distribution": "发布席确认内部迁机授权后按原路径复制；不入 Git"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "appearanceBuild": "G628-SWITCH-12-FACE-eafd5471d2000b08",
+  "buildSha256": "eafd5471d2000b0853f05f4f09c47dd7fd0ac86e1991792efe48a6f6dc6c4cd5",
+  "appearanceRuntime": [
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0000.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0000.gltf",
+      "bytes": 1155449,
+      "sha256": "17bb2f716dc81f87b8112768b4e690acf659abb1cef79bc6dc5648b3c34f7749"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0001.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0001.gltf",
+      "bytes": 1155450,
+      "sha256": "f4c778799485f080f489cdad56da902cb14541cf6ae3d1ee3a58ffc9cbe69358"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0010.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0010.gltf",
+      "bytes": 1155443,
+      "sha256": "468f04a6317d4be6b083372d32550cc50e3d0d0ac1c93bf0899178e08178fdb2"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0011.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0011.gltf",
+      "bytes": 1155444,
+      "sha256": "db0c2304e972a9688027d850ce14c9af4f83c823b14f9416c0afa1a241dc4328"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0100.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0100.gltf",
+      "bytes": 1155459,
+      "sha256": "06cacbb1e3405695859ed9cba3d1ade0adfbb45722323b067839e2969e9b8f4b"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0101.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0101.gltf",
+      "bytes": 1155460,
+      "sha256": "227ad93db5a502af7d2d289e806d075df494cce55759d6b4c778cf6cfa8e7f8f"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0110.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0110.gltf",
+      "bytes": 1155453,
+      "sha256": "33b893984eb4ef176a14f6fbbf89ee612077188846e2d978b8c6b65e2532a4ef"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0111.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0111.gltf",
+      "bytes": 1155454,
+      "sha256": "d97e22021415f008e8e1909af4518901b17af4b24464793db01f588c27e6a713"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0200.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0200.gltf",
+      "bytes": 1155463,
+      "sha256": "868a099f2325323acab76cab1bed094644f1fa0d22daf9297fc5dcd279d15b54"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0201.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0201.gltf",
+      "bytes": 1155464,
+      "sha256": "7a3c9c6291f232874906d1234880e526388d8643ec2cbf5e3f788358d06ec444"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0210.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0210.gltf",
+      "bytes": 1155457,
+      "sha256": "1b0366b765004271c62b4ba6bc1702e151d3901a000705c6b0bed760a786b58a"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-0211.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-0211.gltf",
+      "bytes": 1155458,
+      "sha256": "5498429eb261450a35e3cd56112bac9891f44a32c05f5cb25744f99e299a694b"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1000.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1000.gltf",
+      "bytes": 1155449,
+      "sha256": "1b9afb862e42f1740f2f77476d0cdc80ec17867cb88726fe9d2b41198b0ee6c2"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1001.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1001.gltf",
+      "bytes": 1155450,
+      "sha256": "39825852f2bbd0201eb7df2135e3929149f145af70c006ff7ab643ed196c2a32"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1010.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1010.gltf",
+      "bytes": 1155443,
+      "sha256": "5f06dd6c0959d0c181edcb2d9006fd6a31fd7c4ce21f5e22eef1514e377e367c"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1011.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1011.gltf",
+      "bytes": 1155444,
+      "sha256": "a6350c92b25c123eaec34a69415845c5e15ebc2e3631eb6dc3ca2e402e14ab06"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1100.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1100.gltf",
+      "bytes": 1155459,
+      "sha256": "4dce839946e258e03bc3ac0bcf0be34bf4cf913176d733149d12521993a11923"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1101.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1101.gltf",
+      "bytes": 1155460,
+      "sha256": "5448dc51197d672c27ceee65ab08dedec76237ba1fad9e6f080ed98e39bfeb7c"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1110.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1110.gltf",
+      "bytes": 1155453,
+      "sha256": "c9b5c0291a89b4436318b34b3b31bb3881d740af9d814cd6f3835573b384abca"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1111.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1111.gltf",
+      "bytes": 1155454,
+      "sha256": "f706fd61174ac1d83964b42695a2f7c583855bde141247c859768e055b4f508e"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1200.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1200.gltf",
+      "bytes": 1155463,
+      "sha256": "b0ccd201cae0e5b9ee938092f5b64ca7e5f26a720abcaa5631e5fac5ae006103"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1201.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1201.gltf",
+      "bytes": 1155464,
+      "sha256": "8949794aabd327c40f490adaa800eb5a966c98011b1baa1a449b38fa5120fe14"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1210.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1210.gltf",
+      "bytes": 1155457,
+      "sha256": "cf0399839233e9e670da93818e43122f782a09889f92a7e5cdbcf6ff705808e4"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-1211.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-1211.gltf",
+      "bytes": 1155458,
+      "sha256": "03675e6fa98152728f12a3998aaa4ba3ce82fadf57afecd603c4a818ee7b9c3c"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2000.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2000.gltf",
+      "bytes": 1155449,
+      "sha256": "6d7ef8bc668d1aa37261a5ff0de6bcb8f1d8aedde16331e28b254bc04995c672"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2001.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2001.gltf",
+      "bytes": 1155450,
+      "sha256": "e52e6f2a8936b2274cd4e981331c4b5fee1db7abc40d36b49d4ff373c625a5a4"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2010.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2010.gltf",
+      "bytes": 1155443,
+      "sha256": "1f69eeef7ead501561bb7688b77cee24a21a665538fbc56253b82429025cc824"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2011.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2011.gltf",
+      "bytes": 1155444,
+      "sha256": "51c92c1d59305c20826c3464eebc1031e3539680f396de873288f10856bf038d"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2100.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2100.gltf",
+      "bytes": 1155459,
+      "sha256": "1a791b6a07c54f26b188eba872b3b03c9bd28a169bc9a7c86857819925fad01e"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2101.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2101.gltf",
+      "bytes": 1155460,
+      "sha256": "f8fd17ae84ec058c9374314c31e6b51429da935d1574addd72252d1438f2e25c"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2110.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2110.gltf",
+      "bytes": 1155453,
+      "sha256": "9367421ef5b7745ffef0c0403e3c54d3aba9f146b477b6c73a571dcd6736263f"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2111.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2111.gltf",
+      "bytes": 1155454,
+      "sha256": "8de9680d0b0b454a5944d6c13f40abec5b9f19529c7ac8720f49fca13c5c090b"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2200.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2200.gltf",
+      "bytes": 1155463,
+      "sha256": "4f68e2ce9e8ed6ef609ac626d2884b3e8cfa81791d48b495b15e75107735a23f"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2201.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2201.gltf",
+      "bytes": 1155464,
+      "sha256": "4b6097ca6f7ca9bc8665a36a1a4750730987e3bf4fb95eb852ecbda29296e9f0"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2210.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2210.gltf",
+      "bytes": 1155457,
+      "sha256": "12a3e5f672bb7e2d9051064a2ee08d4440b8f6c8f2bd3b505853270c04eee55f"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/avatar-2211.gltf",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/avatar-2211.gltf",
+      "bytes": 1155458,
+      "sha256": "0d2f930af759b3116dac7d815c179843eae192f9da7038ee3fde00086251b7d5"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/appearance-preview/art/face-studio-20261120/street-motion.bin",
+      "runtimeUrl": "/appearance-preview/art/face-studio-20261120/street-motion.bin",
+      "bytes": 960492,
+      "sha256": "bf469e645d1ac91e2f83398f6a74fb3d0da270dea32237cee3434aeaf25233e1"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/art/face-studio-20261120/shared-body.bin",
+      "runtimeUrl": "/art/face-studio-20261120/shared-body.bin",
+      "bytes": 1235752,
+      "sha256": "71985acc71f82dafa0943a7caff55ee225887ec57bb4602136bdbf8479138867"
+    },
+    {
+      "fromFrozenAvatarDirectory": "site/art/street-performers/traveler-martial-title-faces.glb",
+      "runtimeUrl": "/art/street-performers/traveler-martial-title-faces.glb",
+      "bytes": 2470604,
+      "sha256": "6b700da07dffdba59554ce2f09c19e982bc3f3c4a8e20daa5ae19938c0f8b961"
+    }
+  ],
+  "sceneSources": [
+    {
+      "path": "handoffs/game628-town-npc-runtime-20261201/dist/world.json",
+      "sha256": "ad4aac445e6d008a339c27e94e711951d04ca4dbf343003eaf10e6f98077e5f6"
+    },
+    {
+      "path": "handoffs/game628-my-home-r4-integrated-20261126/dist/scenes/my-home-v5.json",
+      "sha256": "fdfbb368bc7622448f38b69b037a718404490f24119e4a586606c58a38b906f2"
+    }
+  ],
+  "sourceFiles": {
+    "appearance-bridge.ts": "561b79cbb8ead1955985baced51a1c924f8f1c4efe182bf5a7a7d6fe4fcc9259",
+    "appearance-build.mjs": "0d72e35cab811dd9b9e9b948604421f2a5b710ededc812223801a1e4404686ed",
+    "appearance-catalog.json": "ff6fda8bd8cc2a7f197cb5a2cd20293725cb70870b9a352e43041174b4458fb6",
+    "appearance-presentation.ts": "3707eb9ee98ccbe9340390f93e7dfaf6f61e17f58d0d9441a38642ddc5a86c26",
+    "avatar-handoff.ts": "70da389f3647e848b4d55bb42fff4140abdc968635e0392099ba0d37ae128b70",
+    "avatar-motion.ts": "c7361fe0e86fa8effed356d6e5adbf1247d5673192018a7b95de480c2c3ef7e2",
+    "face-handoff.ts": "38341c64d203692e1aaa20b7c830fdb98555e7a8dab5d0833e4ed93836502f3b",
+    "head-fit.ts": "35aea2a21d74989624842ec24d82ddabb98400794e93f67494bdb62427a7f4f0",
+    "head-profiles.json": "677c36fc2633f1db21cb126f4c5158bff17ac8e54dccf2ae6d5f19d641a0edd5",
+    "probe-home.ts": "04563edd48619ee1e2288ba84cd0e2f803b99307b3e538bb4a0ad18cb79a821f",
+    "probe-vite.mjs": "082d5f618ee144df49b502cef9d773e46e3e5d5096628833254f63b0ef6673c2",
+    "street-avatar.ts": "64254bf9fae1b06272ad0481b4e5880fce4a92d94932a9c1ca1811d0ef96db15",
+    "street-face-assets.json": "7c41189a2970f779314512abdafd969ed5c1a1745b1e2d81c4c168af405d60f0",
+    "street-face.ts": "0d8ad371154908bf7d5ddb2cecd3616598d623bd1a3ab2b5c18ded396e168ed4",
+    "street-motion.json": "21bf7de8bc43c703b6e0db9f5a0670dca26457a7535490b5e3a5159ea8a574a0",
+    "verify-bridge.ts": "de227e16ff8b53df7cadd17b84cad09da70c0a35d747a0fd64df38fa913f8f1d"
+  }
+}
