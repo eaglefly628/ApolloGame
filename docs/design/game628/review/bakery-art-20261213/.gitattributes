@@ -1,0 +1,3 @@
+# Preserve the byte-for-byte replay inputs on Windows checkouts.
+/overlay/** -text
+/shadow-hook.js.txt -text

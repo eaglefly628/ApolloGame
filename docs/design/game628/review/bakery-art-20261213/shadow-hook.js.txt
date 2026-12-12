@@ -1,0 +1,5 @@
+
+{const id="town-block-02/bakery-canopy-sun-receivers", visibility=te.getComponent(id,"Visibility");
+ if(visibility){const visible=ne.place==="street"&&!ne.room&&ui>=360&&ui<1080&&
+  te.getComponent("town-block-02/front-60-art","Visibility")?.visible!==false;
+  if(visibility.visible!==visible)te.addComponent(id,{type:"Visibility",visible});}}

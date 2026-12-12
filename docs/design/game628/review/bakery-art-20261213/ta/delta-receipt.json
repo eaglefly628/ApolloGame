@@ -1,0 +1,114 @@
+{
+  "parent": {
+    "id": "G628-SHOP-GAP-df6f2fba773a3614",
+    "fingerprint": "df6f2fba773a36145878f65825ff0520717c3ab542752e4f7cf901b03be0cf02"
+  },
+  "candidate": {
+    "id": "G628-EAVE-WINDOW-3b294a35034c60a2",
+    "fingerprint": "3b294a35034c60a2e4f825c20b948a47b7c0c35ed66dbad139f7d0905118349e"
+  },
+  "files": {
+    "blocks/town-block-02.json": {
+      "before": "dc4cc7b2adf8c3f6d7c01e78644695376aab8a34a7aa493e00c00dacab0b4d66",
+      "after": "82787f2dd98943ecedd8f4a9c3a54158662ff83ed877155ec008d57e0e668e97",
+      "bytes": 46749
+    },
+    "stream-index.json": {
+      "before": "b2ea2d6a4142a69662d61213ce786116e4bf1c1630e8688b665d61a3ea514b65",
+      "after": "512bcd5ef193766566f3270f0b7b94b06f7fd5dcf82d3a1fb30d7c85eedf2d3f",
+      "bytes": 22619
+    },
+    "art/k-bakery-canopy-board/bakery-main.glb": {
+      "before": "f104efa2b453a34c140220fd2ed637b6ae3ec59366139a6071cc051c282a8407",
+      "after": "a4942848bb780e144605beed3bcd32d4520f39210f72733cbf1a0c1b7321f4b9",
+      "bytes": 7113564
+    }
+  },
+  "ownedKeys": {
+    "lights": [
+      "eave-display-light-left",
+      "eave-display-light-right"
+    ],
+    "asset": "bakery-main",
+    "materials": [
+      "TA bakery eave / warm wood",
+      "interior"
+    ]
+  },
+  "lights": {
+    "eave-display-light-left": {
+      "Transform3D": {
+        "x": 59.22,
+        "y": 2.137,
+        "z": 0.63,
+        "rotY": 0
+      },
+      "Light3D": {
+        "kind": "spot",
+        "color": 16765339,
+        "intensity": 3.65,
+        "range": 1.86,
+        "decay": 2,
+        "dirX": 0.18,
+        "dirY": -0.547,
+        "dirZ": -0.87,
+        "angle": 0.6,
+        "penumbra": 0.85,
+        "castShadow": false
+      }
+    },
+    "eave-display-light-right": {
+      "Transform3D": {
+        "x": 60.88,
+        "y": 2.137,
+        "z": 0.63,
+        "rotY": 0
+      },
+      "Light3D": {
+        "kind": "spot",
+        "color": 16766884,
+        "intensity": 3.8,
+        "range": 1.92,
+        "decay": 2,
+        "dirX": -0.06,
+        "dirY": -0.577,
+        "dirZ": -0.92,
+        "angle": 0.6,
+        "penumbra": 0.86,
+        "castShadow": false
+      }
+    }
+  },
+  "materials": {
+    "TA bakery eave / warm wood": {
+      "before": [
+        1,
+        0.92,
+        0.82,
+        1
+      ],
+      "after": [
+        0.65,
+        0.5980000000000001,
+        0.533,
+        1
+      ],
+      "node": "bakery__wood"
+    },
+    "interior": {
+      "before": [
+        0.3613067797835095,
+        0.20155625379439707,
+        0.08021982031446832,
+        1
+      ],
+      "after": [
+        0.16620111870041437,
+        0.09271587674542266,
+        0.03690111734465543,
+        1
+      ],
+      "node": "bakery__interior"
+    }
+  }
+}
