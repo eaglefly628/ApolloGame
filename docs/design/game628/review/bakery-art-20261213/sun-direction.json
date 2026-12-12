@@ -1,0 +1,36 @@
+{
+  "baseline": "G628-SHOP-GAP-INTEGRATED-224013898d74a4f7",
+  "baselineFingerprint": "224013898d74a4f773af6cb7f2353ada44d7b80d4dd47105f5afe041ec27f171",
+  "candidate": "G628-BAKERY-SUN-9c1f06ac954d36a2",
+  "fingerprint": "9c1f06ac954d36a24e224a13fc50f02f735bb8511ccd293e2aeee2efaba2f2cb",
+  "files": {
+    "world.json": {
+      "before": "07bbaee728d9a970f7061c27f4f292a14d2eeb4e635162e7347cc43d0d339da8",
+      "after": "44157311da5914362821cd24baf9d0aefd544909b4a9e001333ad10ed0d3b841"
+    }
+  },
+  "changes": [
+    {
+      "entity": "sun",
+      "component": "Light3D",
+      "fields": {
+        "dirX": {
+          "before": -0.45,
+          "after": 2.36
+        },
+        "dirZ": {
+          "before": -0.65,
+          "after": -1.64
+        }
+      }
+    }
+  ],
+  "dayDirection": {
+    "x": 2.36,
+    "y": -1,
+    "z": -1.64
+  },
+  "sunYOwnership": "unchanged runtime clock profile",
+  "treeEntity": "town-block-02/front-curb-tree-54",
+  "scope": "temporary directional sunlight candidate; requires broader review before shipping"
+}

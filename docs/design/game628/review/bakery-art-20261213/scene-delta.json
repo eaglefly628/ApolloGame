@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "baseline": "G628-SHOP-GAP-df6f2fba773a3614",
+  "baselineFingerprint": "df6f2fba773a36145878f65825ff0520717c3ab542752e4f7cf901b03be0cf02",
+  "candidate": "G628-SHOP-GAP-INTEGRATED-224013898d74a4f7",
+  "overlayFingerprint": "224013898d74a4f773af6cb7f2353ada44d7b80d4dd47105f5afe041ec27f171",
+  "files": {
+    "blocks/town-block-02.json": {
+      "before": "dc4cc7b2adf8c3f6d7c01e78644695376aab8a34a7aa493e00c00dacab0b4d66",
+      "after": "b630f52828e4a2827665e17487b56621036f5914bbbcf1a6e8d2a5649bf437d4"
+    },
+    "stream-index.json": {
+      "before": "b2ea2d6a4142a69662d61213ce786116e4bf1c1630e8688b665d61a3ea514b65",
+      "after": "8f621de3040a937dea6cbb41751ba11af3bb8376ba8dbb786997e3af13597f5c"
+    },
+    "art/rear-home-trees/garden-forked-tree.glb": {
+      "before": null,
+      "after": "58ca957431fd6ca9bfac60f0a906048030db1cd1a420a46336b5179655ee8e48"
+    },
+    "art/rear-home-trees/index.json": {
+      "before": null,
+      "after": "8d5ce7d67001b3c6ae81a32eb63b506a4e4f16c1c8ec11f78159734dff2e01de"
+    },
+    "art/weather-clouds/cloud-belt.png": {
+      "before": "a77e451e815d9cad67d3d9978a3f74e37429557e90b45eab25294785e8116ea7",
+      "after": "9b69cc7635c4b639dec6dcccc885e5ce7fa307dd6b5c9efa78bd2ffdc4770838"
+    },
+    "art/k-bakery-canopy-board/bakery-main.glb": {
+      "before": "f104efa2b453a34c140220fd2ed637b6ae3ec59366139a6071cc051c282a8407",
+      "after": "c43c3a6e662950aa1bcffd8ab1ff1927d39aceed3ad1b57b3bfde4edcad79359"
+    }
+  },
+  "treeEntities": [
+    {
+      "entity": "garden-tree-52-0",
+      "before": {
+        "Transform3D": {
+          "x": 50.96,
+          "y": -0.1,
+          "z": -20.1
+        },
+        "Model3D": {
+          "modelKey": "tree",
+          "scale": 1.4
+        }
+      },
+      "after": {
+        "Transform3D": {
+          "x": 50.96,
+          "y": -0.1,
+          "z": -20.35,
+          "rotY": 0.48
+        },
+        "Model3D": {
+          "modelKey": "garden-forked-tree",
+          "scale": 0.84
+        }
+      }
+    },
+    {
+      "entity": "garden-tree-52-1",
+      "before": {
+        "Transform3D": {
+          "x": 53.62,
+          "y": -0.1,
+          "z": -20.75
+        },
+        "Model3D": {
+          "modelKey": "tree",
+          "scale": 1.19
+        }
+      },
+      "after": {
+        "Transform3D": {
+          "x": 54.02,
+          "y": -0.1,
+          "z": -21.37,
+          "rotY": 2.35
+        },
+        "Model3D": {
+          "modelKey": "garden-forked-tree",
+          "scale": 0.66
+        }
+      }
+    }
+  ],
+  "sceneBlock": "blocks/town-block-02.json",
+  "streamChanges": {
+    "chunk": "town-block-02",
+    "addModel": "garden-forked-tree",
+    "addAsset": {
+      "src": "/art/rear-home-trees/garden-forked-tree.glb",
+      "bytes": 223344
+    },
+    "updateBakeryBytes": {
+      "before": 7113544,
+      "after": 7139228
+    }
+  },
+  "layers": {
+    "trees": {
+      "source": "G628-REAR-HOME-TREES-870c11dbb1cc769e",
+      "sha256": "58ca957431fd6ca9bfac60f0a906048030db1cd1a420a46336b5179655ee8e48"
+    },
+    "sunnyCloudR3": {
+      "source": "G628-FRONT-CLOUD-2cc408a67f7ded48",
+      "path": "art/weather-clouds/cloud-belt.png",
+      "sha256": "9b69cc7635c4b639dec6dcccc885e5ce7fa307dd6b5c9efa78bd2ffdc4770838"
+    },
+    "plaster": {
+      "source": "G628-AWNING-BOARD-e3ba2ffc00b978f9",
+      "path": "art/k-bakery-canopy-board/bakery-main.glb",
+      "sha256": "c43c3a6e662950aa1bcffd8ab1ff1927d39aceed3ad1b57b3bfde4edcad79359",
+      "triangles": 132,
+      "status": "pending independent moving visual approval"
+    }
+  },
+  "retainedKAssets": {
+    "k-bakery-window-bread-tray-v2r2": {
+      "path": "art/k-ta-bread-combined-v1/k-bakery-window-bread-tray-v2r2.glb",
+      "bytes": 299952,
+      "sha256": "c302fcbf968f17578fe0ca2afe7e47685043212eae0a21fbc55ce2c1cffbb6af"
+    },
+    "k-bakery-cream-awning-lod0-v1r2": {
+      "path": "art/k-bakery-canopy-board/k-bakery-cream-awning-lod0-v1r2.glb",
+      "bytes": 213492,
+      "sha256": "e3fd81926a8c8dcbeea07c41c861c2163d5d1b47e33e620ebd39882f19396187"
+    },
+    "k-bakery-warm-blackboard-lod0-v2r2": {
+      "path": "art/k-bakery-canopy-board/k-bakery-warm-blackboard-lod0-v2r2.glb",
+      "bytes": 55328,
+      "sha256": "f5b3dbbb5e5ec72c110abf8b376e346f687a523b9c7c04f0c4aa72878047e33e"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "baseline": "G628-SHOP-GAP-df6f2fba773a3614",
+  "baselineFingerprint": "df6f2fba773a36145878f65825ff0520717c3ab542752e4f7cf901b03be0cf02",
+  "candidate": "G628-BAKERY-WINDOW-DISPLAY-0ab3a7f5edac6f57",
+  "fingerprint": "0ab3a7f5edac6f578125686260461e7cf272aae377691dfc008ff4c80e19a9f0",
+  "text": {
+    "blocks/town-block-02.json": "9959c60ec135c623fae059fda0435441374740a89f0de44834906b7cfa0a17ec",
+    "play.html": "9761be5b70a4b29c001305e33c3cce3d8c02ed36bb5011b904fef2437cae0f78",
+    "stream-index.json": "43554ac12f4a00e9ff1b9a9ff979533a0304eb44b094a7cdc516c333dda063ee"
+  },
+  "buildInfoSha256": "beec5a6e7465b49daf296f24f8f5acc72e3a143876db7bda32532f8b6cc24d71",
+  "assets": {
+    "art/bakery-sun/canopy-receivers.glb": {
+      "sha256": "4d8ac0556ab4f579e5d78b33106cf52d8d409b29a49debbb96c5494026b8f7b7",
+      "bytes": 741304
+    },
+    "art/bakery-upper-life/bakery-upper-life.glb": {
+      "sha256": "0ff5173db66f60b5904513cd5c5769dc6cb446e68014d860d6e1ba87e77edda2",
+      "bytes": 436228
+    },
+    "art/k-bakery-canopy-board/bakery-main.glb": {
+      "sha256": "f8bb0bbcb576aff34059070d7a8add3e2da12fc642b4d6d3510584364a314482",
+      "bytes": 7367940
+    },
+    "art/k-bakery-canopy-board/k-bakery-cream-awning-lod0-v1r2.glb": {
+      "sha256": "975e6b50f945d85821b467e13440e68382bc9cc0c9651e9116d598e8e3c50bea",
+      "bytes": 250728
+    },
+    "art/k-bakery-right-rail/k-bakery-right-rail-planter-lod0-v2.glb": {
+      "sha256": "95b2c391aac7aef604656e811570e9dd9b4360fffb0838aed526e64a7196ab0c",
+      "bytes": 420932
+    }
+  },
+  "modules": {
+    "anchor": "const ui=ne.minute();",
+    "oldTown": "assets/town-canopy-489d0255f80a.js",
+    "oldPhysics": "assets/physics-canopy-489d0255f80a.js",
+    "newTown": "assets/town-sun-receivers-18a2e6bded53.js",
+    "newPhysics": "assets/physics-sun-receivers-18a2e6bded53.js",
+    "expected": {
+      "assets/town-sun-receivers-18a2e6bded53.js": "1484d5d6b99bbca6390cd45703b5e59dfa724e7d16b3cd06295be6a8765ba62c",
+      "assets/physics-sun-receivers-18a2e6bded53.js": "efa5b055e9cfbf53b9fb6799cfbff7eb7d10423403a8e7ef33700811b4a77497"
+    }
+  },
+  "comparisonBuilds": {
+    "23483": "G628-SHOP-GAP-INTEGRATED-224013898d74a4f7",
+    "21639": "G628-BAKERY-CANOPY-SUN-c1dc363c5d54b14a",
+    "21642": "G628-BAKERY-SUN-WINDOW-49a82163d1f260e5",
+    "23484": "G628-BAKERY-SUN-9c1f06ac954d36a2"
+  },
+  "independentKDeliverables": {
+    "k-bakery-awning": {
+      "version": "v2",
+      "destination": {
+        "entity": "k-bakery-awning",
+        "Transform3D": {
+          "x": 60,
+          "y": 2.82,
+          "z": -0.23,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-bakery-cream-awning-lod0-v2",
+          "scale": 1
+        },
+        "asset": {
+          "key": "k-bakery-cream-awning-lod0-v2",
+          "src": "/art/k-bakery-awning/k-bakery-cream-awning-lod0-v2.glb",
+          "bytes": 213488
+        },
+        "chunk": "town-block-02"
+      },
+      "files": [
+        {
+          "name": "k-bakery-cream-awning-lod0-v2.glb",
+          "sha256": "c6ab3a2dc28807982b48d5d957d343b1d36efc3624c2567f339057876e0906b9",
+          "bytes": 213488,
+          "lod": 0
+        },
+        {
+          "name": "k-bakery-cream-awning-lod1-v2.glb",
+          "sha256": "eabca2a326b723788de4afbb178497cbcc54e686925b95f1043bb0abdee09bc3",
+          "bytes": 90636,
+          "lod": 1
+        }
+      ]
+    },
+    "k-bakery-board": {
+      "version": "v3",
+      "destination": {
+        "entity": "k-bakery-board",
+        "Transform3D": {
+          "x": 59.24,
+          "y": -0.005,
+          "z": 0.68,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-bakery-warm-blackboard-lod0-v3",
+          "scale": 1
+        },
+        "asset": {
+          "key": "k-bakery-warm-blackboard-lod0-v3",
+          "src": "/art/k-bakery-board/k-bakery-warm-blackboard-lod0-v3.glb",
+          "bytes": 64352
+        },
+        "chunk": "town-block-02"
+      },
+      "files": [
+        {
+          "name": "k-bakery-warm-blackboard-lod0-v3.glb",
+          "sha256": "d0e975fd4bdfd7869abc1d3522fe7c2aaa3847b158caaa52e330728c763669b4",
+          "bytes": 64352,
+          "lod": 0
+        },
+        {
+          "name": "k-bakery-warm-blackboard-lod1-v3.glb",
+          "sha256": "5b15e86500222c8201e30b487fdfb3882fef7248fb84a0591187a7e797bc14c6",
+          "bytes": 22204,
+          "lod": 1
+        }
+      ]
+    }
+  },
+  "liveReadbackSha256": {
+    "21618": {
+      "build-info.json": "28c7414e29dece0d0234c7e588907882c4b7294a271d18bbfb1e8a29a149d51d"
+    },
+    "21657": {
+      "build-info.json": "beec5a6e7465b49daf296f24f8f5acc72e3a143876db7bda32532f8b6cc24d71",
+      "art/bakery-sun/canopy-receivers.glb": "4d8ac0556ab4f579e5d78b33106cf52d8d409b29a49debbb96c5494026b8f7b7",
+      "art/bakery-upper-life/bakery-upper-life.glb": "0ff5173db66f60b5904513cd5c5769dc6cb446e68014d860d6e1ba87e77edda2",
+      "art/k-bakery-canopy-board/bakery-main.glb": "f8bb0bbcb576aff34059070d7a8add3e2da12fc642b4d6d3510584364a314482",
+      "art/k-bakery-canopy-board/k-bakery-cream-awning-lod0-v1r2.glb": "975e6b50f945d85821b467e13440e68382bc9cc0c9651e9116d598e8e3c50bea",
+      "art/k-bakery-right-rail/k-bakery-right-rail-planter-lod0-v2.glb": "95b2c391aac7aef604656e811570e9dd9b4360fffb0838aed526e64a7196ab0c",
+      "assets/physics-sun-receivers-18a2e6bded53.js": "efa5b055e9cfbf53b9fb6799cfbff7eb7d10423403a8e7ef33700811b4a77497",
+      "assets/town-sun-receivers-18a2e6bded53.js": "1484d5d6b99bbca6390cd45703b5e59dfa724e7d16b3cd06295be6a8765ba62c",
+      "blocks/town-block-02.json": "9959c60ec135c623fae059fda0435441374740a89f0de44834906b7cfa0a17ec",
+      "play.html": "9761be5b70a4b29c001305e33c3cce3d8c02ed36bb5011b904fef2437cae0f78",
+      "stream-index.json": "43554ac12f4a00e9ff1b9a9ff979533a0304eb44b094a7cdc516c333dda063ee"
+    },
+    "23629": {
+      "build-info.json": "c26bab0288ead067cd3144c59a4afb3caa0eeb9c9bcccf8604fb4df3dff88d5a"
+    }
+  }
+}

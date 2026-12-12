@@ -1,0 +1,918 @@
+{
+  "chunks": [
+    {
+      "id": "town-block-00",
+      "minX": 0,
+      "maxX": 24,
+      "url": "/blocks/town-block-00.json",
+      "models": [
+        "grocery-details",
+        "grocery-main",
+        "k-market-crate-green-apple-only",
+        "k-potted-bush-narrow-fixture",
+        "orchard-house",
+        "planter",
+        "plaster-row-house",
+        "tree",
+        "west-gabled-cottage"
+      ],
+      "regions": [
+        "front-west",
+        "back-west"
+      ],
+      "textures": [
+        "r2-asphalt",
+        "r2-flagstone",
+        "r2-rear-setts"
+      ]
+    },
+    {
+      "id": "town-block-01",
+      "minX": 24,
+      "maxX": 48,
+      "url": "/blocks/town-block-01.json",
+      "models": [
+        "brick-stair-house",
+        "cloth-merchant",
+        "courtyard-sewing-house",
+        "grey-green-porch",
+        "stationer",
+        "tailors-corner",
+        "tree"
+      ],
+      "regions": [
+        "front-west",
+        "front-central",
+        "back-west",
+        "back-central"
+      ],
+      "textures": [
+        "r2-asphalt",
+        "r2-flagstone",
+        "r2-rear-setts"
+      ]
+    },
+    {
+      "id": "town-block-02",
+      "minX": 48,
+      "maxX": 72,
+      "url": "/blocks/town-block-02.json",
+      "models": [
+        "bakery-details",
+        "bakery-main",
+        "chess-yard-house",
+        "florist",
+        "tea-pantry",
+        "tree",
+        "warm-brick-sill",
+        "g628-rear-horizon",
+        "bakery-eave-pendants",
+        "k-street-friendly-clay-planter-v1r2",
+        "bakery-upper-window-interior",
+        "k-bakery-window-bread-tray-v2r2",
+        "one-front-street-tree",
+        "k-bakery-cream-awning-lod0-v1r2",
+        "k-bakery-warm-blackboard-lod0-v2r2",
+        "bakery-gap-depth-silhouette",
+        "bakery-canopy-sun-receivers",
+        "k-bakery-right-rail-planter-lod0-v2"
+      ],
+      "regions": [
+        "front-central",
+        "back-central"
+      ],
+      "textures": [
+        "r2-asphalt",
+        "r2-flagstone",
+        "r2-rear-setts"
+      ]
+    },
+    {
+      "id": "town-block-03",
+      "minX": 72,
+      "maxX": 96,
+      "url": "/blocks/town-block-03.json",
+      "models": [
+        "bay-window-house",
+        "catcafe-details",
+        "catcafe-main",
+        "ceramics",
+        "end-mews-house",
+        "frame-workshop",
+        "k-stool-v2-install",
+        "long-eaves-house",
+        "noodles-details",
+        "noodles-main",
+        "tree"
+      ],
+      "regions": [
+        "front-central",
+        "front-east",
+        "back-central",
+        "back-east"
+      ],
+      "textures": [
+        "r2-asphalt",
+        "r2-flagstone",
+        "r2-rear-setts"
+      ]
+    },
+    {
+      "id": "town-block-04",
+      "minX": 96,
+      "maxX": 120,
+      "url": "/blocks/town-block-04.json",
+      "models": [
+        "east-courtyard-home",
+        "east-end-gabled-home",
+        "east-grocer",
+        "end-notions",
+        "garden-corner-house",
+        "planter",
+        "repair-details",
+        "repair-main",
+        "tree"
+      ],
+      "regions": [
+        "front-east",
+        "back-east"
+      ],
+      "textures": [
+        "r2-asphalt",
+        "r2-flagstone",
+        "r2-rear-setts"
+      ]
+    },
+    {
+      "id": "town-block-05",
+      "minX": 120,
+      "maxX": 144,
+      "url": "/blocks/town-block-05.json",
+      "models": [
+        "tree"
+      ],
+      "regions": [
+        "east-connector"
+      ],
+      "textures": [
+        "r2-flagstone"
+      ]
+    },
+    {
+      "id": "town-block-06",
+      "minX": 144,
+      "maxX": 168,
+      "url": "/blocks/town-block-06.json",
+      "models": [
+        "tree"
+      ],
+      "regions": [
+        "east-connector"
+      ],
+      "textures": []
+    },
+    {
+      "id": "town-block-07",
+      "minX": 168,
+      "maxX": 192,
+      "url": "/blocks/town-block-07.json",
+      "models": [
+        "tree"
+      ],
+      "regions": [
+        "east-connector"
+      ],
+      "textures": []
+    },
+    {
+      "id": "town-block-08",
+      "minX": 192,
+      "maxX": 216,
+      "url": "/blocks/town-block-08.json",
+      "models": [
+        "tree"
+      ],
+      "regions": [
+        "east-connector"
+      ],
+      "textures": []
+    },
+    {
+      "id": "town-block-09",
+      "minX": 216,
+      "maxX": 240,
+      "url": "/blocks/town-block-09.json",
+      "models": [
+        "tree"
+      ],
+      "regions": [
+        "east-connector"
+      ],
+      "textures": []
+    },
+    {
+      "id": "town-block-10",
+      "minX": 240,
+      "maxX": 264,
+      "url": "/blocks/town-block-10.json",
+      "models": [
+        "tree"
+      ],
+      "regions": [
+        "east-connector"
+      ],
+      "textures": []
+    },
+    {
+      "id": "town-block-11",
+      "minX": 264,
+      "maxX": 288,
+      "url": "/blocks/town-block-11.json",
+      "models": [
+        "bench",
+        "tree"
+      ],
+      "regions": [
+        "east-connector",
+        "riverside-entrance"
+      ],
+      "textures": []
+    },
+    {
+      "id": "town-block-12",
+      "minX": 288,
+      "maxX": 312,
+      "url": "/blocks/town-block-12.json",
+      "models": [
+        "bench",
+        "tree"
+      ],
+      "regions": [
+        "riverside-entrance"
+      ],
+      "textures": []
+    }
+  ],
+  "assets": {
+    "town-bus": {
+      "src": "/art/town-bus-crowd.glb",
+      "bytes": 3329808
+    },
+    "traveler": {
+      "src": "/art/traveler.glb",
+      "bytes": 2318488
+    },
+    "grocery": {
+      "src": "/art/grocery.glb",
+      "bytes": 9327152
+    },
+    "bakery": {
+      "src": "/art/bakery.glb",
+      "bytes": 7151740
+    },
+    "noodles": {
+      "src": "/art/noodles.glb",
+      "bytes": 9003348
+    },
+    "catcafe": {
+      "src": "/art/catcafe.glb",
+      "bytes": 7589476
+    },
+    "repair": {
+      "src": "/art/repair.glb",
+      "bytes": 8092100
+    },
+    "tree": {
+      "src": "/art/street-tree.glb",
+      "bytes": 41172
+    },
+    "morning-baker": {
+      "src": "/art/morning-baker.glb",
+      "bytes": 1084348
+    },
+    "morning-driver": {
+      "src": "/art/morning-driver.glb",
+      "bytes": 1430532
+    },
+    "resident-look-1": {
+      "src": "/art/resident-look-1.glb",
+      "bytes": 1430536
+    },
+    "resident-look-3": {
+      "src": "/art/resident-look-3.glb",
+      "bytes": 1430540
+    },
+    "resident-look-4": {
+      "src": "/art/resident-look-4.glb",
+      "bytes": 1430532
+    },
+    "bench": {
+      "src": "/art/bench.glb",
+      "bytes": 29808
+    },
+    "planter": {
+      "src": "/art/planter.glb",
+      "bytes": 149376
+    },
+    "grocery-main": {
+      "src": "/art/unified/grocery-main.glb",
+      "bytes": 9027156
+    },
+    "grocery-details": {
+      "src": "/art/unified/grocery-details.glb",
+      "bytes": 96092
+    },
+    "noodles-main": {
+      "src": "/art/unified/noodles-main.glb",
+      "bytes": 8881340
+    },
+    "noodles-details": {
+      "src": "/art/unified/noodles-details.glb",
+      "bytes": 238460
+    },
+    "bakery-main": {
+      "src": "/art/k-bakery-canopy-board/bakery-main.glb",
+      "bytes": 7367940
+    },
+    "bakery-details": {
+      "src": "/art/unified/bakery-details.glb",
+      "bytes": 279412
+    },
+    "repair-main": {
+      "src": "/art/unified/repair-main.glb",
+      "bytes": 7978520
+    },
+    "repair-details": {
+      "src": "/art/unified/repair-details.glb",
+      "bytes": 98804
+    },
+    "catcafe-main": {
+      "src": "/art/unified/catcafe-main.glb",
+      "bytes": 7142148
+    },
+    "catcafe-details": {
+      "src": "/art/unified/catcafe-details.glb",
+      "bytes": 39344
+    },
+    "k-stool-v2-install": {
+      "src": "/art/game628-k-props/k-stool-v2.glb",
+      "bytes": 210900,
+      "kind": "model"
+    },
+    "k-potted-bush-narrow-fixture": {
+      "src": "/art/game628-k-props/k-potted-bush-narrow-fixture-v2r1.glb",
+      "bytes": 185064,
+      "kind": "model"
+    },
+    "k-market-crate-green-apple-only": {
+      "src": "/art/game628-k-props/k-market-crate-green-apple-only-v1r1.glb",
+      "bytes": 727500,
+      "kind": "model"
+    },
+    "grey-green-porch": {
+      "src": "/art/street-facade-fit/rear-home.glb",
+      "bytes": 246152
+    },
+    "warm-brick-sill": {
+      "src": "/art/unified/warm-brick-sill.glb",
+      "bytes": 254276
+    },
+    "home-window-reflection": {
+      "src": "/art/home-v5/window-light-r4/window-reflected-light.svg",
+      "bytes": 1153,
+      "kind": "texture",
+      "width": 768,
+      "height": 280
+    },
+    "k-home-daisy-pot": {
+      "src": "/art/home-v5/k-home-daisy-pot-v3-compactr1.glb",
+      "bytes": 412844,
+      "kind": "model"
+    },
+    "k-home-cream-fridge": {
+      "src": "/art/home-v5/k-home-cream-fridge-v1r1.glb",
+      "bytes": 74164,
+      "kind": "model"
+    },
+    "k-home-green-pendant": {
+      "src": "/art/home-v5/k-home-green-pendant-v2r1.glb",
+      "bytes": 45980,
+      "kind": "model"
+    },
+    "k-home-kitchen-range": {
+      "src": "/art/home-v5/k-home-kitchen-range-v2r1.glb",
+      "bytes": 228864,
+      "kind": "model"
+    },
+    "k-home-wide-green-window": {
+      "src": "/art/home-v5/k-home-wide-green-window-v4r2.glb",
+      "bytes": 161788,
+      "kind": "model"
+    },
+    "k-home-florist-workbench": {
+      "src": "/art/home-v5/k-home-florist-workbench-v3r1.glb",
+      "bytes": 144804,
+      "kind": "model"
+    },
+    "k-home-round-wood-stool": {
+      "src": "/art/home-v5/k-home-round-wood-stool-v3r1.glb",
+      "bytes": 83368,
+      "kind": "model"
+    },
+    "k-home-cream-wood-sofa": {
+      "src": "/art/home-v5/k-home-cream-wood-sofa-v4r1.glb",
+      "bytes": 285936,
+      "kind": "model"
+    },
+    "k-home-woven-rug": {
+      "src": "/art/home-v5/k-home-woven-rug-v4r1.glb",
+      "bytes": 236200,
+      "kind": "model"
+    },
+    "k-home-low-wood-cabinet": {
+      "src": "/art/home-v5/k-home-low-wood-cabinet-v4r1.glb",
+      "bytes": 255576,
+      "kind": "model"
+    },
+    "k-home-kitchen-sink": {
+      "src": "/art/home-v5/k-home-kitchen-sink-v4r1.glb",
+      "bytes": 196340,
+      "kind": "model"
+    },
+    "k-home-kitchen-counter": {
+      "src": "/art/home-v5/k-home-kitchen-counter-v4r1.glb",
+      "bytes": 181028,
+      "kind": "model"
+    },
+    "k-home-botanical-painting": {
+      "src": "/art/home-v5/k-home-botanical-painting-v4r1.glb",
+      "bytes": 75332,
+      "kind": "model"
+    },
+    "slot-outline": {
+      "src": "/art/home-v5/slot-outline.png",
+      "bytes": 1465,
+      "kind": "texture"
+    },
+    "home-exterior-card": {
+      "src": "/art/home-baked-look/exterior-card.jpg",
+      "bytes": 387996,
+      "kind": "texture",
+      "width": 1536,
+      "height": 666
+    },
+    "home-baked-floor": {
+      "src": "/art/home-v5/window-light-r4/floor-oak-baked.svg",
+      "bytes": 48823,
+      "kind": "texture",
+      "width": 960,
+      "height": 768
+    },
+    "baked-refined-k-home-low-wood-cabinet": {
+      "src": "/art/home-baked-look/quiet-oak-cabinet.glb",
+      "bytes": 399992,
+      "kind": "model"
+    },
+    "baked-refined-k-home-cream-wood-sofa": {
+      "src": "/art/home-baked-look/woven-cream-sofa.glb",
+      "bytes": 586612,
+      "kind": "model"
+    },
+    "baked-refined-v5-soft-oak-workbench": {
+      "src": "/art/home-v5/window-light-r4/baked-oak-workbench.glb",
+      "bytes": 533612,
+      "kind": "model"
+    },
+    "home-baked-left-wall": {
+      "src": "/art/home-baked-look/left-wall-baked.svg",
+      "bytes": 4910,
+      "kind": "texture",
+      "width": 640,
+      "height": 768
+    },
+    "p0-home-doorway": {
+      "src": "/art/home-v2/k/k-home-doorway-wall-v2-anchor.glb",
+      "bytes": 16580,
+      "kind": "model"
+    },
+    "p0-home-front-panel": {
+      "src": "/art/home-v2/k/k-home-solid-room-wall-v1r1.glb",
+      "bytes": 9072,
+      "kind": "model"
+    },
+    "p0-home-green-door": {
+      "src": "/art/home-v2/k/k-home-green-house-door-v2r1.glb",
+      "bytes": 62392,
+      "kind": "model"
+    },
+    "stationer": {
+      "src": "/art/r3/stationer.glb",
+      "bytes": 99304
+    },
+    "cloth-merchant": {
+      "src": "/art/r4/cloth-merchant.glb",
+      "bytes": 164732
+    },
+    "tailors-corner": {
+      "src": "/art/r4/tailors-corner.glb",
+      "bytes": 132892
+    },
+    "florist": {
+      "src": "/art/street-facade-fit/front-florist.glb",
+      "bytes": 396996
+    },
+    "tea-pantry": {
+      "src": "/art/street-facade-fit/front-tea.glb",
+      "bytes": 342960
+    },
+    "ceramics": {
+      "src": "/art/r2/ceramics.glb",
+      "bytes": 152804
+    },
+    "frame-workshop": {
+      "src": "/art/r4/frame-workshop.glb",
+      "bytes": 97632
+    },
+    "east-grocer": {
+      "src": "/art/r2/east-grocer.glb",
+      "bytes": 130012
+    },
+    "end-notions": {
+      "src": "/art/r2/end-notions.glb",
+      "bytes": 92788
+    },
+    "west-gabled-cottage": {
+      "src": "/art/r2/west-gabled-cottage.glb",
+      "bytes": 59096
+    },
+    "plaster-row-house": {
+      "src": "/art/r2/plaster-row-house.glb",
+      "bytes": 92820
+    },
+    "orchard-house": {
+      "src": "/art/r3/orchard-house.glb",
+      "bytes": 73304
+    },
+    "brick-stair-house": {
+      "src": "/art/r2/brick-stair-house.glb",
+      "bytes": 101100
+    },
+    "courtyard-sewing-house": {
+      "src": "/art/r3/courtyard-sewing-house.glb",
+      "bytes": 74280
+    },
+    "chess-yard-house": {
+      "src": "/art/r3/chess-yard-house.glb",
+      "bytes": 82032
+    },
+    "long-eaves-house": {
+      "src": "/art/r2/long-eaves-house.glb",
+      "bytes": 92820
+    },
+    "bay-window-house": {
+      "src": "/art/r2/bay-window-house.glb",
+      "bytes": 102316
+    },
+    "end-mews-house": {
+      "src": "/art/r3/end-mews-house.glb",
+      "bytes": 82112
+    },
+    "garden-corner-house": {
+      "src": "/art/r2/garden-corner-house.glb",
+      "bytes": 64996
+    },
+    "east-courtyard-home": {
+      "src": "/art/r2/east-courtyard-home.glb",
+      "bytes": 101088
+    },
+    "east-end-gabled-home": {
+      "src": "/art/r3/east-end-gabled-home.glb",
+      "bytes": 66404
+    },
+    "r2-flagstone": {
+      "src": "/art/r2/r2-flagstone.png",
+      "bytes": 176201,
+      "kind": "texture",
+      "width": 512,
+      "height": 512
+    },
+    "r2-rear-setts": {
+      "src": "/art/r2/r2-rear-setts.png",
+      "bytes": 175944,
+      "kind": "texture",
+      "width": 512,
+      "height": 512
+    },
+    "r2-asphalt": {
+      "src": "/art/r2/r2-asphalt.png",
+      "bytes": 208503,
+      "kind": "texture",
+      "width": 512,
+      "height": 512
+    },
+    "k-home-blue-ceramic-cup": {
+      "src": "/art/home-placement/k-home-blue-ceramic-cup-v2r1.glb",
+      "kind": "model"
+    },
+    "home-chalk-plaster-normal": {
+      "kind": "texture",
+      "src": "/art/home-normals/home-chalk-plaster-normal.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 296480
+    },
+    "home-oak-floor-normal": {
+      "kind": "texture",
+      "src": "/art/home-normals/home-oak-floor-normal.png",
+      "width": 768,
+      "height": 704,
+      "bytes": 375546
+    },
+    "home-v5-fit-cozy-back-left": {
+      "kind": "texture",
+      "src": "/art/home-v5-cozy/cozy-back-left.png",
+      "width": 224,
+      "height": 512,
+      "bytes": 43900
+    },
+    "home-v5-fit-cozy-back-right": {
+      "kind": "texture",
+      "src": "/art/home-v5-cozy/cozy-back-right.png",
+      "width": 416,
+      "height": 512,
+      "bytes": 83897
+    },
+    "home-v5-fit-cozy-left": {
+      "kind": "texture",
+      "src": "/art/home-v5-cozy/cozy-left.png",
+      "width": 640,
+      "height": 320,
+      "bytes": 90543
+    },
+    "home-v5-fit-cozy-right": {
+      "kind": "texture",
+      "src": "/art/home-v5-cozy/cozy-right.png",
+      "width": 640,
+      "height": 320,
+      "bytes": 81849
+    },
+    "home-v5-fit-daisy": {
+      "kind": "model",
+      "src": "/art/home-v5-fit/daisy-glaze.glb",
+      "bytes": 290400
+    },
+    "home-v5-fit-oak": {
+      "kind": "texture",
+      "src": "/art/home-v5-fit/oak-dapple-day.png",
+      "width": 768,
+      "height": 704,
+      "bytes": 101497
+    },
+    "home-v5-fit-oak-roughness": {
+      "kind": "texture",
+      "src": "/art/home-day-night/oak-roughness.png",
+      "width": 768,
+      "height": 704,
+      "bytes": 36964
+    },
+    "home-v5-fit-under-window": {
+      "kind": "texture",
+      "src": "/art/home-v5-fit/plaster-sill-glow.png",
+      "width": 512,
+      "height": 176,
+      "bytes": 27908
+    },
+    "home-v5-focus-daisy": {
+      "src": "/art/home-v5-focus/daisy-clay.glb",
+      "kind": "model",
+      "bytes": 290484
+    },
+    "home-v5-focus-table": {
+      "src": "/art/home-v5-focus/table-satin.glb",
+      "kind": "model",
+      "bytes": 533816
+    },
+    "home-walk-fit-upper-plaster": {
+      "kind": "texture",
+      "src": "/art/home-walk-fit/upper-plaster.png",
+      "width": 320,
+      "height": 128,
+      "bytes": 1561
+    },
+    "home-v5-furniture-sofa-linen": {
+      "kind": "model",
+      "src": "/art/home-v5-furniture/sofa-linen.glb",
+      "bytes": 872984
+    },
+    "home-v5-furniture-sink-satin": {
+      "kind": "model",
+      "src": "/art/home-v5-furniture/sink-satin.glb",
+      "bytes": 196452
+    },
+    "home-v5-furniture-counter-satin": {
+      "kind": "model",
+      "src": "/art/home-v5-furniture/counter-satin.glb",
+      "bytes": 181140
+    },
+    "baked-bakery-warm-oak-work-counter": {
+      "kind": "model",
+      "src": "/art/bakery-counter-window/warm-oak-work-counter.glb",
+      "bytes": 369676
+    },
+    "baked-k-bakery-wholemeal-single-v1r2": {
+      "src": "/art/bakery-k-wholemeal/k-bakery-wholemeal-single-v1r2.glb",
+      "kind": "model",
+      "bytes": 132260
+    },
+    "baked-bakery-floor-window": {
+      "src": "/art/bakery-window-bake/floor-window.png",
+      "bytes": 49791,
+      "kind": "texture",
+      "width": 1152,
+      "height": 960
+    },
+    "baked-k-bakery-rear-rustic-round-v1r2": {
+      "kind": "model",
+      "src": "/art/bakery-k-rear-round/k-bakery-rear-rustic-round-v1r2.glb",
+      "bytes": 47220
+    },
+    "baked-bakery-plaster-and-tiles": {
+      "src": "/art/bakery-wall-finish/plaster-and-tiles.jpg",
+      "bytes": 58737,
+      "kind": "texture",
+      "width": 1152,
+      "height": 416
+    },
+    "baked-bakery-counter-fit": {
+      "src": "/art/bakery-local-light/counter-fit.glb",
+      "bytes": 369684
+    },
+    "baked-bakery-shelf-contact-0": {
+      "src": "/art/bakery-local-light/shelf-contact-0.glb",
+      "bytes": 16688
+    },
+    "baked-bakery-shelf-contact-1": {
+      "src": "/art/bakery-local-light/shelf-contact-1.glb",
+      "bytes": 14640
+    },
+    "baked-bakery-shelf-contact-2": {
+      "src": "/art/bakery-local-light/shelf-contact-2.glb",
+      "bytes": 14784
+    },
+    "home-v5-daylight-oak-day": {
+      "kind": "texture",
+      "src": "/art/home-v5-daylight/oak-day.png",
+      "bytes": 83245,
+      "width": 768,
+      "height": 704
+    },
+    "home-v5-daylight-sill-leaves": {
+      "kind": "texture",
+      "src": "/art/home-v5-daylight/sill-leaves.png",
+      "bytes": 1475092,
+      "width": 1536,
+      "height": 666
+    },
+    "home-v5-daylight-linen-shade": {
+      "kind": "model",
+      "src": "/art/home-v5-daylight/linen-shade.glb",
+      "bytes": 877612
+    },
+    "home-v5-daylight-oak-table": {
+      "kind": "model",
+      "src": "/art/home-v5-daylight/oak-table.glb",
+      "bytes": 533808
+    },
+    "home-v5-daylight-tune-oak-day": {
+      "kind": "texture",
+      "src": "/art/home-v5-daylight-tune/oak-day.png",
+      "bytes": 78425,
+      "width": 768,
+      "height": 704
+    },
+    "home-v5-daylight-tune-linen-light": {
+      "kind": "model",
+      "src": "/art/home-v5-daylight-tune/linen-light.glb",
+      "bytes": 1086108
+    },
+    "baked-k-bakery-rear-diagonal-long-v2r2": {
+      "src": "/art/bakery-k-long/k-bakery-rear-diagonal-long-v2r2.glb",
+      "bytes": 58280
+    },
+    "g628-rear-horizon": {
+      "src": "/art/rear-horizon-r2/rear-horizon-r2.glb",
+      "bytes": 359632
+    },
+    "bakery-eave-pendants": {
+      "src": "/art/bakery-eave-study/eave-pendants.glb",
+      "bytes": 36872
+    },
+    "k-street-friendly-clay-planter-v1r2": {
+      "src": "/art/bakery-k-warm-planter/k-street-friendly-clay-planter-v1r2.glb",
+      "bytes": 130296
+    },
+    "bakery-upper-window-interior": {
+      "src": "/art/bakery-upper-life/bakery-upper-life.glb",
+      "bytes": 436228
+    },
+    "home-sun-clock-sill": {
+      "kind": "model",
+      "src": "/art/home-sun-clock/sill.glb",
+      "bytes": 180984
+    },
+    "home-sun-clock-cabinet": {
+      "kind": "model",
+      "src": "/art/home-sun-clock/cabinet.glb",
+      "bytes": 459004
+    },
+    "home-sun-clock-table": {
+      "kind": "model",
+      "src": "/art/home-sun-clock/table.glb",
+      "bytes": 559324
+    },
+    "home-night-oak": {
+      "src": "/art/home-night/oak.png",
+      "kind": "texture",
+      "width": 768,
+      "height": 704,
+      "bytes": 51539
+    },
+    "home-night-plaster-left": {
+      "src": "/art/home-night/plaster-left.png",
+      "kind": "texture",
+      "width": 640,
+      "height": 320,
+      "bytes": 25570
+    },
+    "home-night-plaster-right": {
+      "src": "/art/home-night/plaster-right.png",
+      "kind": "texture",
+      "width": 640,
+      "height": 320,
+      "bytes": 19692
+    },
+    "home-night-plaster-back-left": {
+      "src": "/art/home-night/plaster-back-left.png",
+      "kind": "texture",
+      "width": 224,
+      "height": 512,
+      "bytes": 10317
+    },
+    "home-night-plaster-back-right": {
+      "src": "/art/home-night/plaster-back-right.png",
+      "kind": "texture",
+      "width": 416,
+      "height": 512,
+      "bytes": 20509
+    },
+    "home-night-plaster-sill": {
+      "src": "/art/home-night/plaster-sill.png",
+      "kind": "texture",
+      "width": 512,
+      "height": 176,
+      "bytes": 8267
+    },
+    "home-night-plaster-head": {
+      "src": "/art/home-night/plaster-head.png",
+      "kind": "texture",
+      "width": 320,
+      "height": 128,
+      "bytes": 490
+    },
+    "home-night-exterior": {
+      "src": "/art/home-night/exterior.png",
+      "kind": "texture",
+      "width": 1536,
+      "height": 666,
+      "bytes": 729225
+    },
+    "k-bakery-window-bread-tray-v2r2": {
+      "src": "/art/k-ta-bread-combined-v1/k-bakery-window-bread-tray-v2r2.glb",
+      "bytes": 299952
+    },
+    "one-front-street-tree": {
+      "src": "/art/one-front-street-tree/one-street-tree.glb",
+      "bytes": 224416
+    },
+    "k-bakery-cream-awning-lod0-v1r2": {
+      "src": "/art/k-bakery-canopy-board/k-bakery-cream-awning-lod0-v1r2.glb",
+      "bytes": 250728
+    },
+    "k-bakery-warm-blackboard-lod0-v2r2": {
+      "src": "/art/k-bakery-canopy-board/k-bakery-warm-blackboard-lod0-v2r2.glb",
+      "bytes": 55328
+    },
+    "bakery-gap-depth-silhouette": {
+      "src": "/art/bakery-gap-depth/bakery-gap-depth.glb",
+      "bytes": 10556
+    },
+    "bakery-canopy-sun-receivers": {
+      "src": "/art/bakery-sun/canopy-receivers.glb",
+      "bytes": 741304
+    },
+    "k-bakery-right-rail-planter-lod0-v2": {
+      "src": "/art/k-bakery-right-rail/k-bakery-right-rail-planter-lod0-v2.glb",
+      "bytes": 420932
+    }
+  }
+}

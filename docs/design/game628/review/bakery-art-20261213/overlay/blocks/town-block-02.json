@@ -1,0 +1,2271 @@
+{
+  "id": "town-block-02",
+  "entities": {
+    "front-60-art": {
+      "Transform3D": {
+        "x": 64.35,
+        "y": 0,
+        "z": -0.23,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "bakery-main",
+        "scale": 1
+      }
+    },
+    "front-60-details": {
+      "Transform3D": {
+        "x": 64.35,
+        "y": 0,
+        "z": -0.23,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "bakery-details",
+        "scale": 1
+      }
+    },
+    "house-warm-brick-sill": {
+      "Transform3D": {
+        "x": 57.2,
+        "y": 0,
+        "z": -15.6,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "warm-brick-sill",
+        "scale": 1
+      }
+    },
+    "r2-front-florist": {
+      "Transform3D": {
+        "x": 55.62,
+        "y": 0,
+        "z": -0.48
+      },
+      "Model3D": {
+        "modelKey": "florist",
+        "scale": 1
+      }
+    },
+    "r2-front-tea-pantry": {
+      "Transform3D": {
+        "x": 66.92,
+        "y": 0,
+        "z": -0.48
+      },
+      "Model3D": {
+        "modelKey": "tea-pantry",
+        "scale": 1
+      }
+    },
+    "r2-rear-chess-yard-house": {
+      "Transform3D": {
+        "x": 66.3,
+        "y": 0,
+        "z": -15.65
+      },
+      "Model3D": {
+        "modelKey": "chess-yard-house",
+        "scale": 1
+      }
+    },
+    "surface-sidewalk-48": {
+      "Transform3D": {
+        "x": 50,
+        "y": -0.004,
+        "z": 1.84,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.58,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-flagstone",
+        "roughness": 0.88
+      }
+    },
+    "surface-backwalk-48": {
+      "Transform3D": {
+        "x": 50,
+        "y": -0.004,
+        "z": -13.8,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 4.57,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-shop-footing-48": {
+      "Transform3D": {
+        "x": 50,
+        "y": -0.01,
+        "z": -0.7,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 1.52,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-yards-48": {
+      "Transform3D": {
+        "x": 50,
+        "y": -0.01,
+        "z": -17.31,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.66,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-cross-block-service-48": {
+      "Transform3D": {
+        "x": 50,
+        "y": -0.095,
+        "z": -6.82,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 10.7,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-near-48": {
+      "Transform3D": {
+        "x": 50,
+        "y": -0.031,
+        "z": 7.0,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 6.6,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-far-48": {
+      "Transform3D": {
+        "x": 50,
+        "y": -0.031,
+        "z": 14.52,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 8.44,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-sidewalk-52": {
+      "Transform3D": {
+        "x": 54,
+        "y": -0.004,
+        "z": 1.84,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.58,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-flagstone",
+        "roughness": 0.88
+      }
+    },
+    "surface-backwalk-52": {
+      "Transform3D": {
+        "x": 54,
+        "y": -0.004,
+        "z": -13.8,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 4.57,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-shop-footing-52": {
+      "Transform3D": {
+        "x": 54,
+        "y": -0.01,
+        "z": -0.7,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 1.52,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-yards-52": {
+      "Transform3D": {
+        "x": 54,
+        "y": -0.01,
+        "z": -17.31,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.66,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-cross-block-service-52": {
+      "Transform3D": {
+        "x": 54,
+        "y": -0.095,
+        "z": -6.82,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 10.7,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-near-52": {
+      "Transform3D": {
+        "x": 54,
+        "y": -0.031,
+        "z": 7.0,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 6.6,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-far-52": {
+      "Transform3D": {
+        "x": 54,
+        "y": -0.031,
+        "z": 14.52,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 8.44,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-sidewalk-56": {
+      "Transform3D": {
+        "x": 58,
+        "y": -0.004,
+        "z": 1.84,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.58,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-flagstone",
+        "roughness": 0.88
+      }
+    },
+    "surface-backwalk-56": {
+      "Transform3D": {
+        "x": 58,
+        "y": -0.004,
+        "z": -13.8,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 4.57,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-shop-footing-56": {
+      "Transform3D": {
+        "x": 58,
+        "y": -0.01,
+        "z": -0.7,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 1.52,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-yards-56": {
+      "Transform3D": {
+        "x": 58,
+        "y": -0.01,
+        "z": -17.31,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.66,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-cross-block-service-56": {
+      "Transform3D": {
+        "x": 58,
+        "y": -0.095,
+        "z": -6.82,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 10.7,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-near-56": {
+      "Transform3D": {
+        "x": 58,
+        "y": -0.031,
+        "z": 7.0,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 6.6,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-far-56": {
+      "Transform3D": {
+        "x": 58,
+        "y": -0.031,
+        "z": 14.52,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 8.44,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-sidewalk-60": {
+      "Transform3D": {
+        "x": 62,
+        "y": -0.004,
+        "z": 1.84,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.58,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-flagstone",
+        "roughness": 0.88
+      }
+    },
+    "surface-backwalk-60": {
+      "Transform3D": {
+        "x": 62,
+        "y": -0.004,
+        "z": -13.8,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 4.57,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-shop-footing-60": {
+      "Transform3D": {
+        "x": 62,
+        "y": -0.01,
+        "z": -0.7,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 1.52,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-yards-60": {
+      "Transform3D": {
+        "x": 62,
+        "y": -0.01,
+        "z": -17.31,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.66,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-cross-block-service-60": {
+      "Transform3D": {
+        "x": 62,
+        "y": -0.095,
+        "z": -6.82,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 10.7,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-near-60": {
+      "Transform3D": {
+        "x": 62,
+        "y": -0.031,
+        "z": 7.0,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 6.6,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-far-60": {
+      "Transform3D": {
+        "x": 62,
+        "y": -0.031,
+        "z": 14.52,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 8.44,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-sidewalk-64": {
+      "Transform3D": {
+        "x": 66,
+        "y": -0.004,
+        "z": 1.84,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.58,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-flagstone",
+        "roughness": 0.88
+      }
+    },
+    "surface-backwalk-64": {
+      "Transform3D": {
+        "x": 66,
+        "y": -0.004,
+        "z": -13.8,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 4.57,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-shop-footing-64": {
+      "Transform3D": {
+        "x": 66,
+        "y": -0.01,
+        "z": -0.7,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 1.52,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-yards-64": {
+      "Transform3D": {
+        "x": 66,
+        "y": -0.01,
+        "z": -17.31,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.66,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-cross-block-service-64": {
+      "Transform3D": {
+        "x": 66,
+        "y": -0.095,
+        "z": -6.82,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 10.7,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-near-64": {
+      "Transform3D": {
+        "x": 66,
+        "y": -0.031,
+        "z": 7.0,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 6.6,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-far-64": {
+      "Transform3D": {
+        "x": 66,
+        "y": -0.031,
+        "z": 14.52,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 8.44,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-sidewalk-68": {
+      "Transform3D": {
+        "x": 70,
+        "y": -0.004,
+        "z": 1.84,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.58,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-flagstone",
+        "roughness": 0.88
+      }
+    },
+    "surface-backwalk-68": {
+      "Transform3D": {
+        "x": 70,
+        "y": -0.004,
+        "z": -13.8,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 4.57,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-shop-footing-68": {
+      "Transform3D": {
+        "x": 70,
+        "y": -0.01,
+        "z": -0.7,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 1.52,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-yards-68": {
+      "Transform3D": {
+        "x": 70,
+        "y": -0.01,
+        "z": -17.31,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 3.66,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-cross-block-service-68": {
+      "Transform3D": {
+        "x": 70,
+        "y": -0.095,
+        "z": -6.82,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 10.7,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-rear-setts",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-near-68": {
+      "Transform3D": {
+        "x": 70,
+        "y": -0.031,
+        "z": 7.0,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 6.6,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "surface-road-far-68": {
+      "Transform3D": {
+        "x": 70,
+        "y": -0.031,
+        "z": 14.52,
+        "rotX": -1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "plane",
+        "width": 4,
+        "height": 8.44,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 16777215,
+        "map": "r2-asphalt",
+        "roughness": 0.88
+      }
+    },
+    "entry-sett-50.23-0": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -0.87
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-50.23-1": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -2.08
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-50.23-2": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -3.29
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-50.23-3": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -4.5
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-50.23-4": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -5.71
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-50.23-5": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -6.92
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-50.23-6": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -8.129999999999999
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-50.23-7": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -9.339999999999998
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-50.23-8": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.078,
+        "z": -10.549999999999999
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-jamb-50.23-0": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.55,
+        "z": -2.6
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.95,
+        "depth": 0.35,
+        "frontTint": 12298892
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12298892,
+        "roughness": 0.86
+      }
+    },
+    "entry-cap-50.23-0": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 1.055,
+        "z": -2.6
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.29,
+        "height": 0.093,
+        "depth": 0.423,
+        "frontTint": 10259315
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 10259315,
+        "roughness": 0.86
+      }
+    },
+    "entry-jamb-50.23-1": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.55,
+        "z": -7.7
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.95,
+        "depth": 0.35,
+        "frontTint": 12298892
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12298892,
+        "roughness": 0.86
+      }
+    },
+    "entry-cap-50.23-1": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 1.055,
+        "z": -7.7
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.29,
+        "height": 0.093,
+        "depth": 0.423,
+        "frontTint": 10259315
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 10259315,
+        "roughness": 0.86
+      }
+    },
+    "entry-jamb-50.23-2": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 0.55,
+        "z": -10.53
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.95,
+        "depth": 0.35,
+        "frontTint": 12298892
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12298892,
+        "roughness": 0.86
+      }
+    },
+    "entry-cap-50.23-2": {
+      "Transform3D": {
+        "x": 50.23,
+        "y": 1.055,
+        "z": -10.53
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.29,
+        "height": 0.093,
+        "depth": 0.423,
+        "frontTint": 10259315
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 10259315,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-0": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -0.87
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-1": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -2.08
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-2": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -3.29
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-3": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -4.5
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-4": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -5.71
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-5": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -6.92
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-6": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -8.129999999999999
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-7": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -9.339999999999998
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-sett-53.79-8": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.078,
+        "z": -10.549999999999999
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.13,
+        "depth": 1.18,
+        "frontTint": 11442811
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11442811,
+        "roughness": 0.86
+      }
+    },
+    "entry-jamb-53.79-0": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.55,
+        "z": -2.6
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.95,
+        "depth": 0.35,
+        "frontTint": 12298892
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12298892,
+        "roughness": 0.86
+      }
+    },
+    "entry-cap-53.79-0": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 1.055,
+        "z": -2.6
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.29,
+        "height": 0.093,
+        "depth": 0.423,
+        "frontTint": 10259315
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 10259315,
+        "roughness": 0.86
+      }
+    },
+    "entry-jamb-53.79-1": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.55,
+        "z": -7.7
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.95,
+        "depth": 0.35,
+        "frontTint": 12298892
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12298892,
+        "roughness": 0.86
+      }
+    },
+    "entry-cap-53.79-1": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 1.055,
+        "z": -7.7
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.29,
+        "height": 0.093,
+        "depth": 0.423,
+        "frontTint": 10259315
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 10259315,
+        "roughness": 0.86
+      }
+    },
+    "entry-jamb-53.79-2": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 0.55,
+        "z": -10.53
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.24,
+        "height": 0.95,
+        "depth": 0.35,
+        "frontTint": 12298892
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12298892,
+        "roughness": 0.86
+      }
+    },
+    "entry-cap-53.79-2": {
+      "Transform3D": {
+        "x": 53.79,
+        "y": 1.055,
+        "z": -10.53
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.29,
+        "height": 0.093,
+        "depth": 0.423,
+        "frontTint": 10259315
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 10259315,
+        "roughness": 0.86
+      }
+    },
+    "garden-wall-52--2.82": {
+      "Transform3D": {
+        "x": 49.18,
+        "y": 0.48,
+        "z": -17.69
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 3.95,
+        "height": 0.96,
+        "depth": 0.36,
+        "frontTint": 11768690
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11768690,
+        "roughness": 0.86
+      }
+    },
+    "garden-coping-52--2.82": {
+      "Transform3D": {
+        "x": 49.18,
+        "y": 0.984,
+        "z": -17.69
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 3.98,
+        "height": 0.095,
+        "depth": 0.423,
+        "frontTint": 13086864
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 13086864,
+        "roughness": 0.86
+      }
+    },
+    "garden-wall-52-2.82": {
+      "Transform3D": {
+        "x": 54.82,
+        "y": 0.48,
+        "z": -17.69
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 3.95,
+        "height": 0.96,
+        "depth": 0.36,
+        "frontTint": 11768690
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11768690,
+        "roughness": 0.86
+      }
+    },
+    "garden-coping-52-2.82": {
+      "Transform3D": {
+        "x": 54.82,
+        "y": 0.984,
+        "z": -17.69
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 3.98,
+        "height": 0.095,
+        "depth": 0.423,
+        "frontTint": 13086864
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 13086864,
+        "roughness": 0.86
+      }
+    },
+    "garden-pillar-52--0.89": {
+      "Transform3D": {
+        "x": 51.11,
+        "y": 0.64,
+        "z": -17.65
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.28,
+        "height": 1.28,
+        "depth": 0.4,
+        "frontTint": 12691326
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12691326,
+        "roughness": 0.86
+      }
+    },
+    "garden-cap-52--0.89": {
+      "Transform3D": {
+        "x": 51.11,
+        "y": 1.32,
+        "z": -17.65
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.36,
+        "height": 0.103,
+        "depth": 0.48,
+        "frontTint": 11572083
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11572083,
+        "roughness": 0.86
+      }
+    },
+    "garden-pillar-52-0.89": {
+      "Transform3D": {
+        "x": 52.89,
+        "y": 0.64,
+        "z": -17.65
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.28,
+        "height": 1.28,
+        "depth": 0.4,
+        "frontTint": 12691326
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12691326,
+        "roughness": 0.86
+      }
+    },
+    "garden-cap-52-0.89": {
+      "Transform3D": {
+        "x": 52.89,
+        "y": 1.32,
+        "z": -17.65
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.36,
+        "height": 0.103,
+        "depth": 0.48,
+        "frontTint": 11572083
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 11572083,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-pale-52-0": {
+      "Transform3D": {
+        "x": 51.315,
+        "y": 0.54,
+        "z": -17.63
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.14,
+        "height": 1.04,
+        "depth": 0.076,
+        "frontTint": 7633760
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 7633760,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-pale-52-1": {
+      "Transform3D": {
+        "x": 51.510999999999996,
+        "y": 0.54,
+        "z": -17.63
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.14,
+        "height": 1.04,
+        "depth": 0.076,
+        "frontTint": 6845016
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 6845016,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-pale-52-2": {
+      "Transform3D": {
+        "x": 51.707,
+        "y": 0.54,
+        "z": -17.63
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.14,
+        "height": 1.04,
+        "depth": 0.076,
+        "frontTint": 7633760
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 7633760,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-pale-52-3": {
+      "Transform3D": {
+        "x": 51.903,
+        "y": 0.54,
+        "z": -17.63
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.14,
+        "height": 1.04,
+        "depth": 0.076,
+        "frontTint": 6845016
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 6845016,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-pale-52-4": {
+      "Transform3D": {
+        "x": 52.099,
+        "y": 0.54,
+        "z": -17.63
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.14,
+        "height": 1.04,
+        "depth": 0.076,
+        "frontTint": 7633760
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 7633760,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-pale-52-5": {
+      "Transform3D": {
+        "x": 52.294999999999995,
+        "y": 0.54,
+        "z": -17.63
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.14,
+        "height": 1.04,
+        "depth": 0.076,
+        "frontTint": 6845016
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 6845016,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-pale-52-6": {
+      "Transform3D": {
+        "x": 52.491,
+        "y": 0.54,
+        "z": -17.63
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.14,
+        "height": 1.04,
+        "depth": 0.076,
+        "frontTint": 7633760
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 7633760,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-pale-52-7": {
+      "Transform3D": {
+        "x": 52.687,
+        "y": 0.54,
+        "z": -17.63
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.14,
+        "height": 1.04,
+        "depth": 0.076,
+        "frontTint": 6845016
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 6845016,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-rail-52-0.34": {
+      "Transform3D": {
+        "x": 52,
+        "y": 0.34,
+        "z": -17.58
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 1.49,
+        "height": 0.105,
+        "depth": 0.085,
+        "frontTint": 5529161
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 5529161,
+        "roughness": 0.86
+      }
+    },
+    "garden-gate-rail-52-0.79": {
+      "Transform3D": {
+        "x": 52,
+        "y": 0.79,
+        "z": -17.58
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 1.49,
+        "height": 0.105,
+        "depth": 0.085,
+        "frontTint": 5529161
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 5529161,
+        "roughness": 0.86
+      }
+    },
+    "garden-tree-52-0": {
+      "Transform3D": {
+        "x": 50.96,
+        "y": -0.1,
+        "z": -20.1
+      },
+      "Model3D": {
+        "modelKey": "tree",
+        "scale": 1.4
+      }
+    },
+    "garden-tree-52-1": {
+      "Transform3D": {
+        "x": 53.62,
+        "y": -0.1,
+        "z": -20.75
+      },
+      "Model3D": {
+        "modelKey": "tree",
+        "scale": 1.19
+      }
+    },
+    "yard-tree-68.7": {
+      "Transform3D": {
+        "x": 68.7,
+        "y": -0.1,
+        "z": -21.15
+      },
+      "Model3D": {
+        "modelKey": "tree",
+        "scale": 1.26
+      }
+    },
+    "side-reveal-50.22-1.42": {
+      "Transform3D": {
+        "x": 50.22,
+        "y": 1.42,
+        "z": -16.79
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.11,
+        "height": 0.92,
+        "depth": 0.77,
+        "frontTint": 6967358
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 6967358,
+        "roughness": 0.86
+      }
+    },
+    "side-glazing-50.22-1.42": {
+      "Transform3D": {
+        "x": 50.278999999999996,
+        "y": 1.42,
+        "z": -16.79
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.023,
+        "height": 0.76,
+        "depth": 0.63,
+        "frontTint": 8887181
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 8887181,
+        "roughness": 0.86
+      }
+    },
+    "side-windowbar-50.22-1.42": {
+      "Transform3D": {
+        "x": 50.305,
+        "y": 1.42,
+        "z": -16.79
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.04,
+        "height": 0.78,
+        "depth": 0.043,
+        "frontTint": 5859153
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 5859153,
+        "roughness": 0.86
+      }
+    },
+    "side-sill-50.22-1.42": {
+      "Transform3D": {
+        "x": 50.265,
+        "y": 0.9309999999999999,
+        "z": -16.79
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.23,
+        "height": 0.096,
+        "depth": 0.91,
+        "frontTint": 12889485
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12889485,
+        "roughness": 0.86
+      }
+    },
+    "side-reveal-54.4-1.52": {
+      "Transform3D": {
+        "x": 54.4,
+        "y": 1.52,
+        "z": -16.93
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.11,
+        "height": 0.92,
+        "depth": 0.77,
+        "frontTint": 6967358
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 6967358,
+        "roughness": 0.86
+      }
+    },
+    "side-glazing-54.4-1.52": {
+      "Transform3D": {
+        "x": 54.341,
+        "y": 1.52,
+        "z": -16.93
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.023,
+        "height": 0.76,
+        "depth": 0.63,
+        "frontTint": 8887181
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 8887181,
+        "roughness": 0.86
+      }
+    },
+    "side-windowbar-54.4-1.52": {
+      "Transform3D": {
+        "x": 54.315,
+        "y": 1.52,
+        "z": -16.93
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.04,
+        "height": 0.78,
+        "depth": 0.043,
+        "frontTint": 5859153
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 5859153,
+        "roughness": 0.86
+      }
+    },
+    "side-sill-54.4-1.52": {
+      "Transform3D": {
+        "x": 54.355,
+        "y": 1.0310000000000001,
+        "z": -16.93
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.23,
+        "height": 0.096,
+        "depth": 0.91,
+        "frontTint": 12889485
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12889485,
+        "roughness": 0.86
+      }
+    },
+    "side-reveal-54.4-3.21": {
+      "Transform3D": {
+        "x": 54.4,
+        "y": 3.21,
+        "z": -16.93
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.11,
+        "height": 0.92,
+        "depth": 0.77,
+        "frontTint": 6967358
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 6967358,
+        "roughness": 0.86
+      }
+    },
+    "side-glazing-54.4-3.21": {
+      "Transform3D": {
+        "x": 54.341,
+        "y": 3.21,
+        "z": -16.93
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.023,
+        "height": 0.76,
+        "depth": 0.63,
+        "frontTint": 8887181
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 8887181,
+        "roughness": 0.86
+      }
+    },
+    "side-windowbar-54.4-3.21": {
+      "Transform3D": {
+        "x": 54.315,
+        "y": 3.21,
+        "z": -16.93
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.04,
+        "height": 0.78,
+        "depth": 0.043,
+        "frontTint": 5859153
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 5859153,
+        "roughness": 0.86
+      }
+    },
+    "side-sill-54.4-3.21": {
+      "Transform3D": {
+        "x": 54.355,
+        "y": 2.721,
+        "z": -16.93
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.23,
+        "height": 0.096,
+        "depth": 0.91,
+        "frontTint": 12889485
+      },
+      "Material3D": {
+        "preset": "matte",
+        "color": 12889485,
+        "roughness": 0.86
+      }
+    },
+    "g628-rear-horizon": {
+      "Transform3D": {
+        "x": 49.0,
+        "y": 0,
+        "z": -15.6,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "g628-rear-horizon",
+        "scale": 1
+      }
+    },
+    "bakery-eave-pendants": {
+      "Model3D": {
+        "modelKey": "bakery-eave-pendants",
+        "scale": 1
+      },
+      "Transform3D": {
+        "x": 60.05,
+        "y": 2.49,
+        "z": 0.66,
+        "rotY": 0
+      }
+    },
+    "eave-display-light-left": {
+      "Transform3D": {
+        "x": 59.22,
+        "y": 2.137,
+        "z": 0.63,
+        "rotY": 0
+      },
+      "Light3D": {
+        "kind": "spot",
+        "color": 16765339,
+        "intensity": 10.95,
+        "range": 1.86,
+        "decay": 2,
+        "dirX": 0.18,
+        "dirY": -0.677,
+        "dirZ": -0.87,
+        "angle": 0.7425,
+        "penumbra": 0.85,
+        "castShadow": false
+      }
+    },
+    "eave-display-light-right": {
+      "Transform3D": {
+        "x": 60.88,
+        "y": 2.137,
+        "z": 0.63,
+        "rotY": 0
+      },
+      "Light3D": {
+        "kind": "spot",
+        "color": 16766884,
+        "intensity": 11.4,
+        "range": 1.92,
+        "decay": 2,
+        "dirX": -0.06,
+        "dirY": -0.737,
+        "dirZ": -0.92,
+        "angle": 0.729,
+        "penumbra": 0.86,
+        "castShadow": false
+      }
+    },
+    "front-bakery-k-warm-planter": {
+      "Transform3D": {
+        "x": 58.594,
+        "y": -0.005,
+        "z": 0.38,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "k-street-friendly-clay-planter-v1r2",
+        "scale": 1
+      }
+    },
+    "front-60-upper-window-interior": {
+      "Transform3D": {
+        "x": 64.35,
+        "y": 0,
+        "z": -0.23,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "bakery-upper-window-interior",
+        "scale": 1
+      }
+    },
+    "k-window-bread-tray-middle-right": {
+      "Transform3D": {
+        "x": 60.86,
+        "y": 1.3675,
+        "z": -0.35,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "k-bakery-window-bread-tray-v2r2",
+        "scale": 1
+      }
+    },
+    "front-curb-tree-54": {
+      "Transform3D": {
+        "x": 53.77,
+        "y": 0,
+        "z": 3.25,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "one-front-street-tree",
+        "scale": 1
+      }
+    },
+    "k-bakery-awning": {
+      "Transform3D": {
+        "x": 60,
+        "y": 2.82,
+        "z": -0.23,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "k-bakery-cream-awning-lod0-v1r2",
+        "scale": 1
+      }
+    },
+    "k-bakery-board": {
+      "Transform3D": {
+        "x": 59.24,
+        "y": -0.005,
+        "z": 0.68,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "k-bakery-warm-blackboard-lod0-v2r2",
+        "scale": 1
+      }
+    },
+    "bakery-gap-depth-silhouette": {
+      "Transform3D": {
+        "x": 68.0,
+        "y": 0.0,
+        "z": -25.0,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "bakery-gap-depth-silhouette",
+        "scale": 1
+      }
+    },
+    "bakery-canopy-sun-receivers": {
+      "Transform3D": {
+        "x": 60,
+        "y": 0,
+        "z": 0
+      },
+      "Model3D": {
+        "modelKey": "bakery-canopy-sun-receivers",
+        "scale": 1
+      },
+      "Visibility": {
+        "visible": false
+      }
+    },
+    "k-bakery-right-rail-planter": {
+      "Transform3D": {
+        "x": 61.1,
+        "y": 4.52,
+        "z": 0.83,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "k-bakery-right-rail-planter-lod0-v2",
+        "scale": 1
+      }
+    }
+  },
+  "frontVisual": [
+    "front-60-art",
+    "front-60-details",
+    "r2-front-florist",
+    "r2-front-tea-pantry",
+    "front-60-upper-window-interior",
+    "front-curb-tree-54"
+  ]
+}

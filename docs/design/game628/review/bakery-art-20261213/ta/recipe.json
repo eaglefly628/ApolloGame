@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "parent": {
+    "id": "G628-SHOP-GAP-df6f2fba773a3614",
+    "fingerprint": "df6f2fba773a36145878f65825ff0520717c3ab542752e4f7cf901b03be0cf02",
+    "files": {
+      "blocks/town-block-02.json": "dc4cc7b2adf8c3f6d7c01e78644695376aab8a34a7aa493e00c00dacab0b4d66",
+      "stream-index.json": "b2ea2d6a4142a69662d61213ce786116e4bf1c1630e8688b665d61a3ea514b65",
+      "assets/town-canopy-489d0255f80a.js": "13c02a9258b6ae5bfa9592fbabf3cf1e2cde415d713a040622db799489d3f595"
+    }
+  },
+  "block": "blocks/town-block-02.json",
+  "lightPreimage": {
+    "color": 16765851,
+    "intensity": 2.475,
+    "range": 3,
+    "decay": 2,
+    "dirY": -0.59,
+    "dirZ": -0.81,
+    "angle": 0.87,
+    "penumbra": 0.8,
+    "castShadow": false,
+    "kind": "spot"
+  },
+  "fixtures": {
+    "key": "bakery-eave-pendants",
+    "asset": "art/bakery-eave-study/eave-pendants.glb",
+    "sha256": "73a326aa89a017774964929922396a8365e19bc33a39227eab23d97269cc33a8",
+    "mount": {
+      "x": 60.05,
+      "y": 2.49,
+      "z": 0.66,
+      "rotY": 0
+    }
+  },
+  "lights": {
+    "eave-display-light-left": {
+      "before": {
+        "x": 59.22,
+        "y": 2.14,
+        "z": 0.66,
+        "rotY": 0
+      },
+      "oldX": 0.11620000000000001,
+      "position": [
+        59.22,
+        2.137,
+        0.63
+      ],
+      "target": [
+        59.4,
+        1.59,
+        -0.24
+      ],
+      "srgb": "#ffd19b",
+      "intensity": 3.65,
+      "range": 1.86,
+      "angle": 0.6,
+      "penumbra": 0.85
+    },
+    "eave-display-light-right": {
+      "before": {
+        "x": 60.879999999999995,
+        "y": 2.14,
+        "z": 0.66,
+        "rotY": 0
+      },
+      "oldX": -0.11620000000000001,
+      "position": [
+        60.88,
+        2.137,
+        0.63
+      ],
+      "target": [
+        60.82,
+        1.56,
+        -0.29
+      ],
+      "srgb": "#ffd7a4",
+      "intensity": 3.8,
+      "range": 1.92,
+      "angle": 0.6,
+      "penumbra": 0.86
+    }
+  },
+  "contact": {
+    "shellKey": "front-60-art",
+    "shellModelKey": "bakery-main",
+    "asset": "art/k-bakery-canopy-board/bakery-main.glb",
+    "frozenAssetSHA256": "f104efa2b453a34c140220fd2ed637b6ae3ec59366139a6071cc051c282a8407",
+    "origin": {
+      "x": 64.35,
+      "y": 0,
+      "z": -0.23,
+      "rotY": 0
+    },
+    "materials": {
+      "TA bakery eave / warm wood": {
+        "selector": "bakery__wood",
+        "multiplier": 0.65,
+        "before": [
+          1,
+          0.92,
+          0.82,
+          1
+        ]
+      },
+      "interior": {
+        "selector": "bakery__interior",
+        "multiplier": 0.46,
+        "before": [
+          0.3613067797835095,
+          0.20155625379439707,
+          0.08021982031446832,
+          1
+        ]
+      }
+    }
+  }
+}
