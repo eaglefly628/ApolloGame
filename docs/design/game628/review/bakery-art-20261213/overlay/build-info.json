@@ -1,0 +1,1757 @@
+{
+  "buildId": "G628-BAKERY-WINDOW-DISPLAY-0ab3a7f5edac6f57",
+  "fingerprint": "0ab3a7f5edac6f578125686260461e7cf272aae377691dfc008ff4c80e19a9f0",
+  "engine": "daa00abb25b9891f5e2afc83cdfc463ef3749e4a",
+  "sourceR4": "G628-P0-INTEGRATED-R4-a3f1b403970b6a86",
+  "sourceLife": "G628-CAUSAL-BIKE-R2-9361a7f477c9bd2c",
+  "sourceHome": "G628-HOME-PLACEMENT-d8929a37e6d23a17",
+  "saveNamespace": "game628-first-week-v01",
+  "cartStateVersion": 2,
+  "causalExtensionVersion": 2,
+  "files": [
+    {
+      "path": "appearance-bridge.ts",
+      "bytes": 4035,
+      "sha256": "561b79cbb8ead1955985baced51a1c924f8f1c4efe182bf5a7a7d6fe4fcc9259"
+    },
+    {
+      "path": "appearance-build.mjs",
+      "bytes": 1276,
+      "sha256": "0d72e35cab811dd9b9e9b948604421f2a5b710ededc812223801a1e4404686ed"
+    },
+    {
+      "path": "appearance-catalog.json",
+      "bytes": 151616,
+      "sha256": "ff6fda8bd8cc2a7f197cb5a2cd20293725cb70870b9a352e43041174b4458fb6"
+    },
+    {
+      "path": "appearance-presentation.ts",
+      "bytes": 10077,
+      "sha256": "3707eb9ee98ccbe9340390f93e7dfaf6f61e17f58d0d9441a38642ddc5a86c26"
+    },
+    {
+      "path": "avatar-handoff.ts",
+      "bytes": 2246,
+      "sha256": "70da389f3647e848b4d55bb42fff4140abdc968635e0392099ba0d37ae128b70"
+    },
+    {
+      "path": "avatar-motion.ts",
+      "bytes": 1521,
+      "sha256": "c7361fe0e86fa8effed356d6e5adbf1247d5673192018a7b95de480c2c3ef7e2"
+    },
+    {
+      "path": "bicycle-config.json",
+      "bytes": 260,
+      "sha256": "dc8982ab7e6e721a04290be65c0392bf77606d017b8dcab2efbfd99c994fb6c9"
+    },
+    {
+      "path": "bicycle.ts",
+      "bytes": 8704,
+      "sha256": "9d79553fa943a4644b9c94cc35e984aaaa4ff0889e6e49cf593a22bf1e468158"
+    },
+    {
+      "path": "bike-preview.ts",
+      "bytes": 3616,
+      "sha256": "25def19fc81f9d1e265e88d63850b66a098fd0ef5b349b9264b71fa5fb8e53d2"
+    },
+    {
+      "path": "buildings-r2.json",
+      "bytes": 1055,
+      "sha256": "002055f95a913c8ae87527cd2f1547f17f2d656c8c6e9664da2ee37e29ac0d09"
+    },
+    {
+      "path": "bus-assembly.json",
+      "bytes": 2665,
+      "sha256": "ba3690e66f0cb32d00d98313d033230e04ce97529b4612184226516f588440f4"
+    },
+    {
+      "path": "cart/content.json",
+      "bytes": 35940,
+      "sha256": "ea276b877435e83b6f207d9f4ceb1ca4c32cd6e87fbf50dcb596cd4e7f28d30c"
+    },
+    {
+      "path": "cart/economy.json",
+      "bytes": 1091,
+      "sha256": "946124f7744825e1cacca6cc6a84d1c60bee8a2c275db4b722337ce8c0460387"
+    },
+    {
+      "path": "cart/gameplay-values-v0.json",
+      "bytes": 3676,
+      "sha256": "98520425f5f161f82f07b45105334e88de03381dc67aa008b7012f7917590d2d"
+    },
+    {
+      "path": "cart/logic.ts",
+      "bytes": 35873,
+      "sha256": "458db9d76bf06da8ffec7c79ecdb22259e36db07a2fe9c2018dff58c7528fba6"
+    },
+    {
+      "path": "cart/manifest.json",
+      "bytes": 456,
+      "sha256": "26acad9d806a467f1c5d259170b8cc1f762fb063fd1b55f06242f123ffadb273"
+    },
+    {
+      "path": "cart/meta.json",
+      "bytes": 196,
+      "sha256": "72a4f71d358dd16029ad8f705643d21f1de6f3e150775bb3312cb125b489490a"
+    },
+    {
+      "path": "case-contract.ts",
+      "bytes": 1441,
+      "sha256": "3abe6dd85abb71b938013421d664304a2675728f621e24582efb3f6a042e8d66"
+    },
+    {
+      "path": "case-dates.ts",
+      "bytes": 926,
+      "sha256": "e66be40b30798fe667c9f6fb172ff6c86cd242f1bf6763394c7d0982b4bfaaa0"
+    },
+    {
+      "path": "case-theme.ts",
+      "bytes": 365,
+      "sha256": "ff4a6f319230d363e6335f8b96e1893046bb2b50b3550e34907a2f1abb7b6329"
+    },
+    {
+      "path": "case-types.ts",
+      "bytes": 2004,
+      "sha256": "f75eab76cb4821b4f3f123837bc57d74cd203ddaebc298592da4e176ce27b0be"
+    },
+    {
+      "path": "case-ui.ts",
+      "bytes": 7197,
+      "sha256": "732e01b1e1d5f88f3df61a692bb3ae752cd965465ccdf0a50e41244103778a13"
+    },
+    {
+      "path": "character-presentation.ts",
+      "bytes": 4231,
+      "sha256": "9d918edc80783b922d1e5a12226023b293ecfb0d22605291c5b7dd6225a0eec2"
+    },
+    {
+      "path": "check-types.mjs",
+      "bytes": 1136,
+      "sha256": "be5ad363f0ad7739e3d080f259e4b4059b43713d558dd787afb37af59b4ca4b0"
+    },
+    {
+      "path": "crowd.ts",
+      "bytes": 18448,
+      "sha256": "1b955b380b80ae41532ac22d73cf3b167eb7c5dd485eff2c22de70bb0055c079"
+    },
+    {
+      "path": "cup-asset.json",
+      "bytes": 249,
+      "sha256": "8974637f124a0429d52bad7b160961382a58e64a6404e20b6e178b5ec5d64f72"
+    },
+    {
+      "path": "curtain.css",
+      "bytes": 560,
+      "sha256": "2dc81047c35d4178fc51101c0f26228f59b651174f3547a7281218d2da405b01"
+    },
+    {
+      "path": "face-handoff.ts",
+      "bytes": 639,
+      "sha256": "38341c64d203692e1aaa20b7c830fdb98555e7a8dab5d0833e4ed93836502f3b"
+    },
+    {
+      "path": "feet.mjs",
+      "bytes": 3816,
+      "sha256": "844a4cec42ce75a934c2d56aaf552d9f66a5bc2c0c8b8af3df4f05417f2c3fdc"
+    },
+    {
+      "path": "frame-proof.ts",
+      "bytes": 2761,
+      "sha256": "5a81743fb031e8c7508a82d201d15fec1c2a0fc1b2c9041975ae80c2b541404d"
+    },
+    {
+      "path": "head-fit.ts",
+      "bytes": 1944,
+      "sha256": "35aea2a21d74989624842ec24d82ddabb98400794e93f67494bdb62427a7f4f0"
+    },
+    {
+      "path": "head-profiles.json",
+      "bytes": 769,
+      "sha256": "677c36fc2633f1db21cb126f4c5158bff17ac8e54dccf2ae6d5f19d641a0edd5"
+    },
+    {
+      "path": "host.ts",
+      "bytes": 37449,
+      "sha256": "6d99d6fc1a80ac140f2e4a2b25fc1a8462449f5de10a560deb997ad6ff081fa2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 754,
+      "sha256": "c1d0f88bb817835b32bb65c291468ce068cb227c4e01e19b6070bdc5e839ac37"
+    },
+    {
+      "path": "inherited-r4/game628-backstreet-camera-20261127/sole-contact.ts",
+      "bytes": 2144,
+      "sha256": "a2fdbeee3c61baf62d141fa7d6c12e679945d351db3f4b1c3d40085c7d01aea8"
+    },
+    {
+      "path": "inherited-r4/game628-cat-turn-20261121/apollo-two-bone.mjs",
+      "bytes": 3330,
+      "sha256": "4c7b3c58e4de123d2fa4b9deaec42bf6bd34811b5d5f98116470d19a856b1249"
+    },
+    {
+      "path": "inherited-r4/game628-player-foot-ik-v1/foot-inspector/pavement.mjs",
+      "bytes": 3750,
+      "sha256": "ccadcb7acc5b5b25e6e8896ede87bfb036897c322dbc7f2821e8d67e8b0f3b0e"
+    },
+    {
+      "path": "inherited-r4/game628-player-foot-ik-v1/transition-candidate/heel-contact.mjs",
+      "bytes": 7945,
+      "sha256": "3cd92f9aa99fdbd826025c6d9ecb0ce674f8270bc1236d7ee3009efab551a658"
+    },
+    {
+      "path": "inherited-r4/game628-player-foot-ik-v1/transition-candidate/sole-edge.mjs",
+      "bytes": 1603,
+      "sha256": "8c3e8bae3c545053a175b67131e700aa715efcf8eeb257dbfbf42c8394920f63"
+    },
+    {
+      "path": "inherited-r4/game628-player-foot-ik-v1/transition-candidate/transition.mjs",
+      "bytes": 14644,
+      "sha256": "02603224ad7befacb7f849040a733b56f16c3793914f875999f4410fe18eabb9"
+    },
+    {
+      "path": "inherited-r4/game628-player-run-20261126/run-ground.mjs",
+      "bytes": 1192,
+      "sha256": "4339fddcc7c9b879653f76e86ec6df4fdcfb89f451f173e827840dfd956e6a2c"
+    },
+    {
+      "path": "life-runtime.ts",
+      "bytes": 5984,
+      "sha256": "29bcc5cd2cbd87a4853361debf96f4b9ebf0d6913f90a83fa6222ca6f040a663"
+    },
+    {
+      "path": "locomotion-build.mjs",
+      "bytes": 2580,
+      "sha256": "82f4f7dbe354f02465df7c6e8c32e4dcbd99c1170f83d7d685935d24328b38f4"
+    },
+    {
+      "path": "main.ts",
+      "bytes": 14567,
+      "sha256": "34746f1e3188f90fe92f1be24d6d791ac013f0203f1a030f2fb1fa8076a4f1e7"
+    },
+    {
+      "path": "morning.json",
+      "bytes": 1347,
+      "sha256": "909fa6993e25053e0498eed7ba2d63efa29fe78142e84a2fbe7f058a4a2dee36"
+    },
+    {
+      "path": "morning.ts",
+      "bytes": 15462,
+      "sha256": "21bdc06fba3ac4243ac0eb567aceac5ccb384ea6faed7fdbddf1538256b86d64"
+    },
+    {
+      "path": "mount-cup.json",
+      "bytes": 995,
+      "sha256": "303956388eafebb65575817b3a351ddb804d63356d811f882dedb8c6387e515d"
+    },
+    {
+      "path": "planner.v0.json",
+      "bytes": 5285,
+      "sha256": "e5d0cdce5bc3fe1c88ad9755338143d68ec5f03f8605064e718bc68661040c2b"
+    },
+    {
+      "path": "play.html",
+      "bytes": 1488,
+      "sha256": "0e415690a6eeb171f459e0e93f05308f6dec031a7c0a7f1fd5e4244a914f2d57"
+    },
+    {
+      "path": "player-presentation.json",
+      "bytes": 1334,
+      "sha256": "b4a16f7298e46b5b6b32ae128fbedea6264c15fc4b17333772c6e88b614bdb41"
+    },
+    {
+      "path": "profiles-r3.json",
+      "bytes": 1468,
+      "sha256": "3dabf649124227e03685fe9019f7c248ac085d2ca5aa3045db3f249677e622c3"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0000.gltf",
+      "bytes": 1155449,
+      "sha256": "17bb2f716dc81f87b8112768b4e690acf659abb1cef79bc6dc5648b3c34f7749"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0001.gltf",
+      "bytes": 1155450,
+      "sha256": "f4c778799485f080f489cdad56da902cb14541cf6ae3d1ee3a58ffc9cbe69358"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0010.gltf",
+      "bytes": 1155443,
+      "sha256": "468f04a6317d4be6b083372d32550cc50e3d0d0ac1c93bf0899178e08178fdb2"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0011.gltf",
+      "bytes": 1155444,
+      "sha256": "db0c2304e972a9688027d850ce14c9af4f83c823b14f9416c0afa1a241dc4328"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0100.gltf",
+      "bytes": 1155459,
+      "sha256": "06cacbb1e3405695859ed9cba3d1ade0adfbb45722323b067839e2969e9b8f4b"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0101.gltf",
+      "bytes": 1155460,
+      "sha256": "227ad93db5a502af7d2d289e806d075df494cce55759d6b4c778cf6cfa8e7f8f"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0110.gltf",
+      "bytes": 1155453,
+      "sha256": "33b893984eb4ef176a14f6fbbf89ee612077188846e2d978b8c6b65e2532a4ef"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0111.gltf",
+      "bytes": 1155454,
+      "sha256": "d97e22021415f008e8e1909af4518901b17af4b24464793db01f588c27e6a713"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0200.gltf",
+      "bytes": 1155463,
+      "sha256": "868a099f2325323acab76cab1bed094644f1fa0d22daf9297fc5dcd279d15b54"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0201.gltf",
+      "bytes": 1155464,
+      "sha256": "7a3c9c6291f232874906d1234880e526388d8643ec2cbf5e3f788358d06ec444"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0210.gltf",
+      "bytes": 1155457,
+      "sha256": "1b0366b765004271c62b4ba6bc1702e151d3901a000705c6b0bed760a786b58a"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-0211.gltf",
+      "bytes": 1155458,
+      "sha256": "5498429eb261450a35e3cd56112bac9891f44a32c05f5cb25744f99e299a694b"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1000.gltf",
+      "bytes": 1155449,
+      "sha256": "1b9afb862e42f1740f2f77476d0cdc80ec17867cb88726fe9d2b41198b0ee6c2"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1001.gltf",
+      "bytes": 1155450,
+      "sha256": "39825852f2bbd0201eb7df2135e3929149f145af70c006ff7ab643ed196c2a32"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1010.gltf",
+      "bytes": 1155443,
+      "sha256": "5f06dd6c0959d0c181edcb2d9006fd6a31fd7c4ce21f5e22eef1514e377e367c"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1011.gltf",
+      "bytes": 1155444,
+      "sha256": "a6350c92b25c123eaec34a69415845c5e15ebc2e3631eb6dc3ca2e402e14ab06"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1100.gltf",
+      "bytes": 1155459,
+      "sha256": "4dce839946e258e03bc3ac0bcf0be34bf4cf913176d733149d12521993a11923"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1101.gltf",
+      "bytes": 1155460,
+      "sha256": "5448dc51197d672c27ceee65ab08dedec76237ba1fad9e6f080ed98e39bfeb7c"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1110.gltf",
+      "bytes": 1155453,
+      "sha256": "c9b5c0291a89b4436318b34b3b31bb3881d740af9d814cd6f3835573b384abca"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1111.gltf",
+      "bytes": 1155454,
+      "sha256": "f706fd61174ac1d83964b42695a2f7c583855bde141247c859768e055b4f508e"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1200.gltf",
+      "bytes": 1155463,
+      "sha256": "b0ccd201cae0e5b9ee938092f5b64ca7e5f26a720abcaa5631e5fac5ae006103"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1201.gltf",
+      "bytes": 1155464,
+      "sha256": "8949794aabd327c40f490adaa800eb5a966c98011b1baa1a449b38fa5120fe14"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1210.gltf",
+      "bytes": 1155457,
+      "sha256": "cf0399839233e9e670da93818e43122f782a09889f92a7e5cdbcf6ff705808e4"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-1211.gltf",
+      "bytes": 1155458,
+      "sha256": "03675e6fa98152728f12a3998aaa4ba3ce82fadf57afecd603c4a818ee7b9c3c"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2000.gltf",
+      "bytes": 1155449,
+      "sha256": "6d7ef8bc668d1aa37261a5ff0de6bcb8f1d8aedde16331e28b254bc04995c672"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2001.gltf",
+      "bytes": 1155450,
+      "sha256": "e52e6f2a8936b2274cd4e981331c4b5fee1db7abc40d36b49d4ff373c625a5a4"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2010.gltf",
+      "bytes": 1155443,
+      "sha256": "1f69eeef7ead501561bb7688b77cee24a21a665538fbc56253b82429025cc824"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2011.gltf",
+      "bytes": 1155444,
+      "sha256": "51c92c1d59305c20826c3464eebc1031e3539680f396de873288f10856bf038d"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2100.gltf",
+      "bytes": 1155459,
+      "sha256": "1a791b6a07c54f26b188eba872b3b03c9bd28a169bc9a7c86857819925fad01e"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2101.gltf",
+      "bytes": 1155460,
+      "sha256": "f8fd17ae84ec058c9374314c31e6b51429da935d1574addd72252d1438f2e25c"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2110.gltf",
+      "bytes": 1155453,
+      "sha256": "9367421ef5b7745ffef0c0403e3c54d3aba9f146b477b6c73a571dcd6736263f"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2111.gltf",
+      "bytes": 1155454,
+      "sha256": "8de9680d0b0b454a5944d6c13f40abec5b9f19529c7ac8720f49fca13c5c090b"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2200.gltf",
+      "bytes": 1155463,
+      "sha256": "4f68e2ce9e8ed6ef609ac626d2884b3e8cfa81791d48b495b15e75107735a23f"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2201.gltf",
+      "bytes": 1155464,
+      "sha256": "4b6097ca6f7ca9bc8665a36a1a4750730987e3bf4fb95eb852ecbda29296e9f0"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2210.gltf",
+      "bytes": 1155457,
+      "sha256": "12a3e5f672bb7e2d9051064a2ee08d4440b8f6c8f2bd3b505853270c04eee55f"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/avatar-2211.gltf",
+      "bytes": 1155458,
+      "sha256": "0d2f930af759b3116dac7d815c179843eae192f9da7038ee3fde00086251b7d5"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/contact-cup-00.gltf",
+      "bytes": 200275,
+      "sha256": "d488d246132cfb45010eb4a4eaacbcc6c3b0968631e085421248a731306c9876"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/contact-cup-01.gltf",
+      "bytes": 200277,
+      "sha256": "c6492ce36716f3e8f538f82f0baa3ff2fcd950f7a27086a0cbf6bbcce5a42197"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/contact-cup-10.gltf",
+      "bytes": 200285,
+      "sha256": "9275d6daa9227044bec31b9014b23f32d39d5c4f25e130e11c52a2901ff7df02"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/contact-cup-11.gltf",
+      "bytes": 200286,
+      "sha256": "90f09fc4141c0083f2d5d68f2b403168aff91e454622f82ee676e23e387bfc06"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/contact-cup-20.gltf",
+      "bytes": 200291,
+      "sha256": "1cff5b6963807224581c7ef3c55a947675d50c3f634470e28441f31c8aa816a8"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/contact-cup-21.gltf",
+      "bytes": 200287,
+      "sha256": "37cdaa0291e140c99335f9914a8100d57d49af02ae5139c8e82fc5625ae614fd"
+    },
+    {
+      "path": "public/appearance-preview/art/face-studio-20261120/street-motion.bin",
+      "bytes": 1067148,
+      "sha256": "e082c64587ca96486718024e63807be77a182faddb0887fd753ced4a0342069c"
+    },
+    {
+      "path": "public/appearance-preview/avatar-ui-assets/editor-Dse0avrF.css",
+      "bytes": 3516,
+      "sha256": "9102d2f030501fdc8a3f287c4dbc213342759035f8724627d692e9856772548e"
+    },
+    {
+      "path": "public/appearance-preview/index.html",
+      "bytes": 568,
+      "sha256": "e7b370b0b6754c322382db3b6664e60e84f577ec9ebb038bb116577d76704499"
+    },
+    {
+      "path": "public/appearance-preview/scenes/avatar-studio.json",
+      "bytes": 539351,
+      "sha256": "6e800dcb0581f4d7bb45a3c56d8307715d8efc3ebf6010d3772e276c9c153fa0"
+    },
+    {
+      "path": "public/appearance-preview/scenes/hands-lab.json",
+      "bytes": 14241,
+      "sha256": "ef7d844fa401d9ea1c3fe5ad4b1561215240dc4af4bd661d8d788ee5adfaf319"
+    },
+    {
+      "path": "public/art/bakery.glb",
+      "bytes": 7151740,
+      "sha256": "b1b1ee3a3d00015b22bd43aa9787d5e6a6060a78d52d12d80f981e409b6f46f6"
+    },
+    {
+      "path": "public/art/bench.glb",
+      "bytes": 29808,
+      "sha256": "8c9666d2e46f6f11710a5bf62275750c7eb799e2ba4ac2954a19c14de946b5b5"
+    },
+    {
+      "path": "public/art/catcafe.glb",
+      "bytes": 7589476,
+      "sha256": "b4643f632c2cb019001170e6fd12ae929a84d4ac7280f9b45c12525d3c020348"
+    },
+    {
+      "path": "public/art/face-studio-20261120/shared-body.bin",
+      "bytes": 1235752,
+      "sha256": "71985acc71f82dafa0943a7caff55ee225887ec57bb4602136bdbf8479138867"
+    },
+    {
+      "path": "public/art/game628-k-props/k-market-crate-green-apple-only-v1r1.glb",
+      "bytes": 727500,
+      "sha256": "643357c3a59550fac2fcda680f5320c15c378ab9ba141a151473d5e920737417"
+    },
+    {
+      "path": "public/art/game628-k-props/k-potted-bush-narrow-fixture-v2r1.glb",
+      "bytes": 185064,
+      "sha256": "554590e691b32c3bf3866a74df57c0c451c6e83df58b4ea9722242a17c1d3c87"
+    },
+    {
+      "path": "public/art/game628-k-props/k-stool-v2.glb",
+      "bytes": 210900,
+      "sha256": "3a44304f35af9212fd59f549ea75ff9d9174af84b2f13b14740ab582a97a423e"
+    },
+    {
+      "path": "public/art/grocery.glb",
+      "bytes": 9327152,
+      "sha256": "bfaa7f659fe57e40cf7c044672f39a628a392da1dee97f2548259a4bc626099b"
+    },
+    {
+      "path": "public/art/home-baked-look/exterior-card.jpg",
+      "bytes": 387996,
+      "sha256": "a8496857bbf89874d67b89dc56a1fd6bb32cad890f26f47c0b0930de759fec48"
+    },
+    {
+      "path": "public/art/home-baked-look/quiet-oak-cabinet.glb",
+      "bytes": 399992,
+      "sha256": "3d821acc8267dbb34ce3f909d1cb6a3880218aeb91c584834b90789b3e14f81d"
+    },
+    {
+      "path": "public/art/home-baked-look/woven-cream-sofa.glb",
+      "bytes": 586612,
+      "sha256": "49bceaa440927dbd2bff7fea37a842f574c9298b03f500026410173cf9103479"
+    },
+    {
+      "path": "public/art/home-placement/k-home-blue-ceramic-cup-v2r1.glb",
+      "bytes": 63664,
+      "sha256": "0d9154a54658c29d04a71c9a95ed60ce2857b882dd90e6aa8e4dca3ecb652587"
+    },
+    {
+      "path": "public/art/home-v2/k/k-home-doorway-wall-v2-anchor.glb",
+      "bytes": 16580,
+      "sha256": "27c8ca4b44916d97abc06f287d0d4cfecdec056ef3c89bb06005700b8889c420"
+    },
+    {
+      "path": "public/art/home-v2/k/k-home-green-house-door-v2r1.glb",
+      "bytes": 62392,
+      "sha256": "ee9f0d1117e041239f996840e18e6a7c44170c3a28c766bf3806036b157d7e6f"
+    },
+    {
+      "path": "public/art/home-v2/k/k-home-solid-room-wall-v1r1.glb",
+      "bytes": 9072,
+      "sha256": "b7e011c1fffa9fd3aacc68bf7184045c06d67eb7d7984cc6c5262246883bda79"
+    },
+    {
+      "path": "public/art/home-v5/k-home-botanical-painting-v4r1.glb",
+      "bytes": 75332,
+      "sha256": "4239c8f5fe75ca2c434ab802b4c2ac0f8d4d36190d3e1caa66035894e48ca9ef"
+    },
+    {
+      "path": "public/art/home-v5/k-home-cream-fridge-v1r1.glb",
+      "bytes": 74164,
+      "sha256": "f80c15a12bbe6de33f4e4f7c6bd2d8df28d387747d30e5673ef656980141ff08"
+    },
+    {
+      "path": "public/art/home-v5/k-home-cream-wood-sofa-v4r1.glb",
+      "bytes": 285936,
+      "sha256": "8b9a65864dfc578c1eea1fdeb04dcf7548f022cd259c9f726454d1e3d2baab39"
+    },
+    {
+      "path": "public/art/home-v5/k-home-daisy-pot-v3-compactr1.glb",
+      "bytes": 412844,
+      "sha256": "6d11db7a15c163acf7ce918cf72933d6572a5ab2ac76cdf1525632648a2bdf5e"
+    },
+    {
+      "path": "public/art/home-v5/k-home-florist-workbench-v3r1.glb",
+      "bytes": 144804,
+      "sha256": "4ecea6592e308890aa71492c4a41b2da0c11eccea72fe570287d2fe09acaa0ec"
+    },
+    {
+      "path": "public/art/home-v5/k-home-green-pendant-v2r1.glb",
+      "bytes": 45980,
+      "sha256": "c8c72ea676187a281231fdc3e654457b977cda045eff6e5564d3b32184a14d40"
+    },
+    {
+      "path": "public/art/home-v5/k-home-kitchen-counter-v4r1.glb",
+      "bytes": 181028,
+      "sha256": "62a6af1b40213d0268e5a3a1e93ecd1f1e0f0d5e8b79d022f69c5b63f2be89d1"
+    },
+    {
+      "path": "public/art/home-v5/k-home-kitchen-range-v2r1.glb",
+      "bytes": 228864,
+      "sha256": "7080ee0fce97059e907836607a4ca34f6b4ff779f070208648f5c9be34022da8"
+    },
+    {
+      "path": "public/art/home-v5/k-home-kitchen-sink-v4r1.glb",
+      "bytes": 196340,
+      "sha256": "7ce67953cb2b75979ac62c3549ac65e9a279f0f312c9c4a9ee4ae1f207af9538"
+    },
+    {
+      "path": "public/art/home-v5/k-home-low-wood-cabinet-v4r1.glb",
+      "bytes": 255576,
+      "sha256": "e707e2239425dacfdcea8e7399ff0f91525a98bd18d91faeb3eebae498bd922d"
+    },
+    {
+      "path": "public/art/home-v5/k-home-round-wood-stool-v3r1.glb",
+      "bytes": 83368,
+      "sha256": "f7e22804e5d1d0dc2fc433595f964e764078157c09c2577952e72fe443343d46"
+    },
+    {
+      "path": "public/art/home-v5/k-home-wide-green-window-v4r2.glb",
+      "bytes": 161788,
+      "sha256": "1f7f1326118bfb5bbc3a8920a86f3e895d81b6379c0728221ef13c84a788cb84"
+    },
+    {
+      "path": "public/art/home-v5/k-home-woven-rug-v4r1.glb",
+      "bytes": 236200,
+      "sha256": "813b00668762d42b6b776ceeee2df64a6bb389f355c3db1ee049610c68bc72fb"
+    },
+    {
+      "path": "public/art/home-v5/slot-outline.png",
+      "bytes": 1465,
+      "sha256": "860ae37e74f448179d69fedb5b1c290450436d96f6ea5e72a16671242f8868ff"
+    },
+    {
+      "path": "public/art/home-v5/window-light-r4/baked-oak-workbench.glb",
+      "bytes": 533612,
+      "sha256": "4815f93e83dbd834556184e7a9eef86ed62d507cd922ce21f2ed8b05b039086b"
+    },
+    {
+      "path": "public/art/morning-baker.glb",
+      "bytes": 1084348,
+      "sha256": "8b576e90b7d617246b1321ed1a513eab857ba2dae79edc62e6bfa12b9c1c4f18"
+    },
+    {
+      "path": "public/art/morning-driver.glb",
+      "bytes": 1430532,
+      "sha256": "f0a40c557d7a54019d2eb2c0374e23bd8d96c8f825d85747bfa8b3f3865cd68a"
+    },
+    {
+      "path": "public/art/noodles.glb",
+      "bytes": 9003348,
+      "sha256": "227e7efcc95cefc2d1ce7accb57426166bfef5ee318448a7499ca579fb116fcc"
+    },
+    {
+      "path": "public/art/planter.glb",
+      "bytes": 149376,
+      "sha256": "2be54d715825407510413b8bbc9bacc23c29502ce1a3b3a1d19dd193966afee0"
+    },
+    {
+      "path": "public/art/r2/bay-window-house.glb",
+      "bytes": 102316,
+      "sha256": "f5a14701335cf16c04b96a297c32861c4922f1f95e53a9daa2d32444fb264a1c"
+    },
+    {
+      "path": "public/art/r2/brick-stair-house.glb",
+      "bytes": 101100,
+      "sha256": "93c25035a8310d4e8676f232a159a2a000cf57e2b251a80e783d6752bae609d9"
+    },
+    {
+      "path": "public/art/r2/ceramics.glb",
+      "bytes": 152804,
+      "sha256": "dc4d4c04c7dc5b20e176393a7b17e3fd664105373a147d85325829c675d6e2f8"
+    },
+    {
+      "path": "public/art/r2/chess-yard-house.glb",
+      "bytes": 59104,
+      "sha256": "6e45cede09dd528b7ba03fe76be1de1ee1bffeddad9ba4712c99afbcac0dd87a"
+    },
+    {
+      "path": "public/art/r2/cloth-merchant.glb",
+      "bytes": 200528,
+      "sha256": "854d833e1dda73931292ce7af0978b11ae33533a99cf0eedf0aa77c9a5fdd95e"
+    },
+    {
+      "path": "public/art/r2/courtyard-sewing-house.glb",
+      "bytes": 65028,
+      "sha256": "477d78ff363f26f222c68f0f833948b578b73b0921afe8270f5eaed6be229cba"
+    },
+    {
+      "path": "public/art/r2/east-courtyard-home.glb",
+      "bytes": 101088,
+      "sha256": "9efbd2dd43a7bee9bb19c31b4b5d5ec0f4dd725ee899fad4dfe095f2334dcc9a"
+    },
+    {
+      "path": "public/art/r2/east-end-gabled-home.glb",
+      "bytes": 59088,
+      "sha256": "aeaff2864da12cef4b62c985b4e7f2f812612fb16a6103b2c1975aa6c552bb55"
+    },
+    {
+      "path": "public/art/r2/east-grocer.glb",
+      "bytes": 130012,
+      "sha256": "6f666a9dccb5bc5041758dee09b3eabe18f0fdb48fe4bc677b8b22fdb2583f28"
+    },
+    {
+      "path": "public/art/r2/end-mews-house.glb",
+      "bytes": 59052,
+      "sha256": "1073253427f2b417284f4d143b25a89b6f7107def8967190c166f68d20d12642"
+    },
+    {
+      "path": "public/art/r2/end-notions.glb",
+      "bytes": 92788,
+      "sha256": "65d09d9d24ab125c2b0b974038b076525b75d3096f6fff0245e30384fffaf1db"
+    },
+    {
+      "path": "public/art/r2/florist.glb",
+      "bytes": 116076,
+      "sha256": "275d7e361b23837f48bb3fa2dbf75fb0d90a446a81f85143244fe1ec602b88b7"
+    },
+    {
+      "path": "public/art/r2/frame-workshop.glb",
+      "bytes": 100484,
+      "sha256": "aaa29e34026edfc9eceff5cc196ff959647c909c97187c86c20c315baa895154"
+    },
+    {
+      "path": "public/art/r2/garden-corner-house.glb",
+      "bytes": 64996,
+      "sha256": "5dcfb2680cae3498921610c74fca91fe8a0a6ce80a439ceb05b2ce124acb2816"
+    },
+    {
+      "path": "public/art/r2/long-eaves-house.glb",
+      "bytes": 92820,
+      "sha256": "d86f07be3c6f1b2c9ce9b362d89dc49b088a88fcf227c52df571458eaadc6ee1"
+    },
+    {
+      "path": "public/art/r2/orchard-house.glb",
+      "bytes": 65028,
+      "sha256": "c4faf379938b0888045058a7f4edff4b1795304f1fe6b36d8054903b0a580415"
+    },
+    {
+      "path": "public/art/r2/plaster-row-house.glb",
+      "bytes": 92820,
+      "sha256": "ead8019e927e48dcdcbe7ce0944375cb0f3f4bb8de90a05f7bb6d1d5b728e965"
+    },
+    {
+      "path": "public/art/r2/r2-asphalt.png",
+      "bytes": 208503,
+      "sha256": "0333d214c6d4096b8708bd6758aad0d9c775544fb6cf35a7ba0986657c38197e"
+    },
+    {
+      "path": "public/art/r2/r2-flagstone.png",
+      "bytes": 176201,
+      "sha256": "1c1e89961ba47bec14430654fc282028f803e79d1233840bdad9912b8728be96"
+    },
+    {
+      "path": "public/art/r2/r2-rear-setts.png",
+      "bytes": 175944,
+      "sha256": "68d126f3c88a7ed25d73b6791dd7f62cda2aa4cc7cb8d60617d41079a7c5e90d"
+    },
+    {
+      "path": "public/art/r2/stationer.glb",
+      "bytes": 98164,
+      "sha256": "890bef4eb89e964eb9c28de8ab6cf85a46c98d8271381326efa397d2b403a407"
+    },
+    {
+      "path": "public/art/r2/tailors-corner.glb",
+      "bytes": 158740,
+      "sha256": "9d2f44070ab3f38cf3bb216b6f97d36417fd6ab770bbe8bc9fcdda7e0a0e08f1"
+    },
+    {
+      "path": "public/art/r2/tea-pantry.glb",
+      "bytes": 192004,
+      "sha256": "5363f9314b0e4760ce092e81bc33404307f7eacfb0e7300b176fd020af652139"
+    },
+    {
+      "path": "public/art/r2/west-gabled-cottage.glb",
+      "bytes": 59096,
+      "sha256": "5429fdf6cece4be25ef38aa9d49d81b73152077d64bccc4f2846d047118220df"
+    },
+    {
+      "path": "public/art/r3/chess-yard-house.glb",
+      "bytes": 82032,
+      "sha256": "1a41945e1fea5815a4d07b5ecaf72ee51f4535d0581a635cda8ca282021661a5"
+    },
+    {
+      "path": "public/art/r3/cloth-merchant.glb",
+      "bytes": 175604,
+      "sha256": "0e1900616bc98b02041ee4381a26772daf310c4351af6f4d211c1d20f84fefb6"
+    },
+    {
+      "path": "public/art/r3/courtyard-sewing-house.glb",
+      "bytes": 74280,
+      "sha256": "30265353519b05b52dde63a4ae313d5a05d38181d257bcf48c9c58076c6051a7"
+    },
+    {
+      "path": "public/art/r3/east-end-gabled-home.glb",
+      "bytes": 66404,
+      "sha256": "a71ee24aec3efd63ca089ad04447b2f9082b1970e5c39964e25cd0534acca9f5"
+    },
+    {
+      "path": "public/art/r3/end-mews-house.glb",
+      "bytes": 82112,
+      "sha256": "84e0e613839ba389f641667483770725d37c4c2f55aa470a0453395e8a391eb8"
+    },
+    {
+      "path": "public/art/r3/florist.glb",
+      "bytes": 247416,
+      "sha256": "6200369a137e8c7825dc646546135a12eaa8add11708519956ce60a5299c9b31"
+    },
+    {
+      "path": "public/art/r3/orchard-house.glb",
+      "bytes": 73304,
+      "sha256": "eef68c32398fb34d4047420d9aa110d612105c83f878b32a0dcca1a0b2ddf339"
+    },
+    {
+      "path": "public/art/r3/stationer.glb",
+      "bytes": 99304,
+      "sha256": "82d5f8c99efbb4c28aec8fc2ad3c9142a5f30eb82ca4a88fd8332117a37d0f0b"
+    },
+    {
+      "path": "public/art/r3/tailors-corner.glb",
+      "bytes": 121164,
+      "sha256": "0fa56b245e8ecd97567861ffc0f1a219b939666476db9bc2b1d8ee7262a64eec"
+    },
+    {
+      "path": "public/art/r3/tea-pantry.glb",
+      "bytes": 252032,
+      "sha256": "22bb536de6bab361b98aa88c3dde59a3af08698456feeb61dc778d835b742809"
+    },
+    {
+      "path": "public/art/r4/cloth-merchant.glb",
+      "bytes": 164732,
+      "sha256": "282d6512bc72bce1c21949b534d06d8183a1e9cf4a09d980236c4c06868f32d7"
+    },
+    {
+      "path": "public/art/r4/frame-workshop.glb",
+      "bytes": 97632,
+      "sha256": "33ba5740054b13fde73b6fd59c3f0daca7ac18a61f0ba2a677da026341910b93"
+    },
+    {
+      "path": "public/art/r4/tailors-corner.glb",
+      "bytes": 132892,
+      "sha256": "754dca5c3f39090eec6012cd6094126e7a3539328448280d8cdb16169f73039a"
+    },
+    {
+      "path": "public/art/r4/tea-pantry.glb",
+      "bytes": 225308,
+      "sha256": "0e66909220c956b50f3dd1c1d72e0d37eb8283f2fd664a1e3bf1bf482b11d874"
+    },
+    {
+      "path": "public/art/repair.glb",
+      "bytes": 8092100,
+      "sha256": "f6d405c37889268a0ae49f6216d3828bd1ce3e5a1d892807735afa91ec5b20b9"
+    },
+    {
+      "path": "public/art/resident-look-1.glb",
+      "bytes": 1430536,
+      "sha256": "01701a898200f543cf5b0cd797a2974a0992bd39ca728da54c5d09d59ceae7fa"
+    },
+    {
+      "path": "public/art/resident-look-3.glb",
+      "bytes": 1430540,
+      "sha256": "8fed7b10656fe45eaa46027ac40f63a7500817509848c9fa89166af7530ed568"
+    },
+    {
+      "path": "public/art/resident-look-4.glb",
+      "bytes": 1430532,
+      "sha256": "de24e842af94a3b07315746199f5415508195ad570b9f07e9de9e7a20136508a"
+    },
+    {
+      "path": "public/art/street-performers/traveler-martial-title-faces.glb",
+      "bytes": 2592080,
+      "sha256": "d3e094729ca829f6f905756d49713f5183bd3b2e87315e00ad48772d8a218e4a"
+    },
+    {
+      "path": "public/art/town-bus-crowd.glb",
+      "bytes": 3329808,
+      "sha256": "e9b9e7ddfa59781c4dab3b7cbc0e49a608a8022d95507aef2ac1bc76f628dd94"
+    },
+    {
+      "path": "public/art/town-bus.glb",
+      "bytes": 3329788,
+      "sha256": "27a7c76e2ebed698f3b1953e499fc1acac0e77628f600b7f287be7d0aece4bc4"
+    },
+    {
+      "path": "public/art/traveler.glb",
+      "bytes": 2318488,
+      "sha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3"
+    },
+    {
+      "path": "public/art/tree.glb",
+      "bytes": 44056,
+      "sha256": "3f707faf264f7d4cfcc28b356bf92317ba87eef398c9e6be2a675188b55a34b1"
+    },
+    {
+      "path": "public/art/unified/bakery-details.glb",
+      "bytes": 279412,
+      "sha256": "5c29ff3afa9ff538b6625f0bdd9379560217682b213e3925e0e984138ba15d6a"
+    },
+    {
+      "path": "public/art/unified/bakery-main.glb",
+      "bytes": 7057248,
+      "sha256": "0c1444a1a85c38f329abf0584c730dd92c3c46129661f453471081fda50b0a45"
+    },
+    {
+      "path": "public/art/unified/catcafe-details.glb",
+      "bytes": 39344,
+      "sha256": "6e32bb08c9b9c6bf0f38969dbafb20821bf1eaa703e69c2857905c3fe03b2b59"
+    },
+    {
+      "path": "public/art/unified/catcafe-main.glb",
+      "bytes": 7142148,
+      "sha256": "69068a17f0f5101e07006387b6b057440e0a7ddc03a9b46b9360a8db5ebc58dd"
+    },
+    {
+      "path": "public/art/unified/grey-green-porch.glb",
+      "bytes": 157276,
+      "sha256": "01b231747c12f00fd941e29f734ad2a40abb99578f3c271f7d98fcd4505ec2e1"
+    },
+    {
+      "path": "public/art/unified/grocery-details.glb",
+      "bytes": 96092,
+      "sha256": "2d07eea78f74de918e0fe07a60356bd5d1be9d31478a5aef24f80bd00b13bb7f"
+    },
+    {
+      "path": "public/art/unified/grocery-main.glb",
+      "bytes": 9027156,
+      "sha256": "9f926d44b09927f4acb1e68bd7eb632b9a5f2cea37aade6536a9053c66ea1f31"
+    },
+    {
+      "path": "public/art/unified/noodles-details.glb",
+      "bytes": 238460,
+      "sha256": "1c7967aaebe3340d9d44b76ead97ad58a8426b6527ff2e3f6e150eb137c84a3e"
+    },
+    {
+      "path": "public/art/unified/noodles-main.glb",
+      "bytes": 8881340,
+      "sha256": "76b5fae9ed7b0e7ff7eccc7f02aef1f85eee2080099493d6e0d036130f20cc78"
+    },
+    {
+      "path": "public/art/unified/repair-details.glb",
+      "bytes": 98804,
+      "sha256": "5da494c077280e772c12c1ccad0e9f8c15886025b62e3eebf5709a24103b01c1"
+    },
+    {
+      "path": "public/art/unified/repair-main.glb",
+      "bytes": 7978520,
+      "sha256": "b0e61c6a1e5b45d70ee2dc3ce63c274e6fb3f2493a3b55004d62e07092bc589f"
+    },
+    {
+      "path": "public/art/unified/warm-brick-sill.glb",
+      "bytes": 254276,
+      "sha256": "da9e1ad70585b01b042ba481f531619e9991abd88d208115e6aaa0fbc1e61d9e"
+    },
+    {
+      "path": "public/asset-provenance.json",
+      "bytes": 8850,
+      "sha256": "4fbe6265624f730fe5330b1b4c17f1c471bd26eb5a377a25d532007180b28b09"
+    },
+    {
+      "path": "public/blocks/town-block-00.json",
+      "bytes": 17728,
+      "sha256": "917a605eade998eb99f79bc27d4aabed7506a3eb6406f2c188d2ef6e73953c33"
+    },
+    {
+      "path": "public/blocks/town-block-01.json",
+      "bytes": 11676,
+      "sha256": "f452c8b134e382475fb83d0eda1055ee59ede9c35227ae5d5bc88b2295d928b9"
+    },
+    {
+      "path": "public/blocks/town-block-02.json",
+      "bytes": 25364,
+      "sha256": "565a53a4314730bd06e80472316a8b969dce2ad3232cdb7aeb61798d5865b634"
+    },
+    {
+      "path": "public/blocks/town-block-03.json",
+      "bytes": 12817,
+      "sha256": "cf27ad9d0f473203eb30eec6ba8b370592750182f6baf0376088f14caa9f67db"
+    },
+    {
+      "path": "public/blocks/town-block-04.json",
+      "bytes": 28288,
+      "sha256": "6122108c4515cf89a29c05bae7e3448dbba8ea3a9010490a118ba171fccf4a95"
+    },
+    {
+      "path": "public/blocks/town-block-05.json",
+      "bytes": 1133,
+      "sha256": "458d0c7c492179b188810980264541dcebf7fed44c9096316e8d2828e67744ad"
+    },
+    {
+      "path": "public/blocks/town-block-06.json",
+      "bytes": 436,
+      "sha256": "8287732af2096552a735a387fd133eb8cad679a268feb1269d6db33aef250cf4"
+    },
+    {
+      "path": "public/blocks/town-block-07.json",
+      "bytes": 436,
+      "sha256": "523b1f793a2593362955a0171735b563925fee0f4c71e5b3a7a80553dd7bd9a4"
+    },
+    {
+      "path": "public/blocks/town-block-08.json",
+      "bytes": 436,
+      "sha256": "2b918c3edf9b40d92fd986c9dd5631050ebe7389b1bdbcfe1b2e21183297ab73"
+    },
+    {
+      "path": "public/blocks/town-block-09.json",
+      "bytes": 436,
+      "sha256": "f1a39a2b55d48a7328f7f6357b11908b05a7941b6c2bf271c3e4776d7a02cfe7"
+    },
+    {
+      "path": "public/blocks/town-block-10.json",
+      "bytes": 436,
+      "sha256": "b9be39369f783ad694eba087e5ae8eb636624eee5e5e5adbbdbd5c3888561108"
+    },
+    {
+      "path": "public/blocks/town-block-11.json",
+      "bytes": 890,
+      "sha256": "e96eb97465b8cef2feb63324c7706e04ec0ef9899d32404f737f672ca9eaaf19"
+    },
+    {
+      "path": "public/blocks/town-block-12.json",
+      "bytes": 890,
+      "sha256": "ccf4f725ac2ff0b3978a8f9b39afe1aaed76655ae0a6ea98425a2333c2ede2fc"
+    },
+    {
+      "path": "public/entry-flow/alternate.json",
+      "bytes": 28058,
+      "sha256": "ea67b6bf12253fe618807e33932926c21e651aef66f85c1316b28b71d9d684e7"
+    },
+    {
+      "path": "public/entry-flow/default.json",
+      "bytes": 28033,
+      "sha256": "683ac84a9d54a38de400b5fe2bb26ee3b988b5190f3ae4457107d2542c89f1cc"
+    },
+    {
+      "path": "public/entry-flow/layout.json",
+      "bytes": 7913,
+      "sha256": "cff4ea401736c5dac64af192373f73e4a3e03702a4cfb2ded34985669da10689"
+    },
+    {
+      "path": "public/r2-provenance.json",
+      "bytes": 5570,
+      "sha256": "b3c1fd160650e9103ee94eb4f3947182f2a01dc123e46100585982aeddafe4f7"
+    },
+    {
+      "path": "public/r3-provenance.json",
+      "bytes": 2470,
+      "sha256": "ac9ef0ebd05cdd8d4f33698ffc4b476030ff47298897f286164967f6dc614b68"
+    },
+    {
+      "path": "public/r4-provenance.json",
+      "bytes": 1356,
+      "sha256": "8c5bdee40aac166864c2bd21480fb9b69cc7ed6222bfdc51e8b93e9189b4eabb"
+    },
+    {
+      "path": "public/room-presentation.json",
+      "bytes": 1077,
+      "sha256": "ca6c3a8c15a0173293d0f657ac83c492d6b6dc274322fc663332a0da79500169"
+    },
+    {
+      "path": "public/stream-index.json",
+      "bytes": 14019,
+      "sha256": "4c2e0bb9fced8872e76f8f9a45123b78ef5c89852eb92980119455adee39cd6f"
+    },
+    {
+      "path": "public/town-map.png",
+      "bytes": 48046,
+      "sha256": "604b880c7102ec37690f5335d996af918b7bc21e2f9c9522ce3dc5005895b05e"
+    },
+    {
+      "path": "public/world.json",
+      "bytes": 107962,
+      "sha256": "12b3610730787b441ce0859b8a67b76648d6454b3d549f75b073cea46a8de35b"
+    },
+    {
+      "path": "rear-camera.json",
+      "bytes": 240,
+      "sha256": "1ca744ed17a042c1dbe82c945b4a4e5f203f5901adaf796c598db38d281fa919"
+    },
+    {
+      "path": "record.mjs",
+      "bytes": 5954,
+      "sha256": "b37b6413a254d2f53e0e79c3aec11cd972be1897bbb6d76cc1e247f0c19789f8"
+    },
+    {
+      "path": "run-asset.json",
+      "bytes": 534,
+      "sha256": "151e3f168b2dee511f35adddd197feeb3da8bc085cb1e17e0188531d18a26743"
+    },
+    {
+      "path": "schedule-runtime.ts",
+      "bytes": 8399,
+      "sha256": "4a462138a8774ddb63ed235dae9fbb908414fbda3053d68375e77d6934ad2eba"
+    },
+    {
+      "path": "schedules/crowd-acceptance.v0.1.json",
+      "bytes": 3754,
+      "sha256": "efe80ea4975f7fb014fe88c2dc295d30f055dee6d2c67665e947c3da1c04007a"
+    },
+    {
+      "path": "schedules/places.v0.1.json",
+      "bytes": 14923,
+      "sha256": "3304f86eba9a9f6e06b2a6cd67beb30b9dde5e18284e8cc7ce1085ddef150cfe"
+    },
+    {
+      "path": "schedules/residents.v0.1.json",
+      "bytes": 29248,
+      "sha256": "681357f2eadc44fcb8f6763027665aa478ddc581a7b6388786ea766fe7813503"
+    },
+    {
+      "path": "schedules/runtime-bindings.json",
+      "bytes": 2586,
+      "sha256": "9ec4a752dcf0a061cc5d22720e0812ef73b1061df129a5d30931f790467dbe04"
+    },
+    {
+      "path": "social-case.ts",
+      "bytes": 12112,
+      "sha256": "f1ca8fd0433ab7865ac0451ca0c39104ede422cf58944198d8c485ebcc2c4a67"
+    },
+    {
+      "path": "sprint.ts",
+      "bytes": 1762,
+      "sha256": "99a4aade31a3195f40cf0d0934980421414c14eb5e59632b1870e5e033fe7bbd"
+    },
+    {
+      "path": "stream.ts",
+      "bytes": 5878,
+      "sha256": "5034778f1a1806828ecba95dea7602cfd803903fe029b14cf34c3867de124d1f"
+    },
+    {
+      "path": "street-avatar.ts",
+      "bytes": 895,
+      "sha256": "64254bf9fae1b06272ad0481b4e5880fce4a92d94932a9c1ca1811d0ef96db15"
+    },
+    {
+      "path": "street-camera-r2.ts",
+      "bytes": 1133,
+      "sha256": "a73468fd84fc0a119d4ce77930cb2037d927a585904727b3875812bfde857404"
+    },
+    {
+      "path": "street-face-assets.json",
+      "bytes": 150,
+      "sha256": "7c41189a2970f779314512abdafd969ed5c1a1745b1e2d81c4c168af405d60f0"
+    },
+    {
+      "path": "street-face.ts",
+      "bytes": 1981,
+      "sha256": "0d8ad371154908bf7d5ddb2cecd3616598d623bd1a3ab2b5c18ded396e168ed4"
+    },
+    {
+      "path": "street-motion.json",
+      "bytes": 78773,
+      "sha256": "3fa70dab2cb0358e7c5b31a82a57906f6a4eea9eedae9b00cb7c3aa8be4ee1c1"
+    },
+    {
+      "path": "style.css",
+      "bytes": 6422,
+      "sha256": "76232418881ba71e5288931fc244b58b57906aaa2ed4bc66d943ba919723e1f5"
+    },
+    {
+      "path": "summarize.mjs",
+      "bytes": 4046,
+      "sha256": "4d3a7d20980914f411542b7a8d2c377908920ad505a116de856a1398e2c92576"
+    },
+    {
+      "path": "support-lock.mjs",
+      "bytes": 5808,
+      "sha256": "8717e5f030c670e4dabb281dec41440094af7d61f8dec8522573c4c2fa5bd03d"
+    },
+    {
+      "path": "title-street.jpg",
+      "bytes": 197442,
+      "sha256": "989d391396f9e0712ad5aa679684a67ba2b0a40f38da9047ee9bd7e980e7e5fb"
+    },
+    {
+      "path": "town.json",
+      "bytes": 1853,
+      "sha256": "0d70d2e57118e8154e6b67eec793392b21395ac7b037cfcc7fb89bbb57e30a7e"
+    },
+    {
+      "path": "transit.ts",
+      "bytes": 5360,
+      "sha256": "6e9abe00300f5246734d27dec39587505a956361c8f12acf3969d22e7dc638d2"
+    },
+    {
+      "path": "transition-steps.mjs",
+      "bytes": 7059,
+      "sha256": "02cc2731e097d6e2a3471592f1a5460464138023c3ab22c08ca005cad0fac311"
+    },
+    {
+      "path": "vite.config.mjs",
+      "bytes": 1488,
+      "sha256": "b54eb2417823630b5a64e3351311b0f7c4c37db852d7bef2f4f31b6a1f665df1"
+    },
+    {
+      "path": "vitest.config.mjs",
+      "bytes": 451,
+      "sha256": "c094c961ea3ac8fee2a5da3c39e1e553f85e6dc89f2a58962f61d26bead63818"
+    }
+  ],
+  "baseBuildId": "G628-FIRST-WEEK-R4-c3826e3b89f73092",
+  "baseStaticSha256": "d0b26e77145250954d8fc8005012aeeb36fa3dbd28482005a0b2c7b2e8badb4a",
+  "titleArtSha256": "6a6254346d314afd295471e5feb57803139ba55860241db1030a64089f5b5c15",
+  "titleBuildId": "G628-ORIGINAL-TITLE-80258b8c0dc687b1",
+  "cupIconSha256": "4b0f07ccca06065df911ee4cea29484a4043481faeee085d2bb1140cae389ffa",
+  "pilotBaseBuildId": "G628-HOUSE-ROOM-MENU-R2-a0c8a0cc90d8d5a3",
+  "uiBaseline": "G628-HOUSE-ROOM-MENU-R3-9cd174908d0a928a",
+  "roomPresentationSha256": "6f0e63edf5b2c6b30276eb0ea3cfe2f720872b881aa628b6e926126f010847a7",
+  "roomArt": {
+    "buildId": "G628-V5-FOCUS-WALK-0d785b34397f",
+    "sha256": "0d785b34397fa93af99280b52ac6fe20a91e9e28aee0035cc0a0faee5d81dabd",
+    "entities": {
+      "r4-back-left": [
+        "Material3D"
+      ],
+      "r4-back-right": [
+        "Material3D"
+      ],
+      "r4-back-under": [
+        "Material3D"
+      ],
+      "r4-home-floor": [
+        "Material3D"
+      ],
+      "r4-left-wall": [
+        "Material3D"
+      ],
+      "r4-plant-table": [
+        "Model3D"
+      ],
+      "r4-right-wall": [
+        "Material3D"
+      ],
+      "r4-worktop": [
+        "Model3D"
+      ]
+    },
+    "presentation": [
+      "lights"
+    ],
+    "assets": [
+      "home-chalk-plaster-normal",
+      "home-oak-floor-normal",
+      "home-v5-fit-cozy-back-left",
+      "home-v5-fit-cozy-back-right",
+      "home-v5-fit-cozy-left",
+      "home-v5-fit-cozy-right",
+      "home-v5-fit-daisy",
+      "home-v5-fit-oak",
+      "home-v5-fit-oak-roughness",
+      "home-v5-fit-under-window",
+      "home-v5-focus-daisy",
+      "home-v5-focus-table"
+    ],
+    "upperPlaster": {
+      "asset": "home-walk-fit-upper-plaster",
+      "sha256": "3b1e2bc22833cbb2ee32df9f15d97971e07f7208ab90ba5e683dc91a01545c5c",
+      "edgeOverlapMeters": 0.012,
+      "frontExtensionMeters": 0.006
+    }
+  },
+  "furnitureBuild": "G628-HOME-FURNITURE-79d2c8e8d255",
+  "tableCueBase": "G628-HOME-WALK-LIGHT-bd681f00258448ac",
+  "pauseSkinBase": "G628-HOME-FURNITURE-TABLE-CUE-66ffa2e2517bfed0",
+  "handbookPagesBase": "G628-PAUSE-SKIN-84c5523c1d3f961c",
+  "sceneBaseline": "G628-HANDBOOK-PAGES-ea23d89577796176",
+  "cameraSource": "G628-BAKERY-CAMERA-c65a2e9e14771c8e",
+  "cameraSourceSha256": "e75d7e873b9141cc33b4838843e85aa8a595dd9a35c918bfa5e2fa96adab5e6f",
+  "commerceSource": "G628-STREET-COMMERCE-407334fa14a27fa5",
+  "commerceBaseline": "G628-BAKERY-HANDBOOK-74ed8dc050702bc1",
+  "bakeryArt": {
+    "sourceBuild": "G628-BAKERY-COUNTER-WINDOW-20f6039ddd7fcf64",
+    "cabinet": "/art/bakery-counter-window/warm-oak-work-counter.glb",
+    "cabinetSha": "08c21d3e8ceecb7754bbb6ab161c780f2007555959e0021a888a872e96d90b40",
+    "wholemeal": "/art/bakery-k-wholemeal/k-bakery-wholemeal-single-v1r2.glb",
+    "wholemealSha": "0feab6d0e731678bf40cc37dbc48547fa30a85161965ef7c1107a12fc69d4ddc",
+    "wholemealModelKey": "baked-k-bakery-wholemeal-single-v1r2",
+    "slots": [
+      "retail-wholemeal-0",
+      "retail-wholemeal-1",
+      "retail-wholemeal-2",
+      "retail-wholemeal-3",
+      "retail-wholemeal-4",
+      "retail-wholemeal-5"
+    ],
+    "floorOfLoafY": 0.94,
+    "windowLight": {
+      "kind": "spot",
+      "color": 16765087,
+      "intensity": 22.0,
+      "x": 57.68,
+      "y": 2.38,
+      "z": -44.48,
+      "dirX": 2.16,
+      "dirY": -1.51,
+      "dirZ": 3.05,
+      "range": 6.9,
+      "decay": 2,
+      "angle": 0.49,
+      "penumbra": 0.88,
+      "castShadow": false
+    }
+  },
+  "artBaseline": "G628-BAKERY-ART-INTEGRATED-690fb1ee7318919b",
+  "dialogueStyleBaseline": "G628-BAKERY-HANDBOOK-c351618dd0d46098",
+  "bakerySignsBaseline": "G628-BAKERY-VISUAL-7b95b852a72ade8e",
+  "signsBaseline": "G628-BAKERY-SIGNS-7b729777d51dbb82",
+  "windowBaseline": "G628-BAKERY-WINDOW-bedf21da985fda4b",
+  "windowBake": {
+    "path": "/art/bakery-window-bake/floor-window.png",
+    "sha256": "2677e9fd76ffa14668fccab52e79d01f951e02b0fc2bda07be15ad9f6e4195a2"
+  },
+  "rearShelf": {
+    "path": "/art/bakery-k-rear-round/k-bakery-rear-rustic-round-v1r2.glb",
+    "sha256": "3aa093b640fcebf7a34165eb36c056466d0670db2d973e0438a278a7f66989b8",
+    "decorativeSlots": 13,
+    "retailSlots": 6
+  },
+  "wallBaseline": "G628-STREET-FACADE-JOIN-15930c89b25b4f28",
+  "wallFinish": {
+    "path": "/art/bakery-wall-finish/plaster-and-tiles.jpg",
+    "sha256": "e1352c6c60b9c0448f269fa95d2fc2a15e0d7871cd5a53dd4f959d7cb7454b09"
+  },
+  "handbookFitBaseline": "G628-BAKERY-ART-REVIEW-4332e44aafb27a8e",
+  "handbookReferenceSha256": "504d9c1d7b078adba4454c21f235f651daedf06f645ce2a3aa32f13effc1d13f",
+  "lookSources": [
+    "G628-BAKERY-ART-REVIEW-4332e44aafb27a8e",
+    "G628-HANDBOOK-FIT-a452bb7790816a6f",
+    "G628-BAKERY-LOCAL-LIGHT-25ae61ecdfcc08d0",
+    "G628-TOWN-VISUAL-803e0eaccff00d9d"
+  ],
+  "roomSources": [
+    "G628-HOME-DAYLIGHT-8e1c844de9c8",
+    "G628-HOME-DAYLIGHT-718abdf7408b"
+  ],
+  "localLight": "G628-BAKERY-LOCAL-LIGHT-a9a4663dba0b84e0",
+  "longBread": {
+    "slot": "bread-1-2",
+    "path": "/art/bakery-k-long/k-bakery-rear-diagonal-long-v2r2.glb",
+    "sha256": "99c29b0499be356093584a4fcae2a1a3d1524d6500f7877e9cc2822622aac468"
+  },
+  "streetActions": "G628-STREET-ANCHORS-d1cdb88f80a85d24",
+  "parent": "G628-STREET-WALL-ab701a6e95ee2342",
+  "facadeSource": "G628-STREET-FACADE-73f6a419671d72e2",
+  "facadeAssets": {
+    "grey-green-porch": {
+      "before": {
+        "src": "/art/unified/grey-green-porch.glb",
+        "bytes": 157276
+      },
+      "after": {
+        "src": "/art/street-facade-fit/rear-home.glb",
+        "bytes": 246152
+      },
+      "sha256": "7d82ce82ffd01427293dbb65323eaa44a09bccee1ee8ff299579442714ea740f",
+      "sourceSha256": "01b231747c12f00fd941e29f734ad2a40abb99578f3c271f7d98fcd4505ec2e1",
+      "triangles": 3276
+    },
+    "florist": {
+      "before": {
+        "src": "/art/r3/florist.glb",
+        "bytes": 247416
+      },
+      "after": {
+        "src": "/art/street-facade-fit/front-florist.glb",
+        "bytes": 396996
+      },
+      "sha256": "62c6c82ff44a8bbcbaf34d9c21f6083ad39165de29dda61318d168cf5a9aa3ce",
+      "sourceSha256": "6200369a137e8c7825dc646546135a12eaa8add11708519956ce60a5299c9b31",
+      "triangles": 6506
+    },
+    "tea-pantry": {
+      "before": {
+        "src": "/art/r4/tea-pantry.glb",
+        "bytes": 225308
+      },
+      "after": {
+        "src": "/art/street-facade-fit/front-tea.glb",
+        "bytes": 342960
+      },
+      "sha256": "a545eb456e9a6e72191391b9b50a22b62517bebfdfb02590bff462863ed66411",
+      "sourceSha256": "0e66909220c956b50f3dd1c1d72e0d37eb8283f2fd664a1e3bf1bf482b11d874",
+      "triangles": 5534
+    },
+    "g628-rear-horizon": {
+      "before": null,
+      "after": {
+        "src": "/art/rear-horizon-r2/rear-horizon-r2.glb",
+        "bytes": 359632
+      },
+      "sha256": "9df1c007540624a1791bbb2b84531264da8d03c3764d95bcb76b93214719a9a7",
+      "sourceSha256": null,
+      "triangles": 4728
+    }
+  },
+  "horizonCandidate": "G628-REAR-HORIZON-R2-197cee5a8aa4d947",
+  "faceCandidate": "G628-FACE-R2-44b913536f45aeaa",
+  "bloomParent": "G628-TOWN-FACE-5b2db075053a9061",
+  "eaveLampSha": "73a326aa89a017774964929922396a8365e19bc33a39227eab23d97269cc33a8",
+  "eaveOrigin": {
+    "x": 60.05,
+    "y": 2.49,
+    "z": 0.66,
+    "rotY": 0
+  },
+  "shelfParent": "G628-EAVE-BLOOM-0e060327777434f3",
+  "displayParent": "G628-BAKERY-LIT-DISPLAY-5ef0a5ba8a8e7403",
+  "shelfIntensity": 2.475,
+  "planterCandidate": "G628-BAKERY-PLANTER-d681c746aae12877",
+  "planterAssets": {
+    "bakery-main": {
+      "before": {
+        "src": "/art/unified/bakery-main.glb",
+        "bytes": 7057248
+      },
+      "after": {
+        "src": "/art/k-bakery-canopy-board/bakery-main.glb",
+        "bytes": 7367940
+      },
+      "sha256": "f8bb0bbcb576aff34059070d7a8add3e2da12fc642b4d6d3510584364a314482"
+    },
+    "k-street-friendly-clay-planter-v1r2": {
+      "before": null,
+      "after": {
+        "src": "/art/bakery-k-warm-planter/k-street-friendly-clay-planter-v1r2.glb",
+        "bytes": 130296
+      },
+      "sha256": "2404667ede62b881f9847488fd7fc99b653aafa64533f99bdc0060489dc050f6"
+    }
+  },
+  "bookCandidate": "G628-HANDBOOK-ROUTE-R2-5d9131062790af07",
+  "noseCandidate": "G628-NOSE-FIX-e2dde672f5d298cd",
+  "shelfScopeParent": "G628-TOWN-DISPLAY-eb321b61ed4873e7",
+  "upperWindowAssets": {
+    "bakery-main": {
+      "before": {
+        "src": "/art/bakery-k-warm-planter/bakery-main-without-one-planter.glb",
+        "bytes": 7067312
+      },
+      "after": {
+        "src": "/art/k-bakery-canopy-board/bakery-main.glb",
+        "bytes": 7367940
+      },
+      "sha256": "f8bb0bbcb576aff34059070d7a8add3e2da12fc642b4d6d3510584364a314482"
+    },
+    "bakery-upper-window-interior": {
+      "before": null,
+      "after": {
+        "src": "/art/bakery-upper-life/bakery-upper-life.glb",
+        "bytes": 436228
+      },
+      "sha256": "0ff5173db66f60b5904513cd5c5769dc6cb446e68014d860d6e1ba87e77edda2"
+    }
+  },
+  "upperWindowCandidate": "G628-BAKERY-UPPER-WINDOW-d2e4b73cc14e7361",
+  "markerCandidate": "G628-PLAYER-MARKER-abffb5eadbc580b0",
+  "homeSunCandidate": "G628-HOME-SUN-CLOCK-4450617efcb4b8df",
+  "armCuffCandidate": "G628-ARM-CUFF-21434-dd1288e130b581af",
+  "artIntegrationParent": "G628-SHELF-SCOPE-c30429b2fdee3c4f",
+  "skyParent": "G628-TOWN-LIGHT-CUFF-175e83452d6c1f3b",
+  "streetViewParent": "G628-STREET-SKY-2d90e64278cf300a",
+  "travelCameraParent": "G628-STREET-VIEW-fee1f7fe0b96aea3",
+  "walkDistance": 10.6,
+  "nightPortParent": "G628-WALK-TRAVEL-8031d529a3a3ba2d",
+  "homeNightSource": "G628-HOME-NIGHT-55543ef1e1bff2c6",
+  "homeNight": {
+    "clock": {
+      "dawn": 345,
+      "fullDay": 390,
+      "dusk": 1060,
+      "fullNight": 1115
+    },
+    "lights": {
+      "ambient": {
+        "intensity": 0.36,
+        "color": 11057637
+      },
+      "sun": {
+        "intensity": 0
+      },
+      "room-fill": {
+        "intensity": 0.2,
+        "color": 10073585
+      },
+      "home-table-window-accent": {
+        "intensity": 0
+      },
+      "home-stool-window-accent": {
+        "intensity": 0
+      }
+    },
+    "surfaces": [
+      {
+        "entity": "r4-home-floor",
+        "dayKey": "home-v5-daylight-tune-oak-day",
+        "nightKey": "home-night-oak",
+        "dayEmission": 0.17,
+        "nightEmission": 0.023
+      },
+      {
+        "entity": "r4-left-wall",
+        "dayKey": "home-v5-fit-cozy-left",
+        "nightKey": "home-night-plaster-left",
+        "dayEmission": 0.38,
+        "nightEmission": 0.028
+      },
+      {
+        "entity": "r4-right-wall",
+        "dayKey": "home-v5-fit-cozy-right",
+        "nightKey": "home-night-plaster-right",
+        "dayEmission": 0.34,
+        "nightEmission": 0.028
+      },
+      {
+        "entity": "r4-back-left",
+        "dayKey": "home-v5-fit-cozy-back-left",
+        "nightKey": "home-night-plaster-back-left",
+        "dayEmission": 0.34,
+        "nightEmission": 0.028
+      },
+      {
+        "entity": "r4-back-right",
+        "dayKey": "home-v5-fit-cozy-back-right",
+        "nightKey": "home-night-plaster-back-right",
+        "dayEmission": 0.34,
+        "nightEmission": 0.028
+      },
+      {
+        "entity": "r4-back-under",
+        "dayKey": "home-v5-fit-under-window",
+        "nightKey": "home-night-plaster-sill",
+        "dayEmission": 0.34,
+        "nightEmission": 0.028
+      },
+      {
+        "entity": "r4-back-head",
+        "dayKey": "home-walk-fit-upper-plaster",
+        "nightKey": "home-night-plaster-head",
+        "dayEmission": 0.34,
+        "nightEmission": 0.028
+      },
+      {
+        "entity": "r4-exterior-printed-card",
+        "dayKey": "home-v5-daylight-sill-leaves",
+        "nightKey": "home-night-exterior"
+      }
+    ],
+    "lamp": {
+      "entity": "r4-sconce-glow",
+      "intensity": 4.45,
+      "range": 2.95,
+      "color": 16759936,
+      "bulbEmission": 1.85,
+      "litY": 1.87,
+      "dayY": 1.935,
+      "dayRange": 2.1,
+      "dayColor": 16760707
+    }
+  },
+  "rideSource": "G628-TRANSPORT-R1-2b1897acae59bf0c",
+  "rideRoomParent": "G628-WALK-TRAVEL-NIGHT-8929bc4cf76358d3",
+  "kTray": {
+    "model": "k-bakery-window-bread-tray-v2r2",
+    "asset": {
+      "src": "/art/k-ta-bread-combined-v1/k-bakery-window-bread-tray-v2r2.glb",
+      "bytes": 299952
+    },
+    "sha256": "c302fcbf968f17578fe0ca2afe7e47685043212eae0a21fbc55ce2c1cffbb6af"
+  },
+  "streetWarmParent": "G628-RIDE-ROOM-ee9a1523f48daecc",
+  "daylightStudy": [
+    "#ffe994",
+    "#ffcf9e"
+  ],
+  "openBookBuild": "G628-OPEN-HANDBOOK-a762af1d81a1519d",
+  "homePotBuild": "G628-HOME-POT-FOCUS-2ec36402467254ae",
+  "canopyHairParent": "G628-WARM-STREET-67ed0abd0334b250",
+  "canopyAsset": {
+    "src": "/art/one-front-street-tree/one-street-tree.glb",
+    "bytes": 224416
+  },
+  "canopyModel": "G628-CANOPY-DIAGONAL-5166b073449e06db",
+  "roomFraming": "G628-HOME-FRAMING-2f172c0eaad725a3",
+  "cloudArt": "G628-CLOUD-ART-3a9e8c5a45a84809",
+  "upperHair": "G628-WALK-HAIR-38b949e3166ec3eb",
+  "awningBoardParent": "G628-CANOPY-HAIR-7a8c2085601289f5",
+  "awningBoardSource": "G628-K-CANOPY-BOARD-AFTER-17dee604d3a823dd",
+  "joinShopModels": {
+    "k-bakery-cream-awning-lod0-v1r2": {
+      "src": "/art/k-bakery-canopy-board/k-bakery-cream-awning-lod0-v1r2.glb",
+      "bytes": 213492
+    },
+    "k-bakery-warm-blackboard-lod0-v2r2": {
+      "src": "/art/k-bakery-canopy-board/k-bakery-warm-blackboard-lod0-v2r2.glb",
+      "bytes": 55328
+    }
+  },
+  "gapParent": "G628-AWNING-BOARD-e3ba2ffc00b978f9",
+  "gapCandidate": "G628-BAKERY-GAP-772319dd0ba0f048",
+  "gapModel": "bakery-gap-depth-silhouette",
+  "canopySunParent": "G628-SHOP-GAP-df6f2fba773a3614",
+  "canopySun": {
+    "entity": "bakery-canopy-sun-receivers",
+    "path": "art/bakery-sun/canopy-receivers.glb",
+    "sha256": "4d8ac0556ab4f579e5d78b33106cf52d8d409b29a49debbb96c5494026b8f7b7",
+    "receiverSources": {
+      "bakery-main": {
+        "path": "/art/k-bakery-canopy-board/bakery-main.glb",
+        "sha256": "f104efa2b453a34c140220fd2ed637b6ae3ec59366139a6071cc051c282a8407",
+        "triangles": 82
+      },
+      "k-bakery-cream-awning-lod0-v1r2": {
+        "path": "/art/k-bakery-canopy-board/k-bakery-cream-awning-lod0-v1r2.glb",
+        "sha256": "e3fd81926a8c8dcbeea07c41c861c2163d5d1b47e33e620ebd39882f19396187",
+        "triangles": 2176
+      }
+    }
+  },
+  "eaveWindowTA": {
+    "parent": {
+      "id": "G628-BAKERY-CANOPY-SUN-c1dc363c5d54b14a",
+      "fingerprint": "c1dc363c5d54b14a62161fe8b5b5cc7bb7040cd68d9443f8928eed198bc4a9ff"
+    },
+    "candidate": {
+      "id": "G628-EAVE-WINDOW-d516475c9f5c7b30",
+      "fingerprint": "d516475c9f5c7b30b402a669e69319b851a332934e182d2944cff2b97d3288aa"
+    },
+    "files": {
+      "blocks/town-block-02.json": {
+        "before": "d8623d45d3cf93469d3f81bbfa5e701c26dbbb0c8af6a483f6087fc6b6a9fa5a",
+        "after": "d883a95d7879166c9bf6f342da5acef2145b816242d7bfdd702c11682073ca2b",
+        "bytes": 47028
+      },
+      "stream-index.json": {
+        "before": "4b1037ad90280770b0fe574c2c0b97724e4e015df724ac9f062e5dbb2ff46f36",
+        "after": "89deebd04b46022000a6dd1e482c9ffd10d10bf77d6a0bdfddcaa21f29997f3f",
+        "bytes": 22777
+      },
+      "art/k-bakery-canopy-board/bakery-main.glb": {
+        "before": "f104efa2b453a34c140220fd2ed637b6ae3ec59366139a6071cc051c282a8407",
+        "after": "a4942848bb780e144605beed3bcd32d4520f39210f72733cbf1a0c1b7321f4b9",
+        "bytes": 7113564
+      }
+    },
+    "ownedKeys": {
+      "lights": [
+        "eave-display-light-left",
+        "eave-display-light-right"
+      ],
+      "asset": "bakery-main",
+      "materials": [
+        "TA bakery eave / warm wood",
+        "interior"
+      ]
+    },
+    "lights": {
+      "eave-display-light-left": {
+        "Transform3D": {
+          "x": 59.22,
+          "y": 2.137,
+          "z": 0.63,
+          "rotY": 0
+        },
+        "Light3D": {
+          "kind": "spot",
+          "color": 16765339,
+          "intensity": 3.65,
+          "range": 1.86,
+          "decay": 2,
+          "dirX": 0.18,
+          "dirY": -0.677,
+          "dirZ": -0.87,
+          "angle": 0.55,
+          "penumbra": 0.85,
+          "castShadow": false
+        }
+      },
+      "eave-display-light-right": {
+        "Transform3D": {
+          "x": 60.88,
+          "y": 2.137,
+          "z": 0.63,
+          "rotY": 0
+        },
+        "Light3D": {
+          "kind": "spot",
+          "color": 16766884,
+          "intensity": 3.8,
+          "range": 1.92,
+          "decay": 2,
+          "dirX": -0.06,
+          "dirY": -0.737,
+          "dirZ": -0.92,
+          "angle": 0.54,
+          "penumbra": 0.86,
+          "castShadow": false
+        }
+      }
+    },
+    "materials": {
+      "TA bakery eave / warm wood": {
+        "before": [
+          1,
+          0.92,
+          0.82,
+          1
+        ],
+        "after": [
+          0.65,
+          0.5980000000000001,
+          0.533,
+          1
+        ],
+        "node": "bakery__wood"
+      },
+      "interior": {
+        "before": [
+          0.3613067797835095,
+          0.20155625379439707,
+          0.08021982031446832,
+          1
+        ],
+        "after": [
+          0.16620111870041437,
+          0.09271587674542266,
+          0.03690111734465543,
+          1
+        ],
+        "node": "bakery__interior"
+      }
+    }
+  },
+  "referenceBaseline": "G628-SHOP-GAP-df6f2fba773a3614",
+  "canopySource": "G628-BAKERY-CANOPY-SUN-c1dc363c5d54b14a",
+  "windowReceipt": "G628-EAVE-WINDOW-d516475c9f5c7b30",
+  "lightCalibrationParent": "G628-BAKERY-SUN-WINDOW-49a82163d1f260e5",
+  "windowLightPower": 3.0,
+  "windowLightAngleScale": 1.35,
+  "balconyPlanter": "k-bakery-right-rail-planter-lod0-v2",
+  "upperRoom": {
+    "src": "/art/bakery-upper-life/bakery-upper-life.glb",
+    "bytes": 436228,
+    "sha256": "0ff5173db66f60b5904513cd5c5769dc6cb446e68014d860d6e1ba87e77edda2"
+  }
+}
