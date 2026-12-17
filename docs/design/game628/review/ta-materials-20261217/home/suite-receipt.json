@@ -1,0 +1,24 @@
+{
+  "parent": {
+    "id": "G628-HOME-SUITE-46fc8188841ab53b",
+    "fingerprint": "46fc8188841ab53befa1e3e1e714366fc154a6980ffbc7d91432b4145e163a52"
+  },
+  "assets": {
+    "home-suite-pine-bed": {
+      "path": "art/pine-bed.glb",
+      "before": "a311dee775cf0789ddc7071f94cca443ee8127fc8ce4cac08dcea8dfedb38d79",
+      "after": "d16bc0fd30b593307825f201916c465c1d99940962c7851eb4b1b1c770cfc1c9",
+      "bytes": 1885848
+    },
+    "home-suite-bath": {
+      "path": "art/bath.glb",
+      "before": "b5eb66c091fd81158f23a91336afd32756f248036689d074d931e398fff786e1",
+      "after": "dadbc306ab99fb874acd1f0bd3caaa813fc87b8149679659814feac0c3d646fd",
+      "bytes": 2296152
+    }
+  },
+  "candidate": {
+    "id": "G628-SUITE-TA-03eccad3013b7cc2",
+    "fingerprint": "03eccad3013b7cc2546923c901e23859e639fc9b9aeca531f21ea7ba4ab2bd22"
+  }
+}

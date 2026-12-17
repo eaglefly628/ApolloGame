@@ -1,0 +1,76 @@
+{
+  "parent": {
+    "id": "G628-AFTERNOON-5b24bee286a6b107",
+    "fingerprint": "5b24bee286a6b1077ba228238baae90d0fad9c3eb5e27d1db27dea44dd5c9394"
+  },
+  "assets": {
+    "baked-refined-k-home-low-wood-cabinet": {
+      "before": {
+        "src": "/art/home-baked-look/quiet-oak-cabinet.glb",
+        "bytes": 399992,
+        "kind": "model"
+      },
+      "after": {
+        "src": "/art/ta-home-honey-oak/cabinet-night.glb",
+        "bytes": 817004,
+        "kind": "model"
+      },
+      "parentSHA256": "3d821acc8267dbb34ce3f909d1cb6a3880218aeb91c584834b90789b3e14f81d",
+      "sha256": "abe1d9cea3301e5e0132920c5a8bc64d76b4ebc5b8989831b18eacff9cbbe2d5",
+      "charts": 78,
+      "texelsPerMeter": 290
+    },
+    "home-sun-clock-cabinet": {
+      "before": {
+        "kind": "model",
+        "src": "/art/home-sun-clock/cabinet.glb",
+        "bytes": 459004
+      },
+      "after": {
+        "kind": "model",
+        "src": "/art/ta-home-honey-oak/cabinet-day.glb",
+        "bytes": 877236
+      },
+      "parentSHA256": "94cf33891865cd7e5bf897132768779d5b4f444f963280a58ea3c5dca878ff20",
+      "sha256": "f935da2ec9dff7f1f0ddb943032e3584be3229035130d8769251c9e578064baf",
+      "charts": 78,
+      "texelsPerMeter": 290
+    },
+    "home-v5-daylight-oak-table": {
+      "before": {
+        "kind": "model",
+        "src": "/art/home-v5-daylight/oak-table.glb",
+        "bytes": 533808
+      },
+      "after": {
+        "kind": "model",
+        "src": "/art/ta-home-honey-oak/table-night.glb",
+        "bytes": 832856
+      },
+      "parentSHA256": "cb2bf5b175e6e5542f89dd270e755306a24e67a2e552e6fd2f5a629151309500",
+      "sha256": "cdd8ab1fd90383404ba811c996a673d462fed6c288ac56906743ffa6b9237c42",
+      "charts": 54,
+      "texelsPerMeter": 350
+    },
+    "home-sun-clock-table": {
+      "before": {
+        "kind": "model",
+        "src": "/art/home-sun-clock/table.glb",
+        "bytes": 559324
+      },
+      "after": {
+        "kind": "model",
+        "src": "/art/ta-home-honey-oak/table-day.glb",
+        "bytes": 859692
+      },
+      "parentSHA256": "4d88c47ad454a47f9d3b6fb2a667882321e362d2c38dd9a7adaf95f5ac7f3908",
+      "sha256": "9d996b1eb22ba459a2f144f74f6fa93dc97055f0c48f84664961f04b5fc9bbc6",
+      "charts": 54,
+      "texelsPerMeter": 350
+    }
+  },
+  "candidate": {
+    "id": "G628-HOME-HONEY-OAK-ad623b70a24ad3d4",
+    "fingerprint": "ad623b70a24ad3d44221d5e9890b39f591cf2098c8ee39664c643077fd885aef"
+  }
+}
