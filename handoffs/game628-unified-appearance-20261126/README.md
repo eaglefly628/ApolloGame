@@ -35,3 +35,14 @@ node scripts/scoped-gate.mjs --run --base origin/codex/mainbranch
 ```
 
 浏览器回归以 Chrome 运行，记录标题、默认金发长发女性、修改后的男性、前后街实际模型和可见网格、暂停继续、重开恢复、窄窗以及模拟的标准手柄输入。F1 覆盖 81 套旧版五官组合。
+
+## 十二头型与 F 版衔接
+
+现有目录包含十二头型与独立外观消费接口。保持旧的外观 ID。缺少 `headShape` 的存档在标题接口恢复为原默认柔圆头型。恢复体型、五官、配饰可用 `appearance-bridge.ts`。纯契约测试无需静态美术，末尾提供核准的原素材目录时再检查 11 个头部形态和走路、招手等动作缓冲。
+
+```sh
+d=handoffs/game628-unified-appearance-20261126
+./node_modules/.bin/vite-node --script "$d/verify-bridge.ts"
+```
+
+跨机恢复的路径和哈希见 runtime-inputs.json。重建十二头型时，在独立副本里用 `python3 bake-switch-heads.py "$EIGHT_HEAD_INPUT"` 从冻结八头型版生成。运行该命令前恢复八头型父版的 36 份 glTF 和其共享缓冲，再按当前清单校验。后续 F 版角色画册和局部材质的生成器在同级 `game628-f-face-20261217`。

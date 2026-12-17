@@ -1,0 +1,246 @@
+{
+  "units": "meters at Model3D scale 1",
+  "source": "formal avatar assets",
+  "bodies": [
+    {
+      "body": "0010",
+      "streetKeyPrefix": "street-player-performances-martial.v2.0010.",
+      "nodes": [
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Chest",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "RightShoulder",
+        "LeftUpperArm",
+        "RightUpperArm",
+        "LeftLowerArm",
+        "RightLowerArm",
+        "LeftHand",
+        "RightHand"
+      ],
+      "sockets": [],
+      "skinMeshes": [],
+      "shoulderSpan": 0.3066,
+      "rest": {
+        "min": [
+          -0.1672,
+          -0.1367,
+          -0.1119
+        ],
+        "max": [
+          0.1747,
+          0.4267,
+          0.129
+        ],
+        "size": [
+          0.3419,
+          0.5634,
+          0.241
+        ]
+      },
+      "samples": [
+        {
+          "clip": "idle",
+          "count": 60,
+          "min": [
+            -0.1873,
+            -0.1417,
+            -0.123
+          ],
+          "max": [
+            0.1945,
+            0.4315,
+            0.1399
+          ],
+          "size": [
+            0.3818,
+            0.5731,
+            0.2629
+          ]
+        },
+        {
+          "clip": "walk",
+          "count": 60,
+          "min": [
+            -0.2028,
+            -0.1497,
+            -0.1314
+          ],
+          "max": [
+            0.188,
+            0.4336,
+            0.1654
+          ],
+          "size": [
+            0.3908,
+            0.5832,
+            0.2968
+          ]
+        }
+      ]
+    },
+    {
+      "body": "0110",
+      "streetKeyPrefix": "street-player-performances-martial.v2.0110.",
+      "nodes": [
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Chest",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "RightShoulder",
+        "LeftUpperArm",
+        "RightUpperArm",
+        "LeftLowerArm",
+        "RightLowerArm",
+        "LeftHand",
+        "RightHand"
+      ],
+      "sockets": [],
+      "skinMeshes": [],
+      "shoulderSpan": 0.3203,
+      "rest": {
+        "min": [
+          -0.2146,
+          -0.1315,
+          -0.1409
+        ],
+        "max": [
+          0.2221,
+          0.4284,
+          0.1779
+        ],
+        "size": [
+          0.4367,
+          0.5599,
+          0.3188
+        ]
+      },
+      "samples": [
+        {
+          "clip": "idle",
+          "count": 60,
+          "min": [
+            -0.235,
+            -0.1379,
+            -0.1554
+          ],
+          "max": [
+            0.2429,
+            0.4349,
+            0.192
+          ],
+          "size": [
+            0.4779,
+            0.5728,
+            0.3474
+          ]
+        },
+        {
+          "clip": "walk",
+          "count": 60,
+          "min": [
+            -0.2547,
+            -0.1492,
+            -0.1666
+          ],
+          "max": [
+            0.2371,
+            0.4373,
+            0.2178
+          ],
+          "size": [
+            0.4917,
+            0.5865,
+            0.3844
+          ]
+        }
+      ]
+    },
+    {
+      "body": "0210",
+      "streetKeyPrefix": "street-player-performances-martial.v2.0210.",
+      "nodes": [
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Chest",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "RightShoulder",
+        "LeftUpperArm",
+        "RightUpperArm",
+        "LeftLowerArm",
+        "RightLowerArm",
+        "LeftHand",
+        "RightHand"
+      ],
+      "sockets": [],
+      "skinMeshes": [],
+      "shoulderSpan": 0.4261,
+      "rest": {
+        "min": [
+          -0.275,
+          -0.1226,
+          -0.1888
+        ],
+        "max": [
+          0.2824,
+          0.431,
+          0.2585
+        ],
+        "size": [
+          0.5575,
+          0.5536,
+          0.4473
+        ]
+      },
+      "samples": [
+        {
+          "clip": "idle",
+          "count": 60,
+          "min": [
+            -0.2958,
+            -0.1309,
+            -0.2078
+          ],
+          "max": [
+            0.3051,
+            0.4399,
+            0.2768
+          ],
+          "size": [
+            0.6009,
+            0.5708,
+            0.4846
+          ]
+        },
+        {
+          "clip": "walk",
+          "count": 60,
+          "min": [
+            -0.3227,
+            -0.148,
+            -0.2222
+          ],
+          "max": [
+            0.3003,
+            0.4429,
+            0.3034
+          ],
+          "size": [
+            0.623,
+            0.5909,
+            0.5256
+          ]
+        }
+      ]
+    }
+  ]
+}

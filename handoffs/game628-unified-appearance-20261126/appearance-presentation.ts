@@ -2,6 +2,7 @@ import type { IWorld } from '@engine/core/types.js';
 import type { Flag, Resource, State } from '@engine/protocol/components.js';
 import { Color, Mesh, MeshStandardMaterial, type Object3D } from 'three';
 import catalog from './appearance-catalog.json';
+import { fitHeadAccessory, fitHeadFeature } from './head-fit.js';
 
 type Field = keyof typeof catalog.fields;
 type Look = Record<Field, number>;
@@ -134,6 +135,11 @@ export class AppearancePresentation {
       if (node.name.startsWith('look-moustache')) node.visible = node.name === catalog.accessoryNodes.moustache[look.moustache];
       if (node.name.startsWith('look-beard')) node.visible = node.name === catalog.accessoryNodes.beard[look.beard];
       if (/^cap-(crown|visor)$/.test(node.name)) node.visible = !this.browPreview;
+      if (node.visible) {
+        if (feature) fitHeadFeature(node, look.headShape, feature[1]!);
+        else if (/^ear-/.test(node.name)) fitHeadAccessory(node, look.headShape, false);
+        else if (part || glasses || /^look-(moustache|beard)/.test(node.name)) fitHeadAccessory(node, look.headShape, true);
+      }
       if (part === 'brows' || feature?.[1] === 'brows') {
         node.castShadow = false;
         node.receiveShadow = false;

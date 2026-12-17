@@ -1,5 +1,5 @@
 {
-  "candidate": "G628-avatar-efe7eb9e6b68317c",
+  "candidate": "G628-SWITCH-12-FACE",
   "purpose": "双街、角色工作台与 F1 几何复跑的素材交接清单。文件由发布席按相对路径恢复。",
   "files": [
     {
@@ -37,288 +37,288 @@
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0000.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118251,
-      "sha256": "21b4280e576555dbaa2b75f2e7a912140522877827ee693522f95f62854facbe",
+      "bytes": 1155449,
+      "sha256": "17bb2f716dc81f87b8112768b4e690acf659abb1cef79bc6dc5648b3c34f7749",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0001.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118252,
-      "sha256": "7743da028902c10b20980fa391b5561f58e3003f0844068f870d9b0f4568a99d",
+      "bytes": 1155450,
+      "sha256": "f4c778799485f080f489cdad56da902cb14541cf6ae3d1ee3a58ffc9cbe69358",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0010.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118245,
-      "sha256": "a358bae9e9146d153e729d471ddffe5aa31a881e79d866067ab1f2e87c371fba",
+      "bytes": 1155443,
+      "sha256": "468f04a6317d4be6b083372d32550cc50e3d0d0ac1c93bf0899178e08178fdb2",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0011.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118246,
-      "sha256": "eb158e1c9dcb100ba2e6896f146579d790a595e53bc2f55d9b43479270069f75",
+      "bytes": 1155444,
+      "sha256": "db0c2304e972a9688027d850ce14c9af4f83c823b14f9416c0afa1a241dc4328",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0100.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118261,
-      "sha256": "37a2ed10f55afc9cd7fc9e45d402e2ecc4c88797e4f6167edd2782a4702a19b1",
+      "bytes": 1155459,
+      "sha256": "06cacbb1e3405695859ed9cba3d1ade0adfbb45722323b067839e2969e9b8f4b",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0101.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118262,
-      "sha256": "f90128898833d0067541c65ceeaf7578e6cf30e51b228af17472bfd607c8156d",
+      "bytes": 1155460,
+      "sha256": "227ad93db5a502af7d2d289e806d075df494cce55759d6b4c778cf6cfa8e7f8f",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0110.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118255,
-      "sha256": "7eed528484a445c6a68c5dd37c43ceeef105f18da31f5154f63637f2059e5b16",
+      "bytes": 1155453,
+      "sha256": "33b893984eb4ef176a14f6fbbf89ee612077188846e2d978b8c6b65e2532a4ef",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0111.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118256,
-      "sha256": "92fb0ca3a49eb4653011ff499f13ce5ccdbbd0d104691c618d7c334a4c3c6c3b",
+      "bytes": 1155454,
+      "sha256": "d97e22021415f008e8e1909af4518901b17af4b24464793db01f588c27e6a713",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0200.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118265,
-      "sha256": "17d1e73a03fda840c19fac246ec27eabb5d025eeed5a929bafb19adc1b3e2a12",
+      "bytes": 1155463,
+      "sha256": "868a099f2325323acab76cab1bed094644f1fa0d22daf9297fc5dcd279d15b54",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0201.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118266,
-      "sha256": "e6b84716f0cef0201531b1393cecf1e8af147b32c2fb26de267efb4866d5722d",
+      "bytes": 1155464,
+      "sha256": "7a3c9c6291f232874906d1234880e526388d8643ec2cbf5e3f788358d06ec444",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0210.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118259,
-      "sha256": "f2565bbebf472bbfe41d41f189d336f12463d21c4409f6ddeb70fb930fcfc773",
+      "bytes": 1155457,
+      "sha256": "1b0366b765004271c62b4ba6bc1702e151d3901a000705c6b0bed760a786b58a",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-0211.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118260,
-      "sha256": "b26ac3974a646e89cc44354a6a75eaec77dcdfc27665e439e7a45e2cfc4dcdd6",
+      "bytes": 1155458,
+      "sha256": "5498429eb261450a35e3cd56112bac9891f44a32c05f5cb25744f99e299a694b",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1000.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118251,
-      "sha256": "708e304efdef326d940bee8e167b4548864a6c96b23b2900fabac01240b2b74f",
+      "bytes": 1155449,
+      "sha256": "1b9afb862e42f1740f2f77476d0cdc80ec17867cb88726fe9d2b41198b0ee6c2",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1001.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118252,
-      "sha256": "bab4c6330ff00c4a16257ed744fb585b2619e4a0675fea452cd6bb060b93aedf",
+      "bytes": 1155450,
+      "sha256": "39825852f2bbd0201eb7df2135e3929149f145af70c006ff7ab643ed196c2a32",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1010.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118245,
-      "sha256": "d5979dba54471cba5171872995965848a41bb9d081c17aa0d9bf2b1923f4d59c",
+      "bytes": 1155443,
+      "sha256": "5f06dd6c0959d0c181edcb2d9006fd6a31fd7c4ce21f5e22eef1514e377e367c",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1011.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118246,
-      "sha256": "4a5041e757e2d932067b98c3eb45924ebd0e41139e50cd1f1fb1ba8725749cc9",
+      "bytes": 1155444,
+      "sha256": "a6350c92b25c123eaec34a69415845c5e15ebc2e3631eb6dc3ca2e402e14ab06",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1100.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118261,
-      "sha256": "4c707f50cc9d46a7f4c57f112849b5b3c3790ab07de41a8310fc55571b7c584f",
+      "bytes": 1155459,
+      "sha256": "4dce839946e258e03bc3ac0bcf0be34bf4cf913176d733149d12521993a11923",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1101.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118262,
-      "sha256": "c2f6a0d22b57f0abd529a59a6899c3fedabab402d115ff0cfd3dbd2bdb3b39e0",
+      "bytes": 1155460,
+      "sha256": "5448dc51197d672c27ceee65ab08dedec76237ba1fad9e6f080ed98e39bfeb7c",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1110.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118255,
-      "sha256": "88bb24ec4cb51efb4aa5eb8610cce1c0ccaba4f1272a34fcfd19effb31b3289c",
+      "bytes": 1155453,
+      "sha256": "c9b5c0291a89b4436318b34b3b31bb3881d740af9d814cd6f3835573b384abca",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1111.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118256,
-      "sha256": "eb22ccddecf157be2171091ab49737aae1613f600f4372b87b574b2bc2726280",
+      "bytes": 1155454,
+      "sha256": "f706fd61174ac1d83964b42695a2f7c583855bde141247c859768e055b4f508e",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1200.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118265,
-      "sha256": "fecf1c670595dc36308dec13d5b6eb6f8dd8b44c3c22e848c3e107cdb7266da3",
+      "bytes": 1155463,
+      "sha256": "b0ccd201cae0e5b9ee938092f5b64ca7e5f26a720abcaa5631e5fac5ae006103",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1201.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118266,
-      "sha256": "413faa0e0c0c5b8a510e6afe580044eb3e88c584211af7d4eb34c3c19d304c69",
+      "bytes": 1155464,
+      "sha256": "8949794aabd327c40f490adaa800eb5a966c98011b1baa1a449b38fa5120fe14",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1210.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118259,
-      "sha256": "a6622b1606a9e313390e0b3a2687f93f2621cc8e75932df52c644b209d67ae51",
+      "bytes": 1155457,
+      "sha256": "cf0399839233e9e670da93818e43122f782a09889f92a7e5cdbcf6ff705808e4",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-1211.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118260,
-      "sha256": "936ca4d9123d9c982eaa7095a6dfbaca252c021ef5eb05eedfd0d6d7a27e091e",
+      "bytes": 1155458,
+      "sha256": "03675e6fa98152728f12a3998aaa4ba3ce82fadf57afecd603c4a818ee7b9c3c",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2000.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118251,
-      "sha256": "a9841728f34a1092ee9dc65001273a1ef86f1110a07c2cad5c7854c5c418eb4d",
+      "bytes": 1155449,
+      "sha256": "6d7ef8bc668d1aa37261a5ff0de6bcb8f1d8aedde16331e28b254bc04995c672",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2001.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118252,
-      "sha256": "2d63d4f01de197104ed12908847d579c8a4b429752a077267269eaae7f0688a9",
+      "bytes": 1155450,
+      "sha256": "e52e6f2a8936b2274cd4e981331c4b5fee1db7abc40d36b49d4ff373c625a5a4",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2010.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118245,
-      "sha256": "d7c23783caf18888c906913632fb11320c30a0874511a01c50f914bff49b7794",
+      "bytes": 1155443,
+      "sha256": "1f69eeef7ead501561bb7688b77cee24a21a665538fbc56253b82429025cc824",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2011.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118246,
-      "sha256": "c434432eecadd6b79c1fbb7f78af95840a53bc5b3da3a773b4f6c30a18df9899",
+      "bytes": 1155444,
+      "sha256": "51c92c1d59305c20826c3464eebc1031e3539680f396de873288f10856bf038d",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2100.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118261,
-      "sha256": "18dd15426f3514a18d1189bcda430f1065fc5fd6c1765c6ae33cc35ba77c9a50",
+      "bytes": 1155459,
+      "sha256": "1a791b6a07c54f26b188eba872b3b03c9bd28a169bc9a7c86857819925fad01e",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2101.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118262,
-      "sha256": "22b5d5fedbca16361c2f6b02dabf4a2375bedc3ee6d34731b1950f338d52937e",
+      "bytes": 1155460,
+      "sha256": "f8fd17ae84ec058c9374314c31e6b51429da935d1574addd72252d1438f2e25c",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2110.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118255,
-      "sha256": "9c05e6187e30bf8709f575028710ffacafa225bae572eac243f43b5cb14ec75b",
+      "bytes": 1155453,
+      "sha256": "9367421ef5b7745ffef0c0403e3c54d3aba9f146b477b6c73a571dcd6736263f",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2111.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118256,
-      "sha256": "91476dae680a6f478708cf0440a2d1cb0045bbe1a99e94bdfafd531a19628889",
+      "bytes": 1155454,
+      "sha256": "8de9680d0b0b454a5944d6c13f40abec5b9f19529c7ac8720f49fca13c5c090b",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2200.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118265,
-      "sha256": "eaceb4211f6f4bf2829069e57eae9820970573dfeb0297b202f3b461ebf5eb62",
+      "bytes": 1155463,
+      "sha256": "4f68e2ce9e8ed6ef609ac626d2884b3e8cfa81791d48b495b15e75107735a23f",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2201.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118266,
-      "sha256": "d6a8b4b2b0fa686eed1e3df315e459b4e7635979c86fb74546a88f59618fa2b5",
+      "bytes": 1155464,
+      "sha256": "4b6097ca6f7ca9bc8665a36a1a4750730987e3bf4fb95eb852ecbda29296e9f0",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2210.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118259,
-      "sha256": "d1f6b69f937f23a1185448971a52d1464f1e7fbef165bedab90cfb7464ee9298",
+      "bytes": 1155457,
+      "sha256": "12a3e5f672bb7e2d9051064a2ee08d4440b8f6c8f2bd3b505853270c04eee55f",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
     {
       "path": "handoffs/game628-unified-appearance-20261126/site/appearance-preview/art/face-studio-20261120/avatar-2211.gltf",
       "purpose": "角色体型、五官、手形和挂件预览",
-      "bytes": 1118260,
-      "sha256": "71dd4ec704e488c30f24e4584b22c894e7731da91837bc331856b3614153a296",
+      "bytes": 1155458,
+      "sha256": "0d2f930af759b3116dac7d815c179843eae192f9da7038ee3fde00086251b7d5",
       "source": "18931 冻结工作台／捏脸与角色素材",
       "distribution": "仅 Game 628 项目内部迁机，由发布席核验授权后分发"
     },
