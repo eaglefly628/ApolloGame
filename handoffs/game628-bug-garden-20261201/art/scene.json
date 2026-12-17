@@ -1,0 +1,49 @@
+{
+  "entities": {
+    "garden-static": {
+      "Transform3D": {
+        "x": 303,
+        "y": 0,
+        "z": 19
+      },
+      "Model3D": {
+        "modelKey": "garden/static-v5r3",
+        "scale": 1
+      }
+    },
+    "garden-sky": {
+      "Sky3D": {
+        "top": 12178390,
+        "bottom": 15196099,
+        "clouds": false,
+        "env": 0.28
+      }
+    },
+    "garden-fog": {
+      "Fog3D": {
+        "color": 13160880,
+        "near": 29,
+        "far": 55
+      }
+    },
+    "garden-post": {
+      "Post3D": {
+        "ao": {
+          "intensity": 0.5,
+          "radius": 0.5,
+          "scale": 0.8
+        },
+        "grade": {
+          "exposure": 1.03,
+          "contrast": 1.025,
+          "saturation": 0.94
+        },
+        "vignette": {
+          "intensity": 0.1,
+          "smoothness": 0.72,
+          "color": 5398603
+        }
+      }
+    }
+  }
+}

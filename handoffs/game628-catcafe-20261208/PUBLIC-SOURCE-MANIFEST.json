@@ -1,0 +1,902 @@
+[
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0000.gltf",
+    "bytes": 1155449,
+    "sha256": "17bb2f716dc81f87b8112768b4e690acf659abb1cef79bc6dc5648b3c34f7749"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0001.gltf",
+    "bytes": 1155450,
+    "sha256": "f4c778799485f080f489cdad56da902cb14541cf6ae3d1ee3a58ffc9cbe69358"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0010.gltf",
+    "bytes": 1155443,
+    "sha256": "468f04a6317d4be6b083372d32550cc50e3d0d0ac1c93bf0899178e08178fdb2"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0011.gltf",
+    "bytes": 1155444,
+    "sha256": "db0c2304e972a9688027d850ce14c9af4f83c823b14f9416c0afa1a241dc4328"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0100.gltf",
+    "bytes": 1155459,
+    "sha256": "06cacbb1e3405695859ed9cba3d1ade0adfbb45722323b067839e2969e9b8f4b"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0101.gltf",
+    "bytes": 1155460,
+    "sha256": "227ad93db5a502af7d2d289e806d075df494cce55759d6b4c778cf6cfa8e7f8f"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0110.gltf",
+    "bytes": 1155453,
+    "sha256": "33b893984eb4ef176a14f6fbbf89ee612077188846e2d978b8c6b65e2532a4ef"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0111.gltf",
+    "bytes": 1155454,
+    "sha256": "d97e22021415f008e8e1909af4518901b17af4b24464793db01f588c27e6a713"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0200.gltf",
+    "bytes": 1155463,
+    "sha256": "868a099f2325323acab76cab1bed094644f1fa0d22daf9297fc5dcd279d15b54"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0201.gltf",
+    "bytes": 1155464,
+    "sha256": "7a3c9c6291f232874906d1234880e526388d8643ec2cbf5e3f788358d06ec444"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0210.gltf",
+    "bytes": 1155457,
+    "sha256": "1b0366b765004271c62b4ba6bc1702e151d3901a000705c6b0bed760a786b58a"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-0211.gltf",
+    "bytes": 1155458,
+    "sha256": "5498429eb261450a35e3cd56112bac9891f44a32c05f5cb25744f99e299a694b"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1000.gltf",
+    "bytes": 1155449,
+    "sha256": "1b9afb862e42f1740f2f77476d0cdc80ec17867cb88726fe9d2b41198b0ee6c2"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1001.gltf",
+    "bytes": 1155450,
+    "sha256": "39825852f2bbd0201eb7df2135e3929149f145af70c006ff7ab643ed196c2a32"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1010.gltf",
+    "bytes": 1155443,
+    "sha256": "5f06dd6c0959d0c181edcb2d9006fd6a31fd7c4ce21f5e22eef1514e377e367c"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1011.gltf",
+    "bytes": 1155444,
+    "sha256": "a6350c92b25c123eaec34a69415845c5e15ebc2e3631eb6dc3ca2e402e14ab06"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1100.gltf",
+    "bytes": 1155459,
+    "sha256": "4dce839946e258e03bc3ac0bcf0be34bf4cf913176d733149d12521993a11923"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1101.gltf",
+    "bytes": 1155460,
+    "sha256": "5448dc51197d672c27ceee65ab08dedec76237ba1fad9e6f080ed98e39bfeb7c"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1110.gltf",
+    "bytes": 1155453,
+    "sha256": "c9b5c0291a89b4436318b34b3b31bb3881d740af9d814cd6f3835573b384abca"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1111.gltf",
+    "bytes": 1155454,
+    "sha256": "f706fd61174ac1d83964b42695a2f7c583855bde141247c859768e055b4f508e"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1200.gltf",
+    "bytes": 1155463,
+    "sha256": "b0ccd201cae0e5b9ee938092f5b64ca7e5f26a720abcaa5631e5fac5ae006103"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1201.gltf",
+    "bytes": 1155464,
+    "sha256": "8949794aabd327c40f490adaa800eb5a966c98011b1baa1a449b38fa5120fe14"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1210.gltf",
+    "bytes": 1155457,
+    "sha256": "cf0399839233e9e670da93818e43122f782a09889f92a7e5cdbcf6ff705808e4"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-1211.gltf",
+    "bytes": 1155458,
+    "sha256": "03675e6fa98152728f12a3998aaa4ba3ce82fadf57afecd603c4a818ee7b9c3c"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2000.gltf",
+    "bytes": 1155449,
+    "sha256": "6d7ef8bc668d1aa37261a5ff0de6bcb8f1d8aedde16331e28b254bc04995c672"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2001.gltf",
+    "bytes": 1155450,
+    "sha256": "e52e6f2a8936b2274cd4e981331c4b5fee1db7abc40d36b49d4ff373c625a5a4"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2010.gltf",
+    "bytes": 1155443,
+    "sha256": "1f69eeef7ead501561bb7688b77cee24a21a665538fbc56253b82429025cc824"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2011.gltf",
+    "bytes": 1155444,
+    "sha256": "51c92c1d59305c20826c3464eebc1031e3539680f396de873288f10856bf038d"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2100.gltf",
+    "bytes": 1155459,
+    "sha256": "1a791b6a07c54f26b188eba872b3b03c9bd28a169bc9a7c86857819925fad01e"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2101.gltf",
+    "bytes": 1155460,
+    "sha256": "f8fd17ae84ec058c9374314c31e6b51429da935d1574addd72252d1438f2e25c"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2110.gltf",
+    "bytes": 1155453,
+    "sha256": "9367421ef5b7745ffef0c0403e3c54d3aba9f146b477b6c73a571dcd6736263f"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2111.gltf",
+    "bytes": 1155454,
+    "sha256": "8de9680d0b0b454a5944d6c13f40abec5b9f19529c7ac8720f49fca13c5c090b"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2200.gltf",
+    "bytes": 1155463,
+    "sha256": "4f68e2ce9e8ed6ef609ac626d2884b3e8cfa81791d48b495b15e75107735a23f"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2201.gltf",
+    "bytes": 1155464,
+    "sha256": "4b6097ca6f7ca9bc8665a36a1a4750730987e3bf4fb95eb852ecbda29296e9f0"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2210.gltf",
+    "bytes": 1155457,
+    "sha256": "12a3e5f672bb7e2d9051064a2ee08d4440b8f6c8f2bd3b505853270c04eee55f"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/avatar-2211.gltf",
+    "bytes": 1155458,
+    "sha256": "0d2f930af759b3116dac7d815c179843eae192f9da7038ee3fde00086251b7d5"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/contact-cup-00.gltf",
+    "bytes": 200275,
+    "sha256": "d488d246132cfb45010eb4a4eaacbcc6c3b0968631e085421248a731306c9876"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/contact-cup-01.gltf",
+    "bytes": 200277,
+    "sha256": "c6492ce36716f3e8f538f82f0baa3ff2fcd950f7a27086a0cbf6bbcce5a42197"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/contact-cup-10.gltf",
+    "bytes": 200285,
+    "sha256": "9275d6daa9227044bec31b9014b23f32d39d5c4f25e130e11c52a2901ff7df02"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/contact-cup-11.gltf",
+    "bytes": 200286,
+    "sha256": "90f09fc4141c0083f2d5d68f2b403168aff91e454622f82ee676e23e387bfc06"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/contact-cup-20.gltf",
+    "bytes": 200291,
+    "sha256": "1cff5b6963807224581c7ef3c55a947675d50c3f634470e28441f31c8aa816a8"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/contact-cup-21.gltf",
+    "bytes": 200287,
+    "sha256": "37cdaa0291e140c99335f9914a8100d57d49af02ae5139c8e82fc5625ae614fd"
+  },
+  {
+    "path": "appearance-preview/art/face-studio-20261120/street-motion.bin",
+    "bytes": 1067148,
+    "sha256": "e082c64587ca96486718024e63807be77a182faddb0887fd753ced4a0342069c"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/button-brick-DoAbc3KQ.svg",
+    "bytes": 656,
+    "sha256": "9303600cfecd9b0c8b14c112cf8c8ed2714ec604c2bf5bd0b0a8122195ff5c3f"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/button-cream-ZBrsL6Bv.svg",
+    "bytes": 656,
+    "sha256": "b005e92d3aa17ada4a5d25916ebf8787e992cef7685c5c2558e629f0b0ea44f4"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/button-olive-CZc08k3Y.svg",
+    "bytes": 656,
+    "sha256": "2d186220be091c4cb2d75b80ee8d1daef7172786388e26b6796403419c75c1af"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/cannon-es-ChFB__rJ.js",
+    "bytes": 125047,
+    "sha256": "fdf7f60790cb9ba57eccaeab9881ff28cc76410148d9f810777c8a5f1c28da09"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/editor-Dse0avrF.css",
+    "bytes": 3516,
+    "sha256": "9102d2f030501fdc8a3f287c4dbc213342759035f8724627d692e9856772548e"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/editor-qmeLVCyL.js",
+    "bytes": 2653036,
+    "sha256": "51df1b18264b43224ff2b977ad931d2695ff633781d86a1bfbbfbd750f4e2ede"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/physics-Dvb2ST3k.js",
+    "bytes": 8999,
+    "sha256": "a6b34490cc9de2e7c79d21e6f8c8d69ee6068a36a708adcb02a7c29fb837dce9"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/workshop-backdrop-AqbLwNck.svg",
+    "bytes": 1314,
+    "sha256": "b9220570dcac6a205694591c7e028704b643bd667bd246d1c45d1c760b8d0c65"
+  },
+  {
+    "path": "appearance-preview/avatar-ui-assets/workshop-frame-Dsglxs_8.svg",
+    "bytes": 1098,
+    "sha256": "de6cce4dd3d3f5d48bc698396339f8a07798e2c4343e321e95d40089e21035d2"
+  },
+  {
+    "path": "appearance-preview/index.html",
+    "bytes": 568,
+    "sha256": "e7b370b0b6754c322382db3b6664e60e84f577ec9ebb038bb116577d76704499"
+  },
+  {
+    "path": "appearance-preview/scenes/avatar-studio.json",
+    "bytes": 539351,
+    "sha256": "6e800dcb0581f4d7bb45a3c56d8307715d8efc3ebf6010d3772e276c9c153fa0"
+  },
+  {
+    "path": "appearance-preview/scenes/hands-lab.json",
+    "bytes": 14241,
+    "sha256": "ef7d844fa401d9ea1c3fe5ad4b1561215240dc4af4bd661d8d788ee5adfaf319"
+  },
+  {
+    "path": "art/bakery.glb",
+    "bytes": 7151740,
+    "sha256": "b1b1ee3a3d00015b22bd43aa9787d5e6a6060a78d52d12d80f981e409b6f46f6"
+  },
+  {
+    "path": "art/bench.glb",
+    "bytes": 29808,
+    "sha256": "8c9666d2e46f6f11710a5bf62275750c7eb799e2ba4ac2954a19c14de946b5b5"
+  },
+  {
+    "path": "art/catcafe-evening/cat-floor-source.glb",
+    "bytes": 684700,
+    "sha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63"
+  },
+  {
+    "path": "art/catcafe-evening/provenance.json",
+    "bytes": 697,
+    "sha256": "4a8da004d14127016cc78b7829ef6b9a9ad094ee923ee5c7078aaa34545a08f2"
+  },
+  {
+    "path": "art/catcafe-evening/wapian-window.glb",
+    "bytes": 687148,
+    "sha256": "f481eb98898daf3646fe66852e540c6de6b0be3233aaacbf59ec3d05776cf6fb"
+  },
+  {
+    "path": "art/catcafe.glb",
+    "bytes": 7589476,
+    "sha256": "b4643f632c2cb019001170e6fd12ae929a84d4ac7280f9b45c12525d3c020348"
+  },
+  {
+    "path": "art/face-studio-20261120/shared-body.bin",
+    "bytes": 1235752,
+    "sha256": "71985acc71f82dafa0943a7caff55ee225887ec57bb4602136bdbf8479138867"
+  },
+  {
+    "path": "art/game628-k-props/k-market-crate-green-apple-only-v1r1.glb",
+    "bytes": 727500,
+    "sha256": "643357c3a59550fac2fcda680f5320c15c378ab9ba141a151473d5e920737417"
+  },
+  {
+    "path": "art/game628-k-props/k-potted-bush-narrow-fixture-v2r1.glb",
+    "bytes": 185064,
+    "sha256": "554590e691b32c3bf3866a74df57c0c451c6e83df58b4ea9722242a17c1d3c87"
+  },
+  {
+    "path": "art/game628-k-props/k-stool-v2.glb",
+    "bytes": 210900,
+    "sha256": "3a44304f35af9212fd59f549ea75ff9d9174af84b2f13b14740ab582a97a423e"
+  },
+  {
+    "path": "art/grocery.glb",
+    "bytes": 9327152,
+    "sha256": "bfaa7f659fe57e40cf7c044672f39a628a392da1dee97f2548259a4bc626099b"
+  },
+  {
+    "path": "art/home-baked-look/exterior-card.jpg",
+    "bytes": 387996,
+    "sha256": "a8496857bbf89874d67b89dc56a1fd6bb32cad890f26f47c0b0930de759fec48"
+  },
+  {
+    "path": "art/home-baked-look/left-wall-baked.svg",
+    "bytes": 4910,
+    "sha256": "3e66c98ba226684397a302651c56256c58669e846ddb4e627c48f47fb9cc944b"
+  },
+  {
+    "path": "art/home-baked-look/quiet-oak-cabinet.glb",
+    "bytes": 399992,
+    "sha256": "3d821acc8267dbb34ce3f909d1cb6a3880218aeb91c584834b90789b3e14f81d"
+  },
+  {
+    "path": "art/home-baked-look/woven-cream-sofa.glb",
+    "bytes": 586612,
+    "sha256": "49bceaa440927dbd2bff7fea37a842f574c9298b03f500026410173cf9103479"
+  },
+  {
+    "path": "art/home-v2/k/k-home-doorway-wall-v2-anchor.glb",
+    "bytes": 16580,
+    "sha256": "27c8ca4b44916d97abc06f287d0d4cfecdec056ef3c89bb06005700b8889c420"
+  },
+  {
+    "path": "art/home-v2/k/k-home-green-house-door-v2r1.glb",
+    "bytes": 62392,
+    "sha256": "ee9f0d1117e041239f996840e18e6a7c44170c3a28c766bf3806036b157d7e6f"
+  },
+  {
+    "path": "art/home-v2/k/k-home-solid-room-wall-v1r1.glb",
+    "bytes": 9072,
+    "sha256": "b7e011c1fffa9fd3aacc68bf7184045c06d67eb7d7984cc6c5262246883bda79"
+  },
+  {
+    "path": "art/home-v5/k-home-botanical-painting-v4r1.glb",
+    "bytes": 75332,
+    "sha256": "4239c8f5fe75ca2c434ab802b4c2ac0f8d4d36190d3e1caa66035894e48ca9ef"
+  },
+  {
+    "path": "art/home-v5/k-home-cream-fridge-v1r1.glb",
+    "bytes": 74164,
+    "sha256": "f80c15a12bbe6de33f4e4f7c6bd2d8df28d387747d30e5673ef656980141ff08"
+  },
+  {
+    "path": "art/home-v5/k-home-cream-wood-sofa-v4r1.glb",
+    "bytes": 285936,
+    "sha256": "8b9a65864dfc578c1eea1fdeb04dcf7548f022cd259c9f726454d1e3d2baab39"
+  },
+  {
+    "path": "art/home-v5/k-home-daisy-pot-v3-compactr1.glb",
+    "bytes": 412844,
+    "sha256": "6d11db7a15c163acf7ce918cf72933d6572a5ab2ac76cdf1525632648a2bdf5e"
+  },
+  {
+    "path": "art/home-v5/k-home-florist-workbench-v3r1.glb",
+    "bytes": 144804,
+    "sha256": "4ecea6592e308890aa71492c4a41b2da0c11eccea72fe570287d2fe09acaa0ec"
+  },
+  {
+    "path": "art/home-v5/k-home-green-pendant-v2r1.glb",
+    "bytes": 45980,
+    "sha256": "c8c72ea676187a281231fdc3e654457b977cda045eff6e5564d3b32184a14d40"
+  },
+  {
+    "path": "art/home-v5/k-home-kitchen-counter-v4r1.glb",
+    "bytes": 181028,
+    "sha256": "62a6af1b40213d0268e5a3a1e93ecd1f1e0f0d5e8b79d022f69c5b63f2be89d1"
+  },
+  {
+    "path": "art/home-v5/k-home-kitchen-range-v2r1.glb",
+    "bytes": 228864,
+    "sha256": "7080ee0fce97059e907836607a4ca34f6b4ff779f070208648f5c9be34022da8"
+  },
+  {
+    "path": "art/home-v5/k-home-kitchen-sink-v4r1.glb",
+    "bytes": 196340,
+    "sha256": "7ce67953cb2b75979ac62c3549ac65e9a279f0f312c9c4a9ee4ae1f207af9538"
+  },
+  {
+    "path": "art/home-v5/k-home-low-wood-cabinet-v4r1.glb",
+    "bytes": 255576,
+    "sha256": "e707e2239425dacfdcea8e7399ff0f91525a98bd18d91faeb3eebae498bd922d"
+  },
+  {
+    "path": "art/home-v5/k-home-round-wood-stool-v3r1.glb",
+    "bytes": 83368,
+    "sha256": "f7e22804e5d1d0dc2fc433595f964e764078157c09c2577952e72fe443343d46"
+  },
+  {
+    "path": "art/home-v5/k-home-wide-green-window-v4r2.glb",
+    "bytes": 161788,
+    "sha256": "1f7f1326118bfb5bbc3a8920a86f3e895d81b6379c0728221ef13c84a788cb84"
+  },
+  {
+    "path": "art/home-v5/k-home-woven-rug-v4r1.glb",
+    "bytes": 236200,
+    "sha256": "813b00668762d42b6b776ceeee2df64a6bb389f355c3db1ee049610c68bc72fb"
+  },
+  {
+    "path": "art/home-v5/slot-outline.png",
+    "bytes": 1465,
+    "sha256": "860ae37e74f448179d69fedb5b1c290450436d96f6ea5e72a16671242f8868ff"
+  },
+  {
+    "path": "art/home-v5/window-light-r4/baked-oak-workbench.glb",
+    "bytes": 533612,
+    "sha256": "4815f93e83dbd834556184e7a9eef86ed62d507cd922ce21f2ed8b05b039086b"
+  },
+  {
+    "path": "art/home-v5/window-light-r4/floor-oak-baked.svg",
+    "bytes": 48823,
+    "sha256": "2345f46949d0d3299ec35a7793a1cbb94cea5a244f4c460d398c9b6712b6dc56"
+  },
+  {
+    "path": "art/home-v5/window-light-r4/window-reflected-light.svg",
+    "bytes": 1153,
+    "sha256": "6829e74ddc671abc741ac7fe8daa3b59f0773ba6965c5b438fc1a03b44f07c6a"
+  },
+  {
+    "path": "art/morning-baker.glb",
+    "bytes": 1084348,
+    "sha256": "8b576e90b7d617246b1321ed1a513eab857ba2dae79edc62e6bfa12b9c1c4f18"
+  },
+  {
+    "path": "art/morning-driver.glb",
+    "bytes": 1430532,
+    "sha256": "f0a40c557d7a54019d2eb2c0374e23bd8d96c8f825d85747bfa8b3f3865cd68a"
+  },
+  {
+    "path": "art/noodles.glb",
+    "bytes": 9003348,
+    "sha256": "227e7efcc95cefc2d1ce7accb57426166bfef5ee318448a7499ca579fb116fcc"
+  },
+  {
+    "path": "art/planter.glb",
+    "bytes": 149376,
+    "sha256": "2be54d715825407510413b8bbc9bacc23c29502ce1a3b3a1d19dd193966afee0"
+  },
+  {
+    "path": "art/r2/bay-window-house.glb",
+    "bytes": 102316,
+    "sha256": "f5a14701335cf16c04b96a297c32861c4922f1f95e53a9daa2d32444fb264a1c"
+  },
+  {
+    "path": "art/r2/brick-stair-house.glb",
+    "bytes": 101100,
+    "sha256": "93c25035a8310d4e8676f232a159a2a000cf57e2b251a80e783d6752bae609d9"
+  },
+  {
+    "path": "art/r2/ceramics.glb",
+    "bytes": 152804,
+    "sha256": "dc4d4c04c7dc5b20e176393a7b17e3fd664105373a147d85325829c675d6e2f8"
+  },
+  {
+    "path": "art/r2/chess-yard-house.glb",
+    "bytes": 59104,
+    "sha256": "6e45cede09dd528b7ba03fe76be1de1ee1bffeddad9ba4712c99afbcac0dd87a"
+  },
+  {
+    "path": "art/r2/cloth-merchant.glb",
+    "bytes": 200528,
+    "sha256": "854d833e1dda73931292ce7af0978b11ae33533a99cf0eedf0aa77c9a5fdd95e"
+  },
+  {
+    "path": "art/r2/courtyard-sewing-house.glb",
+    "bytes": 65028,
+    "sha256": "477d78ff363f26f222c68f0f833948b578b73b0921afe8270f5eaed6be229cba"
+  },
+  {
+    "path": "art/r2/east-courtyard-home.glb",
+    "bytes": 101088,
+    "sha256": "9efbd2dd43a7bee9bb19c31b4b5d5ec0f4dd725ee899fad4dfe095f2334dcc9a"
+  },
+  {
+    "path": "art/r2/east-end-gabled-home.glb",
+    "bytes": 59088,
+    "sha256": "aeaff2864da12cef4b62c985b4e7f2f812612fb16a6103b2c1975aa6c552bb55"
+  },
+  {
+    "path": "art/r2/east-grocer.glb",
+    "bytes": 130012,
+    "sha256": "6f666a9dccb5bc5041758dee09b3eabe18f0fdb48fe4bc677b8b22fdb2583f28"
+  },
+  {
+    "path": "art/r2/end-mews-house.glb",
+    "bytes": 59052,
+    "sha256": "1073253427f2b417284f4d143b25a89b6f7107def8967190c166f68d20d12642"
+  },
+  {
+    "path": "art/r2/end-notions.glb",
+    "bytes": 92788,
+    "sha256": "65d09d9d24ab125c2b0b974038b076525b75d3096f6fff0245e30384fffaf1db"
+  },
+  {
+    "path": "art/r2/florist.glb",
+    "bytes": 116076,
+    "sha256": "275d7e361b23837f48bb3fa2dbf75fb0d90a446a81f85143244fe1ec602b88b7"
+  },
+  {
+    "path": "art/r2/frame-workshop.glb",
+    "bytes": 100484,
+    "sha256": "aaa29e34026edfc9eceff5cc196ff959647c909c97187c86c20c315baa895154"
+  },
+  {
+    "path": "art/r2/garden-corner-house.glb",
+    "bytes": 64996,
+    "sha256": "5dcfb2680cae3498921610c74fca91fe8a0a6ce80a439ceb05b2ce124acb2816"
+  },
+  {
+    "path": "art/r2/long-eaves-house.glb",
+    "bytes": 92820,
+    "sha256": "d86f07be3c6f1b2c9ce9b362d89dc49b088a88fcf227c52df571458eaadc6ee1"
+  },
+  {
+    "path": "art/r2/orchard-house.glb",
+    "bytes": 65028,
+    "sha256": "c4faf379938b0888045058a7f4edff4b1795304f1fe6b36d8054903b0a580415"
+  },
+  {
+    "path": "art/r2/plaster-row-house.glb",
+    "bytes": 92820,
+    "sha256": "ead8019e927e48dcdcbe7ce0944375cb0f3f4bb8de90a05f7bb6d1d5b728e965"
+  },
+  {
+    "path": "art/r2/r2-asphalt.png",
+    "bytes": 208503,
+    "sha256": "0333d214c6d4096b8708bd6758aad0d9c775544fb6cf35a7ba0986657c38197e"
+  },
+  {
+    "path": "art/r2/r2-flagstone.png",
+    "bytes": 176201,
+    "sha256": "1c1e89961ba47bec14430654fc282028f803e79d1233840bdad9912b8728be96"
+  },
+  {
+    "path": "art/r2/r2-rear-setts.png",
+    "bytes": 175944,
+    "sha256": "68d126f3c88a7ed25d73b6791dd7f62cda2aa4cc7cb8d60617d41079a7c5e90d"
+  },
+  {
+    "path": "art/r2/stationer.glb",
+    "bytes": 98164,
+    "sha256": "890bef4eb89e964eb9c28de8ab6cf85a46c98d8271381326efa397d2b403a407"
+  },
+  {
+    "path": "art/r2/tailors-corner.glb",
+    "bytes": 158740,
+    "sha256": "9d2f44070ab3f38cf3bb216b6f97d36417fd6ab770bbe8bc9fcdda7e0a0e08f1"
+  },
+  {
+    "path": "art/r2/tea-pantry.glb",
+    "bytes": 192004,
+    "sha256": "5363f9314b0e4760ce092e81bc33404307f7eacfb0e7300b176fd020af652139"
+  },
+  {
+    "path": "art/r2/west-gabled-cottage.glb",
+    "bytes": 59096,
+    "sha256": "5429fdf6cece4be25ef38aa9d49d81b73152077d64bccc4f2846d047118220df"
+  },
+  {
+    "path": "art/r3/chess-yard-house.glb",
+    "bytes": 82032,
+    "sha256": "1a41945e1fea5815a4d07b5ecaf72ee51f4535d0581a635cda8ca282021661a5"
+  },
+  {
+    "path": "art/r3/cloth-merchant.glb",
+    "bytes": 175604,
+    "sha256": "0e1900616bc98b02041ee4381a26772daf310c4351af6f4d211c1d20f84fefb6"
+  },
+  {
+    "path": "art/r3/courtyard-sewing-house.glb",
+    "bytes": 74280,
+    "sha256": "30265353519b05b52dde63a4ae313d5a05d38181d257bcf48c9c58076c6051a7"
+  },
+  {
+    "path": "art/r3/east-end-gabled-home.glb",
+    "bytes": 66404,
+    "sha256": "a71ee24aec3efd63ca089ad04447b2f9082b1970e5c39964e25cd0534acca9f5"
+  },
+  {
+    "path": "art/r3/end-mews-house.glb",
+    "bytes": 82112,
+    "sha256": "84e0e613839ba389f641667483770725d37c4c2f55aa470a0453395e8a391eb8"
+  },
+  {
+    "path": "art/r3/florist.glb",
+    "bytes": 247416,
+    "sha256": "6200369a137e8c7825dc646546135a12eaa8add11708519956ce60a5299c9b31"
+  },
+  {
+    "path": "art/r3/orchard-house.glb",
+    "bytes": 73304,
+    "sha256": "eef68c32398fb34d4047420d9aa110d612105c83f878b32a0dcca1a0b2ddf339"
+  },
+  {
+    "path": "art/r3/stationer.glb",
+    "bytes": 99304,
+    "sha256": "82d5f8c99efbb4c28aec8fc2ad3c9142a5f30eb82ca4a88fd8332117a37d0f0b"
+  },
+  {
+    "path": "art/r3/tailors-corner.glb",
+    "bytes": 121164,
+    "sha256": "0fa56b245e8ecd97567861ffc0f1a219b939666476db9bc2b1d8ee7262a64eec"
+  },
+  {
+    "path": "art/r3/tea-pantry.glb",
+    "bytes": 252032,
+    "sha256": "22bb536de6bab361b98aa88c3dde59a3af08698456feeb61dc778d835b742809"
+  },
+  {
+    "path": "art/r4/cloth-merchant.glb",
+    "bytes": 164732,
+    "sha256": "282d6512bc72bce1c21949b534d06d8183a1e9cf4a09d980236c4c06868f32d7"
+  },
+  {
+    "path": "art/r4/frame-workshop.glb",
+    "bytes": 97632,
+    "sha256": "33ba5740054b13fde73b6fd59c3f0daca7ac18a61f0ba2a677da026341910b93"
+  },
+  {
+    "path": "art/r4/tailors-corner.glb",
+    "bytes": 132892,
+    "sha256": "754dca5c3f39090eec6012cd6094126e7a3539328448280d8cdb16169f73039a"
+  },
+  {
+    "path": "art/r4/tea-pantry.glb",
+    "bytes": 225308,
+    "sha256": "0e66909220c956b50f3dd1c1d72e0d37eb8283f2fd664a1e3bf1bf482b11d874"
+  },
+  {
+    "path": "art/repair.glb",
+    "bytes": 8092100,
+    "sha256": "f6d405c37889268a0ae49f6216d3828bd1ce3e5a1d892807735afa91ec5b20b9"
+  },
+  {
+    "path": "art/resident-look-1.glb",
+    "bytes": 1430536,
+    "sha256": "01701a898200f543cf5b0cd797a2974a0992bd39ca728da54c5d09d59ceae7fa"
+  },
+  {
+    "path": "art/resident-look-3.glb",
+    "bytes": 1430540,
+    "sha256": "8fed7b10656fe45eaa46027ac40f63a7500817509848c9fa89166af7530ed568"
+  },
+  {
+    "path": "art/resident-look-4.glb",
+    "bytes": 1430532,
+    "sha256": "de24e842af94a3b07315746199f5415508195ad570b9f07e9de9e7a20136508a"
+  },
+  {
+    "path": "art/street-performers/traveler-martial-title-faces.glb",
+    "bytes": 2592080,
+    "sha256": "d3e094729ca829f6f905756d49713f5183bd3b2e87315e00ad48772d8a218e4a"
+  },
+  {
+    "path": "art/town-bus-crowd.glb",
+    "bytes": 3329808,
+    "sha256": "e9b9e7ddfa59781c4dab3b7cbc0e49a608a8022d95507aef2ac1bc76f628dd94"
+  },
+  {
+    "path": "art/town-bus.glb",
+    "bytes": 3329788,
+    "sha256": "27a7c76e2ebed698f3b1953e499fc1acac0e77628f600b7f287be7d0aece4bc4"
+  },
+  {
+    "path": "art/traveler.glb",
+    "bytes": 2318488,
+    "sha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3"
+  },
+  {
+    "path": "art/tree.glb",
+    "bytes": 44056,
+    "sha256": "3f707faf264f7d4cfcc28b356bf92317ba87eef398c9e6be2a675188b55a34b1"
+  },
+  {
+    "path": "art/unified/bakery-details.glb",
+    "bytes": 279412,
+    "sha256": "5c29ff3afa9ff538b6625f0bdd9379560217682b213e3925e0e984138ba15d6a"
+  },
+  {
+    "path": "art/unified/bakery-main.glb",
+    "bytes": 7057248,
+    "sha256": "0c1444a1a85c38f329abf0584c730dd92c3c46129661f453471081fda50b0a45"
+  },
+  {
+    "path": "art/unified/catcafe-details.glb",
+    "bytes": 39344,
+    "sha256": "6e32bb08c9b9c6bf0f38969dbafb20821bf1eaa703e69c2857905c3fe03b2b59"
+  },
+  {
+    "path": "art/unified/catcafe-main.glb",
+    "bytes": 7142148,
+    "sha256": "69068a17f0f5101e07006387b6b057440e0a7ddc03a9b46b9360a8db5ebc58dd"
+  },
+  {
+    "path": "art/unified/grey-green-porch.glb",
+    "bytes": 157276,
+    "sha256": "01b231747c12f00fd941e29f734ad2a40abb99578f3c271f7d98fcd4505ec2e1"
+  },
+  {
+    "path": "art/unified/grocery-details.glb",
+    "bytes": 96092,
+    "sha256": "2d07eea78f74de918e0fe07a60356bd5d1be9d31478a5aef24f80bd00b13bb7f"
+  },
+  {
+    "path": "art/unified/grocery-main.glb",
+    "bytes": 9027156,
+    "sha256": "9f926d44b09927f4acb1e68bd7eb632b9a5f2cea37aade6536a9053c66ea1f31"
+  },
+  {
+    "path": "art/unified/noodles-details.glb",
+    "bytes": 238460,
+    "sha256": "1c7967aaebe3340d9d44b76ead97ad58a8426b6527ff2e3f6e150eb137c84a3e"
+  },
+  {
+    "path": "art/unified/noodles-main.glb",
+    "bytes": 8881340,
+    "sha256": "76b5fae9ed7b0e7ff7eccc7f02aef1f85eee2080099493d6e0d036130f20cc78"
+  },
+  {
+    "path": "art/unified/repair-details.glb",
+    "bytes": 98804,
+    "sha256": "5da494c077280e772c12c1ccad0e9f8c15886025b62e3eebf5709a24103b01c1"
+  },
+  {
+    "path": "art/unified/repair-main.glb",
+    "bytes": 7978520,
+    "sha256": "b0e61c6a1e5b45d70ee2dc3ce63c274e6fb3f2493a3b55004d62e07092bc589f"
+  },
+  {
+    "path": "art/unified/warm-brick-sill.glb",
+    "bytes": 254276,
+    "sha256": "da9e1ad70585b01b042ba481f531619e9991abd88d208115e6aaa0fbc1e61d9e"
+  },
+  {
+    "path": "asset-provenance.json",
+    "bytes": 8850,
+    "sha256": "4fbe6265624f730fe5330b1b4c17f1c471bd26eb5a377a25d532007180b28b09"
+  },
+  {
+    "path": "blocks/town-block-00.json",
+    "bytes": 17728,
+    "sha256": "917a605eade998eb99f79bc27d4aabed7506a3eb6406f2c188d2ef6e73953c33"
+  },
+  {
+    "path": "blocks/town-block-01.json",
+    "bytes": 11676,
+    "sha256": "f452c8b134e382475fb83d0eda1055ee59ede9c35227ae5d5bc88b2295d928b9"
+  },
+  {
+    "path": "blocks/town-block-02.json",
+    "bytes": 25364,
+    "sha256": "565a53a4314730bd06e80472316a8b969dce2ad3232cdb7aeb61798d5865b634"
+  },
+  {
+    "path": "blocks/town-block-03.json",
+    "bytes": 12817,
+    "sha256": "cf27ad9d0f473203eb30eec6ba8b370592750182f6baf0376088f14caa9f67db"
+  },
+  {
+    "path": "blocks/town-block-04.json",
+    "bytes": 28288,
+    "sha256": "6122108c4515cf89a29c05bae7e3448dbba8ea3a9010490a118ba171fccf4a95"
+  },
+  {
+    "path": "blocks/town-block-05.json",
+    "bytes": 1133,
+    "sha256": "458d0c7c492179b188810980264541dcebf7fed44c9096316e8d2828e67744ad"
+  },
+  {
+    "path": "blocks/town-block-06.json",
+    "bytes": 436,
+    "sha256": "8287732af2096552a735a387fd133eb8cad679a268feb1269d6db33aef250cf4"
+  },
+  {
+    "path": "blocks/town-block-07.json",
+    "bytes": 436,
+    "sha256": "523b1f793a2593362955a0171735b563925fee0f4c71e5b3a7a80553dd7bd9a4"
+  },
+  {
+    "path": "blocks/town-block-08.json",
+    "bytes": 436,
+    "sha256": "2b918c3edf9b40d92fd986c9dd5631050ebe7389b1bdbcfe1b2e21183297ab73"
+  },
+  {
+    "path": "blocks/town-block-09.json",
+    "bytes": 436,
+    "sha256": "f1a39a2b55d48a7328f7f6357b11908b05a7941b6c2bf271c3e4776d7a02cfe7"
+  },
+  {
+    "path": "blocks/town-block-10.json",
+    "bytes": 436,
+    "sha256": "b9be39369f783ad694eba087e5ae8eb636624eee5e5e5adbbdbd5c3888561108"
+  },
+  {
+    "path": "blocks/town-block-11.json",
+    "bytes": 890,
+    "sha256": "e96eb97465b8cef2feb63324c7706e04ec0ef9899d32404f737f672ca9eaaf19"
+  },
+  {
+    "path": "blocks/town-block-12.json",
+    "bytes": 890,
+    "sha256": "ccf4f725ac2ff0b3978a8f9b39afe1aaed76655ae0a6ea98425a2333c2ede2fc"
+  },
+  {
+    "path": "build-info.json",
+    "bytes": 42822,
+    "sha256": "ffdba9950abd22707c2740a0d1287894b93b0c2a63521b3836ec793b6700b669"
+  },
+  {
+    "path": "entry-flow/alternate.json",
+    "bytes": 28058,
+    "sha256": "ea67b6bf12253fe618807e33932926c21e651aef66f85c1316b28b71d9d684e7"
+  },
+  {
+    "path": "entry-flow/button-brick.svg",
+    "bytes": 656,
+    "sha256": "9303600cfecd9b0c8b14c112cf8c8ed2714ec604c2bf5bd0b0a8122195ff5c3f"
+  },
+  {
+    "path": "entry-flow/default.json",
+    "bytes": 28033,
+    "sha256": "683ac84a9d54a38de400b5fe2bb26ee3b988b5190f3ae4457107d2542c89f1cc"
+  },
+  {
+    "path": "entry-flow/layout.json",
+    "bytes": 7961,
+    "sha256": "63b755db7167dd8891af65e8799b009da79e12d2168fc9890baa8610e413d94f"
+  },
+  {
+    "path": "entry-flow/workshop-paper.svg",
+    "bytes": 875,
+    "sha256": "cf54f9ae153dd2f7b3cf523a8c861d95eb8ca038b04437a4dd5747bf46be0468"
+  },
+  {
+    "path": "r2-provenance.json",
+    "bytes": 5570,
+    "sha256": "b3c1fd160650e9103ee94eb4f3947182f2a01dc123e46100585982aeddafe4f7"
+  },
+  {
+    "path": "r3-provenance.json",
+    "bytes": 2470,
+    "sha256": "ac9ef0ebd05cdd8d4f33698ffc4b476030ff47298897f286164967f6dc614b68"
+  },
+  {
+    "path": "r4-provenance.json",
+    "bytes": 1356,
+    "sha256": "8c5bdee40aac166864c2bd21480fb9b69cc7ed6222bfdc51e8b93e9189b4eabb"
+  },
+  {
+    "path": "room-presentation.json",
+    "bytes": 1077,
+    "sha256": "ca6c3a8c15a0173293d0f657ac83c492d6b6dc274322fc663332a0da79500169"
+  },
+  {
+    "path": "stream-index.json",
+    "bytes": 13888,
+    "sha256": "44d971a62b426b32bcea88ccc383285f7df87c8e1f0199995619131fce465ba7"
+  },
+  {
+    "path": "town-map.png",
+    "bytes": 48046,
+    "sha256": "604b880c7102ec37690f5335d996af918b7bc21e2f9c9522ce3dc5005895b05e"
+  },
+  {
+    "path": "world.json",
+    "bytes": 58644,
+    "sha256": "f1c5bf8f5c9fe56147425c209f98b8feba4882a61a6f3c4d72396a5e8c2bddc6"
+  }
+]

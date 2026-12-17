@@ -1,0 +1,468 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "owner": "Game628 physics/life gameplay seat",
+  "remoteBase": "46a0cd6e05c9b7619aac4463edb50b698e56a85b",
+  "mergedPr8": "9acbe99128fa80cceca4fde0613d04b8efdc62e2",
+  "distribution": "Project-authored source/config/tests/data under repository terms. No upstream/raw art permission inferred. No binaries included.",
+  "transformations": [
+    "session.ts uses reviewed base renderer destroy() signature instead of local destroy(true); shared renderer unchanged",
+    "UI audit derives repository root and uses configured or Playwright-managed browser",
+    "negative/frozen replay fixtures renamed .replay.ts with explicit opt-in configs",
+    "cloth canonicalContract.path metadata made repository-relative; all solver/body values retained",
+    "replay creates evidence directory, emits relative source keys and uses file URL helpers",
+    "attachment request distinguishes original and exported profile hashes"
+  ],
+  "sources": [
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/host.ts",
+      "sourceBytes": 1958,
+      "sourceSha256": "2fed3138f34d86ae33d519cb9c86952610689be6e6259b685c73f1950ae0313e",
+      "path": "handoffs/game628-fishing-20261126/host.ts",
+      "bytes": 1958,
+      "sha256": "2fed3138f34d86ae33d519cb9c86952610689be6e6259b685c73f1950ae0313e",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/index.html",
+      "sourceBytes": 404,
+      "sourceSha256": "89325af4f1a250948b298243fa9be7b9427d21fd874544e08344c3bbc7837c7d",
+      "path": "handoffs/game628-fishing-20261126/index.html",
+      "bytes": 404,
+      "sha256": "89325af4f1a250948b298243fa9be7b9427d21fd874544e08344c3bbc7837c7d",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/session.ts",
+      "sourceBytes": 7275,
+      "sourceSha256": "dda0bd1f9e38ca9f4d289fef9ad7e2a0ca00fb7543e2a5ec4097f105938e871f",
+      "path": "handoffs/game628-fishing-20261126/session.ts",
+      "bytes": 7271,
+      "sha256": "1d364fbe66bc0f4cfa79651df38777fd83c866912e5ca863c882a0ac3a4e228c",
+      "unchangedBytes": false
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/session-core.ts",
+      "sourceBytes": 4640,
+      "sourceSha256": "ce3e19395170e5f70dd79104c743a25c29bfe001df091242c9fbc172e6b21fad",
+      "path": "handoffs/game628-fishing-20261126/session-core.ts",
+      "bytes": 4640,
+      "sha256": "ce3e19395170e5f70dd79104c743a25c29bfe001df091242c9fbc172e6b21fad",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/tsconfig.json",
+      "sourceBytes": 131,
+      "sourceSha256": "111c82d7c7dc2548084d74dd6fa274c81b58111df9f950b0a8820968995b351c",
+      "path": "handoffs/game628-fishing-20261126/tsconfig.json",
+      "bytes": 131,
+      "sha256": "111c82d7c7dc2548084d74dd6fa274c81b58111df9f950b0a8820968995b351c",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/vite.config.mjs",
+      "sourceBytes": 491,
+      "sourceSha256": "9071b981efb1477676d1541f796f4ea00a24f611aa9376addea6ca53f78a7113",
+      "path": "handoffs/game628-fishing-20261126/vite.config.mjs",
+      "bytes": 491,
+      "sha256": "9071b981efb1477676d1541f796f4ea00a24f611aa9376addea6ca53f78a7113",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration.vite.config.mjs",
+      "sourceBytes": 221,
+      "sourceSha256": "952005dad857f2429f6deffd923ab2024793aa7f26bbe403ffed46a0d0464d18",
+      "path": "handoffs/game628-fishing-20261126/integration.vite.config.mjs",
+      "bytes": 221,
+      "sha256": "952005dad857f2429f6deffd923ab2024793aa7f26bbe403ffed46a0d0464d18",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/session.vite.config.mjs",
+      "sourceBytes": 497,
+      "sourceSha256": "005ba41238f625117b16448173af98dd17742b50a57206ddbd3d37160776ca8a",
+      "path": "handoffs/game628-fishing-20261126/session.vite.config.mjs",
+      "bytes": 497,
+      "sha256": "005ba41238f625117b16448173af98dd17742b50a57206ddbd3d37160776ca8a",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/INTEGRATION.md",
+      "sourceBytes": 9161,
+      "sourceSha256": "b1ee6fd33e518df9a2c6035b245f72d0303cd7da77a67add1cb145d58c32f3f3",
+      "path": "handoffs/game628-fishing-20261126/INTEGRATION.md",
+      "bytes": 9161,
+      "sha256": "b1ee6fd33e518df9a2c6035b245f72d0303cd7da77a67add1cb145d58c32f3f3",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/logic/fishing.json",
+      "sourceBytes": 43730,
+      "sourceSha256": "6238511a8911b899f9fee1dd166ae57ff59a76b57ece181a20e04253182f77fa",
+      "path": "handoffs/game628-fishing-20261126/logic/fishing.json",
+      "bytes": 43730,
+      "sha256": "6238511a8911b899f9fee1dd166ae57ff59a76b57ece181a20e04253182f77fa",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/logic/fishing.test.ts",
+      "sourceBytes": 7822,
+      "sourceSha256": "616217516fd02a38414f6d54da76b949304a089181c295ef7e83e788ae289bdd",
+      "path": "handoffs/game628-fishing-20261126/logic/fishing.test.ts",
+      "bytes": 7822,
+      "sha256": "616217516fd02a38414f6d54da76b949304a089181c295ef7e83e788ae289bdd",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/logic/plan.md",
+      "sourceBytes": 2825,
+      "sourceSha256": "5482c57643df24b1b82a4658246441eee91afd90b894ac56d4e5e9b71522aae5",
+      "path": "handoffs/game628-fishing-20261126/logic/plan.md",
+      "bytes": 2825,
+      "sha256": "5482c57643df24b1b82a4658246441eee91afd90b894ac56d4e5e9b71522aae5",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/logic/vitest.config.mjs",
+      "sourceBytes": 398,
+      "sourceSha256": "f880b855df99a59b39a139292c32cd40b03910ac29460bf0929ee28f3c863cde",
+      "path": "handoffs/game628-fishing-20261126/logic/vitest.config.mjs",
+      "bytes": 398,
+      "sha256": "f880b855df99a59b39a139292c32cd40b03910ac29460bf0929ee28f3c863cde",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/build-lifecycle.ts",
+      "sourceBytes": 6847,
+      "sourceSha256": "aba2808508d2a46b08096fde2c393683c3b6d88b88f5beb02cd552af25ef234d",
+      "path": "handoffs/game628-fishing-20261126/integration-data/build-lifecycle.ts",
+      "bytes": 6847,
+      "sha256": "aba2808508d2a46b08096fde2c393683c3b6d88b88f5beb02cd552af25ef234d",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/contract.ts",
+      "sourceBytes": 258,
+      "sourceSha256": "7d7a25823e0f3c1b20aacd0be44cc97293f028be9e8757fbc67047c12d0de2ee",
+      "path": "handoffs/game628-fishing-20261126/integration-data/contract.ts",
+      "bytes": 258,
+      "sha256": "7d7a25823e0f3c1b20aacd0be44cc97293f028be9e8757fbc67047c12d0de2ee",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/fishing-session.json",
+      "sourceBytes": 109893,
+      "sourceSha256": "08c9436a559cdaa66549517082670fa63a40a02459d814d10fee3239088d2a47",
+      "path": "handoffs/game628-fishing-20261126/integration-data/fishing-session.json",
+      "bytes": 109893,
+      "sha256": "08c9436a559cdaa66549517082670fa63a40a02459d814d10fee3239088d2a47",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/generate.ts",
+      "sourceBytes": 233,
+      "sourceSha256": "768737967372de1004cc53ac8c68e313809f9ac9645b67745844f4484c8a1773",
+      "path": "handoffs/game628-fishing-20261126/integration-data/generate.ts",
+      "bytes": 233,
+      "sha256": "768737967372de1004cc53ac8c68e313809f9ac9645b67745844f4484c8a1773",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/lifecycle.test.ts",
+      "sourceBytes": 9660,
+      "sourceSha256": "46be948fbbf8f55f3b84efbd190d24135d38d7f789ec132e0799a85d5a2d403c",
+      "path": "handoffs/game628-fishing-20261126/integration-data/lifecycle.test.ts",
+      "bytes": 9660,
+      "sha256": "46be948fbbf8f55f3b84efbd190d24135d38d7f789ec132e0799a85d5a2d403c",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/read-lifecycle.ts",
+      "sourceBytes": 1606,
+      "sourceSha256": "77a134365608d878d879d1fed72d0da56ee6d8149d9e2176f84137b30c577e0a",
+      "path": "handoffs/game628-fishing-20261126/integration-data/read-lifecycle.ts",
+      "bytes": 1606,
+      "sha256": "77a134365608d878d879d1fed72d0da56ee6d8149d9e2176f84137b30c577e0a",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/tsconfig.json",
+      "sourceBytes": 107,
+      "sourceSha256": "7f9be02482be3f88bc7e2909347c3da09cf7d45dd2051c87579f378411ed2891",
+      "path": "handoffs/game628-fishing-20261126/integration-data/tsconfig.json",
+      "bytes": 107,
+      "sha256": "7f9be02482be3f88bc7e2909347c3da09cf7d45dd2051c87579f378411ed2891",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/vitest.config.mjs",
+      "sourceBytes": 405,
+      "sourceSha256": "d8015842b15911f8b7e64210ef9edb09d6f0632a3d2331b60129ac8d93bd1075",
+      "path": "handoffs/game628-fishing-20261126/integration-data/vitest.config.mjs",
+      "bytes": 405,
+      "sha256": "d8015842b15911f8b7e64210ef9edb09d6f0632a3d2331b60129ac8d93bd1075",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/integration-data/README.md",
+      "sourceBytes": 3724,
+      "sourceSha256": "0ac57e6dc3b591a8d8c5b491da4820804db600bc537106fc85912d41a24256d9",
+      "path": "handoffs/game628-fishing-20261126/integration-data/README.md",
+      "bytes": 3724,
+      "sha256": "0ac57e6dc3b591a8d8c5b491da4820804db600bc537106fc85912d41a24256d9",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/ui/layout.json",
+      "sourceBytes": 10547,
+      "sourceSha256": "b55e7931235aa332cef7a1e55e682f6c3a30ff57525eb4d2fd3670974e2d1e31",
+      "path": "handoffs/game628-fishing-20261126/ui/layout.json",
+      "bytes": 10547,
+      "sha256": "b55e7931235aa332cef7a1e55e682f6c3a30ff57525eb4d2fd3670974e2d1e31",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/ui/theme.json",
+      "sourceBytes": 301,
+      "sourceSha256": "7a4d5dd60d6b47a755145a93207d167396ca6d5770bc73030013ab12b842b497",
+      "path": "handoffs/game628-fishing-20261126/ui/theme.json",
+      "bytes": 301,
+      "sha256": "7a4d5dd60d6b47a755145a93207d167396ca6d5770bc73030013ab12b842b497",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/ui/ui.test.ts",
+      "sourceBytes": 2370,
+      "sourceSha256": "6a0b4cf2e4ef2c3e310e6682d05f86f0811dd090f47f6842eabb8351de0f511d",
+      "path": "handoffs/game628-fishing-20261126/ui/ui.test.ts",
+      "bytes": 2370,
+      "sha256": "6a0b4cf2e4ef2c3e310e6682d05f86f0811dd090f47f6842eabb8351de0f511d",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/ui/ui.audit.ts",
+      "sourceBytes": 754,
+      "sourceSha256": "6c9d46abd44f422ed65c2780a83b5d09aaeb5eef0fa183f2b40da3e30d82533d",
+      "path": "handoffs/game628-fishing-20261126/ui/ui.audit.ts",
+      "bytes": 754,
+      "sha256": "6c9d46abd44f422ed65c2780a83b5d09aaeb5eef0fa183f2b40da3e30d82533d",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/ui/tsconfig.json",
+      "sourceBytes": 107,
+      "sourceSha256": "7f9be02482be3f88bc7e2909347c3da09cf7d45dd2051c87579f378411ed2891",
+      "path": "handoffs/game628-fishing-20261126/ui/tsconfig.json",
+      "bytes": 107,
+      "sha256": "7f9be02482be3f88bc7e2909347c3da09cf7d45dd2051c87579f378411ed2891",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/ui/vitest.config.mjs",
+      "sourceBytes": 412,
+      "sourceSha256": "9223bfa888608bc22a16bc4f6238b4077ed273aeb848b234c18501f211d6b8cd",
+      "path": "handoffs/game628-fishing-20261126/ui/vitest.config.mjs",
+      "bytes": 412,
+      "sha256": "9223bfa888608bc22a16bc4f6238b4077ed273aeb848b234c18501f211d6b8cd",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/ui/audit-run.mjs",
+      "sourceBytes": 16702,
+      "sourceSha256": "bacde2cd8d09921314b4f97bcb4d5458b73a8a1d7c2a85b6eac985d05bc0e449",
+      "path": "handoffs/game628-fishing-20261126/ui/audit-run.mjs",
+      "bytes": 16595,
+      "sha256": "46bce17ea2b3fee97e254114a840da96c749e6b7ce1d398940d0c6a8f6a1fae0",
+      "unchangedBytes": false
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/ui/run-audits.py",
+      "sourceBytes": 1490,
+      "sourceSha256": "5566fa7ad6ec7889aa4c2c9fa9460fb3106fa157121e395bb06270b7be586c12",
+      "path": "handoffs/game628-fishing-20261126/ui/run-audits.py",
+      "bytes": 1405,
+      "sha256": "bd6e1210376b0c898bf47469bba6c770b978d108c6a026e881a573f2bf7e9ac3",
+      "unchangedBytes": false
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/review.test.ts",
+      "sourceBytes": 2194,
+      "sourceSha256": "adab0eb4c4c71f31bfe0e672b645f1c3a96ee22e444c7db3d8b0c9bc2ac376a1",
+      "path": "handoffs/game628-fishing-20261126/verification/review.test.ts",
+      "bytes": 2194,
+      "sha256": "adab0eb4c4c71f31bfe0e672b645f1c3a96ee22e444c7db3d8b0c9bc2ac376a1",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/session-core.test.ts",
+      "sourceBytes": 4625,
+      "sourceSha256": "8dd6421c50bb12c278bd6f1a600b0fc5a10bce2ef766600ab9e4345235d94afa",
+      "path": "handoffs/game628-fishing-20261126/verification/session-core.test.ts",
+      "bytes": 4625,
+      "sha256": "8dd6421c50bb12c278bd6f1a600b0fc5a10bce2ef766600ab9e4345235d94afa",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/session-mount.test.ts",
+      "sourceBytes": 8841,
+      "sourceSha256": "9e91fe56c6445d8a65e3f24bd9a40a473f3a3bec5c2d114b7a34055a1e59fa13",
+      "path": "handoffs/game628-fishing-20261126/verification/session-mount.test.ts",
+      "bytes": 8841,
+      "sha256": "9e91fe56c6445d8a65e3f24bd9a40a473f3a3bec5c2d114b7a34055a1e59fa13",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/vitest.config.mjs",
+      "sourceBytes": 412,
+      "sourceSha256": "57fb9a40787bea4821f27d172af900bf697ca2ef4f39a054f58c4f371e046e81",
+      "path": "handoffs/game628-fishing-20261126/verification/vitest.config.mjs",
+      "bytes": 412,
+      "sha256": "57fb9a40787bea4821f27d172af900bf697ca2ef4f39a054f58c4f371e046e81",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/report.json",
+      "sourceBytes": 7146,
+      "sourceSha256": "8de3a923f8eb623d9fdd504b8e2b164465920496f8416126f16970d065a8c0cf",
+      "path": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/report.json",
+      "bytes": 7146,
+      "sha256": "8de3a923f8eb623d9fdd504b8e2b164465920496f8416126f16970d065a8c0cf",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/negative-core.test.ts",
+      "sourceBytes": 748,
+      "sourceSha256": "3032c9bddaa911116a0ba2b2989bfbb067529a82fba98cfb61d3fa615b87da9c",
+      "path": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/negative-core.replay.ts",
+      "bytes": 748,
+      "sha256": "3032c9bddaa911116a0ba2b2989bfbb067529a82fba98cfb61d3fa615b87da9c",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/negative.vitest.config.mjs",
+      "sourceBytes": 988,
+      "sourceSha256": "2775ba1f2158042803a952c4521421c801bb3075da453438fb8ea8bbbea11b3e",
+      "path": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/negative.vitest.config.mjs",
+      "bytes": 990,
+      "sha256": "0d7730bba317486ee177fecff15b5ba4e10ede21fe681cfe5197a33551b1d763",
+      "unchangedBytes": false
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/extra-mount-fixed.test.ts",
+      "sourceBytes": 10522,
+      "sourceSha256": "e9cf0d5388092cfc1296a7acacefeef396707fc25d301a9eac8abbae98e861a4",
+      "path": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/extra-mount-fixed.test.ts",
+      "bytes": 10522,
+      "sha256": "e9cf0d5388092cfc1296a7acacefeef396707fc25d301a9eac8abbae98e861a4",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/extra-fixed.vitest.config.mjs",
+      "sourceBytes": 436,
+      "sourceSha256": "b8a112a8faaab82031f46ef2b1b7975fc0f9260f8860f5cc71e073e0177a1e44",
+      "path": "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/extra-fixed.vitest.config.mjs",
+      "bytes": 436,
+      "sha256": "b8a112a8faaab82031f46ef2b1b7975fc0f9260f8860f5cc71e073e0177a1e44",
+      "unchangedBytes": true
+    },
+    {
+      "sourcePath": "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/candidate-profile.json",
+      "sourceBytes": 5552,
+      "sourceSha256": "15e7ed5fa6b497925418ab5266a083393be9d74b23dcafa57adcaad397e974a4",
+      "path": "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/candidate-profile.json",
+      "bytes": 5509,
+      "sha256": "3c85cd497ecaf93d62023d313a86c8490ebe6601af6c7fc38fd1cf3ec6683407",
+      "unchangedBytes": false
+    },
+    {
+      "sourcePath": "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/baseline-profile.json",
+      "sourceBytes": 5548,
+      "sourceSha256": "620d80efcd7c88aefb792eef7f9cca862d402fade9df33177124af35593fd9a7",
+      "path": "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/baseline-profile.json",
+      "bytes": 5504,
+      "sha256": "3f8bc98d5a686900c70b7d8b6b1503d37c9949c1af3214f15e1737265285e1d9",
+      "unchangedBytes": false
+    },
+    {
+      "sourcePath": "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/lateral.test.ts",
+      "sourceBytes": 10485,
+      "sourceSha256": "d289a721e030daedccc810d8289dbcad0a7061da4a0fa556ef451ad07cb72bf7",
+      "path": "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/lateral.replay.ts",
+      "bytes": 10835,
+      "sha256": "cdf08023b002f783b386769f009140db048b4afb3f9ae54c22906121995547be",
+      "unchangedBytes": false
+    },
+    {
+      "sourcePath": "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/vitest.config.mjs",
+      "sourceBytes": 448,
+      "sourceSha256": "43f7d43b213ced16500744624e20cb24886e775a24c7b8aca6d144981f0bb1d0",
+      "path": "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/vitest.config.mjs",
+      "bytes": 450,
+      "sha256": "92e3208b25791a937eee99349915987b2deafcb6231335d043cb94c3acd2400a",
+      "unchangedBytes": false
+    },
+    {
+      "sourcePath": "handoffs/game628-cape-runtime-cloth-20261120/attachment-slots-20261125/REQUEST.md",
+      "sourceBytes": 3810,
+      "sourceSha256": "c22e3a52ac21406bcbc263a146d259a6e114cde7d27fa801e5587b39feed0f72",
+      "path": "handoffs/game628-cape-runtime-cloth-20261120/attachment-slots-20261125/REQUEST.md",
+      "bytes": 4060,
+      "sha256": "0ea55b4d72795465e0cae9b98d7157a5f4ac7356dd3496a6b00660e1d91daa77",
+      "unchangedBytes": false
+    }
+  ],
+  "reviewAllowlist": [
+    "handoffs/game628-cape-runtime-cloth-20261120/attachment-slots-20261125/REQUEST.md",
+    "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/.gitignore",
+    "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/README.md",
+    "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/baseline-profile.json",
+    "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/candidate-profile.json",
+    "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/lateral.replay.ts",
+    "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/profiles-portable.test.ts",
+    "handoffs/game628-cape-runtime-cloth-20261120/lateral-motion-20261122/vitest.config.mjs",
+    "handoffs/game628-fishing-20261126/.gitignore",
+    "handoffs/game628-fishing-20261126/INTEGRATION.md",
+    "handoffs/game628-fishing-20261126/MISSING-INPUTS.json",
+    "handoffs/game628-fishing-20261126/README.md",
+    "handoffs/game628-fishing-20261126/REVIEW-20261129.md",
+    "handoffs/game628-fishing-20261126/SOURCE-MANIFEST.json",
+    "handoffs/game628-fishing-20261126/host.ts",
+    "handoffs/game628-fishing-20261126/index.html",
+    "handoffs/game628-fishing-20261126/integration-data/README.md",
+    "handoffs/game628-fishing-20261126/integration-data/build-lifecycle.ts",
+    "handoffs/game628-fishing-20261126/integration-data/contract.ts",
+    "handoffs/game628-fishing-20261126/integration-data/fishing-session.json",
+    "handoffs/game628-fishing-20261126/integration-data/generate.ts",
+    "handoffs/game628-fishing-20261126/integration-data/lifecycle.test.ts",
+    "handoffs/game628-fishing-20261126/integration-data/read-lifecycle.ts",
+    "handoffs/game628-fishing-20261126/integration-data/tsconfig.json",
+    "handoffs/game628-fishing-20261126/integration-data/vitest.config.mjs",
+    "handoffs/game628-fishing-20261126/integration.vite.config.mjs",
+    "handoffs/game628-fishing-20261126/logic/fishing.json",
+    "handoffs/game628-fishing-20261126/logic/fishing.test.ts",
+    "handoffs/game628-fishing-20261126/logic/plan.md",
+    "handoffs/game628-fishing-20261126/logic/vitest.config.mjs",
+    "handoffs/game628-fishing-20261126/session-core.ts",
+    "handoffs/game628-fishing-20261126/session.ts",
+    "handoffs/game628-fishing-20261126/session.vite.config.mjs",
+    "handoffs/game628-fishing-20261126/tsconfig.json",
+    "handoffs/game628-fishing-20261126/ui/audit-run.mjs",
+    "handoffs/game628-fishing-20261126/ui/layout.json",
+    "handoffs/game628-fishing-20261126/ui/run-audits.py",
+    "handoffs/game628-fishing-20261126/ui/theme.json",
+    "handoffs/game628-fishing-20261126/ui/tsconfig.json",
+    "handoffs/game628-fishing-20261126/ui/ui.audit.ts",
+    "handoffs/game628-fishing-20261126/ui/ui.test.ts",
+    "handoffs/game628-fishing-20261126/ui/vitest.config.mjs",
+    "handoffs/game628-fishing-20261126/verification/review.test.ts",
+    "handoffs/game628-fishing-20261126/verification/session-core.test.ts",
+    "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/extra-fixed.vitest.config.mjs",
+    "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/extra-mount-fixed.test.ts",
+    "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/negative-core.replay.ts",
+    "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/negative.vitest.config.mjs",
+    "handoffs/game628-fishing-20261126/verification/session-independent-review-20261128/report.json",
+    "handoffs/game628-fishing-20261126/verification/session-mount.test.ts",
+    "handoffs/game628-fishing-20261126/verification/vitest.config.mjs",
+    "handoffs/game628-fishing-20261126/vite.config.mjs"
+  ]
+}

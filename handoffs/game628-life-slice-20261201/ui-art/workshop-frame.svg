@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="wood" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b47f4f"/><stop offset="1" stop-color="#644027"/></linearGradient>
+    <pattern id="grain" width="42" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 4Q10 1 22 3T42 3M0 9Q15 6 29 8T42 8" fill="none" stroke="#f3c38c" stroke-opacity=".23"/>
+    </pattern>
+  </defs>
+  <path d="M14 1H82L95 14V82L82 95H14L1 82V14Z M22 17L17 22V74L22 79H74L79 74V22L74 17Z" fill="url(#wood)" fill-rule="evenodd" stroke="#53371e" stroke-width="2"/>
+  <path d="M14 1H82L95 14V82L82 95H14L1 82V14Z M22 17L17 22V74L22 79H74L79 74V22L74 17Z" fill="url(#grain)" fill-rule="evenodd"/>
+  <path d="M15 6H81L90 15V81L81 90H15L6 81V15Z" fill="none" stroke="#e8b981" stroke-opacity=".8"/>
+  <path d="M21 14H75L82 21V75L75 82H21L14 75V21Z" fill="none" stroke="#f4d39a" stroke-width="2"/>
+  <g fill="#efc96d" stroke="#69482a">
+    <path d="m12 8 4 4-4 4-4-4zm72 0 4 4-4 4-4-4zM12 80l4 4-4 4-4-4zm72 0 4 4-4 4-4-4z"/>
+  </g>
+</svg>

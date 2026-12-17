@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "buildId": "G628-NPC-CATS-a3634784b10a6116",
+  "parent": "G628-BAKERY-BREAKFAST-6d078c861e9a55b2",
+  "ordinaryTitle": true,
+  "qaEntry": false,
+  "clockOrPoseSetters": false,
+  "mainSteps": 11,
+  "streetCycleSteps": 11,
+  "noDuplicateResidents": true,
+  "maxNpcBudget": 5,
+  "prioritySlots": 2,
+  "workers": [
+    {
+      "id": "resident-14",
+      "frames": [
+        "flower-clear",
+        "flower-clear-motion"
+      ],
+      "visibleBoth": true,
+      "idleNodeChangeMeters": 0.1274062137301199
+    },
+    {
+      "id": "resident-04",
+      "frames": [
+        "grocery-clear",
+        "grocery-clear-motion"
+      ],
+      "visibleBoth": true,
+      "idleNodeChangeMeters": 0.13243315166071626
+    },
+    {
+      "id": "resident-01",
+      "frames": [
+        "fruit-clear",
+        "fruit-clear-motion"
+      ],
+      "visibleBoth": true,
+      "idleNodeChangeMeters": 0.07717941273772548
+    }
+  ],
+  "cats": {
+    "ids": [
+      "town-block-03/cat-sleep-idle",
+      "town-block-03/cat-ginger-idle",
+      "town-block-03/cat-floor-idle"
+    ],
+    "nativeStreetReleaseAndReturn": true,
+    "visibleBeforeAndAfter": true,
+    "addedAssetBytes": 814256
+  },
+  "oneActualPurchase": {
+    "wallet": [
+      40,
+      37
+    ],
+    "wholemeal": [
+      0,
+      1
+    ],
+    "stock": [
+      6,
+      5
+    ],
+    "confirmedBuyCount": 1
+  },
+  "errors": 0,
+  "httpErrors": 0,
+  "warnings": 0,
+  "cameraChanged": false,
+  "uiChanged": false,
+  "saveSchemaChanged": false,
+  "scopedRecoveryAccepted": true,
+  "bakeryInteriorVisualAccepted": false,
+  "remaining": "Original bakery room geometry occludes clerk view; camera/scene owner, no camera changes in this packet",
+  "performanceSignoff": false,
+  "noPublishOrPush": true,
+  "packetRecoveryVerified": true,
+  "packetFiles": 10,
+  "packetBytes": 2290420,
+  "preview": {
+    "url": "http://127.0.0.1:22026/",
+    "available": true,
+    "buildId": "G628-NPC-CATS-a3634784b10a6116",
+    "fingerprint": "a3634784b10a61168a662bbb5c629c49d6fcb5b796daa41e8f96618d6f07b80c"
+  },
+  "parentEntryAtFinalCheck": {
+    "url": "http://127.0.0.1:21665/",
+    "available": false,
+    "action": "not restarted; owned by parent scene line"
+  },
+  "parentFilesFingerprintUnchanged": true,
+  "catVisualEvidenceScope": "Normal-camera PNGs manually reviewed; native stage DI probe enumerates human IDs only, not cats"
+}

@@ -1,0 +1,8 @@
+{
+  "features": {
+    "tsCarts": true
+  },
+  "source": "CLAUDE.md TS cartridge exception; local prototype only; matches main_entry/config.py default",
+  "calendarTimeZone": "Asia/Shanghai",
+  "calendarStatus": "prototype host configuration, not a final timezone decision"
+}

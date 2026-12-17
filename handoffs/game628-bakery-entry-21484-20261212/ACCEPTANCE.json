@@ -1,0 +1,149 @@
+{
+  "acceptanceDate": "2026-12-13",
+  "build": "G628-BAKERY-ENTRY-2af4b61a480757b8",
+  "parent": "G628-AWNING-BOARD-e3ba2ffc00b978f9",
+  "preview": "http://127.0.0.1:22024/",
+  "functionalChainPassed": true,
+  "visualAccepted": false,
+  "historicalFailureUniquelyDiagnosed": false,
+  "businessLogicChanged": false,
+  "readPortOnly": true,
+  "sourceAndAssetsPreserved": true,
+  "results": {
+    "baseline": {
+      "build": "G628-AWNING-BOARD-e3ba2ffc00b978f9",
+      "passed": true,
+      "closedOrdinaryNegative": true,
+      "openSingleE": {
+        "clock": "07:01",
+        "place": "bakery",
+        "location": "bakery-room"
+      },
+      "sameModelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1",
+      "wallet": [
+        40,
+        37
+      ],
+      "wholemeal": [
+        0,
+        1
+      ],
+      "stockAtPurchase": [
+        5,
+        4
+      ],
+      "ledger": {
+        "id": "buy:9b2688b7-1a25-47e7-b926-0a03f5e49a75",
+        "reason": "全麦面包",
+        "postings": [
+          {
+            "account": "wallet",
+            "currency": "common",
+            "amount": -3
+          },
+          {
+            "account": "external",
+            "currency": "common",
+            "amount": 3
+          }
+        ],
+        "fingerprint": "wholemeal:1:modern:3",
+        "stamp": {
+          "realDate": "2026-12-12",
+          "townDay": 1,
+          "minute": 457,
+          "sequence": 23
+        }
+      },
+      "processedNonce": "9b2688b7-1a25-47e7-b926-0a03f5e49a75",
+      "processedReceipt": {
+        "fingerprint": "[\"buy\",\"wholemeal\",1,\"wholemeal-shelf\",null,null]",
+        "ok": true,
+        "message": "买到全麦面包，花费 3 枚零钱（共用计价试验）。已放入同一个随身背包。"
+      },
+      "sourceRealDate": "2026-12-12",
+      "sourceTownDay": 1,
+      "exitClock": "07:38",
+      "resumedX": 61.000000000000156,
+      "errors": [],
+      "httpErrors": [],
+      "warnings": []
+    },
+    "candidate": {
+      "build": "G628-BAKERY-ENTRY-2af4b61a480757b8",
+      "passed": true,
+      "closedOrdinaryNegative": false,
+      "openSingleE": {
+        "clock": "07:09",
+        "place": "bakery",
+        "location": "bakery-room"
+      },
+      "sameModelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1",
+      "wallet": [
+        40,
+        37
+      ],
+      "wholemeal": [
+        0,
+        1
+      ],
+      "stockAtPurchase": [
+        5,
+        4
+      ],
+      "ledger": {
+        "id": "buy:ed4518bb-9db6-4493-bab3-80b9d9a544b6",
+        "reason": "全麦面包",
+        "postings": [
+          {
+            "account": "wallet",
+            "currency": "common",
+            "amount": -3
+          },
+          {
+            "account": "external",
+            "currency": "common",
+            "amount": 3
+          }
+        ],
+        "fingerprint": "wholemeal:1:modern:3",
+        "stamp": {
+          "realDate": "2026-12-12",
+          "townDay": 1,
+          "minute": 475,
+          "sequence": 23
+        }
+      },
+      "processedNonce": "ed4518bb-9db6-4493-bab3-80b9d9a544b6",
+      "processedReceipt": {
+        "fingerprint": "[\"buy\",\"wholemeal\",1,\"wholemeal-shelf\",null,null]",
+        "ok": true,
+        "message": "买到全麦面包，花费 3 枚零钱（共用计价试验）。已放入同一个随身背包。"
+      },
+      "sourceRealDate": "2026-12-12",
+      "sourceTownDay": 1,
+      "exitClock": "08:08",
+      "resumedX": 61.000000000000156,
+      "errors": [],
+      "httpErrors": [],
+      "warnings": []
+    }
+  },
+  "tests": {
+    "staticExactMarkers": 35,
+    "actualGetterVm": 7,
+    "cloneMutationRed": 1,
+    "ordinaryBrowser": 2,
+    "uiComponentOrDomAudit": "not run; no UI nodes/styles changed; visual obstruction explicitly fails signoff"
+  },
+  "packageBytes": 1430134,
+  "knownLimits": [
+    "Indoor camera is obstructed by building geometry; actual product and people are unreadable. Not a visual shopping acceptance.",
+    "The oldUI failed run only records06:53 closing notice, not the later click timestamp/busy state; no unique historical cause claim.",
+    "Before07:00 ordinary negative observed in baseline; candidate arrived after07:00.13:30 close boundary inspected in original code, not replayed by waiting.",
+    "Original saving refuses unqueued world actions. Read port does not change that policy.",
+    "Old candidate Enter-on-disabled-buy attempt is archived; final browser clicks enabled native button and waits confirmed-buy after commit.",
+    "Only Mac Chrome tested, no physical touch/Windows/performance signoff.",
+    "No balance, inventory, save or input-controller migration; no push, merge or publication."
+  ]
+}

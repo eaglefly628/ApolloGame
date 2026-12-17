@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "wapian-window",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/catcafe-evening/wapian-window.glb",
+      "description": "瓦片 · 窗边原生待机与原路线",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "source": "handoffs/game628-cat-turn-20261121/site/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+      "license": "ApolloGame internal continuation",
+      "provenance": {
+        "source": "handoffs/game628-cat-turn-20261121/site/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+        "sourceBytes": 684700,
+        "sourceSha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63",
+        "outputBytes": 687148,
+        "outputSha256": "f481eb98898daf3646fe66852e540c6de6b0be3233aaacbf59ec3d05776cf6fb",
+        "scope": "Project-owned candidate for ApolloGame internal continuation; no new third-party redistribution grant",
+        "derivation": "Identical BIN geometry and materials. Node defaults are original route first pose; additional idle uses original breath/head/tail/blink channels. Original route preserved. Native AnimState3D, no realtime quadruped IK."
+      }
+    }
+  ]
+}

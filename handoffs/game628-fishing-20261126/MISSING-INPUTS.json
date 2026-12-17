@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "specifiedPond": {
+    "status": "unknown",
+    "owner": "scene/rendering seat",
+    "required": [
+      "actual specified pond source and provenance",
+      "shore and float placements",
+      "stall return point",
+      "same-page street/park/stall route"
+    ],
+    "distribution": "No substitute water is represented as the requested source."
+  },
+  "art": [
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/public/art/face-studio-20261120/avatar-0000.gltf",
+      "purpose": "Frozen cloth avatar/body fixture",
+      "bytes": 194832,
+      "sha256": "c93fb6c9d65aba2e9d344041aeef5214d93664d9b5a02f20e3d4bb928b60b55c",
+      "owner": "avatar editor/scene seat",
+      "source": "Internally equals editor body-slim/regular/full or shared-body buffer; external upstream unknown to this seat",
+      "distribution": "Upstream redistribution scope unknown; owning seat must approve minimum project package. Excluded from this branch."
+    },
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/public/art/face-studio-20261120/avatar-0100.gltf",
+      "purpose": "Frozen cloth avatar/body fixture",
+      "bytes": 194842,
+      "sha256": "4dbc6a121278940f8ffca7d59da88e83ca42372bad9445e5e4104d786b1f67f3",
+      "owner": "avatar editor/scene seat",
+      "source": "Internally equals editor body-slim/regular/full or shared-body buffer; external upstream unknown to this seat",
+      "distribution": "Upstream redistribution scope unknown; owning seat must approve minimum project package. Excluded from this branch."
+    },
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/public/art/face-studio-20261120/avatar-0200.gltf",
+      "purpose": "Frozen cloth avatar/body fixture",
+      "bytes": 194846,
+      "sha256": "f1ecf3f43602ee89dc68bf272d35fa401118f8297ba468bb8eed3094d5ff61ce",
+      "owner": "avatar editor/scene seat",
+      "source": "Internally equals editor body-slim/regular/full or shared-body buffer; external upstream unknown to this seat",
+      "distribution": "Upstream redistribution scope unknown; owning seat must approve minimum project package. Excluded from this branch."
+    },
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/public/art/face-studio-20261120/shared-body.bin",
+      "purpose": "Frozen cloth avatar/body fixture",
+      "bytes": 1235752,
+      "sha256": "71985acc71f82dafa0943a7caff55ee225887ec57bb4602136bdbf8479138867",
+      "owner": "avatar editor/scene seat",
+      "source": "Internally equals editor body-slim/regular/full or shared-body buffer; external upstream unknown to this seat",
+      "distribution": "Upstream redistribution scope unknown; owning seat must approve minimum project package. Excluded from this branch."
+    }
+  ],
+  "frozenRuntime": [
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/runtime/src/renderer/three/cloth.ts",
+      "purpose": "Frozen renderer replay dependency",
+      "bytes": 17980,
+      "sha256": "3b907b1351e1d1cacd9d3326e31f5f61594cb97d33cbe23b48d6bb4a484dde1e",
+      "owner": "renderer/engine seat",
+      "source": "Local frozen fit-preview candidate",
+      "distribution": "Cross-seat in-progress source; excluded; owning seat must supply approved complete import closure."
+    },
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/runtime/src/renderer/three/cloth-data.ts",
+      "purpose": "Frozen renderer replay dependency",
+      "bytes": 2992,
+      "sha256": "946f79e7fb67db0375a4d456b029d674f4a1444292b640c4d33dc7d79abeba2f",
+      "owner": "renderer/engine seat",
+      "source": "Local frozen fit-preview candidate",
+      "distribution": "Cross-seat in-progress source; excluded; owning seat must supply approved complete import closure."
+    },
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/runtime/src/renderer/three/cloth-attachments.ts",
+      "purpose": "Frozen renderer replay dependency",
+      "bytes": 3793,
+      "sha256": "b481814315d63e57b9858082f8b8b66eab655e53e0515ebf5d5777771c19fd39",
+      "owner": "renderer/engine seat",
+      "source": "Local frozen fit-preview candidate",
+      "distribution": "Cross-seat in-progress source; excluded; owning seat must supply approved complete import closure."
+    },
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/runtime/src/renderer/three/models.ts",
+      "purpose": "Frozen renderer replay dependency",
+      "bytes": 7775,
+      "sha256": "fca50c6f1c9994d304b888a2b24d224fcc5c908f53aa5601e32064b9144504e7",
+      "owner": "renderer/engine seat",
+      "source": "Local frozen fit-preview candidate",
+      "distribution": "Cross-seat in-progress source; excluded; owning seat must supply approved complete import closure."
+    },
+    {
+      "path": "handoffs/game628-cape-fit-preview-20261122/runtime/src/renderer/three/model-motion.ts",
+      "purpose": "Frozen renderer replay dependency",
+      "bytes": 1312,
+      "sha256": "f7029d25a210db51df9d0b0150535707a2ebb5edaf4a807579c116eebc74dbbd",
+      "owner": "renderer/engine seat",
+      "source": "Local frozen fit-preview candidate",
+      "distribution": "Cross-seat in-progress source; excluded; owning seat must supply approved complete import closure."
+    }
+  ],
+  "runtimeClosure": {
+    "path": "handoffs/game628-cape-fit-preview-20261122/runtime/",
+    "status": "cross-seat frozen source absent from remote base",
+    "runtimeImportFiles": 29,
+    "runtimeImportBytes": 285156,
+    "typeOnlyAdditional": true,
+    "distribution": "Owning renderer seat must supply the complete approved source closure; listed files below are minimum known anchors, not a complete runtime."
+  },
+  "dependencies": [
+    {
+      "package": "jolt-physics",
+      "version": "1.1.1",
+      "source": "https://registry.npmjs.org/jolt-physics/-/jolt-physics-1.1.1.tgz",
+      "license": "MIT",
+      "path": "node_modules/jolt-physics/dist/jolt-physics.wasm-compat.js",
+      "bytes": 3231626,
+      "sha256": "34b3660f914ea23d196ae0b7e0014bab08e2a241f4a6bb9c3701a3a8bed11635",
+      "status": "not a dependency of verified remote base",
+      "distribution": "Owning engine seat supplies dependency manifest/lock; install from registry, do not commit node_modules."
+    }
+  ]
+}

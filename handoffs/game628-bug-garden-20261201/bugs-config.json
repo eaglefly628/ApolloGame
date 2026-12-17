@@ -1,0 +1,584 @@
+{
+  "version": 1,
+  "net": {
+    "duration": 60,
+    "impactTick": 24,
+    "radius": 1.55,
+    "minDot": 0.78,
+    "handHeight": 1.12,
+    "heightTolerance": 0.42,
+    "mouthOffsetX": -0.1349998178423169,
+    "mouthOffsetY": 1.0969164663594826,
+    "mouthOffsetZ": 1.1277784555684967,
+    "mouthRadius": 0.2662,
+    "mouthNormal": [
+      -8.1773809388e-09,
+      0.9987523361747546,
+      -0.049937671005664076
+    ],
+    "mouthDepth": 0.1,
+    "mouthSource": "traveler-net-v1 native D1 impact24; 28-edge ring r=.28 tube=.012, conservative aperture .2662"
+  },
+  "species": [
+    {
+      "id": "flower-butterfly",
+      "species": "butterfly",
+      "name": "花坛蝴蝶",
+      "itemKind": "insect-butterfly",
+      "siteId": "park-flowerbed-303",
+      "x": 300.19527411460876,
+      "z": 20.61892318725586,
+      "y": 1.12,
+      "activeMinutes": [
+        360,
+        1140
+      ],
+      "flyTicks": 240,
+      "perchTicks": 300,
+      "flyHeight": 2.05,
+      "flyRadius": 0.3,
+      "alarmRadius": 2.1,
+      "fastSpeed": 0.05,
+      "closeRadius": 0.3,
+      "stressPerTick": 4,
+      "closeStress": 5,
+      "calmPerTick": 2,
+      "warnAt": 40,
+      "fleeAt": 100,
+      "fleeTicks": 150
+    },
+    {
+      "id": "trunk-beetle",
+      "species": "beetle",
+      "name": "树干甲虫",
+      "itemKind": "insect-treebug",
+      "siteId": "park-tree-307",
+      "x": 307.28300428390503,
+      "z": 18.83730811238289,
+      "y": 1.12,
+      "activeMinutes": [
+        0,
+        1440
+      ],
+      "flyTicks": 0,
+      "perchTicks": 0,
+      "flyHeight": 1.12,
+      "flyRadius": 0,
+      "alarmRadius": 2.2,
+      "fastSpeed": 0.015,
+      "closeRadius": 0.42,
+      "stressPerTick": 2,
+      "closeStress": 5,
+      "calmPerTick": 1,
+      "warnAt": 24,
+      "fleeAt": 120,
+      "fleeTicks": 150
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "garden-col-north-wall-00--k-home-red-brick-wall-long-body",
+      "minX": 296.25,
+      "minZ": 14.059999942779541,
+      "maxX": 297.75,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-north-wall-01--k-home-red-brick-wall-long-body",
+      "minX": 297.75,
+      "minZ": 14.059999942779541,
+      "maxX": 299.25,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-north-wall-02--k-home-red-brick-wall-long-body",
+      "minX": 299.25,
+      "minZ": 14.059999942779541,
+      "maxX": 300.75,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-north-wall-03--k-home-red-brick-wall-long-body",
+      "minX": 300.75,
+      "minZ": 14.059999942779541,
+      "maxX": 302.25,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-north-wall-04--k-home-red-brick-wall-long-body",
+      "minX": 302.25,
+      "minZ": 14.059999942779541,
+      "maxX": 303.75,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-north-wall-05--k-home-red-brick-wall-long-body",
+      "minX": 303.75,
+      "minZ": 14.059999942779541,
+      "maxX": 305.25,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-north-wall-06--k-home-red-brick-wall-long-body",
+      "minX": 305.25,
+      "minZ": 14.059999942779541,
+      "maxX": 306.75,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-north-wall-07--k-home-red-brick-wall-long-body",
+      "minX": 306.75,
+      "minZ": 14.059999942779541,
+      "maxX": 308.25,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-north-wall-08--k-home-red-brick-wall-long-body",
+      "minX": 308.25,
+      "minZ": 14.059999942779541,
+      "maxX": 309.75,
+      "maxZ": 14.339999675750732,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body",
+      "minX": 296.0599994659424,
+      "minZ": 14.199999809265137,
+      "maxX": 296.3400001525879,
+      "maxZ": 15.699999809265137,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-001",
+      "minX": 296.0599994659424,
+      "minZ": 15.700000047683716,
+      "maxX": 296.3400001525879,
+      "maxZ": 17.200000047683716,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-002",
+      "minX": 296.0599994659424,
+      "minZ": 17.200000047683716,
+      "maxX": 296.3400001525879,
+      "maxZ": 18.700000077486038,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-003",
+      "minX": 296.0599994659424,
+      "minZ": 18.69999995827675,
+      "maxX": 296.3400001525879,
+      "maxZ": 20.200000047683716,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-004",
+      "minX": 296.0599994659424,
+      "minZ": 20.200000047683716,
+      "maxX": 296.3400001525879,
+      "maxZ": 21.700000047683716,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-005",
+      "minX": 296.0599994659424,
+      "minZ": 21.700000047683716,
+      "maxX": 296.3400001525879,
+      "maxZ": 23.200000286102295,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body",
+      "minX": 300.34999990463257,
+      "minZ": 23.660000324249268,
+      "maxX": 301.85000002384186,
+      "maxZ": 23.94000005722046,
+      "height": 0.5559999942779541
+    },
+    {
+      "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-001",
+      "minX": 298.84999990463257,
+      "minZ": 23.660000324249268,
+      "maxX": 300.34999990463257,
+      "maxZ": 23.94000005722046,
+      "height": 0.5559999942779541
+    },
+    {
+      "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-002",
+      "minX": 297.34999990463257,
+      "minZ": 23.660000324249268,
+      "maxX": 298.84999990463257,
+      "maxZ": 23.94000005722046,
+      "height": 0.5559999942779541
+    },
+    {
+      "id": "garden-col-front-wall-cut-to-corner--k-home-red-brick-wall-long-body",
+      "minX": 296.3250002861023,
+      "minZ": 23.660000324249268,
+      "maxX": 297.34999990463257,
+      "maxZ": 23.94000005722046,
+      "height": 0.5559999942779541
+    },
+    {
+      "id": "garden-col-side-wall-cut-to-corner--k-home-red-brick-wall-long-body",
+      "minX": 296.05999994277954,
+      "minZ": 23.200000286102295,
+      "maxX": 296.33999967575073,
+      "maxZ": 23.639999866485596,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-corner-post--k-home-brick-gate-post-body",
+      "minX": 296.07499980926514,
+      "minZ": 14.039999961853027,
+      "maxX": 296.32499980926514,
+      "maxZ": 14.359999656677246,
+      "height": 1.0299999713897705
+    },
+    {
+      "id": "garden-col-corner-post--k-home-brick-gate-post-body-001",
+      "minX": 296.07499980926514,
+      "minZ": 23.640000343322754,
+      "maxX": 296.32499980926514,
+      "maxZ": 23.960000038146973,
+      "height": 1.0299999713897705
+    },
+    {
+      "id": "garden-col-entrance-post--k-home-brick-gate-post-body",
+      "minX": 301.85000002384186,
+      "minZ": 23.640000343322754,
+      "maxX": 302.10000002384186,
+      "maxZ": 23.960000038146973,
+      "height": 1.0299999713897705
+    },
+    {
+      "id": "garden-col-open-green-leaf--gate-hinges",
+      "minX": 302.06900000572205,
+      "minZ": 23.69000005722046,
+      "maxX": 302.1180000305176,
+      "maxZ": 23.818000316619873,
+      "height": 0.9049999713897705
+    },
+    {
+      "id": "garden-col-open-green-leaf--moving-gate-panel",
+      "minX": 302.0725000500679,
+      "minZ": 22.84000015258789,
+      "maxX": 302.1804618239403,
+      "maxZ": 23.800000190734863,
+      "height": 1.0
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-006",
+      "minX": 309.6599998474121,
+      "minZ": 14.199999809265137,
+      "maxX": 309.9400005340576,
+      "maxZ": 15.699999809265137,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-007",
+      "minX": 309.6599998474121,
+      "minZ": 15.700000047683716,
+      "maxX": 309.9400005340576,
+      "maxZ": 17.200000047683716,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-008",
+      "minX": 309.6599998474121,
+      "minZ": 17.200000047683716,
+      "maxX": 309.9400005340576,
+      "maxZ": 18.700000077486038,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-009",
+      "minX": 309.6599998474121,
+      "minZ": 18.69999995827675,
+      "maxX": 309.9400005340576,
+      "maxZ": 20.200000047683716,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-010",
+      "minX": 309.6599998474121,
+      "minZ": 20.200000047683716,
+      "maxX": 309.9400005340576,
+      "maxZ": 21.700000047683716,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-011",
+      "minX": 309.6599998474121,
+      "minZ": 21.700000047683716,
+      "maxX": 309.9400005340576,
+      "maxZ": 23.200000286102295,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-003",
+      "minX": 304.14999997615814,
+      "minZ": 23.660000324249268,
+      "maxX": 305.65000009536743,
+      "maxZ": 23.94000005722046,
+      "height": 0.5559999942779541
+    },
+    {
+      "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-004",
+      "minX": 305.65000009536743,
+      "minZ": 23.660000324249268,
+      "maxX": 307.15000009536743,
+      "maxZ": 23.94000005722046,
+      "height": 0.5559999942779541
+    },
+    {
+      "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-005",
+      "minX": 307.15000009536743,
+      "minZ": 23.660000324249268,
+      "maxX": 308.65000009536743,
+      "maxZ": 23.94000005722046,
+      "height": 0.5559999942779541
+    },
+    {
+      "id": "garden-col-front-wall-cut-to-corner--k-home-red-brick-wall-long-body-001",
+      "minX": 308.65000009536743,
+      "minZ": 23.660000324249268,
+      "maxX": 309.6749997138977,
+      "maxZ": 23.94000005722046,
+      "height": 0.5559999942779541
+    },
+    {
+      "id": "garden-col-side-wall-cut-to-corner--k-home-red-brick-wall-long-body-001",
+      "minX": 309.66000032424927,
+      "minZ": 23.200000286102295,
+      "maxX": 309.94000005722046,
+      "maxZ": 23.639999866485596,
+      "height": 0.8799999952316284
+    },
+    {
+      "id": "garden-col-corner-post--k-home-brick-gate-post-body-002",
+      "minX": 309.67500019073486,
+      "minZ": 14.039999961853027,
+      "maxX": 309.92500019073486,
+      "maxZ": 14.359999656677246,
+      "height": 1.0299999713897705
+    },
+    {
+      "id": "garden-col-corner-post--k-home-brick-gate-post-body-003",
+      "minX": 309.67500019073486,
+      "minZ": 23.640000343322754,
+      "maxX": 309.92500019073486,
+      "maxZ": 23.960000038146973,
+      "height": 1.0299999713897705
+    },
+    {
+      "id": "garden-col-entrance-post--k-home-brick-gate-post-body-001",
+      "minX": 303.89999997615814,
+      "minZ": 23.640000343322754,
+      "maxX": 304.14999997615814,
+      "maxZ": 23.960000038146973,
+      "height": 1.0299999713897705
+    },
+    {
+      "id": "garden-col-open-green-leaf--gate-hinges-001",
+      "minX": 303.86899995803833,
+      "minZ": 23.69000005722046,
+      "maxX": 303.91799998283386,
+      "maxZ": 23.818000316619873,
+      "height": 0.9049999713897705
+    },
+    {
+      "id": "garden-col-open-green-leaf--moving-gate-panel-001",
+      "minX": 303.8725000023842,
+      "minZ": 22.84000015258789,
+      "maxX": 303.98046177625656,
+      "maxZ": 23.800000190734863,
+      "height": 1.0
+    },
+    {
+      "id": "garden-col-potting-table--workbench-frame",
+      "minX": 298.1400194168091,
+      "minZ": 15.715019702911377,
+      "maxX": 299.2599802017212,
+      "maxZ": 16.38498020172119,
+      "height": 0.8140000104904175
+    },
+    {
+      "id": "garden-col-potting-table--workbench-top",
+      "minX": 298.09999990463257,
+      "minZ": 15.674999952316284,
+      "maxX": 299.2999997138977,
+      "maxZ": 16.424999952316284,
+      "height": 0.85999995470047
+    },
+    {
+      "id": "garden-col-potting-stool--k-home-round-wood-stool-body",
+      "minX": 298.92000007629395,
+      "minZ": 16.869999885559082,
+      "maxX": 299.27999997138977,
+      "maxZ": 17.230000019073486,
+      "height": 0.4399999976158142
+    },
+    {
+      "id": "garden-col-continuous-bed-00--k-home-red-brick-planting-bed-body",
+      "minX": 299.81500005722046,
+      "minZ": 17.789999842643738,
+      "maxX": 300.585000038147,
+      "maxZ": 19.010000064969063,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-01--k-home-red-brick-planting-bed-body",
+      "minX": 299.81500005722046,
+      "minZ": 19.00999991595745,
+      "maxX": 300.585000038147,
+      "maxZ": 20.230000138282776,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-02--k-home-red-brick-planting-bed-body",
+      "minX": 299.81500005722046,
+      "minZ": 20.229999899864197,
+      "maxX": 300.585000038147,
+      "maxZ": 21.450000047683716,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-03--k-home-red-brick-planting-bed-body",
+      "minX": 299.81500005722046,
+      "minZ": 21.449999809265137,
+      "maxX": 300.585000038147,
+      "maxZ": 22.670000076293945,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-04--k-home-red-brick-planting-bed-body",
+      "minX": 299.789999961853,
+      "minZ": 14.71500015258789,
+      "maxX": 301.01000010967255,
+      "maxZ": 15.484999895095825,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-05--k-home-red-brick-planting-bed-body",
+      "minX": 301.00999999046326,
+      "minZ": 14.71500015258789,
+      "maxX": 302.2300000190735,
+      "maxZ": 15.484999895095825,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-06--k-home-red-brick-planting-bed-body",
+      "minX": 302.2300000190735,
+      "minZ": 14.71500015258789,
+      "maxX": 303.4500000178814,
+      "maxZ": 15.484999895095825,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-07--k-home-red-brick-planting-bed-body",
+      "minX": 303.4499999284744,
+      "minZ": 14.71500015258789,
+      "maxX": 304.66999995708466,
+      "maxZ": 15.484999895095825,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-08--k-home-red-brick-planting-bed-body",
+      "minX": 304.66999995708466,
+      "minZ": 14.71500015258789,
+      "maxX": 305.8899998664856,
+      "maxZ": 15.484999895095825,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-09--k-home-red-brick-planting-bed-body",
+      "minX": 307.46499967575073,
+      "minZ": 20.789999961853027,
+      "maxX": 308.2350001335144,
+      "maxZ": 22.010000228881836,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-continuous-bed-10--k-home-red-brick-planting-bed-body",
+      "minX": 307.46499967575073,
+      "minZ": 22.009999752044678,
+      "maxX": 308.2350001335144,
+      "maxZ": 23.230000019073486,
+      "height": 0.3199999928474426
+    },
+    {
+      "id": "garden-col-living-tree--tree-trunk",
+      "minX": 306.47391152381897,
+      "minZ": 18.420326352119446,
+      "maxX": 306.7892680168152,
+      "maxZ": 18.68998020887375,
+      "height": 2.887902021408081
+    },
+    {
+      "id": "garden-col-beetle-spur-smooth-fork",
+      "minX": 306.5743656158447,
+      "minZ": 18.484714567661285,
+      "maxX": 307.35897064208984,
+      "maxZ": 18.812011495232582,
+      "height": 1.1066155433654785
+    },
+    {
+      "id": "garden-col-beetle-surface-leader",
+      "minX": 307.24500036239624,
+      "minZ": 18.69769188761711,
+      "maxX": 307.3550000190735,
+      "maxZ": 18.80230811238289,
+      "height": 3.049999952316284
+    },
+    {
+      "id": "pergola-post--0.92--0.67",
+      "minX": 297.73499999999996,
+      "minZ": 15.585,
+      "maxX": 297.825,
+      "maxZ": 15.675,
+      "height": 2.02
+    },
+    {
+      "id": "pergola-post--0.92-0.67",
+      "minX": 297.73499999999996,
+      "minZ": 16.925,
+      "maxX": 297.825,
+      "maxZ": 17.015000000000004,
+      "height": 2.02
+    },
+    {
+      "id": "pergola-post-0.92--0.67",
+      "minX": 299.575,
+      "minZ": 15.585,
+      "maxX": 299.665,
+      "maxZ": 15.675,
+      "height": 2.02
+    },
+    {
+      "id": "pergola-post-0.92-0.67",
+      "minX": 299.575,
+      "minZ": 16.925,
+      "maxX": 299.665,
+      "maxZ": 17.015000000000004,
+      "height": 2.02
+    }
+  ],
+  "checkpointEveryTicks": 120,
+  "spawn": {
+    "x": 303,
+    "z": 23.45,
+    "y": 0,
+    "fx": 0,
+    "fz": -1
+  }
+}

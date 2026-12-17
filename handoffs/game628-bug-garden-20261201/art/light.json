@@ -1,0 +1,33 @@
+{
+  "entities": {
+    "sun": {
+      "Light3D": {
+        "kind": "directional",
+        "color": 16772556,
+        "intensity": 2.15,
+        "dirX": -0.65,
+        "dirY": -1,
+        "dirZ": -0.3,
+        "castShadow": true
+      }
+    },
+    "ambient": {
+      "Light3D": {
+        "kind": "ambient",
+        "color": 14148583,
+        "intensity": 0.85
+      }
+    },
+    "garden-soft-fill": {
+      "Light3D": {
+        "kind": "directional",
+        "color": 15002831,
+        "intensity": 0.4,
+        "dirX": 0.7,
+        "dirY": -0.6,
+        "dirZ": 0.7,
+        "castShadow": false
+      }
+    }
+  }
+}

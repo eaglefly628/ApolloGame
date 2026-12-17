@@ -1,0 +1,30 @@
+[
+  {
+    "path": "game628-bug-garden-20261201/art/garden-editable-v5r3.blend",
+    "bytes": 4157093,
+    "sha256": "7ffc38b6aec9f679a47191f188ed77d5c88b337ea07744e12576cd07f1640af8",
+    "source": "garden art line, derived from K original My Home props",
+    "scope": "internal candidate editing; inherited source permissions; not art signoff"
+  },
+  {
+    "path": "game628-bug-garden-20261201/art/garden-export-v5r3.blend",
+    "bytes": 11948926,
+    "sha256": "2496cdd89bb6bbec6292a4651e2b6408f20dbbe6194c454bf622b8e2d437b82d",
+    "source": "garden art line, derived from K original My Home props",
+    "scope": "internal candidate editing; inherited source permissions; not art signoff"
+  },
+  {
+    "path": "game628-bug-garden-20261201/art/build_garden.py",
+    "bytes": 32637,
+    "sha256": "5627ff5f3ad6b44508382b26ae8a7a197492fa404e442c467eedc84881ccf37e",
+    "source": "garden art line, derived from K original My Home props",
+    "scope": "internal candidate editing; inherited source permissions; not art signoff"
+  },
+  {
+    "path": "game628-bug-garden-20261201/art/source-provenance.json",
+    "bytes": 5308,
+    "sha256": "12c9fb2e9d4c7e7183be3f7da645e6e93770d59dfcc881254cdceec545c34b24",
+    "source": "garden art line, derived from K original My Home props",
+    "scope": "internal candidate editing; inherited source permissions; not art signoff"
+  }
+]

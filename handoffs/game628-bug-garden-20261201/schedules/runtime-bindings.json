@@ -1,0 +1,172 @@
+{
+  "home-player": {
+    "x": 49,
+    "z": -14.3,
+    "area": "back"
+  },
+  "bakery-door": {
+    "x": 60,
+    "z": 0.98,
+    "area": "front"
+  },
+  "bakery-counter": {
+    "x": 59.4,
+    "z": -42.32,
+    "area": "bakery"
+  },
+  "bakery-prep": {
+    "x": 62.45,
+    "z": -42.45,
+    "area": "bakery"
+  },
+  "bakery-customer": {
+    "x": 58.05,
+    "z": -40.9,
+    "area": "bakery"
+  },
+  "sewing-eaves": {
+    "x": 45.8,
+    "z": -14.55,
+    "area": "back"
+  },
+  "chess-table": {
+    "x": 66.15,
+    "z": -14.75,
+    "area": "back"
+  },
+  "front-middle-walk": {
+    "x": 52,
+    "z": 2.45,
+    "area": "front"
+  },
+  "back-middle-walk": {
+    "x": 52,
+    "z": -13.8,
+    "area": "back"
+  },
+  "front-east-walk": {
+    "x": 105,
+    "z": 2.45,
+    "area": "front"
+  },
+  "back-east-walk": {
+    "x": 105,
+    "z": -13.8,
+    "area": "back"
+  },
+  "community-planters": {
+    "x": 98.6,
+    "z": -14.47,
+    "area": "back"
+  },
+  "back-bike-test": {
+    "x": 99,
+    "z": -12.62,
+    "area": "back"
+  },
+  "noodle-shop": {
+    "x": 73.85,
+    "z": 1.5,
+    "area": "front"
+  },
+  "catcafe": {
+    "x": 87.24,
+    "z": 1.15,
+    "area": "glass"
+  },
+  "catcafe-window": {
+    "x": 88.18,
+    "z": 1.11,
+    "area": "glass"
+  },
+  "catcafe-door": {
+    "x": 89.98,
+    "z": 2.25,
+    "area": "front"
+  },
+  "bike-repair": {
+    "x": 101.9,
+    "z": 1.55,
+    "area": "front"
+  },
+  "bike-pickup": {
+    "x": 99.3,
+    "z": 1.7,
+    "area": "front"
+  },
+  "east-stop-service": {
+    "x": 113.2,
+    "z": 2.4,
+    "area": "front"
+  },
+  "wutong-east": {
+    "x": 115,
+    "z": 3.32,
+    "area": "front"
+  },
+  "road-walk-mid": {
+    "x": 205,
+    "z": 2.45,
+    "area": "front"
+  },
+  "riverside-park": {
+    "x": 295,
+    "z": 18.88,
+    "area": "park"
+  },
+  "park-entry": {
+    "x": 293,
+    "z": 20.93,
+    "area": "park"
+  },
+  "park-bench": {
+    "x": 299.55,
+    "z": 19.66,
+    "area": "park"
+  },
+  "park-quiet": {
+    "x": 305.0,
+    "z": 20.66,
+    "area": "park"
+  },
+  "park-stretch": {
+    "x": 297.1,
+    "z": 20.93,
+    "area": "park"
+  },
+  "park-meet": {
+    "x": 301.4,
+    "z": 20.76,
+    "area": "park"
+  },
+  "park-walk": {
+    "x": 302.7,
+    "z": 19.45,
+    "area": "park"
+  },
+  "home-resident-08": {
+    "x": 47,
+    "z": -13.8,
+    "area": "back"
+  },
+  "glass-service-door": {
+    "x": 89.58,
+    "z": 1.19,
+    "area": "glass"
+  },
+  "park-path-west": {
+    "x": 286,
+    "z": 20.05,
+    "area": "park"
+  },
+  "park-path-east": {
+    "x": 309.5,
+    "z": 20.3,
+    "area": "park"
+  },
+  "post-sorting": {
+    "x": 40.8,
+    "z": -14.25,
+    "area": "back"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "version": "scene-trial-planner-v0-20261201",
+  "units": "meters",
+  "street": {
+    "west": 0,
+    "east": 120,
+    "front": 2.45,
+    "rear": -13.8,
+    "passages": [
+      {
+        "id": "central-corridor",
+        "x": 52,
+        "width": 3.2
+      },
+      {
+        "id": "east-corridor",
+        "x": 105,
+        "width": 3.2
+      }
+    ],
+    "reservedAlley": {
+      "id": "west-corridor",
+      "x": 15
+    }
+  },
+  "districts": [
+    {
+      "id": "west-commercial",
+      "zone": "商业",
+      "range": [
+        0,
+        35
+      ],
+      "reservedStop": "slot-west"
+    },
+    {
+      "id": "middle-residential",
+      "zone": "居民",
+      "range": [
+        35,
+        80
+      ],
+      "reservedStop": "slot-middle"
+    },
+    {
+      "id": "east-leisure",
+      "zone": "娱乐",
+      "range": [
+        80,
+        120
+      ],
+      "reservedStop": "slot-east-expansion"
+    },
+    {
+      "id": "riverside-recreation",
+      "zone": "休闲",
+      "range": [
+        276,
+        312
+      ],
+      "reservedStop": "slot-park-expansion"
+    }
+  ],
+  "stops": [
+    {
+      "id": "wutong-east",
+      "label": "梧桐街东站",
+      "x": 115,
+      "z": 3.32,
+      "busX": 110.44,
+      "busZ": 5.1,
+      "direction": 1
+    },
+    {
+      "id": "riverside-park",
+      "label": "河边公园站",
+      "x": 295,
+      "z": 18.88,
+      "busX": 299.56,
+      "busZ": 17.1,
+      "direction": -1
+    }
+  ],
+  "route": {
+    "turnEast": 307,
+    "turnWest": 100,
+    "turnRadius": 6,
+    "doorMotion": 1.5,
+    "boardingSeconds": 0.8,
+    "boardRadius": 1.35,
+    "startMinute": 410
+  },
+  "motion": {
+    "spawn": [
+      49,
+      -14.3
+    ],
+    "walk": 1.2,
+    "run": 3.6
+  },
+  "stream": {
+    "chunkWidth": 24,
+    "appear": 27,
+    "forward": 32,
+    "lookAhead": 3,
+    "keep": 39,
+    "hold": 2.4
+  }
+}

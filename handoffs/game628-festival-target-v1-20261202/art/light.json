@@ -1,0 +1,33 @@
+{
+  "entities": {
+    "sun": {
+      "Light3D": {
+        "kind": "directional",
+        "color": 16772557,
+        "intensity": 2.0,
+        "dirX": -0.55,
+        "dirY": -1,
+        "dirZ": -0.3,
+        "castShadow": true
+      }
+    },
+    "ambient": {
+      "Light3D": {
+        "kind": "ambient",
+        "color": 14477549,
+        "intensity": 0.85
+      }
+    },
+    "festival-fill": {
+      "Light3D": {
+        "kind": "directional",
+        "color": 15002835,
+        "intensity": 0.4,
+        "dirX": 0.7,
+        "dirY": -0.5,
+        "dirZ": 0.7,
+        "castShadow": false
+      }
+    }
+  }
+}

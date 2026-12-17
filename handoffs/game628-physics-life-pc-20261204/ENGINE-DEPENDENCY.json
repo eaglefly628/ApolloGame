@@ -1,0 +1,10 @@
+{
+  "path": "Game628-Life-Engine-Dependency-20261204.bundle",
+  "bytes": 15702,
+  "sha256": "a36677d249326ffe7d50da54b29c96f99e7b6a0a877925d2b531fb714fd21101",
+  "head": "daa00abb25b9891f5e2afc83cdfc463ef3749e4a",
+  "prerequisite": "40768c08be5477c0ad887f3771c7cad8110c9794",
+  "ref": "refs/heads/codex/game628-runtime-dependency-20261204",
+  "source": "engine seat commits 5ff9a3b74 / 3fbe00fe6 / daa00abb2; codex thread 01a0fb4e-d0c0-79e3-875e-ac101b59a15d",
+  "distribution": "existing project committed source, internal dependency transfer only; not this seat implementation or GitHub upload"
+}

@@ -1,0 +1,47 @@
+{
+  "units": "GU visual units, no physical operating specification",
+  "fixedGrip": [
+    -4.2,
+    1,
+    0
+  ],
+  "bowYaw": 1.5707963267948966,
+  "emitAtZeroAim": [
+    -4.02,
+    1.025,
+    0
+  ],
+  "arrowTipLocal": [
+    0,
+    0,
+    0.36
+  ],
+  "nearPlatform": {
+    "origin": [
+      1.2,
+      0,
+      0
+    ],
+    "top": 0.24
+  },
+  "farPlatform": {
+    "origin": [
+      4.5,
+      0,
+      0
+    ],
+    "top": 0.48
+  },
+  "targetYaw": -1.5707963267948966,
+  "targetFaceNormal": [
+    -1,
+    0,
+    0
+  ],
+  "targetCenterLocal": [
+    0,
+    0.72,
+    0.068
+  ],
+  "note": "Host/core owns actual target origins and collision screen. Scene has no target/bow/arrow duplicates; no character/skin/IK claim."
+}

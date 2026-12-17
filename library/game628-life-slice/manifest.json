@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "id": "game628-life-slice",
+    "name": "梧桐街 · 两个清晨",
+    "tickRate": 60,
+    "allowTs": true
+  },
+  "capabilities": [
+    "t2-keybind",
+    "x3-string-variable"
+  ],
+  "entities": {
+    "life": {
+      "StringVar": {
+        "id": "life",
+        "value": ""
+      }
+    },
+    "life-input": {
+      "KeyBinding": {
+        "key": "life.command",
+        "signal": "life.command"
+      }
+    }
+  }
+}

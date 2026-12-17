@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "festival/bow",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-festival-cartoon-bow-v1r2.glb",
+      "description": "final-protagonist",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "prop.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${LOCAL_ART_SOURCE}",
+        "sha256": "70fe4cf13cdd106bb9b86a87e4ea4e06621bc43f7f698148079860570b436404",
+        "bytes": 59472,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/arrow",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-festival-cotton-arrow-v1r2.glb",
+      "description": "final-protagonist",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "prop.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${LOCAL_ART_SOURCE}",
+        "sha256": "0c0d71c0dde0d4461644ca876384ae17dbb55e87a8f8139ef4e400c76f34db71",
+        "bytes": 34592,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/target",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-festival-straw-round-target-v3r2.glb",
+      "description": "final-protagonist",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "prop.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${LOCAL_ART_SOURCE}",
+        "sha256": "d26a3c8b83e12c1ca748908423190dc44dc92f410072cf781247a8c8e73d39dd",
+        "bytes": 296284,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/stage-low",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-festival-wood-stage-low-v1r2.glb",
+      "description": "final-protagonist",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "prop.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${LOCAL_ART_SOURCE}",
+        "sha256": "f6e4aa07bf0ebf77fa937a302258ebf82faca0fcf2ee23c65a20f828594ed580",
+        "bytes": 84964,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/stage-high",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-festival-wood-stage-high-v1r2.glb",
+      "description": "final-protagonist",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "prop.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${LOCAL_ART_SOURCE}",
+        "sha256": "aef05a59514abaaa6d0a035996a3af28c65de0c90b3a90c56d7b35cfaf0b43c6",
+        "bytes": 87356,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/bg-wall",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-home-red-brick-wall-long-v1r1.glb",
+      "description": "background-only",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "environment.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${LOCAL_ART_SOURCE}",
+        "sha256": "92a66ecb28ab503f9e7e32d6352ab3c440063568d82bdda811a8e92dc8326e53",
+        "bytes": 613152,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/bg-bed",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-home-red-brick-planting-bed-v1r1.glb",
+      "description": "background-only",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "environment.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${LOCAL_ART_SOURCE}",
+        "sha256": "75070759a27bf847708a9e415e6baf22da848906999f7b23990f5c1d72c76f90",
+        "bytes": 9948,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/bg-pergola",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-home-wood-pergola-v1r1.glb",
+      "description": "background-only",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "environment.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${LOCAL_ART_SOURCE}",
+        "sha256": "14512b8e71bd687f4dec74a1206f2fb76fddb71f53e8c0a482534b7bc48942e8",
+        "bytes": 75932,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/bg-table",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-home-florist-workbench-v3r1.glb",
+      "description": "background-only",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "environment.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${APOLLO_REPO}/handoffs/game628-my-home-v5-day-night-20261201/dist/art/home-v5/k-home-florist-workbench-v3r1.glb",
+        "sha256": "4ecea6592e308890aa71492c4a41b2da0c11eccea72fe570287d2fe09acaa0ec",
+        "bytes": 144804,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/bg-pot",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/models/k-home-daisy-pot-v3-compactr1.glb",
+      "description": "background-only",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "category": "environment.festival",
+      "source": "K original project art; authorized local copy",
+      "license": "Existing project original assets; local draft, not externally relicensed",
+      "style": "warm wood cream sage clay",
+      "provenance": {
+        "method": "byte-identical local copy",
+        "sourcePath": "${APOLLO_REPO}/handoffs/game628-my-home-v5-day-night-20261201/dist/art/home-v5/k-home-daisy-pot-v3-compactr1.glb",
+        "sha256": "6d11db7a15c163acf7ce918cf72933d6572a5ab2ac76cdf1525632648a2bdf5e",
+        "bytes": 412844,
+        "review": "pending Jun/director"
+      }
+    },
+    {
+      "id": "festival/mat/ground",
+      "type": "material",
+      "status": "filled",
+      "description": "Festival local ground",
+      "spec": {
+        "preset": "dirt",
+        "color": 8885867,
+        "roughness": 0.98,
+        "metalness": 0
+      }
+    },
+    {
+      "id": "festival/mat/paving",
+      "type": "material",
+      "status": "filled",
+      "description": "Festival local paving",
+      "spec": {
+        "preset": "rock",
+        "color": 13090207,
+        "roughness": 0.94,
+        "metalness": 0
+      }
+    },
+    {
+      "id": "festival/mat/wood",
+      "type": "material",
+      "status": "filled",
+      "description": "Festival local wood",
+      "spec": {
+        "preset": "wood",
+        "color": 11769192,
+        "roughness": 0.83,
+        "metalness": 0
+      }
+    },
+    {
+      "id": "festival/mat/sage",
+      "type": "material",
+      "status": "filled",
+      "description": "Festival local sage",
+      "spec": {
+        "preset": "matte",
+        "color": 7374697,
+        "roughness": 0.91,
+        "metalness": 0
+      }
+    },
+    {
+      "id": "festival/mat/brass",
+      "type": "material",
+      "status": "filled",
+      "description": "Festival local brass",
+      "spec": {
+        "preset": "copper",
+        "color": 10979662,
+        "roughness": 0.7,
+        "metalness": 0.15
+      }
+    }
+  ]
+}

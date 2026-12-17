@@ -1,0 +1,898 @@
+{
+  "version": 1,
+  "bundle": "Game628-Physics-Life-Runtime-20261204.zip",
+  "files": [
+    {
+      "path": "handoffs/game628-bug-garden-20261201/build-info.json",
+      "bytes": 1156,
+      "sha256": "99f396801ee7d8fcd1b0ae6945be9bc94db0a83f8575e0e3f0223d0080c2b614",
+      "object": "objects/99f396801ee7d8fcd1b0ae6945be9bc94db0a83f8575e0e3f0223d0080c2b614",
+      "source": "frozen garden candidate",
+      "purpose": "runtime identity",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-bug-garden-20261201/public/art/bug-net-v2.glb",
+      "bytes": 4459860,
+      "sha256": "83ac633280ca9f54d754121fcf48f06ef592207d464ba065839145a6d486a835",
+      "object": "objects/83ac633280ca9f54d754121fcf48f06ef592207d464ba065839145a6d486a835",
+      "source": "garden derived from K/My Home internal project props; traveler/net inherited project character",
+      "purpose": "garden runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-bug-garden-20261201/public/art/garden/garden-static-v5r3.glb",
+      "bytes": 51036932,
+      "sha256": "1598eecbcb176e37563aca38260d8a2f1817f9fba757b908a538b96fb4cc1187",
+      "object": "objects/1598eecbcb176e37563aca38260d8a2f1817f9fba757b908a538b96fb4cc1187",
+      "source": "garden derived from K/My Home internal project props; traveler/net inherited project character",
+      "purpose": "garden runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-bug-garden-20261201/public/art/traveler.glb",
+      "bytes": 2318488,
+      "sha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3",
+      "object": "objects/e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3",
+      "source": "garden derived from K/My Home internal project props; traveler/net inherited project character",
+      "purpose": "garden runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/BUILD-INFO.json",
+      "bytes": 3842,
+      "sha256": "54dd968aff126774cdf57f751db46aa9faf8ea201bd0ef4baf884dfaf3aaff96",
+      "object": "objects/54dd968aff126774cdf57f751db46aa9faf8ea201bd0ef4baf884dfaf3aaff96",
+      "source": "frozen festival candidate",
+      "purpose": "runtime identity",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-festival-cartoon-bow-v1r2.glb",
+      "bytes": 59472,
+      "sha256": "70fe4cf13cdd106bb9b86a87e4ea4e06621bc43f7f698148079860570b436404",
+      "object": "objects/70fe4cf13cdd106bb9b86a87e4ea4e06621bc43f7f698148079860570b436404",
+      "source": "K original festival five final models / K My Home project props: k-festival-cartoon-bow-v1r2.glb",
+      "purpose": "final-protagonist",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-festival-cotton-arrow-v1r2.glb",
+      "bytes": 34592,
+      "sha256": "0c0d71c0dde0d4461644ca876384ae17dbb55e87a8f8139ef4e400c76f34db71",
+      "object": "objects/0c0d71c0dde0d4461644ca876384ae17dbb55e87a8f8139ef4e400c76f34db71",
+      "source": "K original festival five final models / K My Home project props: k-festival-cotton-arrow-v1r2.glb",
+      "purpose": "final-protagonist",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-festival-straw-round-target-v3r2.glb",
+      "bytes": 296284,
+      "sha256": "d26a3c8b83e12c1ca748908423190dc44dc92f410072cf781247a8c8e73d39dd",
+      "object": "objects/d26a3c8b83e12c1ca748908423190dc44dc92f410072cf781247a8c8e73d39dd",
+      "source": "K original festival five final models / K My Home project props: k-festival-straw-round-target-v3r2.glb",
+      "purpose": "final-protagonist",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-festival-wood-stage-high-v1r2.glb",
+      "bytes": 87356,
+      "sha256": "aef05a59514abaaa6d0a035996a3af28c65de0c90b3a90c56d7b35cfaf0b43c6",
+      "object": "objects/aef05a59514abaaa6d0a035996a3af28c65de0c90b3a90c56d7b35cfaf0b43c6",
+      "source": "K original festival five final models / K My Home project props: k-festival-wood-stage-high-v1r2.glb",
+      "purpose": "final-protagonist",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-festival-wood-stage-low-v1r2.glb",
+      "bytes": 84964,
+      "sha256": "f6e4aa07bf0ebf77fa937a302258ebf82faca0fcf2ee23c65a20f828594ed580",
+      "object": "objects/f6e4aa07bf0ebf77fa937a302258ebf82faca0fcf2ee23c65a20f828594ed580",
+      "source": "K original festival five final models / K My Home project props: k-festival-wood-stage-low-v1r2.glb",
+      "purpose": "final-protagonist",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-home-daisy-pot-v3-compactr1.glb",
+      "bytes": 412844,
+      "sha256": "6d11db7a15c163acf7ce918cf72933d6572a5ab2ac76cdf1525632648a2bdf5e",
+      "object": "objects/6d11db7a15c163acf7ce918cf72933d6572a5ab2ac76cdf1525632648a2bdf5e",
+      "source": "K original festival five final models / K My Home project props: k-home-daisy-pot-v3-compactr1.glb",
+      "purpose": "background-only",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-home-florist-workbench-v3r1.glb",
+      "bytes": 144804,
+      "sha256": "4ecea6592e308890aa71492c4a41b2da0c11eccea72fe570287d2fe09acaa0ec",
+      "object": "objects/4ecea6592e308890aa71492c4a41b2da0c11eccea72fe570287d2fe09acaa0ec",
+      "source": "K original festival five final models / K My Home project props: k-home-florist-workbench-v3r1.glb",
+      "purpose": "background-only",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-home-red-brick-planting-bed-v1r1.glb",
+      "bytes": 9948,
+      "sha256": "75070759a27bf847708a9e415e6baf22da848906999f7b23990f5c1d72c76f90",
+      "object": "objects/75070759a27bf847708a9e415e6baf22da848906999f7b23990f5c1d72c76f90",
+      "source": "K original festival five final models / K My Home project props: k-home-red-brick-planting-bed-v1r1.glb",
+      "purpose": "background-only",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-home-red-brick-wall-long-v1r1.glb",
+      "bytes": 613152,
+      "sha256": "92a66ecb28ab503f9e7e32d6352ab3c440063568d82bdda811a8e92dc8326e53",
+      "object": "objects/92a66ecb28ab503f9e7e32d6352ab3c440063568d82bdda811a8e92dc8326e53",
+      "source": "K original festival five final models / K My Home project props: k-home-red-brick-wall-long-v1r1.glb",
+      "purpose": "background-only",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-festival-target-v1-20261202/public/art/models/k-home-wood-pergola-v1r1.glb",
+      "bytes": 75932,
+      "sha256": "14512b8e71bd687f4dec74a1206f2fb76fddb71f53e8c0a482534b7bc48942e8",
+      "object": "objects/14512b8e71bd687f4dec74a1206f2fb76fddb71f53e8c0a482534b7bc48942e8",
+      "source": "K original festival five final models / K My Home project props: k-home-wood-pergola-v1r1.glb",
+      "purpose": "background-only",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/build-info.json",
+      "bytes": 9156,
+      "sha256": "f42380cc85204d167fefc220e92abf44155cb29aaf97892645ad0a2822ec155a",
+      "object": "objects/f42380cc85204d167fefc220e92abf44155cb29aaf97892645ad0a2822ec155a",
+      "source": "frozen life slice configuration",
+      "purpose": "imported presentation/runtime identity",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/run-asset.json",
+      "bytes": 534,
+      "sha256": "151e3f168b2dee511f35adddd197feeb3da8bc085cb1e17e0188531d18a26743",
+      "object": "objects/151e3f168b2dee511f35adddd197feeb3da8bc085cb1e17e0188531d18a26743",
+      "source": "frozen life slice configuration",
+      "purpose": "imported presentation/runtime identity",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/bakery-weather/puddle-east.png",
+      "bytes": 24100,
+      "sha256": "6180640100b806f33eeb597ca0a264cf600fec08052106e29dfc60258a602770",
+      "object": "objects/6180640100b806f33eeb597ca0a264cf600fec08052106e29dfc60258a602770",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/bakery-weather/puddle-west.png",
+      "bytes": 26171,
+      "sha256": "4059fc73d038408486b99e3c376cce28cf3171439971336ec05728b4616539c5",
+      "object": "objects/4059fc73d038408486b99e3c376cce28cf3171439971336ec05728b4616539c5",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/face-studio-20261120/npc-bakery.glb",
+      "bytes": 1430228,
+      "sha256": "4ee39298a222d99a637f41d03339bcd79ce5362f39edfc5660b08f867c792d4c",
+      "object": "objects/4ee39298a222d99a637f41d03339bcd79ce5362f39edfc5660b08f867c792d4c",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/face-studio-20261120/npc-bikeshop.glb",
+      "bytes": 1430228,
+      "sha256": "c0af60995f2706c8d37580c261f790df2c9fb5c60612e92fd4335de19a257682",
+      "object": "objects/c0af60995f2706c8d37580c261f790df2c9fb5c60612e92fd4335de19a257682",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/face-studio-20261120/npc-catcafe.glb",
+      "bytes": 1430228,
+      "sha256": "0565424808f91764cad422717af13d025b685547589f9541052baee2c6fc897e",
+      "object": "objects/0565424808f91764cad422717af13d025b685547589f9541052baee2c6fc897e",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/face-studio-20261120/npc-grocery.glb",
+      "bytes": 1430228,
+      "sha256": "dee1c552ea63fa731e66cce993a7d46e8ce53617bfc23ce0921500195c54ba72",
+      "object": "objects/dee1c552ea63fa731e66cce993a7d46e8ce53617bfc23ce0921500195c54ba72",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/face-studio-20261120/npc-noodles.glb",
+      "bytes": 1430228,
+      "sha256": "f5bc04659587e1ae4a136d349d7de0b2a3eb32183394574b1d0df25d58a61820",
+      "object": "objects/f5bc04659587e1ae4a136d349d7de0b2a3eb32183394574b1d0df25d58a61820",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/game628-k-props/k-market-crate-green-apple-only-v1r1.glb",
+      "bytes": 727500,
+      "sha256": "643357c3a59550fac2fcda680f5320c15c378ab9ba141a151473d5e920737417",
+      "object": "objects/643357c3a59550fac2fcda680f5320c15c378ab9ba141a151473d5e920737417",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/game628-k-props/k-potted-bush-narrow-fixture-v2r1.glb",
+      "bytes": 185064,
+      "sha256": "554590e691b32c3bf3866a74df57c0c451c6e83df58b4ea9722242a17c1d3c87",
+      "object": "objects/554590e691b32c3bf3866a74df57c0c451c6e83df58b4ea9722242a17c1d3c87",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/game628-k-props/k-stool-v2.glb",
+      "bytes": 210900,
+      "sha256": "3a44304f35af9212fd59f549ea75ff9d9174af84b2f13b14740ab582a97a423e",
+      "object": "objects/3a44304f35af9212fd59f549ea75ff9d9174af84b2f13b14740ab582a97a423e",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/neighborhood-v1/k-library/bread-tray.glb",
+      "bytes": 91484,
+      "sha256": "acc1d55ab98f93cde2664e2440ee3c1fe6e563471854a018c07ea9f00a7e3066",
+      "object": "objects/acc1d55ab98f93cde2664e2440ee3c1fe6e563471854a018c07ea9f00a7e3066",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/reference-rebuild-20261120/character/shopkeeper-v2.glb",
+      "bytes": 1084348,
+      "sha256": "8b576e90b7d617246b1321ed1a513eab857ba2dae79edc62e6bfa12b9c1c4f18",
+      "object": "objects/8b576e90b7d617246b1321ed1a513eab857ba2dae79edc62e6bfa12b9c1c4f18",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/reference-rebuild-20261120/character/traveler-v4.glb",
+      "bytes": 1176124,
+      "sha256": "89848c4f0fa8eff8783b36af445e29a639fe5656c53ee84dae159e7754d55e8f",
+      "object": "objects/89848c4f0fa8eff8783b36af445e29a639fe5656c53ee84dae159e7754d55e8f",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/reference-rebuild-20261120/scene/background-reference-tintable.glb",
+      "bytes": 42624,
+      "sha256": "67d11099070c1daa4b081657e595634ff96ab375742c10ab4624c79f744f5030",
+      "object": "objects/67d11099070c1daa4b081657e595634ff96ab375742c10ab4624c79f744f5030",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+      "bytes": 684700,
+      "sha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63",
+      "object": "objects/582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/reference-rebuild-20261120/scene/cat-ginger-cafe-visible.glb",
+      "bytes": 62584,
+      "sha256": "668aa02dafcaa1e5674aa3e8b7a2a85aa1efb8ab577db174a95a0c374f267c24",
+      "object": "objects/668aa02dafcaa1e5674aa3e8b7a2a85aa1efb8ab577db174a95a0c374f267c24",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/reference-rebuild-20261120/scene/cat-sleep-cafe-visible.glb",
+      "bytes": 66972,
+      "sha256": "c162d575be5b84c2e36b43cb13d740a80106df59b9c789e62fd297057f853d10",
+      "object": "objects/c162d575be5b84c2e36b43cb13d740a80106df59b9c789e62fd297057f853d10",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/reference-rebuild-20261120/scene/storefront-details-art.glb",
+      "bytes": 1477712,
+      "sha256": "ab3471a83e5f63afe7282ca81d4ee98bb32a33ea370fe2198b0505eec0bb7e84",
+      "object": "objects/ab3471a83e5f63afe7282ca81d4ee98bb32a33ea370fe2198b0505eec0bb7e84",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/reference-rebuild-20261120/scene/street-reference-k-stools-grocery-fit.glb",
+      "bytes": 23625232,
+      "sha256": "fa350326ccf88fe84ebc26ed26627e6fc2ce7a053ce8589308c4fc65543c5278",
+      "object": "objects/fa350326ccf88fe84ebc26ed26627e6fc2ce7a053ce8589308c4fc65543c5278",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/snow-slice/awning-snow.glb",
+      "bytes": 207636,
+      "sha256": "b167b1c6eab3424b05b0072f443a64e7f3d71bdbc15aab5d47711fbc1c34e4a9",
+      "object": "objects/b167b1c6eab3424b05b0072f443a64e7f3d71bdbc15aab5d47711fbc1c34e4a9",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/snow-slice/pavement-0.png",
+      "bytes": 22437,
+      "sha256": "dc99632dc01568c2d666654c0a5fa6c15f9e114c2f94188106dc947eb85e8e1f",
+      "object": "objects/dc99632dc01568c2d666654c0a5fa6c15f9e114c2f94188106dc947eb85e8e1f",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/snow-slice/pavement-1.png",
+      "bytes": 22805,
+      "sha256": "a34bb23ac8899c2c538b6d74acfab4a5aaade732f3e02096624d89580286d33a",
+      "object": "objects/a34bb23ac8899c2c538b6d74acfab4a5aaade732f3e02096624d89580286d33a",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/snow-slice/print-left.png",
+      "bytes": 8317,
+      "sha256": "73a7bdbca4d4ed2a0aa9c4c2af4efb67617d3f1f3f4e858132ee6f0809198365",
+      "object": "objects/73a7bdbca4d4ed2a0aa9c4c2af4efb67617d3f1f3f4e858132ee6f0809198365",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/snow-slice/print-right.png",
+      "bytes": 8571,
+      "sha256": "205564924df78e10af57da18a487361fce3d0d4552f154d3a4e877aaaf5a74c2",
+      "object": "objects/205564924df78e10af57da18a487361fce3d0d4552f154d3a4e877aaaf5a74c2",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/street-performers/street-pedestrian-1.glb",
+      "bytes": 1430536,
+      "sha256": "01701a898200f543cf5b0cd797a2974a0992bd39ca728da54c5d09d59ceae7fa",
+      "object": "objects/01701a898200f543cf5b0cd797a2974a0992bd39ca728da54c5d09d59ceae7fa",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/street-performers/street-pedestrian-2.glb",
+      "bytes": 1430532,
+      "sha256": "f0a40c557d7a54019d2eb2c0374e23bd8d96c8f825d85747bfa8b3f3865cd68a",
+      "object": "objects/f0a40c557d7a54019d2eb2c0374e23bd8d96c8f825d85747bfa8b3f3865cd68a",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/street-performers/street-pedestrian-3.glb",
+      "bytes": 1430540,
+      "sha256": "8fed7b10656fe45eaa46027ac40f63a7500817509848c9fa89166af7530ed568",
+      "object": "objects/8fed7b10656fe45eaa46027ac40f63a7500817509848c9fa89166af7530ed568",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/street-performers/street-pedestrian-4.glb",
+      "bytes": 1430532,
+      "sha256": "de24e842af94a3b07315746199f5415508195ad570b9f07e9de9e7a20136508a",
+      "object": "objects/de24e842af94a3b07315746199f5415508195ad570b9f07e9de9e7a20136508a",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/art/street-performers/traveler-martial-preview.glb",
+      "bytes": 2318488,
+      "sha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3",
+      "object": "objects/e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/scenes/crowd-street.json",
+      "bytes": 1933085,
+      "sha256": "e186c1a16108eef0f0d52abf52879c95a8adf5d51744cade91e7eef03b43f23d",
+      "object": "objects/e186c1a16108eef0f0d52abf52879c95a8adf5d51744cade91e7eef03b43f23d",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/weather-cases/alternate/scenes/crowd-street.json",
+      "bytes": 1933093,
+      "sha256": "54092e1dc5bfe127f18f345969bc7099ba25b0c9ed3ec49b31c15310c2729226",
+      "object": "objects/54092e1dc5bfe127f18f345969bc7099ba25b0c9ed3ec49b31c15310c2729226",
+      "source": "frozen life weather scene configuration",
+      "purpose": "optional weather configuration",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "handoffs/game628-life-slice-20261201/site/weather-cases/index.json",
+      "bytes": 97,
+      "sha256": "896ff6ae661f7649fd0e2a5277a07ecfc4344ecd1b5514e380aedf2c7e7c7ebf",
+      "object": "objects/896ff6ae661f7649fd0e2a5277a07ecfc4344ecd1b5514e380aedf2c7e7c7ebf",
+      "source": "game628-world-interaction-20261126/site; source build G628-189d54c446555d50",
+      "purpose": "life street/bakery runtime",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/black.svg",
+      "bytes": 456,
+      "sha256": "83cf1bdccb17b9e61a092b7f639779dca16913e35d041981c7f3ecd97f210998",
+      "object": "objects/83cf1bdccb17b9e61a092b7f639779dca16913e35d041981c7f3ecd97f210998",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/button.svg",
+      "bytes": 407,
+      "sha256": "3ad635f52065bd5789c611763857e7ac6625e74cebfeea5453f1095ed7d98556",
+      "object": "objects/3ad635f52065bd5789c611763857e7ac6625e74cebfeea5453f1095ed7d98556",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/gomoku-board.svg",
+      "bytes": 1380,
+      "sha256": "943f85322e123ac2c1fc5626eb766f455d98586ad6e6e3183bee8473468f5ea8",
+      "object": "objects/943f85322e123ac2c1fc5626eb766f455d98586ad6e6e3183bee8473468f5ea8",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/lobby-gomoku.svg",
+      "bytes": 966,
+      "sha256": "e92f49aade81df3a8b2cd5213a9bda23186731e7c170f14f60885e4923611b4c",
+      "object": "objects/e92f49aade81df3a8b2cd5213a9bda23186731e7c170f14f60885e4923611b4c",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/lobby-holdem.svg",
+      "bytes": 1151,
+      "sha256": "3ea793cb4e793f5a2c2dd2655a086d46c590d13cff5f452b223386681cf119ca",
+      "object": "objects/3ea793cb4e793f5a2c2dd2655a086d46c590d13cff5f452b223386681cf119ca",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/lobby-mahjong.svg",
+      "bytes": 1096,
+      "sha256": "9f955b90cac623e9b0c195122350f7218662a704f3a1829844c76801494215d7",
+      "object": "objects/9f955b90cac623e9b0c195122350f7218662a704f3a1829844c76801494215d7",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/paper.svg",
+      "bytes": 1555,
+      "sha256": "80938e0d3fdcac47fba24e941994456beb4d72405809ae920611653ed15865cf",
+      "object": "objects/80938e0d3fdcac47fba24e941994456beb4d72405809ae920611653ed15865cf",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/white.svg",
+      "bytes": 456,
+      "sha256": "3f7aafa3e07b5f63229896ed90b454673599c4fdcf4df73219350d060f9753a6",
+      "object": "objects/3f7aafa3e07b5f63229896ed90b454673599c4fdcf4df73219350d060f9753a6",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/boardclub/wood.svg",
+      "bytes": 496,
+      "sha256": "c85442a5c050e5a85181b4d3ffb84f5c17aba65d55de925a6f7dcc173a8b4dab",
+      "object": "objects/c85442a5c050e5a85181b4d3ffb84f5c17aba65d55de925a6f7dcc173a8b4dab",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/index.json",
+      "bytes": 45133,
+      "sha256": "f52a2572ffa82f52e2dc6d51305f49a2e2796f02afcfc5c1ad312ede877cbb9d",
+      "object": "objects/f52a2572ffa82f52e2dc6d51305f49a2e2796f02afcfc5c1ad312ede877cbb9d",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/back.png",
+      "bytes": 16878,
+      "sha256": "d0395ed9ee837f3e080ccc5ca00fa5767b53a3d0f193995947fd755f07ee85b8",
+      "object": "objects/d0395ed9ee837f3e080ccc5ca00fa5767b53a3d0f193995947fd755f07ee85b8",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/blank.png",
+      "bytes": 21341,
+      "sha256": "bef226264622a9bc06939f43380e3f097aadeb64e99b64da05d945883201c228",
+      "object": "objects/bef226264622a9bc06939f43380e3f097aadeb64e99b64da05d945883201c228",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/chun.png",
+      "bytes": 28436,
+      "sha256": "9c7c073ce6628e06a75c919a66a6e53de2f99adf8ee8db857594a9001a827997",
+      "object": "objects/9c7c073ce6628e06a75c919a66a6e53de2f99adf8ee8db857594a9001a827997",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/front.png",
+      "bytes": 14095,
+      "sha256": "05a82d02d34ecd9fe746e24827a231476a1f41eb4fb2447047a08acb426bde93",
+      "object": "objects/05a82d02d34ecd9fe746e24827a231476a1f41eb4fb2447047a08acb426bde93",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/haku.png",
+      "bytes": 10215,
+      "sha256": "faf3642553797433df6149c3b86aebb5110ee35eb6abea2c4122346f61737cf9",
+      "object": "objects/faf3642553797433df6149c3b86aebb5110ee35eb6abea2c4122346f61737cf9",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/hatsu.png",
+      "bytes": 43863,
+      "sha256": "62265b8f16f321df17d1aa326156f818f61af6ddbb5bd54f627e766d4f319bbb",
+      "object": "objects/62265b8f16f321df17d1aa326156f818f61af6ddbb5bd54f627e766d4f319bbb",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-1.png",
+      "bytes": 35361,
+      "sha256": "100599205cb02520754bdfe83072960dbd907944bbeff294eab1ac34f5c33429",
+      "object": "objects/100599205cb02520754bdfe83072960dbd907944bbeff294eab1ac34f5c33429",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-2.png",
+      "bytes": 37801,
+      "sha256": "eb7171a197a57f754ff0f773984064574078ba2bebee309f7c51c275dffb9627",
+      "object": "objects/eb7171a197a57f754ff0f773984064574078ba2bebee309f7c51c275dffb9627",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-3.png",
+      "bytes": 40453,
+      "sha256": "0c17028d7dc1386f6cdfeef35a3b38ed32b42e1219a2e82a9d547e63c888fd7e",
+      "object": "objects/0c17028d7dc1386f6cdfeef35a3b38ed32b42e1219a2e82a9d547e63c888fd7e",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-4.png",
+      "bytes": 42747,
+      "sha256": "920b393bce2d18087a63d263f1ed34a2e7b5c73a94122c4b920dbae91b4548b0",
+      "object": "objects/920b393bce2d18087a63d263f1ed34a2e7b5c73a94122c4b920dbae91b4548b0",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-5-red.png",
+      "bytes": 44753,
+      "sha256": "871a4e10b68dd31ee7d603a7499c9c88b1df96e814b3156dbe1481865d335915",
+      "object": "objects/871a4e10b68dd31ee7d603a7499c9c88b1df96e814b3156dbe1481865d335915",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-5.png",
+      "bytes": 43989,
+      "sha256": "9dc8d73f21f40eb3f0a02b15916c03cf46a46b08e7d2fc4ccbc139cd165075ec",
+      "object": "objects/9dc8d73f21f40eb3f0a02b15916c03cf46a46b08e7d2fc4ccbc139cd165075ec",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-6.png",
+      "bytes": 41838,
+      "sha256": "544b7244a9c900d41c0f2743301a16e7309a01c3f82fcc4fc109344277dd9b06",
+      "object": "objects/544b7244a9c900d41c0f2743301a16e7309a01c3f82fcc4fc109344277dd9b06",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-7.png",
+      "bytes": 39648,
+      "sha256": "28e7b5625aca95a549c26c700e726a0592125d791031e98f784c5782404b6cad",
+      "object": "objects/28e7b5625aca95a549c26c700e726a0592125d791031e98f784c5782404b6cad",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-8.png",
+      "bytes": 38462,
+      "sha256": "3d98f7e0ea9060ca87970a653b8da7b0f7a365e1f23b8a3bde96256de2919bb6",
+      "object": "objects/3d98f7e0ea9060ca87970a653b8da7b0f7a365e1f23b8a3bde96256de2919bb6",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/man-9.png",
+      "bytes": 41924,
+      "sha256": "37a354f77dd634233c5be643492003a69df4e1fb2ada9d5a08bcea9540c9a478",
+      "object": "objects/37a354f77dd634233c5be643492003a69df4e1fb2ada9d5a08bcea9540c9a478",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/nan.png",
+      "bytes": 39188,
+      "sha256": "22dc44db99b6b6c296c895dd8cee6e681de16a0e1fda1159b4f65c8bfd4872e8",
+      "object": "objects/22dc44db99b6b6c296c895dd8cee6e681de16a0e1fda1159b4f65c8bfd4872e8",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pei.png",
+      "bytes": 32940,
+      "sha256": "d7eb2a6e02ab7339209eff93d5407296775f4174bc187210de957f1911205821",
+      "object": "objects/d7eb2a6e02ab7339209eff93d5407296775f4174bc187210de957f1911205821",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-1.png",
+      "bytes": 89530,
+      "sha256": "0ce2795a795d7b7bdfe9a26b554707b795064cbc421cc3dba9ad20a47be24016",
+      "object": "objects/0ce2795a795d7b7bdfe9a26b554707b795064cbc421cc3dba9ad20a47be24016",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-2.png",
+      "bytes": 63995,
+      "sha256": "300405d648267fa130fedde1c4303b2a03a7e447e18e89eac9fe8554a8e24edc",
+      "object": "objects/300405d648267fa130fedde1c4303b2a03a7e447e18e89eac9fe8554a8e24edc",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-3.png",
+      "bytes": 51422,
+      "sha256": "537a4c554a5921e7df56a2b40e3750e47177afa4ed31777f8db5996467742830",
+      "object": "objects/537a4c554a5921e7df56a2b40e3750e47177afa4ed31777f8db5996467742830",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-4.png",
+      "bytes": 62285,
+      "sha256": "d499b06b1225b9f6b788bd8c1c7259b83f42ae68ddaba4071d249196053f80d0",
+      "object": "objects/d499b06b1225b9f6b788bd8c1c7259b83f42ae68ddaba4071d249196053f80d0",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-5-red.png",
+      "bytes": 71118,
+      "sha256": "cd647a48f8abbf71984c82e22b8ce9aaee7f33ed5a040fa39a8c798d2f503117",
+      "object": "objects/cd647a48f8abbf71984c82e22b8ce9aaee7f33ed5a040fa39a8c798d2f503117",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-5.png",
+      "bytes": 75076,
+      "sha256": "4beec4474d7e01b93be61e7f6a5c78c4f7fe5eca5e4a4149f55afc3d24df8655",
+      "object": "objects/4beec4474d7e01b93be61e7f6a5c78c4f7fe5eca5e4a4149f55afc3d24df8655",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-6.png",
+      "bytes": 76623,
+      "sha256": "7310c0fc3e90ce9e00d79560b0df45ac498682711d406c4afcdd8345aec6d889",
+      "object": "objects/7310c0fc3e90ce9e00d79560b0df45ac498682711d406c4afcdd8345aec6d889",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-7.png",
+      "bytes": 84664,
+      "sha256": "e4b33db078baa87161e7fee416b78b742a1817e326a7136c24e55594bce48ff8",
+      "object": "objects/e4b33db078baa87161e7fee416b78b742a1817e326a7136c24e55594bce48ff8",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-8.png",
+      "bytes": 92198,
+      "sha256": "4250fe0a0e69d1dd119d25b4c336a596969666142ce038d6dfe061a02af7c59d",
+      "object": "objects/4250fe0a0e69d1dd119d25b4c336a596969666142ce038d6dfe061a02af7c59d",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/pin-9.png",
+      "bytes": 96088,
+      "sha256": "2657a58f528a23d2d409e1516061c46d252783e8fc6daf7ace70874120e11bef",
+      "object": "objects/2657a58f528a23d2d409e1516061c46d252783e8fc6daf7ace70874120e11bef",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/shaa.png",
+      "bytes": 35384,
+      "sha256": "04ee20e1eec43aa3be144bf1123d271e83882a5cccc350aa34ab144365233bbe",
+      "object": "objects/04ee20e1eec43aa3be144bf1123d271e83882a5cccc350aa34ab144365233bbe",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-1.png",
+      "bytes": 82841,
+      "sha256": "19c0805466708ce28314d5f719fc1e8669ffddf7253bc5b958648cba16bf88ea",
+      "object": "objects/19c0805466708ce28314d5f719fc1e8669ffddf7253bc5b958648cba16bf88ea",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-2.png",
+      "bytes": 27595,
+      "sha256": "77d69ca8f7e706b9d0c1df0037ed16342aaf35c4b1f956e0a2b31c404a143f1e",
+      "object": "objects/77d69ca8f7e706b9d0c1df0037ed16342aaf35c4b1f956e0a2b31c404a143f1e",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-3.png",
+      "bytes": 34403,
+      "sha256": "51da2e103c828df65b7fc911b0312506dca449d07853dadee4729b681870a322",
+      "object": "objects/51da2e103c828df65b7fc911b0312506dca449d07853dadee4729b681870a322",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-4.png",
+      "bytes": 42399,
+      "sha256": "0bad0e4e5bb5daa3d633e1aed9d3b4706cd4f32048fc6fd9a0b4ee8804b271fd",
+      "object": "objects/0bad0e4e5bb5daa3d633e1aed9d3b4706cd4f32048fc6fd9a0b4ee8804b271fd",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-5-red.png",
+      "bytes": 48437,
+      "sha256": "7accea7d3b273062438fb2d79a2d357a1f4091359453c5dcb9bdb0bb12705a76",
+      "object": "objects/7accea7d3b273062438fb2d79a2d357a1f4091359453c5dcb9bdb0bb12705a76",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-5.png",
+      "bytes": 48697,
+      "sha256": "1f37826c74c5d4a08e4f788bb958772835bec2862104f066e21addf571dd4f8f",
+      "object": "objects/1f37826c74c5d4a08e4f788bb958772835bec2862104f066e21addf571dd4f8f",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-6.png",
+      "bytes": 53534,
+      "sha256": "712f0b4a169123aaacd4421ca00d0976ba60f632af81144539b5a470af01a444",
+      "object": "objects/712f0b4a169123aaacd4421ca00d0976ba60f632af81144539b5a470af01a444",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-7.png",
+      "bytes": 47337,
+      "sha256": "ee11943358dcc2d66f4f50154b5332a9192f0d3e9bf7b203e567bf7ffb87d0e7",
+      "object": "objects/ee11943358dcc2d66f4f50154b5332a9192f0d3e9bf7b203e567bf7ffb87d0e7",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-8.png",
+      "bytes": 54981,
+      "sha256": "b98a6417287caf17a2aff7259e35ed30edb74d9606d658d26087c95b897fbe5e",
+      "object": "objects/b98a6417287caf17a2aff7259e35ed30edb74d9606d658d26087c95b897fbe5e",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/sou-9.png",
+      "bytes": 58220,
+      "sha256": "585620e5efff7e23d9a0d67bc953f0b06ea9dfce04d52a9f192ea34315d0d2c3",
+      "object": "objects/585620e5efff7e23d9a0d67bc953f0b06ea9dfce04d52a9f192ea34315d0d2c3",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    },
+    {
+      "path": "public/games/game628-boardclub/art/mahjong/ton.png",
+      "bytes": 37307,
+      "sha256": "86492fff0b867a65aff4a2c07daae4b5e14eedf6d18d9c96e94cfe617bd56e4b",
+      "object": "objects/86492fff0b867a65aff4a2c07daae4b5e14eedf6d18d9c96e94cfe617bd56e4b",
+      "source": "boardclub art-manifest: original project SVG / FluffyStuff riichi-mahjong-tiles CC0-1.0",
+      "purpose": "boardclub UI runtime skin",
+      "distribution": "ApolloGame project-internal migration only; inherited authorization, no public redistribution grant"
+    }
+  ],
+  "notice": "Internal project runtime transfer. Not an asset license grant or art approval."
+}

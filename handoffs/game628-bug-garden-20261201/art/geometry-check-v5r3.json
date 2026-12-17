@@ -1,0 +1,439 @@
+{
+  "status": "technical-interface-checks-only-local-draft",
+  "asset": {
+    "path": "${TEMP_ROOT}/apollo-game628-bug-rework-20261201/handoffs/game628-bug-garden-20261201/public/art/garden/garden-static-v5r3.glb",
+    "sha256": "1598eecbcb176e37563aca38260d8a2f1817f9fba757b908a538b96fb4cc1187",
+    "bytes": 51036932,
+    "triangles": 565248,
+    "meshNodes": 42,
+    "materials": 42,
+    "textures": 8,
+    "embeddedImages": 8
+  },
+  "checks": {
+    "actualBarkSurface": true,
+    "flowerHeartHasActualGeometry": true,
+    "impactRingTubeClear": true,
+    "pergolaSupport": true,
+    "entryClear": true,
+    "pathContinuousGround": true,
+    "groundDatumY0": true,
+    "patioSeparatedFromGrass": true,
+    "flowerRootsGrounded": true,
+    "finiteVertices": true,
+    "noDegenerateTriangles": true,
+    "oldTrunkCapCovered": true,
+    "colliderHeightsMatchFinalGeometry": true,
+    "editableTexturesPacked": true
+  },
+  "measured": {
+    "barkSampleSurfaceErrorM": 0.0,
+    "flowerCenterNearestSurfaceM": 1.6858739115832577e-07,
+    "flowerHeartTopSurfaceEngineLocal": [
+      -2.8047258853912354,
+      1.059999942779541,
+      1.6189231872558594
+    ],
+    "netRing": {
+      "segments": 28,
+      "surfaceSamples": 476,
+      "centerlineMinWoodDistanceM": 0.1344335377216339,
+      "tubeRadiusM": 0.012,
+      "sampleLipschitzAllowanceM": 0.0019593817237320925,
+      "conservativeTubeClearanceLowerBoundM": 0.12047415599790182,
+      "scope": "actual final GLB tree/fork bark triangles; impact24 ring only, not bag or continuous swing"
+    },
+    "pergolaVineSupportSampleGapsM": [
+      0.0,
+      7.152557373046875e-07,
+      0.0,
+      5.331201577973843e-07
+    ],
+    "entry1point3mLaneMaxSurfaceY": 0.00800013542175293,
+    "routeSurfaceMinMaxY": [
+      0.0019998550415039062,
+      0.011999964714050293
+    ],
+    "blockedRouteSamples": [],
+    "actualLawnDatumY": -1.1920928955078125e-07,
+    "actualPatioTopY": 0.011999964714050293,
+    "flowerRootSoilSampleDistancesM": [
+      0.014999985694885254,
+      0.014999985694885254,
+      0.014999985694885254,
+      0.014999985694885254,
+      0.014999985694885254,
+      0.014999985694885254,
+      0.014999985694885254,
+      0.014999985694885254,
+      0.014999985694885254,
+      0.014999985694885254,
+      2.9802322387695312e-08
+    ],
+    "slantedTrunkCapCoverageRayDistancesM": [
+      0.014870405197143555,
+      0.05456709861755371,
+      0.17746853828430176,
+      0.1758124828338623,
+      0.1661224365234375,
+      0.16325783729553223,
+      0.16315674781799316,
+      0.17439031600952148,
+      0.17855334281921387,
+      0.17985844612121582,
+      0.04993319511413574,
+      0.017093181610107422,
+      0.01452493667602539,
+      0.014238119125366211,
+      0.17959833145141602,
+      0.1786820888519287,
+      0.16460919380187988,
+      0.18220090866088867,
+      0.18069767951965332,
+      0.18299102783203125,
+      0.01564168930053711
+    ],
+    "colliderHeightChecks": [
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-011",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-010",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-009",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-008",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-007",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-006",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-005",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-004",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-003",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-002",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body-001",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall-cut-to-corner--k-home-red-brick-wall-long-body-001",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-side-wall-cut-to-corner--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-potting-table--workbench-top",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-potting-table--workbench-frame",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-potting-stool--k-home-round-wood-stool-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-open-green-leaf--moving-gate-panel-001",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-open-green-leaf--moving-gate-panel",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-open-green-leaf--gate-hinges-001",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-open-green-leaf--gate-hinges",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-08--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-07--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-06--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-05--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-04--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-03--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-02--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-01--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-north-wall-00--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-living-tree--tree-trunk",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-front-wall-cut-to-corner--k-home-red-brick-wall-long-body-001",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-front-wall-cut-to-corner--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-005",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-004",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-003",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-002",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-001",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-front-low-wall--k-home-red-brick-wall-long-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-entrance-post--k-home-brick-gate-post-body-001",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-entrance-post--k-home-brick-gate-post-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-corner-post--k-home-brick-gate-post-body-003",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-corner-post--k-home-brick-gate-post-body-002",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-corner-post--k-home-brick-gate-post-body-001",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-corner-post--k-home-brick-gate-post-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-10--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-09--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-08--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-07--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-06--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-05--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-04--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-03--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-02--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-01--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-continuous-bed-00--k-home-red-brick-planting-bed-body",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-beetle-surface-leader",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      },
+      {
+        "id": "garden-col-beetle-spur-smooth-fork",
+        "heightErrorM": 0.0,
+        "finalSurfaceSampleErrorM": 0.0
+      }
+    ]
+  },
+  "edgeDiagnostics": {
+    "boundaryEdges": 0,
+    "nonTwoFaceEdges": 220,
+    "note": "Quantized full-scene geometric topology; closed module contacts/material seams/hidden laps are not automatically a defect. Interface checks and native close views remain necessary."
+  },
+  "limits": [
+    "No user art approval.",
+    "Impact ring clearance does not certify mesh bag contact or every time of the swing.",
+    "Centroid-based flower-heart anchor, distinct from the measured top surface.",
+    "Static scene checks do not replace host movement/capture/storage tests."
+  ],
+  "editableSourceImages": [
+    {
+      "name": "garden-bark-albedo",
+      "packed": true
+    },
+    {
+      "name": "garden-gravel-albedo",
+      "packed": true
+    },
+    {
+      "name": "garden-moist-soil-albedo",
+      "packed": true
+    },
+    {
+      "name": "garden-soft-grass-albedo",
+      "packed": true
+    },
+    {
+      "name": "pathstone-0-albedo",
+      "packed": true
+    },
+    {
+      "name": "pathstone-1-albedo",
+      "packed": true
+    },
+    {
+      "name": "pathstone-2-albedo",
+      "packed": true
+    },
+    {
+      "name": "warm-oak",
+      "packed": true
+    },
+    {
+      "name": "warm-oak.001",
+      "packed": true
+    }
+  ],
+  "passed": true
+}

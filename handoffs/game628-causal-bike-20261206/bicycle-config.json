@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "status": "temporary-tunable-not-final",
+  "note": "本地维修短班试验数值；工资与经验可调，尚非正式经济定案。",
+  "offsetMin": -2,
+  "offsetMax": 2,
+  "workingOffsets": [1, 2],
+  "wage": 30,
+  "bikeRepairXp": 6
+}

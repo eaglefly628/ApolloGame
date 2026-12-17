@@ -1,0 +1,1861 @@
+{
+  "version": 1,
+  "candidateOnly": true,
+  "notApplied": true,
+  "parentBuild": "G628-BAKERY-BREAKFAST-6d078c861e9a55b2",
+  "scope": "Existing decorative street cats only; no AI, new physics, evening-work economy, care/memory, camera or UI changes",
+  "sourceAudit": "evidence/cat-audit/cat-source-audit.json",
+  "sourceScene": "handoffs/game628-cat-turn-20261121/site/scenes/reference-walk.json",
+  "placementBasis": {
+    "currentChunk": "town-block-03",
+    "currentCatCafeEntity": "front-83-art",
+    "transform": {
+      "x": 82.69,
+      "y": 0,
+      "z": -0.23,
+      "rotY": 0
+    },
+    "method": "Original cat poses plus the actual current model translation only; support/occlusion in current camera must be verified by root"
+  },
+  "glbRootOffsets": {
+    "cat-sleep-idle": [
+      {
+        "index": 0,
+        "name": "cat-sleep-idle_Root",
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "cat-ginger-idle": [
+      {
+        "index": 0,
+        "name": "cat-ginger-idle_Root",
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "cat-floor-idle": [
+      {
+        "index": 0,
+        "name": "cat-floor-idle_Root",
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "entitiesAdd": {
+    "cat-sleep-idle": {
+      "Transform3D": {
+        "x": 87.55,
+        "y": 0.615,
+        "z": -0.33,
+        "rotY": 0.055
+      },
+      "Model3D": {
+        "modelKey": "reference-cat-sleep-idle",
+        "scale": 1
+      },
+      "AnimState3D": {
+        "clip": "cat_readable_idle",
+        "speed": 1,
+        "loop": true
+      }
+    },
+    "cat-ginger-idle": {
+      "Transform3D": {
+        "x": 88.17,
+        "y": 1.195,
+        "z": -0.31,
+        "rotY": -0.13
+      },
+      "Model3D": {
+        "modelKey": "reference-cat-ginger-idle",
+        "scale": 1
+      },
+      "AnimState3D": {
+        "clip": "cat_readable_idle",
+        "speed": 1,
+        "loop": true
+      }
+    },
+    "cat-floor-idle": {
+      "Transform3D": {
+        "x": 87.53,
+        "y": 0,
+        "z": 0.29000000000000004
+      },
+      "Model3D": {
+        "modelKey": "reference-cat-floor-idle",
+        "scale": 1
+      },
+      "AnimState3D": {
+        "clip": "cat_cafe_route",
+        "speed": 1,
+        "loop": true
+      }
+    },
+    "cat-cafe-low-platform": {
+      "Transform3D": {
+        "x": 87.92999999999999,
+        "y": 0.0325,
+        "z": 0.29000000000000004
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.8,
+        "height": 0.065,
+        "depth": 0.54,
+        "frontTint": 9993308
+      },
+      "Material3D": {
+        "color": 9993308,
+        "roughness": 0.91
+      }
+    }
+  },
+  "streamIndex": {
+    "assetsAdd": {
+      "reference-cat-sleep-idle": {
+        "src": "/art/recovered-street-cats/cat-sleep-cafe-visible.glb",
+        "bytes": 66972
+      },
+      "reference-cat-ginger-idle": {
+        "src": "/art/recovered-street-cats/cat-ginger-cafe-visible.glb",
+        "bytes": 62584
+      },
+      "reference-cat-floor-idle": {
+        "src": "/art/recovered-street-cats/cat-floor-cafe-visible.glb",
+        "bytes": 684700
+      }
+    },
+    "chunks": [
+      {
+        "id": "town-block-03",
+        "modelsAdd": [
+          "reference-cat-sleep-idle",
+          "reference-cat-ginger-idle",
+          "reference-cat-floor-idle"
+        ]
+      }
+    ]
+  },
+  "chunk": {
+    "path": "blocks/town-block-03.json",
+    "entitiesAdd": {
+      "cat-sleep-idle": {
+        "Transform3D": {
+          "x": 87.55,
+          "y": 0.615,
+          "z": -0.33,
+          "rotY": 0.055
+        },
+        "Model3D": {
+          "modelKey": "reference-cat-sleep-idle",
+          "scale": 1
+        },
+        "AnimState3D": {
+          "clip": "cat_readable_idle",
+          "speed": 1,
+          "loop": true
+        }
+      },
+      "cat-ginger-idle": {
+        "Transform3D": {
+          "x": 88.17,
+          "y": 1.195,
+          "z": -0.31,
+          "rotY": -0.13
+        },
+        "Model3D": {
+          "modelKey": "reference-cat-ginger-idle",
+          "scale": 1
+        },
+        "AnimState3D": {
+          "clip": "cat_readable_idle",
+          "speed": 1,
+          "loop": true
+        }
+      },
+      "cat-floor-idle": {
+        "Transform3D": {
+          "x": 87.53,
+          "y": 0,
+          "z": 0.29000000000000004
+        },
+        "Model3D": {
+          "modelKey": "reference-cat-floor-idle",
+          "scale": 1
+        },
+        "AnimState3D": {
+          "clip": "cat_cafe_route",
+          "speed": 1,
+          "loop": true
+        }
+      },
+      "cat-cafe-low-platform": {
+        "Transform3D": {
+          "x": 87.92999999999999,
+          "y": 0.0325,
+          "z": 0.29000000000000004
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.8,
+          "height": 0.065,
+          "depth": 0.54,
+          "frontTint": 9993308
+        },
+        "Material3D": {
+          "color": 9993308,
+          "roughness": 0.91
+        }
+      }
+    },
+    "frontVisualAdd": [
+      "cat-sleep-idle",
+      "cat-ginger-idle",
+      "cat-floor-idle",
+      "cat-cafe-low-platform"
+    ]
+  },
+  "assetIndexSidecar": "cat-assets.asset-index.json",
+  "assetCopiesPlanned": [
+    {
+      "source": "handoffs/game628-cat-turn-20261121/site/art/reference-rebuild-20261120/scene/cat-sleep-cafe-visible.glb",
+      "target": "art/recovered-street-cats/cat-sleep-cafe-visible.glb",
+      "bytes": 66972,
+      "sha256": "c162d575be5b84c2e36b43cb13d740a80106df59b9c789e62fd297057f853d10",
+      "applied": false
+    },
+    {
+      "source": "handoffs/game628-cat-turn-20261121/site/art/reference-rebuild-20261120/scene/cat-ginger-cafe-visible.glb",
+      "target": "art/recovered-street-cats/cat-ginger-cafe-visible.glb",
+      "bytes": 62584,
+      "sha256": "668aa02dafcaa1e5674aa3e8b7a2a85aa1efb8ab577db174a95a0c374f267c24",
+      "applied": false
+    },
+    {
+      "source": "handoffs/game628-cat-turn-20261121/site/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+      "target": "art/recovered-street-cats/cat-floor-cafe-visible.glb",
+      "bytes": 684700,
+      "sha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63",
+      "applied": false
+    }
+  ],
+  "runtimeOwnership": {
+    "originalSemanticIds": [
+      "cat-sleep-idle",
+      "cat-ginger-idle",
+      "cat-floor-idle"
+    ],
+    "runtimeIds": [
+      "town-block-03/cat-sleep-idle",
+      "town-block-03/cat-ginger-idle",
+      "town-block-03/cat-floor-idle"
+    ],
+    "owner": "Existing streamer request/preloadGroup(chunk.id), activate namespace prefix, showFront frontVisual and unload lifecycle",
+    "noRootPermanentSpawn": true,
+    "noNewRAF": true,
+    "noNewTimeGate": true
+  },
+  "nodeAnimationBounds": {
+    "sampleRate": 120,
+    "cats": [
+      {
+        "originalSemanticId": "cat-sleep-idle",
+        "sha256": "c162d575be5b84c2e36b43cb13d740a80106df59b9c789e62fd297057f853d10",
+        "rootNodes": [
+          {
+            "index": 0,
+            "name": "cat-sleep-idle_Root",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "anatomy": [
+          {
+            "index": 2,
+            "name": "cat-sleep-idle_HeadLook",
+            "translation": [
+              0.1000000762939463,
+              0.1689999771118157,
+              0.02000000094374007
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 3,
+            "name": "cat-sleep-idle_TailSway",
+            "translation": [
+              -0.20000020980834937,
+              0.16399994373321547,
+              1.7508864635917831e-09
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 5,
+            "name": "cat-sleep-idle_mesh_head",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 10,
+            "name": "cat-sleep-idle_mesh_paw",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 15,
+            "name": "cat-sleep-idle_mesh_paw.001",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 17,
+            "name": "cat-sleep-idle_mesh_tail",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clips": [
+          {
+            "name": "cat_readable_idle",
+            "channels": [
+              {
+                "nodeIndex": 1,
+                "nodeName": "cat-sleep-idle_BodyBreath",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 307,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  5.099999904632568
+                ]
+              },
+              {
+                "nodeIndex": 2,
+                "nodeName": "cat-sleep-idle_HeadLook",
+                "path": "translation",
+                "interpolation": "LINEAR",
+                "keyframes": 307,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  5.099999904632568
+                ]
+              },
+              {
+                "nodeIndex": 2,
+                "nodeName": "cat-sleep-idle_HeadLook",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 307,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  5.099999904632568
+                ]
+              },
+              {
+                "nodeIndex": 3,
+                "nodeName": "cat-sleep-idle_TailSway",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 307,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  5.099999904632568
+                ]
+              },
+              {
+                "nodeIndex": 8,
+                "nodeName": "cat-sleep-idle_Blink_0",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 307,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  5.099999904632568
+                ]
+              },
+              {
+                "nodeIndex": 13,
+                "nodeName": "cat-sleep-idle_Blink_1",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 307,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  5.099999904632568
+                ]
+              }
+            ]
+          }
+        ],
+        "restLocalBounds": {
+          "min": [
+            -0.43501874625682807,
+            -0.011000027656555167,
+            -0.1749999803677201
+          ],
+          "max": [
+            0.3548257661859197,
+            0.4742701198657353,
+            0.19912460957964248
+          ],
+          "size": [
+            0.7898445124427478,
+            0.4852701475222905,
+            0.3741245899473626
+          ]
+        },
+        "animatedLocalBounds120Hz": {
+          "min": [
+            -0.45008634046253,
+            -0.011000027656555167,
+            -0.18724890348983747
+          ],
+          "max": [
+            0.39383781738909,
+            0.5269079134271453,
+            0.27528958871455195
+          ],
+          "size": [
+            0.84392415785162,
+            0.5379079410837004,
+            0.4625384922043894
+          ]
+        },
+        "proposedWorldBounds120Hz": {
+          "min": [
+            87.13038170180319,
+            0.6039999723434448,
+            -0.5226172348456583
+          ],
+          "max": [
+            87.93382966614746,
+            1.093997357050165,
+            -0.0955671668495302
+          ],
+          "size": [
+            0.8034479643442722,
+            0.4899973847067203,
+            0.42705006799612805
+          ]
+        },
+        "boundsScope": "Native Three GLTFLoader/AnimationMixer at 120Hz; union of mesh bounds. Proposed world bounds use entity translation/rotY only. No GPU/support/occlusion signoff."
+      },
+      {
+        "originalSemanticId": "cat-ginger-idle",
+        "sha256": "668aa02dafcaa1e5674aa3e8b7a2a85aa1efb8ab577db174a95a0c374f267c24",
+        "rootNodes": [
+          {
+            "index": 0,
+            "name": "cat-ginger-idle_Root",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "anatomy": [
+          {
+            "index": 2,
+            "name": "cat-ginger-idle_HeadLook",
+            "translation": [
+              0.09999982833862142,
+              0.16900005042553112,
+              0.020000005960464674
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 3,
+            "name": "cat-ginger-idle_TailSway",
+            "translation": [
+              -0.1999999809265141,
+              0.16400003145138486,
+              -7.202227915910815e-09
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 5,
+            "name": "cat-ginger-idle_mesh_head",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 10,
+            "name": "cat-ginger-idle_mesh_paw",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 15,
+            "name": "cat-ginger-idle_mesh_paw.001",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 17,
+            "name": "cat-ginger-idle_mesh_tail",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clips": [
+          {
+            "name": "cat_readable_idle",
+            "channels": [
+              {
+                "nodeIndex": 1,
+                "nodeName": "cat-ginger-idle_BodyBreath",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 253,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  4.199999809265137
+                ]
+              },
+              {
+                "nodeIndex": 2,
+                "nodeName": "cat-ginger-idle_HeadLook",
+                "path": "translation",
+                "interpolation": "LINEAR",
+                "keyframes": 253,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  4.199999809265137
+                ]
+              },
+              {
+                "nodeIndex": 2,
+                "nodeName": "cat-ginger-idle_HeadLook",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 253,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  4.199999809265137
+                ]
+              },
+              {
+                "nodeIndex": 3,
+                "nodeName": "cat-ginger-idle_TailSway",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 253,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  4.199999809265137
+                ]
+              },
+              {
+                "nodeIndex": 8,
+                "nodeName": "cat-ginger-idle_Blink_0",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 253,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  4.199999809265137
+                ]
+              },
+              {
+                "nodeIndex": 13,
+                "nodeName": "cat-ginger-idle_Blink_1",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 253,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  4.199999809265137
+                ]
+              }
+            ]
+          }
+        ],
+        "restLocalBounds": {
+          "min": [
+            -0.435018994212151,
+            -0.010999951362609783,
+            -0.1749999893208345
+          ],
+          "max": [
+            0.3548255157470699,
+            0.4742699577411016,
+            0.19912459969520588
+          ],
+          "size": [
+            0.7898445099592208,
+            0.48526990910371137,
+            0.3741245890160404
+          ]
+        },
+        "animatedLocalBounds120Hz": {
+          "min": [
+            -0.4493704590096186,
+            -0.010999951362609783,
+            -0.19828692862108271
+          ],
+          "max": [
+            0.39832310396366477,
+            0.5299967539383998,
+            0.29823619035121984
+          ],
+          "size": [
+            0.8476935629732834,
+            0.5409967053010096,
+            0.49652311897230256
+          ]
+        },
+        "proposedWorldBounds120Hz": {
+          "min": [
+            87.72653859934962,
+            1.1840000486373903,
+            -0.5220512917913691
+          ],
+          "max": [
+            88.54611777861443,
+            1.672414377047648,
+            -0.08029374429756658
+          ],
+          "size": [
+            0.8195791792648066,
+            0.4884143284102578,
+            0.4417575474938025
+          ]
+        },
+        "boundsScope": "Native Three GLTFLoader/AnimationMixer at 120Hz; union of mesh bounds. Proposed world bounds use entity translation/rotY only. No GPU/support/occlusion signoff."
+      },
+      {
+        "originalSemanticId": "cat-floor-idle",
+        "sha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63",
+        "rootNodes": [
+          {
+            "index": 0,
+            "name": "cat-floor-idle_Root",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "anatomy": [
+          {
+            "index": 2,
+            "name": "cat-floor-idle_HeadLook",
+            "translation": [
+              0.09999980926513671,
+              0.16899999861915907,
+              0.020000019073486454
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 3,
+            "name": "cat-floor-idle_TailSway",
+            "translation": [
+              -0.2,
+              0.16400000966464479,
+              7.152557296441486e-09
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 5,
+            "name": "cat-floor-idle_mesh_head",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 10,
+            "name": "cat-floor-idle_mesh_paw",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 15,
+            "name": "cat-floor-idle_mesh_paw.001",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 17,
+            "name": "cat-floor-idle_mesh_tail",
+            "translation": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 18,
+            "name": "far-hind-hip",
+            "translation": [
+              -0.163,
+              0.094,
+              -0.128
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 19,
+            "name": "far-hind-knee",
+            "translation": [
+              0,
+              -0.14,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 20,
+            "name": "far-hind-upper",
+            "translation": [
+              0,
+              -0.07,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.054,
+              0.168,
+              0.053
+            ]
+          },
+          {
+            "index": 21,
+            "name": "far-hind-lower",
+            "translation": [
+              0,
+              -0.06,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.044,
+              0.143,
+              0.042
+            ]
+          },
+          {
+            "index": 22,
+            "name": "far-hind-pad",
+            "translation": [
+              0,
+              -0.12,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 23,
+            "name": "far-hind-pad-mesh",
+            "translation": [
+              0.11039989471435548,
+              -0.039000000804662704,
+              -0.11959999904036522
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.92,
+              1,
+              0.92
+            ]
+          },
+          {
+            "index": 24,
+            "name": "far-front-hip",
+            "translation": [
+              0.163,
+              0.094,
+              -0.128
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 25,
+            "name": "far-front-knee",
+            "translation": [
+              0,
+              -0.14,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 26,
+            "name": "far-front-upper",
+            "translation": [
+              0,
+              -0.07,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.054,
+              0.168,
+              0.053
+            ]
+          },
+          {
+            "index": 27,
+            "name": "far-front-lower",
+            "translation": [
+              0,
+              -0.06,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.044,
+              0.143,
+              0.042
+            ]
+          },
+          {
+            "index": 28,
+            "name": "far-front-pad",
+            "translation": [
+              0,
+              -0.12,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 29,
+            "name": "far-front-pad-mesh",
+            "translation": [
+              -0.11039989471435548,
+              -0.039000000804662704,
+              -0.11959999904036522
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.92,
+              1,
+              0.92
+            ]
+          },
+          {
+            "index": 30,
+            "name": "near-hind-hip",
+            "translation": [
+              -0.163,
+              0.094,
+              0.128
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 31,
+            "name": "near-hind-knee",
+            "translation": [
+              0,
+              -0.14,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 32,
+            "name": "near-hind-upper",
+            "translation": [
+              0,
+              -0.07,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.054,
+              0.168,
+              0.053
+            ]
+          },
+          {
+            "index": 33,
+            "name": "near-hind-lower",
+            "translation": [
+              0,
+              -0.06,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.044,
+              0.143,
+              0.042
+            ]
+          },
+          {
+            "index": 34,
+            "name": "near-hind-pad",
+            "translation": [
+              0,
+              -0.12,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 35,
+            "name": "near-hind-pad-mesh",
+            "translation": [
+              0.11039989471435548,
+              -0.039000000804662704,
+              -0.11959999904036522
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.92,
+              1,
+              0.92
+            ]
+          },
+          {
+            "index": 36,
+            "name": "near-front-hip",
+            "translation": [
+              0.163,
+              0.094,
+              0.128
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 37,
+            "name": "near-front-knee",
+            "translation": [
+              0,
+              -0.14,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 38,
+            "name": "near-front-upper",
+            "translation": [
+              0,
+              -0.07,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.054,
+              0.168,
+              0.053
+            ]
+          },
+          {
+            "index": 39,
+            "name": "near-front-lower",
+            "translation": [
+              0,
+              -0.06,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.044,
+              0.143,
+              0.042
+            ]
+          },
+          {
+            "index": 40,
+            "name": "near-front-pad",
+            "translation": [
+              0,
+              -0.12,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "index": 41,
+            "name": "near-front-pad-mesh",
+            "translation": [
+              -0.11039989471435548,
+              -0.039000000804662704,
+              -0.11959999904036522
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.92,
+              1,
+              0.92
+            ]
+          }
+        ],
+        "clips": [
+          {
+            "name": "cat_cafe_route",
+            "channels": [
+              {
+                "nodeIndex": 0,
+                "nodeName": "cat-floor-idle_Root",
+                "path": "translation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 0,
+                "nodeName": "cat-floor-idle_Root",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 18,
+                "nodeName": "far-hind-hip",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 19,
+                "nodeName": "far-hind-knee",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 22,
+                "nodeName": "far-hind-pad",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 24,
+                "nodeName": "far-front-hip",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 25,
+                "nodeName": "far-front-knee",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 28,
+                "nodeName": "far-front-pad",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 30,
+                "nodeName": "near-hind-hip",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 31,
+                "nodeName": "near-hind-knee",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 34,
+                "nodeName": "near-hind-pad",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 36,
+                "nodeName": "near-front-hip",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 37,
+                "nodeName": "near-front-knee",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 40,
+                "nodeName": "near-front-pad",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 1297,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 1,
+                "nodeName": "cat-floor-idle_BodyBreath",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 649,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 2,
+                "nodeName": "cat-floor-idle_HeadLook",
+                "path": "translation",
+                "interpolation": "LINEAR",
+                "keyframes": 649,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 2,
+                "nodeName": "cat-floor-idle_HeadLook",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 649,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 3,
+                "nodeName": "cat-floor-idle_TailSway",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keyframes": 649,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 8,
+                "nodeName": "cat-floor-idle_Blink_0",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 649,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              },
+              {
+                "nodeIndex": 13,
+                "nodeName": "cat-floor-idle_Blink_1",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keyframes": 649,
+                "timeMin": [
+                  0
+                ],
+                "timeMax": [
+                  10.800000190734863
+                ]
+              }
+            ]
+          }
+        ],
+        "restLocalBounds": {
+          "min": [
+            -0.4350190132856369,
+            -0.2050000008046627,
+            -0.17500000476837166
+          ],
+          "max": [
+            0.354825496673584,
+            0.4742700755596161,
+            0.19912464261055005
+          ],
+          "size": [
+            0.7898445099592208,
+            0.6792700763642788,
+            0.3741246473789217
+          ]
+        },
+        "animatedLocalBounds120Hz": {
+          "min": [
+            -0.9517614749619092,
+            -2.1810760555724885e-08,
+            -0.44729780235831973
+          ],
+          "max": [
+            0.8874291739076101,
+            0.7245718488074016,
+            0.44760753479270887
+          ],
+          "size": [
+            1.8391906488695193,
+            0.7245718706181621,
+            0.8949053371510286
+          ]
+        },
+        "proposedWorldBounds120Hz": {
+          "min": [
+            86.58098942549093,
+            -3.2335383095808e-09,
+            0.11425018663067077
+          ],
+          "max": [
+            87.40046707874504,
+            0.6170066721391917,
+            0.48663653983738187
+          ],
+          "size": [
+            0.8194776532541113,
+            0.61700667537273,
+            0.3723863532067111
+          ]
+        },
+        "boundsScope": "Native Three GLTFLoader/AnimationMixer at 120Hz; union of mesh bounds. Proposed world bounds use entity translation/rotY only. No GPU/support/occlusion signoff."
+      }
+    ]
+  },
+  "requiredPlatform": {
+    "id": "cat-cafe-low-platform",
+    "height": 0.065,
+    "entity": {
+      "Transform3D": {
+        "x": 87.92999999999999,
+        "y": 0.0325,
+        "z": 0.29000000000000004
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.8,
+        "height": 0.065,
+        "depth": 0.54,
+        "frontTint": 9993308
+      },
+      "Material3D": {
+        "color": 9993308,
+        "roughness": 0.91
+      }
+    },
+    "reason": "Original baked floor route support geometry, retain original dimensions and shared translation"
+  },
+  "verification": {
+    "legacyNativeReplay": "evidence/cat-audit/legacy-route-replay.json",
+    "legacyNativeAssertionsPassed": true,
+    "sampleRate": 120,
+    "currentCameraOrSupportApproved": false,
+    "currentStreamingOrTimeTested": false,
+    "notes": [
+      "All source GLB scene root offsets are identity; original entity pose plus current catcafe translation is applied once.",
+      "cat-floor bind/rest bounds dip below ground (-.205); animated clip bounds are the relevant support state.",
+      "No proper cat names or clock gate are evidenced; keep original IDs, do not identify these cats as Wapian.",
+      "No assets copied, generated or modified by this candidate. Root may copy only SHA-matching source GLBs after normal-camera/support verification."
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "id": "game628-festival-target-v1",
+    "name": "梧桐街 · 节庆草靶挑战",
+    "tickRate": 240,
+    "allowTs": true
+  },
+  "capabilities": [
+    "a1-transform",
+    "b1-velocity",
+    "b2-acceleration",
+    "c1-shape",
+    "d1-overlap-detect",
+    "t1-accel-apply",
+    "t1-motion-apply",
+    "t2-collision-resolve",
+    "x3-string-variable"
+  ],
+  "entities": {
+    "festival-target-state": {
+      "StringVar": {
+        "id": "festival-target.state",
+        "value": "{\"version\":1,\"tick\":0,\"round\":1,\"phase\":\"ready\",\"shotsUsed\":0,\"score\":0,\"power\":0.65,\"angle\":35,\"arrowId\":null,\"launchedAt\":0,\"readyAt\":0,\"direction\":{\"x\":0.8191520442889918,\"y\":0.573576436351046},\"previousTip\":null,\"maxObservedStep\":0,\"shots\":[],\"events\":[],\"seq\":0}"
+      }
+    },
+    "festival-screen": {
+      "Transform": {
+        "x": -0.6,
+        "y": 0.575,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.3,
+        "height": 1.15,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-ground": {
+      "Transform": {
+        "x": 0.5,
+        "y": -0.3,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 16,
+        "height": 0.6,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-near-stage": {
+      "Transform": {
+        "x": 1.2,
+        "y": 0.215,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 2.4,
+        "height": 0.05,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-near-beam-0": {
+      "Transform": {
+        "x": 0.74,
+        "y": 0.185,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.08,
+        "height": 0.08,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-near-beam-1": {
+      "Transform": {
+        "x": 1.2,
+        "y": 0.185,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.08,
+        "height": 0.08,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-near-beam-2": {
+      "Transform": {
+        "x": 1.66,
+        "y": 0.185,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.08,
+        "height": 0.08,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-far-stage": {
+      "Transform": {
+        "x": 4.5,
+        "y": 0.455,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 1.2,
+        "height": 0.05,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-far-beam-0": {
+      "Transform": {
+        "x": 4.04,
+        "y": 0.425,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.08,
+        "height": 0.08,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-far-beam-1": {
+      "Transform": {
+        "x": 4.5,
+        "y": 0.425,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.08,
+        "height": 0.08,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-far-beam-2": {
+      "Transform": {
+        "x": 4.96,
+        "y": 0.425,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.08,
+        "height": 0.08,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-target-near": {
+      "Transform": {
+        "x": 1.1869999999999998,
+        "y": 0.96,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.11,
+        "height": 0.758372,
+        "category": 8,
+        "mask": 4
+      }
+    },
+    "festival-target-far": {
+      "Transform": {
+        "x": 4.487,
+        "y": 1.2,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "Shape": {
+        "kind": "box",
+        "width": 0.11,
+        "height": 0.758372,
+        "category": 8,
+        "mask": 4
+      }
+    }
+  }
+}

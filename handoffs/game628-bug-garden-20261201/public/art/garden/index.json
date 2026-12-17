@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "garden/static-v5r3",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/garden/garden-static-v5r3.glb",
+      "description": "Complete dedicated garden, locally assembled from project K modules and original landscape geometry",
+      "category": "environment.garden",
+      "style": "cozy warm paper wood brick",
+      "source": "Project K and My Home R4 models, independently assembled; source-provenance.json",
+      "license": "Existing project assets; local draft authorized reuse, no new external license claim",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "provenance": {
+        "status": "local-draft-unapproved",
+        "sha256": "1598eecbcb176e37563aca38260d8a2f1817f9fba757b908a538b96fb4cc1187",
+        "bytes": 51036932,
+        "authoringScriptSha256": "5627ff5f3ad6b44508382b26ae8a7a197492fa404e442c467eedc84881ccf37e"
+      }
+    }
+  ]
+}

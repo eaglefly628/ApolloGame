@@ -1,0 +1,30 @@
+[
+  {
+    "candidate": "game628-life-slice-20261201",
+    "archive": "game628-life-source-20261201-r1.tar.gz",
+    "bytes": 157607,
+    "sha256": "a246b25eae637311048d668ea478117a0b217b23b8a3ee73c642468b9ea1674d",
+    "verifiedFiles": 76,
+    "selfManifest": []
+  },
+  {
+    "candidate": "game628-bug-garden-20261201",
+    "archive": "source.tar.gz",
+    "bytes": 30529877,
+    "sha256": "0061ac89b3be74fb976f4b896223edabcd9b77037fa2535c034626355769888a",
+    "verifiedFiles": 184,
+    "selfManifest": [
+      "handoffs/game628-bug-garden-20261201/source-manifest.json"
+    ]
+  },
+  {
+    "candidate": "game628-festival-target-v1-20261202",
+    "archive": "source.tar.gz",
+    "bytes": 558864,
+    "sha256": "209253509011514b42ed9e52d91ee094b11dc613826a0e2ec9f4a5a50a07d460",
+    "verifiedFiles": 99,
+    "selfManifest": [
+      "handoffs/game628-festival-target-v1-20261202/source-manifest.json"
+    ]
+  }
+]

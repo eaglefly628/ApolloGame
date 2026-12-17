@@ -1,0 +1,132 @@
+{
+  "asset_id": "k-town-bus",
+  "units": "meters",
+  "body": "k-town-bus-body-v7r2.glb",
+  "door_pair": "k-town-bus-door-pair-v7r2.glb",
+  "assembled_animation": "k-town-bus-v7r2.glb",
+  "mounts": {
+    "front": [
+      1.215,
+      0.4,
+      4.56
+    ],
+    "rear": [
+      1.215,
+      0.4,
+      -1.15
+    ]
+  },
+  "clips": [
+    "Doors_Closed",
+    "Doors_Open",
+    "Doors_OpenHold",
+    "Doors_Close"
+  ],
+  "sequence": [
+    "Doors_Closed",
+    "Doors_Open",
+    "Doors_OpenHold",
+    "Doors_Close",
+    "Doors_Closed"
+  ],
+  "clip_binding": "same rigid leaf roots; durations 0.2/1.2/0.2/1.2 seconds; do not restart from wrong pose",
+  "gameplay": "not wired",
+  "anchors": {
+    "driver_seat": [
+      -0.65,
+      0.95,
+      4.6
+    ],
+    "front_boarding_ground": [
+      1.78,
+      0,
+      4.56
+    ],
+    "rear_boarding_ground": [
+      1.78,
+      0,
+      -1.15
+    ],
+    "front_threshold": [
+      1.04,
+      0.4,
+      4.56
+    ],
+    "rear_threshold": [
+      1.04,
+      0.4,
+      -1.15
+    ],
+    "front_axle": [
+      0,
+      0.49,
+      3.25
+    ],
+    "rear_axle": [
+      0,
+      0.49,
+      -3.3
+    ]
+  },
+  "version": "v7r2",
+  "sha256": {
+    "k-town-bus": "27a7c76e2ebed698f3b1953e499fc1acac0e77628f600b7f287be7d0aece4bc4",
+    "k-town-bus-body": "e9234270664e1e8187ae47670a0babff099b5a7c66b0cf91482b0fc798615865",
+    "k-town-bus-door-pair": "44219d66dba418861b3b15e4676543f98cf4b8053f21c6e1b966778d91864bd1"
+  },
+  "door_pair_origin": "mount-local origin; leaf bottom localY.02, not vehicle ground; no extra orientation or scale",
+  "front_mount": [
+    1.215,
+    0.4,
+    4.56
+  ],
+  "rear_mount": [
+    1.215,
+    0.4,
+    -1.15
+  ],
+  "mechanism": "leaf plug+slide, captive carriage Z-only, telescopic link X scale never zero",
+  "closed_envelope_xyz_m": [
+    2.550000000745058,
+    3.199999913573265,
+    11.999999701976776
+  ],
+  "opened_envelope_bounds_xyz_m": [
+    [
+      -1.275000000372529,
+      0.0,
+      -5.999999850988388
+    ],
+    [
+      1.356000023894012,
+      3.199999913573265,
+      5.999999850988388
+    ]
+  ],
+  "entry_geometry": {
+    "front_z": [
+      3.92,
+      5.2
+    ],
+    "rear_z": [
+      -1.79,
+      -0.51
+    ],
+    "net_width_z": 1.28,
+    "net_height_y": 2.2,
+    "threshold_y": 0.4,
+    "low_step_y": 0.22,
+    "closed_meeting_seam_z": 0.01
+  },
+  "suggested_reference_road_transform": {
+    "xyz": [
+      5.7,
+      -0.15,
+      9.25
+    ],
+    "yaw_y_degrees": 90,
+    "scale": 1,
+    "status": "only based on existing road.json projection reference; not installed"
+  },
+  "animation_acceptance": "producer offline candidate; not runtime/controller/character/mobile acceptance"
+}

@@ -1,0 +1,137 @@
+{
+  "status": "native-engine-verified",
+  "units": "meters",
+  "heightBasis": "Y is absolute above the finished ground-zero surface; pose.y=0",
+  "playerRadius": 0.25,
+  "planningMargin": 0.04,
+  "sourceSHA256": {
+    "anchors": "570870ab423010d46ab02f8309a50eb5f1fb983e04f3d08aa0769abc080aa5ef",
+    "collision": "8598dcbd8caee1e745253c2d0a333a5e8b440f8c5390582db9149f620e0771e7",
+    "config": "f08fc93aa74923e07908470ccdc66f7a1a41d2a6af8f01f574968315e4e70c25"
+  },
+  "spawn": {
+    "x": 303,
+    "z": 23.45,
+    "y": 0,
+    "fx": 0,
+    "fz": -1
+  },
+  "entranceTurnZ": 22.350000152587892,
+  "collisionProbe": {
+    "wallId": "garden-col-front-low-wall--k-home-red-brick-wall-long-body-003",
+    "stoppedZ": 23.410000324249268,
+    "maxAllowedZ": 23.412000324249266
+  },
+  "approaches": [
+    {
+      "speciesId": "flower-butterfly",
+      "pose": {
+        "x": 301.32305257017725,
+        "z": 20.753923005098176,
+        "y": 0,
+        "fx": -1,
+        "fz": 0,
+        "speed": 0
+      },
+      "polyline": [
+        {
+          "x": 303,
+          "z": 23.45
+        },
+        {
+          "x": 303,
+          "z": 22.350000152587892
+        },
+        {
+          "x": 301.9230525701773,
+          "z": 22.350000152587892
+        },
+        {
+          "x": 301.9230525701773,
+          "z": 20.753923005098176
+        },
+        {
+          "x": 301.32305257017725,
+          "z": 20.753923005098176
+        }
+      ],
+      "native": {
+        "ticks": 373,
+        "actualPose": {
+          "x": 301.34273349234326,
+          "z": 20.754419911112716,
+          "y": 0,
+          "fx": -0.999681418870228,
+          "fz": -0.025240062710060143,
+          "speed": 0
+        },
+        "mouth": {
+          "x": 300.21872172957745,
+          "z": 20.590997902723284,
+          "y": 1.0969164663594826
+        },
+        "storedCount": 1,
+        "receipt": "flower-butterfly",
+        "warning": "Native body input vectors prove geometric reachability. Root still owns actual browser keyboard play and full swept net-vs-GLB contact review."
+      },
+      "sneakBeforeDistance": 2.35
+    },
+    {
+      "speciesId": "trunk-beetle",
+      "pose": {
+        "x": 307.14800446606273,
+        "z": 19.965086567951385,
+        "y": 0,
+        "fx": 0,
+        "fz": -1,
+        "speed": 0
+      },
+      "polyline": [
+        {
+          "x": 303,
+          "z": 23.45
+        },
+        {
+          "x": 303,
+          "z": 22.350000152587892
+        },
+        {
+          "x": 307.14800446606273,
+          "z": 22.350000152587892
+        },
+        {
+          "x": 307.14800446606273,
+          "z": 20.565086567951386
+        },
+        {
+          "x": 307.14800446606273,
+          "z": 19.965086567951385
+        }
+      ],
+      "native": {
+        "ticks": 491,
+        "actualPose": {
+          "x": 307.14800245233937,
+          "z": 19.978723609300967,
+          "y": 0,
+          "fx": 0.00014766570779659212,
+          "fz": -0.9999999890974193,
+          "speed": 0
+        },
+        "mouth": {
+          "x": 307.2831688029137,
+          "z": 18.850965100871818,
+          "y": 1.0969164663594826
+        },
+        "storedCount": 1,
+        "receipt": "trunk-beetle",
+        "warning": "Native body input vectors prove geometric reachability. Root still owns actual browser keyboard play and full swept net-vs-GLB contact review."
+      },
+      "sneakBeforeDistance": 2.45
+    }
+  ],
+  "limitations": [
+    "Mouth-centered capture and actor clearance do not by themselves prove a non-intersecting net rim over every animation frame. Art owns the actual branch/trunk section and native visual contact check.",
+    "These are suggested waypoints, never a host automatic-movement routine."
+  ]
+}

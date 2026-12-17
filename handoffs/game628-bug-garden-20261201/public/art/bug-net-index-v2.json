@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "bug/traveler-net-v2",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/bug-net-v2.glb",
+      "description": "Local unapproved rigid-group traveler capture-net motion candidate",
+      "category": "character.motion",
+      "style": "low-poly",
+      "source": "Derived locally from existing town traveler; dedicated rigid-group authoring, not renamed wave",
+      "license": "Existing project asset authorization; local candidate only",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "provenance": {
+        "status": "draft-unapproved",
+        "candidateDirectory": "internal-net-motion-drafts/v2",
+        "sourcePath": "/private${CANDIDATE_CHECKOUT}",
+        "sourceSha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3",
+        "sha256": "83ac633280ca9f54d754121fcf48f06ef592207d464ba065839145a6d486a835",
+        "bytes": 4459860,
+        "authoringScriptSha256": "eea6719b317637575227a7ecc4cbdacdcd05b439691d4bdec3f81e285580aab7",
+        "motionData": "/art/bug-net-motion-v2.json"
+      }
+    }
+  ]
+}

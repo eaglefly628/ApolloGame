@@ -1,0 +1,57 @@
+{
+  "status": "PROTOTYPE_TUNABLE_NOT_FINAL",
+  "startingWallet": 40,
+  "startingBank": 160,
+  "rentPaid": 80,
+  "shiftWage": 20,
+  "bagSlots": 16,
+  "maxStack": 10,
+  "currencyMode": "shared",
+  "exchange": {
+    "modernToAncientNumerator": 2,
+    "modernToAncientDenominator": 1
+  },
+  "currencyLabels": {
+    "common": "枚零钱（共用计价试验）",
+    "modern": "元（现代）",
+    "ancient": "文（古代测试）"
+  },
+  "prices": {
+    "modern": {
+      "croissant": 7,
+      "toast": 12,
+      "wholemeal": 3,
+      "sweet": 4,
+      "baguette": 5,
+      "cup": 6
+    },
+    "ancient": {
+      "wholemeal": 4,
+      "cup": 8
+    }
+  },
+  "dailyStock": {
+    "croissant": 1,
+    "toast": 3,
+    "wholemeal": 6,
+    "sweet": 4,
+    "baguette": 4,
+    "cup": 2
+  },
+  "effects": {
+    "breadEnergy": 12,
+    "breadMood": 3,
+    "workEnergy": 6,
+    "restEnergy": 20
+  },
+  "relationshipDeltas": {
+    "meetingFamiliarity": 3,
+    "serviceTrust": 2,
+    "rememberAffection": 2
+  },
+  "slowPersonality": {
+    "carefulness": 50,
+    "curiosity": 50,
+    "sociability": 50
+  }
+}

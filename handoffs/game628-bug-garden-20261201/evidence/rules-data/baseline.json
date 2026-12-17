@@ -1,0 +1,30 @@
+{
+  "scope": "garden scene-data integration only",
+  "before": {
+    "bugs.ts": "640b17f00580e4920c5f23b3e32e3111591e5737e299b2e5185b162950051ee4",
+    "bugs-config.json": "ae97d6a349612879bc71cdd8b4f4467487ff3c21cf164e59d40681b39bc6374a",
+    "bugs.test.ts": "3f616dac95e9afbd193b5a87948be6f31902ba131d2e7a6d063ec7f7560a11ee"
+  },
+  "r2RulesSHA256": "640b17f00580e4920c5f23b3e32e3111591e5737e299b2e5185b162950051ee4",
+  "heightConvention": "meters, Y up, same absolute ground-zero basis as host frame.pose.y; obstacle.height is absolute top Y",
+  "preservedNet": {
+    "duration": 60,
+    "impactTick": 24,
+    "radius": 1.55,
+    "minDot": 0.78,
+    "handHeight": 1.12,
+    "heightTolerance": 0.42,
+    "mouthOffsetX": -0.1349998178423169,
+    "mouthOffsetY": 1.0969164663594826,
+    "mouthOffsetZ": 1.1277784555684967,
+    "mouthRadius": 0.2662,
+    "mouthNormal": [
+      -8.1773809388e-09,
+      0.9987523361747546,
+      -0.049937671005664076
+    ],
+    "mouthDepth": 0.1,
+    "mouthSource": "traveler-net-v1 native D1 impact24; 28-edge ring r=.28 tube=.012, conservative aperture .2662"
+  },
+  "afterIdentitySHA256": "9658de808b7b0feccfd6604624d88b59a6b1c34a5c8ff87d9e31747c0b099fe5"
+}

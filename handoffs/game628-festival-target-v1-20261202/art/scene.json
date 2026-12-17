@@ -1,0 +1,455 @@
+{
+  "entities": {
+    "festival-outer-ground": {
+      "Transform3D": {
+        "x": 0.3,
+        "y": -0.057,
+        "z": 0
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 26,
+        "height": 0.09,
+        "depth": 20,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "materialRef": "festival/mat/ground"
+      }
+    },
+    "festival-courtyard": {
+      "Transform3D": {
+        "x": 0.3,
+        "y": -0.055,
+        "z": -0.2
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 13.6,
+        "height": 0.11,
+        "depth": 6.6,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "materialRef": "festival/mat/paving"
+      }
+    },
+    "festival-near-pedestal": {
+      "Transform3D": {
+        "x": 1.2,
+        "y": 0,
+        "z": 0,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/stage-low",
+        "scale": 1
+      }
+    },
+    "festival-far-pedestal": {
+      "Transform3D": {
+        "x": 4.5,
+        "y": 0,
+        "z": 0,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/stage-high",
+        "scale": 1
+      }
+    },
+    "festival-stand-foot": {
+      "Transform3D": {
+        "x": -4.2,
+        "y": 0.035,
+        "z": -0.11
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.5,
+        "height": 0.07,
+        "depth": 0.42,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "materialRef": "festival/mat/wood"
+      }
+    },
+    "festival-stand-post": {
+      "Transform3D": {
+        "x": -4.2,
+        "y": 0.53,
+        "z": -0.11
+      },
+      "Mesh3D": {
+        "shape": "cylinder",
+        "width": 0.1,
+        "height": 0.92,
+        "depth": 0.1,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "materialRef": "festival/mat/wood"
+      }
+    },
+    "festival-stand-arm": {
+      "Transform3D": {
+        "x": -4.2,
+        "y": 0.995,
+        "z": -0.09
+      },
+      "Mesh3D": {
+        "shape": "box",
+        "width": 0.085,
+        "height": 0.03,
+        "depth": 0.075,
+        "frontTint": 16777215
+      },
+      "Material3D": {
+        "preset": "matte",
+        "materialRef": "festival/mat/wood"
+      }
+    },
+    "festival-stand-grip-ring": {
+      "Transform3D": {
+        "x": -4.2,
+        "y": 1.0,
+        "z": 0,
+        "rotX": 1.5707963267948966
+      },
+      "Mesh3D": {
+        "shape": "torus",
+        "width": 0.096,
+        "height": 0.096,
+        "depth": 0.096,
+        "frontTint": 16777215,
+        "tube": 0.12
+      },
+      "Material3D": {
+        "preset": "matte",
+        "materialRef": "festival/mat/sage"
+      }
+    },
+    "festival-back-wall-0": {
+      "Transform3D": {
+        "x": -5.7,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-back-wall-1": {
+      "Transform3D": {
+        "x": -4.2,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-back-wall-2": {
+      "Transform3D": {
+        "x": -2.7,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-back-wall-3": {
+      "Transform3D": {
+        "x": -1.2000000000000002,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-back-wall-4": {
+      "Transform3D": {
+        "x": 0.2999999999999998,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-back-wall-5": {
+      "Transform3D": {
+        "x": 1.7999999999999998,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-back-wall-6": {
+      "Transform3D": {
+        "x": 3.3,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-back-wall-7": {
+      "Transform3D": {
+        "x": 4.8,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-back-wall-8": {
+      "Transform3D": {
+        "x": 6.3,
+        "y": 0,
+        "z": -3.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-side-wall--1-0": {
+      "Transform3D": {
+        "x": -6.45,
+        "y": 0,
+        "z": -2.7,
+        "rotY": 1.5707963267948966
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-side-wall--1-1": {
+      "Transform3D": {
+        "x": -6.45,
+        "y": 0,
+        "z": -1.2000000000000002,
+        "rotY": 1.5707963267948966
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-side-wall-1-0": {
+      "Transform3D": {
+        "x": 7.05,
+        "y": 0,
+        "z": -2.7,
+        "rotY": 1.5707963267948966
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-side-wall-1-1": {
+      "Transform3D": {
+        "x": 7.05,
+        "y": 0,
+        "z": -1.2000000000000002,
+        "rotY": 1.5707963267948966
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-wall",
+        "scale": 1
+      }
+    },
+    "festival-pergola": {
+      "Transform3D": {
+        "x": -4.5,
+        "y": 0,
+        "z": -2.35,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-pergola",
+        "scale": 1
+      }
+    },
+    "festival-garden-table": {
+      "Transform3D": {
+        "x": -4.5,
+        "y": 0,
+        "z": -2.45,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-table",
+        "scale": 1
+      }
+    },
+    "festival-table-flower": {
+      "Transform3D": {
+        "x": -4.7,
+        "y": 0.86,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-pot",
+        "scale": 1
+      }
+    },
+    "festival-flowerbed-0": {
+      "Transform3D": {
+        "x": -0.8,
+        "y": 0,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-bed",
+        "scale": 1
+      }
+    },
+    "festival-pot-0": {
+      "Transform3D": {
+        "x": -0.8,
+        "y": 0.27,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-pot",
+        "scale": 1
+      }
+    },
+    "festival-flowerbed-1": {
+      "Transform3D": {
+        "x": 0.8,
+        "y": 0,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-bed",
+        "scale": 1
+      }
+    },
+    "festival-flowerbed-2": {
+      "Transform3D": {
+        "x": 2.4,
+        "y": 0,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-bed",
+        "scale": 1
+      }
+    },
+    "festival-pot-2": {
+      "Transform3D": {
+        "x": 2.4,
+        "y": 0.27,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-pot",
+        "scale": 1
+      }
+    },
+    "festival-flowerbed-3": {
+      "Transform3D": {
+        "x": 4.0,
+        "y": 0,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-bed",
+        "scale": 1
+      }
+    },
+    "festival-flowerbed-4": {
+      "Transform3D": {
+        "x": 5.6,
+        "y": 0,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-bed",
+        "scale": 1
+      }
+    },
+    "festival-pot-4": {
+      "Transform3D": {
+        "x": 5.6,
+        "y": 0.27,
+        "z": -2.5,
+        "rotY": 0
+      },
+      "Model3D": {
+        "modelKey": "festival/bg-pot",
+        "scale": 1
+      }
+    },
+    "festival-sky": {
+      "Sky3D": {
+        "top": 12178648,
+        "bottom": 15261635,
+        "clouds": false,
+        "env": 0.24
+      }
+    },
+    "festival-fog": {
+      "Fog3D": {
+        "color": 13751741,
+        "near": 28,
+        "far": 48
+      }
+    },
+    "festival-grade": {
+      "Post3D": {
+        "grade": {
+          "exposure": 1.03,
+          "contrast": 1.02,
+          "saturation": 0.95
+        },
+        "vignette": {
+          "intensity": 0.08,
+          "smoothness": 0.75,
+          "color": 6846042
+        }
+      }
+    }
+  }
+}

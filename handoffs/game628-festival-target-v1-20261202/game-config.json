@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "tickRate": 240,
+  "shotsPerRound": 5,
+  "cooldownTicks": 144,
+  "maxFlightTicks": 960,
+  "grip": {
+    "x": -4.2,
+    "y": 1
+  },
+  "emit": {
+    "forward": 0.18,
+    "up": 0.025
+  },
+  "defaultAim": {
+    "power": 0.65,
+    "angle": 35
+  },
+  "speed": {
+    "min": 0.00875,
+    "max": 0.025
+  },
+  "gravity": -6.25e-05,
+  "tipRadius": 0.01,
+  "maxStep": 0.03,
+  "bounds": {
+    "minX": -5,
+    "maxX": 6.2,
+    "minY": -0.1,
+    "maxY": 6
+  },
+  "directions": [
+    {
+      "angle": 15,
+      "x": 0.9659258262890683,
+      "y": 0.25881904510252074
+    },
+    {
+      "angle": 20,
+      "x": 0.9396926207859084,
+      "y": 0.3420201433256687
+    },
+    {
+      "angle": 25,
+      "x": 0.9063077870366499,
+      "y": 0.42261826174069944
+    },
+    {
+      "angle": 30,
+      "x": 0.8660254037844387,
+      "y": 0.49999999999999994
+    },
+    {
+      "angle": 35,
+      "x": 0.8191520442889918,
+      "y": 0.573576436351046
+    },
+    {
+      "angle": 40,
+      "x": 0.766044443118978,
+      "y": 0.6427876096865393
+    },
+    {
+      "angle": 45,
+      "x": 0.7071067811865476,
+      "y": 0.7071067811865475
+    },
+    {
+      "angle": 50,
+      "x": 0.6427876096865394,
+      "y": 0.766044443118978
+    },
+    {
+      "angle": 55,
+      "x": 0.573576436351046,
+      "y": 0.8191520442889918
+    },
+    {
+      "angle": 60,
+      "x": 0.5000000000000001,
+      "y": 0.8660254037844386
+    },
+    {
+      "angle": 65,
+      "x": 0.42261826174069944,
+      "y": 0.9063077870366499
+    }
+  ],
+  "targets": [
+    {
+      "id": "near",
+      "entityId": "festival-target-near",
+      "originX": 1.2,
+      "stageTop": 0.24,
+      "center": {
+        "x": 1.132,
+        "y": 0.96
+      },
+      "thickness": 0.11,
+      "outerRadius": 0.379186,
+      "bands": [
+        {
+          "radius": 0.07,
+          "points": 30
+        },
+        {
+          "radius": 0.19,
+          "points": 20
+        },
+        {
+          "radius": 0.32,
+          "points": 10
+        },
+        {
+          "radius": 0.379186,
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "far",
+      "entityId": "festival-target-far",
+      "originX": 4.5,
+      "stageTop": 0.48,
+      "center": {
+        "x": 4.432,
+        "y": 1.2
+      },
+      "thickness": 0.11,
+      "outerRadius": 0.379186,
+      "bands": [
+        {
+          "radius": 0.07,
+          "points": 50
+        },
+        {
+          "radius": 0.19,
+          "points": 35
+        },
+        {
+          "radius": 0.32,
+          "points": 20
+        },
+        {
+          "radius": 0.379186,
+          "points": 10
+        }
+      ]
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "festival-screen",
+      "kind": "screen",
+      "x": -0.6,
+      "y": 0.575,
+      "width": 0.3,
+      "height": 1.15
+    },
+    {
+      "id": "festival-ground",
+      "kind": "ground",
+      "x": 0.5,
+      "y": -0.3,
+      "width": 16,
+      "height": 0.6
+    },
+    {
+      "id": "festival-near-stage",
+      "kind": "stage",
+      "x": 1.2,
+      "y": 0.215,
+      "width": 2.4,
+      "height": 0.05
+    },
+    {
+      "id": "festival-near-beam-0",
+      "kind": "stage",
+      "x": 0.74,
+      "y": 0.185,
+      "width": 0.08,
+      "height": 0.08
+    },
+    {
+      "id": "festival-near-beam-1",
+      "kind": "stage",
+      "x": 1.2,
+      "y": 0.185,
+      "width": 0.08,
+      "height": 0.08
+    },
+    {
+      "id": "festival-near-beam-2",
+      "kind": "stage",
+      "x": 1.66,
+      "y": 0.185,
+      "width": 0.08,
+      "height": 0.08
+    },
+    {
+      "id": "festival-far-stage",
+      "kind": "stage",
+      "x": 4.5,
+      "y": 0.455,
+      "width": 1.2,
+      "height": 0.05
+    },
+    {
+      "id": "festival-far-beam-0",
+      "kind": "stage",
+      "x": 4.04,
+      "y": 0.425,
+      "width": 0.08,
+      "height": 0.08
+    },
+    {
+      "id": "festival-far-beam-1",
+      "kind": "stage",
+      "x": 4.5,
+      "y": 0.425,
+      "width": 0.08,
+      "height": 0.08
+    },
+    {
+      "id": "festival-far-beam-2",
+      "kind": "stage",
+      "x": 4.96,
+      "y": 0.425,
+      "width": 0.08,
+      "height": 0.08
+    }
+  ]
+}

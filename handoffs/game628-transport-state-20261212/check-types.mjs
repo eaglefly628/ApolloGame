@@ -1,0 +1,12 @@
+import ts from 'typescript';
+import {readFileSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {resolve} from 'node:path';
+const here=fileURLToPath(new URL('./',import.meta.url));
+const engine=process.env.TOWN_ENGINE_ROOT??resolve(here,'../..');
+const cfg=ts.readConfigFile(resolve(engine,'tsconfig.json'),ts.sys.readFile).config;
+const parsed=ts.convertCompilerOptionsFromJson({...cfg.compilerOptions,allowJs:true,checkJs:false,noEmit:true,lib:['es2023','dom','dom.iterable'],types:['node','vite/client'],paths:Object.fromEntries(Object.entries(cfg.compilerOptions.paths).map(([k,v])=>[k,v.map(p=>resolve(engine,p))]))},engine);
+const host=ts.createCompilerHost(parsed.options);
+host.resolveModuleNames=(names,containing)=>names.map(name=>ts.resolveModuleName(name.startsWith('../../../src/')?resolve(engine,name.slice(9)):name,containing,parsed.options,host).resolvedModule);
+const p=ts.createProgram([resolve(here,'source/transport.ts'),resolve(here,'source/bicycle.ts')],parsed.options,host);const diagnostics=ts.getPreEmitDiagnostics(p);
+if(diagnostics.length){process.stderr.write(ts.formatDiagnosticsWithColorAndContext(diagnostics,{getCanonicalFileName:x=>x,getCurrentDirectory:()=>here,getNewLine:()=> '\n'}));process.exitCode=1;}else console.log('Transport source TypeScript: 0 issues');

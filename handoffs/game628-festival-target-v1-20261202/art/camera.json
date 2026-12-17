@@ -1,0 +1,15 @@
+{
+  "Camera3D": {
+    "projection": "ortho",
+    "mode": "orbit",
+    "yaw": -0.78,
+    "pitch": 0.3,
+    "distance": 18,
+    "orthoSize": 2.9,
+    "pivotX": 0.35,
+    "pivotY": 1.05,
+    "pivotZ": -0.1,
+    "near": 0.15,
+    "far": 80
+  }
+}

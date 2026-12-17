@@ -1,0 +1,91 @@
+{
+  "scope": "Read-only candidate exterior presentation anchors; retain existing actor IDs, schedules and purchase owners. Not approved camera/collision signoff.",
+  "parent": "G628-BAKERY-BREAKFAST-6d078c861e9a55b2",
+  "YaAddition": {
+    "fruit-stall": {
+      "x": 6,
+      "z": 1.5,
+      "area": "front"
+    },
+    "grocery": {
+      "x": 16,
+      "z": 1.5,
+      "area": "front"
+    },
+    "flower-shop": {
+      "x": 55.62,
+      "z": 1.5,
+      "area": "front"
+    }
+  },
+  "owners": {
+    "fruit-stall": "resident-01",
+    "grocery": "resident-04",
+    "flower-shop": "resident-14"
+  },
+  "excluded": [
+    "town-bank",
+    "town-clinic"
+  ],
+  "proof": {
+    "fruit-stall": {
+      "physicalInstance": "front-6-art",
+      "modelKey": "grocery-main",
+      "worldBounds": {
+        "min": [
+          3.940000534057617,
+          -0.09000000357627869,
+          -3.1799998092651367
+        ],
+        "max": [
+          8.059999942779541,
+          7.641250133514404,
+          0.9199999761581421
+        ]
+      },
+      "serviceCenterX": 6,
+      "frontClearanceToAllModelZ": 0.5800000238418579,
+      "sourceOfOwner": "Frozen Br.residents primaryPlaces/stays + docs/design/game628/town-residents.md:128",
+      "caveat": "Uses existing repeated grocery storefront; no distinct fruit-stall GLB or scene actor-owner label was found."
+    },
+    "grocery": {
+      "physicalInstance": "front-16-art",
+      "modelKey": "grocery-main",
+      "worldBounds": {
+        "min": [
+          13.940000534057617,
+          -0.09000000357627869,
+          -3.1799998092651367
+        ],
+        "max": [
+          18.05999994277954,
+          7.641250133514404,
+          0.9199999761581421
+        ]
+      },
+      "serviceCenterX": 16,
+      "frontClearanceToAllModelZ": 0.5800000238418579,
+      "sourceOfOwner": "Frozen Br.residents primaryPlaces/stays + docs/design/game628/town-residents.md:131"
+    },
+    "flower-shop": {
+      "physicalInstance": "r2-front-florist",
+      "modelKey": "florist",
+      "worldBounds": {
+        "min": [
+          53.66299998283386,
+          -0.03400000184774399,
+          -3.98
+        ],
+        "max": [
+          57.49000000476837,
+          5.735000133514404,
+          0.43399997472763063
+        ]
+      },
+      "serviceCenterX": 55.62,
+      "frontClearanceToAllModelZ": 1.0660000252723694,
+      "sourceOfOwner": "Frozen Br.residents resident-14 primaryPlaces/stays",
+      "caveat": "Catalog meter35 is stale; actual storefront instance is55.62. This is exterior service presentation, no fabricated interior."
+    }
+  }
+}

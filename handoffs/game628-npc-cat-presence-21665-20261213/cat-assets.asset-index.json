@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "reference-cat-sleep-idle",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/recovered-street-cats/cat-sleep-cafe-visible.glb",
+      "source": "handoffs/game628-cat-turn-20261121/site/art/reference-rebuild-20261120/scene/cat-sleep-cafe-visible.glb",
+      "license": "Project-authored geometry and clips evidenced by producer source/docs; internal project reuse; external redistribution not assessed",
+      "description": "Restored original Game628 street cat sleep",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "provenance": {
+        "sha256": "c162d575be5b84c2e36b43cb13d740a80106df59b9c789e62fd297057f853d10",
+        "sourceEntity": "cat-sleep-idle",
+        "sourceScene": "game628-cat-turn-20261121/site/scenes/reference-walk.json"
+      }
+    },
+    {
+      "id": "reference-cat-ginger-idle",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/recovered-street-cats/cat-ginger-cafe-visible.glb",
+      "source": "handoffs/game628-cat-turn-20261121/site/art/reference-rebuild-20261120/scene/cat-ginger-cafe-visible.glb",
+      "license": "Project-authored geometry and clips evidenced by producer source/docs; internal project reuse; external redistribution not assessed",
+      "description": "Restored original Game628 street cat ginger",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "provenance": {
+        "sha256": "668aa02dafcaa1e5674aa3e8b7a2a85aa1efb8ab577db174a95a0c374f267c24",
+        "sourceEntity": "cat-ginger-idle",
+        "sourceScene": "game628-cat-turn-20261121/site/scenes/reference-walk.json"
+      }
+    },
+    {
+      "id": "reference-cat-floor-idle",
+      "type": "mesh",
+      "status": "filled",
+      "path": "/art/recovered-street-cats/cat-floor-cafe-visible.glb",
+      "source": "handoffs/game628-cat-turn-20261121/site/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+      "license": "Project-authored geometry and clips evidenced by producer source/docs; internal project reuse; external redistribution not assessed",
+      "description": "Restored original Game628 street cat floor",
+      "spec": {
+        "scale": 1,
+        "genCollision": "none"
+      },
+      "provenance": {
+        "sha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63",
+        "sourceEntity": "cat-floor-idle",
+        "sourceScene": "game628-cat-turn-20261121/site/scenes/reference-walk.json"
+      }
+    }
+  ],
+  "scope": "Candidate registration only; source GLBs unchanged; internal project reuse, external redistribution not assessed"
+}

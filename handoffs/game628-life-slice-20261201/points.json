@@ -1,0 +1,126 @@
+[
+  {
+    "id": "bakery-talk",
+    "scene": "crowd-street",
+    "name": "许桂兰",
+    "action": "talk",
+    "x": -4.35,
+    "y": 0.95,
+    "radius": 1.25,
+    "exitRadius": 1.45,
+    "minDot": 0.4,
+    "enabled": true,
+    "priority": 2,
+    "lines": [
+      "早，先进屋吧，今天可以帮一班。"
+    ]
+  },
+  {
+    "id": "bakery-door",
+    "scene": "crowd-street",
+    "name": "梧桐面包房",
+    "action": "enter",
+    "x": -5.45,
+    "y": 0.93,
+    "radius": 0.96,
+    "exitRadius": 1.12,
+    "minDot": 0.45,
+    "enabled": true,
+    "priority": 2,
+    "destination": "bakery-room"
+  },
+  {
+    "id": "passage-sign",
+    "scene": "crowd-street",
+    "name": "中走廊路牌",
+    "action": "inspect",
+    "x": -1.6,
+    "y": 1.37,
+    "radius": 1.35,
+    "exitRadius": 1.55,
+    "minDot": 0.35,
+    "enabled": true,
+    "priority": 1,
+    "lines": [
+      "梧桐街路牌：沿中走廊直行可到后街。"
+    ]
+  },
+  {
+    "id": "noodles-talk",
+    "scene": "crowd-street",
+    "name": "面馆店员",
+    "action": "talk",
+    "x": 0.75,
+    "y": 1.1,
+    "radius": 1.2,
+    "exitRadius": 1.4,
+    "minDot": 0.4,
+    "enabled": true,
+    "priority": 1,
+    "lines": [
+      "今天的面汤刚熬好。"
+    ]
+  },
+  {
+    "id": "cafe-talk",
+    "scene": "crowd-street",
+    "name": "猫咖店员",
+    "action": "talk",
+    "x": 4.4,
+    "y": 1.04,
+    "radius": 1.2,
+    "exitRadius": 1.4,
+    "minDot": 0.4,
+    "enabled": true,
+    "priority": 1,
+    "lines": [
+      "猫在打盹，经过时脚步轻一些。"
+    ]
+  },
+  {
+    "id": "bike-talk",
+    "scene": "crowd-street",
+    "name": "自行车铺店员",
+    "action": "talk",
+    "x": 8.9,
+    "y": 1.05,
+    "radius": 1.3,
+    "exitRadius": 1.5,
+    "minDot": 0.4,
+    "enabled": true,
+    "priority": 1,
+    "lines": [
+      "车子还在保养。"
+    ]
+  },
+  {
+    "id": "bakery-exit",
+    "scene": "bakery-room",
+    "name": "出门回梧桐街",
+    "action": "exit",
+    "x": 0,
+    "y": 1.8,
+    "radius": 1.3,
+    "exitRadius": 1.48,
+    "minDot": 0.35,
+    "enabled": true,
+    "priority": 1,
+    "destination": "crowd-street"
+  },
+  {
+    "id": "bakery-work",
+    "scene": "bakery-room",
+    "name": "许桂兰 · 早班柜台",
+    "action": "talk",
+    "x": 2.4,
+    "y": -0.65,
+    "radius": 0.85,
+    "exitRadius": 1.0,
+    "minDot": 0.25,
+    "enabled": true,
+    "priority": 2,
+    "lines": [
+      "早，先看订单吧。"
+    ]
+  }
+]

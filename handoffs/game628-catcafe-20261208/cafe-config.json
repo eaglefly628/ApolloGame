@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "status": "temporary-tunable-not-final",
+  "note": "猫咖窗边静观小切片候选，非完整职业或正式工资定案。",
+  "miraId": "resident-05",
+  "animalId": "animal-wapian",
+  "quietMinutes": 3,
+  "wage": 12,
+  "animalCareXp": 2,
+  "openMinute": 990,
+  "closeMinute": 1245
+}

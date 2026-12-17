@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-12",
+  "build": "G628-TRANSPORT-R1-35c942d20accf94c",
+  "fingerprint": "35c942d20accf94ced95976e9680856d8efc116ea503595f694d257603d17335",
+  "parent": "G628-TOWN-LIGHT-CUFF-175e83452d6c1f3b",
+  "preview": "http://127.0.0.1:22022/",
+  "scope": "isolated candidate; not merged, pushed or published",
+  "ordinaryTitlePassed": true,
+  "cameraVisualSignoff": false,
+  "qaStateSetterUsed": false,
+  "baseline": {
+    "build": "G628-TOWN-LIGHT-CUFF-175e83452d6c1f3b",
+    "passed": true,
+    "realBus": true,
+    "integratedCycling": false,
+    "repairPreviewIsRide": false
+  },
+  "browser": {
+    "stages": [
+      "title-home",
+      "bikeshop",
+      "bike-e",
+      "repair-closed",
+      "ride-parked",
+      "ride-mounted",
+      "ride-forward",
+      "ride-u-turn",
+      "ride-turn-brake",
+      "ride-menu-stopped",
+      "ride-dismounted",
+      "ride-touch-landscape",
+      "east-stop",
+      "bus-aboard",
+      "bus-alighted"
+    ],
+    "sameModelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1",
+    "events": [
+      {
+        "id": "transport:1",
+        "tick": 0,
+        "from": null,
+        "to": "walking",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      },
+      {
+        "id": "transport:2",
+        "tick": 2740,
+        "from": "walking",
+        "to": "cycling",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      },
+      {
+        "id": "transport:3",
+        "tick": 3300,
+        "from": "cycling",
+        "to": "walking",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      },
+      {
+        "id": "transport:4",
+        "tick": 3378,
+        "from": "walking",
+        "to": "cycling",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      },
+      {
+        "id": "transport:5",
+        "tick": 3451,
+        "from": "cycling",
+        "to": "walking",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      },
+      {
+        "id": "transport:6",
+        "tick": 9496,
+        "from": "walking",
+        "to": "boarding",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      },
+      {
+        "id": "transport:7",
+        "tick": 9611,
+        "from": "boarding",
+        "to": "bus",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      },
+      {
+        "id": "transport:8",
+        "tick": 12227,
+        "from": "bus",
+        "to": "alighting",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      },
+      {
+        "id": "transport:9",
+        "tick": 12275,
+        "from": "alighting",
+        "to": "walking",
+        "entityId": "player",
+        "modelKey": "street-player-performances-martial.v2.0110.1.3.4.3.3.w.3.0.0.1.0.0.0.1"
+      }
+    ],
+    "walletHomeAboardAlight": [
+      40,
+      38,
+      38
+    ],
+    "touchMountAttempts": 1,
+    "promptRects": [
+      {
+        "id": "bicycle",
+        "text": "刹停并下车",
+        "x": 463,
+        "y": 171,
+        "right": 559,
+        "bottom": 215,
+        "width": 96,
+        "height": 44
+      },
+      {
+        "id": "bicycle-turn",
+        "text": "低速掉头",
+        "x": 474,
+        "y": 225,
+        "right": 556,
+        "bottom": 269,
+        "width": 82,
+        "height": 44
+      }
+    ],
+    "errors": [],
+    "httpErrors": [],
+    "consoleWarnings": [],
+    "checks": [
+      "same street player mounts, native steering moves >4GU, turns, brakes, safely U-turns and dismounts; backpack blocks drive input; real touch tap/Enter/Space work,844x390 prompts >=44px and nonoverlapping",
+      "normal title to actual bicycle shop; E effect and available actions captured",
+      "boarding prompt changed before native Enter; retrying while actual door is open",
+      "same confirmed player model boards actual bus and alights at park; normal title no QA actions"
+    ]
+  },
+  "gates": {
+    "nativeTests": 16,
+    "mutationRedChecks": 5,
+    "scopedTypes": 0,
+    "actualUiLayoutIssues": 0,
+    "domAudit": "raw overlaps retained; stage-canvas/HUD pairs are intentional layering, other overlap/contrast/border errors zero",
+    "independent": "evidence/independent/REVIEW.json"
+  },
+  "cameraChanged": false,
+  "animationResourceChanged": false,
+  "saveSchemaChanged": false,
+  "knownLimitations": [
+    "21446 repair modal Escape did not close; actual Return to Scene works; frozen parent unchanged.",
+    "Prior d49 dropped Q during automatic save; repaired in this build with soft-saving queue and hard-modal cancellation. Earlier touch no-mode cause remains unproven; retained attempts, no claim of universal touch timing reliability.",
+    "Cold entry failed in one face-ready attempt; retained attempt-face-timeout; no startup or performance signoff.",
+    "No persistent mounted/parked vehicle state, no new ORCA/pedestrian avoidance, no dedicated bus passenger sitting clip.",
+    "Chrome on this Mac only; no Windows, Safari, physical touch device or hardware frame-rate certification.",
+    "2D native collision/legacy clearance probes, not bicycle rigid-body physics.",
+    "Foreground bus can occlude the cycling/walking player in the unchanged camera. Camera visual signoff remains pending.",
+    "Layout measurement and PNG capture occur at different simulation frames; original prompts hide during save-busy."
+  ]
+}

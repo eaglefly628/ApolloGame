@@ -1,0 +1,1 @@
+{"extends": "../../tsconfig.json", "include": ["./*.ts", "../../library/game628-life-slice/*.ts"], "exclude": ["./evidence", "./site", "./web", "./block-web"], "compilerOptions": {"types": ["vite/client", "node"]}}

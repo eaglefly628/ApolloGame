@@ -1,0 +1,60 @@
+[
+  {
+    "source": "handoffs/game628-backstreet-camera-20261127/sole-contact.ts",
+    "local": "inherited-r4/game628-backstreet-camera-20261127/sole-contact.ts",
+    "originalSha256": "a2fdbeee3c61baf62d141fa7d6c12e679945d351db3f4b1c3d40085c7d01aea8",
+    "localSha256": "a2fdbeee3c61baf62d141fa7d6c12e679945d351db3f4b1c3d40085c7d01aea8",
+    "changes": "relative import relocation only"
+  },
+  {
+    "source": "handoffs/game628-cat-turn-20261121/apollo-two-bone.mjs",
+    "local": "inherited-r4/game628-cat-turn-20261121/apollo-two-bone.mjs",
+    "originalSha256": "4c7b3c58e4de123d2fa4b9deaec42bf6bd34811b5d5f98116470d19a856b1249",
+    "localSha256": "4c7b3c58e4de123d2fa4b9deaec42bf6bd34811b5d5f98116470d19a856b1249",
+    "changes": "relative import relocation only"
+  },
+  {
+    "source": "handoffs/game628-player-foot-ik-v1/transition-candidate/heel-contact.mjs",
+    "local": "inherited-r4/game628-player-foot-ik-v1/transition-candidate/heel-contact.mjs",
+    "originalSha256": "3cd92f9aa99fdbd826025c6d9ecb0ce674f8270bc1236d7ee3009efab551a658",
+    "localSha256": "3cd92f9aa99fdbd826025c6d9ecb0ce674f8270bc1236d7ee3009efab551a658",
+    "changes": "relative import relocation only"
+  },
+  {
+    "source": "handoffs/game628-player-foot-ik-v1/foot-inspector/pavement.mjs",
+    "local": "inherited-r4/game628-player-foot-ik-v1/foot-inspector/pavement.mjs",
+    "originalSha256": "ccadcb7acc5b5b25e6e8896ede87bfb036897c322dbc7f2821e8d67e8b0f3b0e",
+    "localSha256": "ccadcb7acc5b5b25e6e8896ede87bfb036897c322dbc7f2821e8d67e8b0f3b0e",
+    "changes": "relative import relocation only"
+  },
+  {
+    "source": "handoffs/game628-player-foot-ik-v1/transition-candidate/transition.mjs",
+    "local": "inherited-r4/game628-player-foot-ik-v1/transition-candidate/transition.mjs",
+    "originalSha256": "02603224ad7befacb7f849040a733b56f16c3793914f875999f4410fe18eabb9",
+    "localSha256": "02603224ad7befacb7f849040a733b56f16c3793914f875999f4410fe18eabb9",
+    "changes": "relative import relocation only"
+  },
+  {
+    "source": "handoffs/game628-player-foot-ik-v1/transition-candidate/sole-edge.mjs",
+    "local": "inherited-r4/game628-player-foot-ik-v1/transition-candidate/sole-edge.mjs",
+    "originalSha256": "8c3e8bae3c545053a175b67131e700aa715efcf8eeb257dbfbf42c8394920f63",
+    "localSha256": "8c3e8bae3c545053a175b67131e700aa715efcf8eeb257dbfbf42c8394920f63",
+    "changes": "relative import relocation only"
+  },
+  {
+    "source": "handoffs/game628-player-run-20261126/run-ground.mjs",
+    "local": "inherited-r4/game628-player-run-20261126/run-ground.mjs",
+    "originalSha256": "4339fddcc7c9b879653f76e86ec6df4fdcfb89f451f173e827840dfd956e6a2c",
+    "localSha256": "4339fddcc7c9b879653f76e86ec6df4fdcfb89f451f173e827840dfd956e6a2c",
+    "changes": "relative import relocation only"
+  },
+  {
+    "source": "handoffs/game628-p0-integration-r4-20261202/title-street.jpg",
+    "local": "title-street.jpg",
+    "bytes": 197442,
+    "originalSha256": "989d391396f9e0712ad5aa679684a67ba2b0a40f38da9047ee9bd7e980e7e5fb",
+    "localSha256": "989d391396f9e0712ad5aa679684a67ba2b0a40f38da9047ee9bd7e980e7e5fb",
+    "changes": "unchanged R4 entry background; CSS bundler source restored",
+    "scope": "existing project internal preview; no new third-party license grant"
+  }
+]

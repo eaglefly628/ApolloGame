@@ -1,0 +1,53 @@
+#world-prompt {
+  position:fixed;
+  z-index:30;
+  inset-inline-start:max(12px,env(safe-area-inset-left));
+  inset-block-end:max(12px,env(safe-area-inset-bottom));
+  max-width:calc(100vw - 24px);
+}
+#world-prompt:not(:has(button,#room-caption)) { display:none; }
+#world-prompt-panel, #world-dialogue, #single-ticket {
+  background:#fff3de!important;
+  color:#33251c!important;
+}
+#world-prompt-panel span,#world-dialogue span,#single-ticket span {
+  color:#39281e!important;
+  white-space:normal;
+}
+#world-prompt button,#world-modal button {min-height:44px;}
+#world-modal,#world-modal * {box-sizing:border-box;}
+#world-modal {
+  width:min(390px,calc(100vw - 24px));
+  max-height:calc(100dvh - 24px);
+  border:0;
+  padding:0;
+  background:#fff3de;
+  border-radius:8px;
+  overscroll-behavior:contain;
+  overflow-x:hidden;
+}
+#world-modal::backdrop {background:#21170cdb;}
+#world-modal [data-action="shop.buy"] {color:#fff8e8!important;}
+#single-ticket {min-width:0;width:100%;}
+#ticket-status {color:#7b3326!important;}
+#world-modal button:focus-visible,#world-prompt button:focus-visible {
+  outline:2px solid #97472b;
+  outline-offset:2px;
+}
+html:has(#scene-stage[data-interaction-scene$="-room"]) #performance-menu {display:none!important;}
+@media(max-width:620px) {
+  #world-prompt {inset-block-end:max(9px,env(safe-area-inset-bottom));}
+  #world-prompt-panel {padding:8px!important;}
+}
+
+#world-prompt button,#world-modal button:not([data-action="shop.buy"]) {
+  color:#4c3425!important;
+  text-shadow:none!important;
+}
+
+#life-hud-host{position:fixed;z-index:31;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(380px,calc(100vw - 16px));pointer-events:auto}
+#life-dialog,#life-dialog *{box-sizing:border-box}
+#life-dialog{width:min(650px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:0;padding:0;background:#fff3de;border-radius:8px;overscroll-behavior:contain}
+#life-dialog::backdrop{background:#21170cdb}
+#life-dialog button:focus-visible,#life-hud-host button:focus-visible{outline:2px solid #97472b;outline-offset:2px}
+html #performance-menu{display:none!important}

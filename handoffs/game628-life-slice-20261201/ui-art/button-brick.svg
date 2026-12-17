@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="wash" gradientUnits="userSpaceOnUse" cx="28" cy="21" r="37">
+      <stop stop-color="#ffdbb0" stop-opacity=".28"/><stop offset="1" stop-color="#ffdbb0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M8 2H56L62 8V55L55 62H9L2 55V8Z" fill="#55291c"/>
+  <path d="M9 2H55L61 8V51L55 56H9L3 51V8Z" fill="#953f2b" stroke="#55291c" stroke-width="2"/>
+  <path d="M9 3H55L60 8V50L55 55H9L4 50V8Z" fill="url(#wash)"/>
+  <path d="M10 6H54L57 9V49L54 52H10L7 49V9Z" fill="none" stroke="#e09a71" stroke-width=".8" opacity=".62"/>
+</svg>

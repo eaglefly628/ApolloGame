@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="900" viewBox="0 0 960 900">
+  <defs>
+    <radialGradient id="wash" cx=".35" cy=".26" r=".84">
+      <stop stop-color="#fff4d9"/><stop offset=".49" stop-color="#ead5b1"/><stop offset="1" stop-color="#c5a47b"/>
+    </radialGradient>
+    <pattern id="fiber" width="66" height="44" patternUnits="userSpaceOnUse">
+      <path d="m4 9 3 1m16 10 4-1m11-14 2 1m14 20 4-2m-54 11 4 1m26 3 3-1" fill="none" stroke="#896540" stroke-width=".8" opacity=".12"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+    <linearGradient id="sill" x2="0" y2="1"><stop stop-color="#b08a5b"/><stop offset="1" stop-color="#d1b286"/></linearGradient>
+  </defs>
+  <path fill="url(#wash)" d="M0 0h960v900H0z"/>
+  <g fill="#736244" opacity=".18" filter="url(#blur)">
+    <path d="M-35 25 41-20l405 596-60 39zM170-34l38-29 396 585-36 25z"/>
+    <path d="m-8 376 810-378 25 52L10 429z"/>
+    <path d="M-30 294Q54 118 231 145Q172 267-30 294zm106-35Q161 136 346 175q-102 121-270 84zm648 318q-4-164 191-216-9 180-191 216zm-19 97q84-138 241-129-37 112-241 129z"/>
+  </g>
+  <path fill="url(#fiber)" d="M0 0h960v900H0z"/>
+  <path fill="url(#sill)" opacity=".62" d="M0 814h960v86H0z"/>
+  <path stroke="#f4ddb0" opacity=".58" d="M0 815h960M0 820h960"/>
+</svg>
