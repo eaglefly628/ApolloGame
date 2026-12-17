@@ -1,0 +1,52 @@
+import assert from 'node:assert/strict';
+import {writeFile} from 'node:fs/promises';
+import {chromium} from 'playwright';
+
+const origin='http://127.0.0.1:21671';
+const out=new URL('./evidence/',import.meta.url);
+const browser=await chromium.launch({channel:'chrome',args:['--use-angle=metal']});
+try{
+  const page=await browser.newPage({viewport:{width:844,height:390}});
+  page.setDefaultTimeout(80000);
+  await page.goto(origin);
+  await page.getByRole('button',{name:'点击进入游戏',exact:true}).click();
+  await page.locator('#entry[data-face-ready=true]').waitFor();
+  await page.frameLocator('#preview').getByRole('button',{name:'确认角色',exact:true}).click();
+  await page.locator('#entry-curtain').waitFor({state:'hidden'});
+  const match=f=>f.url().includes('/play.html');
+  const frame=page.frames().find(match)??await page.waitForEvent('framenavigated',{predicate:match});
+  await frame.waitForFunction(()=>window.townSlice?.().morning.place==='home');
+  const btn=name=>frame.getByRole('button',{name,exact:true});
+  await btn('布置').click();
+  await btn('圆木凳').click();
+  const surface=frame.locator('.town-world-surface');
+  const rect=await surface.boundingBox();
+  const cam=await frame.evaluate(()=>window.townSlice().camera);
+  assert.equal(cam.distance,5.8);
+  const project=(x,z)=>{
+    const {yaw,pitch,distance,pivotX,pivotY,pivotZ,fov}=cam;
+    const f=[Math.cos(pitch)*Math.sin(yaw),Math.sin(pitch),Math.cos(pitch)*Math.cos(yaw)];
+    const r=[Math.cos(yaw),0,-Math.sin(yaw)];
+    const up=[-Math.sin(pitch)*Math.sin(yaw),Math.cos(pitch),-Math.sin(pitch)*Math.cos(yaw)];
+    const a=[x-pivotX-distance*f[0],-pivotY-distance*f[1],z-pivotZ-distance*f[2]];
+    const dot=b=>a.reduce((sum,v,i)=>sum+v*b[i],0);
+    const d=-dot(f)*Math.tan(fov*Math.PI/360);
+    return {x:rect.x+rect.width/2+dot(r)/d*rect.height/2,y:rect.y+rect.height/2-dot(up)/d*rect.height/2};
+  };
+  const near=project(50.35,-62.1),end=project(50.60,-62.1);
+  await page.mouse.move(near.x,near.y);
+  await page.mouse.down();
+  await page.mouse.move(end.x,end.y,{steps:6});
+  await page.mouse.up();
+  await frame.waitForFunction(()=>Math.abs(window.apolloPrototype.snapshot()['home-furniture-ghost'].Transform3D.x-50.6)<.001);
+  assert.equal(await btn('确认').isEnabled(),true);
+  const boxes=await frame.evaluate(()=>['toolbar','footer','town-stage'].map(id=>document.getElementById(id).getBoundingClientRect().toJSON()));
+  assert.ok(boxes[0].bottom<=boxes[1].top);
+  await page.screenshot({path:new URL('pointer-844x390.png',out).pathname});
+  await btn('取消').press('Enter');
+  await btn('布置').waitFor();
+  const saved=await frame.evaluate(()=>window.caseEvidence.read().homeFurniture??null);
+  assert.equal(saved,null);
+  await writeFile(new URL('pointer.json',out),JSON.stringify({viewport:[844,390],near,end,boxes,cancelKeptSave:saved},null,2)+'\n');
+  console.log('Mouse drag preview and native cancel button passed at 844x390');
+} finally {await browser.close();}

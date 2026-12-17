@@ -1,0 +1,6 @@
+evidence/
+__pycache__/
+delta.json
+/atelier/atelier.glb
+/atelier/art.png
+/atelier/bunny.png

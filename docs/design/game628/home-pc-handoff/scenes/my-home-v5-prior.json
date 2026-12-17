@@ -1,0 +1,1806 @@
+{
+  "assets": [
+    {
+      "kind": "texture",
+      "key": "home-window-reflection",
+      "src": "/art/home-v5/window-light-r4/window-reflected-light.svg",
+      "width": 768,
+      "height": 280
+    },
+    {
+      "key": "k-home-daisy-pot",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-daisy-pot-v3-compactr1.glb"
+    },
+    {
+      "key": "k-home-cream-fridge",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-cream-fridge-v1r1.glb"
+    },
+    {
+      "key": "k-home-green-pendant",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-green-pendant-v2r1.glb"
+    },
+    {
+      "key": "k-home-kitchen-range",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-kitchen-range-v2r1.glb"
+    },
+    {
+      "key": "k-home-wide-green-window",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-wide-green-window-v4r2.glb"
+    },
+    {
+      "key": "k-home-florist-workbench",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-florist-workbench-v3r1.glb"
+    },
+    {
+      "key": "k-home-round-wood-stool",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-round-wood-stool-v3r1.glb"
+    },
+    {
+      "key": "k-home-cream-wood-sofa",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-cream-wood-sofa-v4r1.glb"
+    },
+    {
+      "key": "k-home-woven-rug",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-woven-rug-v4r1.glb"
+    },
+    {
+      "key": "k-home-low-wood-cabinet",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-low-wood-cabinet-v4r1.glb"
+    },
+    {
+      "key": "k-home-kitchen-sink",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-kitchen-sink-v4r1.glb"
+    },
+    {
+      "key": "k-home-kitchen-counter",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-kitchen-counter-v4r1.glb"
+    },
+    {
+      "key": "k-home-botanical-painting",
+      "kind": "model",
+      "src": "/art/home-v5/k-home-botanical-painting-v4r1.glb"
+    },
+    {
+      "key": "slot-outline",
+      "kind": "texture",
+      "src": "/art/home-v5/slot-outline.png"
+    },
+    {
+      "kind": "texture",
+      "key": "home-exterior-card",
+      "src": "/art/home-baked-look/exterior-card.jpg",
+      "width": 1536,
+      "height": 666
+    },
+    {
+      "kind": "texture",
+      "key": "home-baked-floor",
+      "src": "/art/home-v5/window-light-r4/floor-oak-baked.svg",
+      "width": 960,
+      "height": 768
+    },
+    {
+      "key": "baked-refined-k-home-low-wood-cabinet",
+      "kind": "model",
+      "src": "/art/home-baked-look/quiet-oak-cabinet.glb"
+    },
+    {
+      "key": "baked-refined-k-home-cream-wood-sofa",
+      "kind": "model",
+      "src": "/art/home-baked-look/woven-cream-sofa.glb"
+    },
+    {
+      "key": "baked-refined-v5-soft-oak-workbench",
+      "kind": "model",
+      "src": "/art/home-v5/window-light-r4/baked-oak-workbench.glb"
+    },
+    {
+      "kind": "texture",
+      "key": "home-baked-left-wall",
+      "src": "/art/home-baked-look/left-wall-baked.svg",
+      "width": 640,
+      "height": 768
+    },
+    {
+      "key": "cycles-shell-floor-oak",
+      "kind": "texture",
+      "src": "/art/home-cycles/cycles-floor-oak.png",
+      "width": 768,
+      "height": 704
+    },
+    {
+      "key": "cycles-shell-left",
+      "kind": "texture",
+      "src": "/art/home-cycles/baked-left.png",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "key": "cycles-shell-right",
+      "kind": "texture",
+      "src": "/art/home-cycles/baked-right.png",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "key": "cycles-shell-back-left",
+      "kind": "texture",
+      "src": "/art/home-cycles/baked-back-left.png",
+      "width": 224,
+      "height": 512
+    },
+    {
+      "key": "cycles-shell-back-right",
+      "kind": "texture",
+      "src": "/art/home-cycles/baked-back-right.png",
+      "width": 416,
+      "height": 512
+    },
+    {
+      "key": "cycles-shell-back-under",
+      "kind": "texture",
+      "src": "/art/home-cycles/baked-back-under.png",
+      "width": 512,
+      "height": 176
+    },
+    {
+      "key": "cycles-window-open",
+      "kind": "model",
+      "src": "/art/home-cycles/window-open.glb"
+    },
+    {
+      "key": "cycles-workbench",
+      "kind": "model",
+      "src": "/art/home-cycles/workbench-relightable.glb"
+    },
+    {
+      "key": "home-oak-floor-normal",
+      "kind": "texture",
+      "src": "/art/home-normals/home-oak-floor-normal.png",
+      "width": 768,
+      "height": 704
+    },
+    {
+      "key": "home-chalk-plaster-normal",
+      "kind": "texture",
+      "src": "/art/home-normals/home-chalk-plaster-normal.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "key": "cycles-workbench-relief",
+      "kind": "model",
+      "src": "/art/home-normals/worktop-relief.glb"
+    },
+    {
+      "key": "baked-refined-k-home-low-wood-cabinet-relief",
+      "kind": "model",
+      "src": "/art/home-normals/low-cabinet-relief.glb"
+    },
+    {
+      "key": "k-home-round-wood-stool-relief",
+      "kind": "model",
+      "src": "/art/home-normals/stool-relief.glb"
+    },
+    {
+      "key": "baked-refined-k-home-cream-wood-sofa-relief",
+      "kind": "model",
+      "src": "/art/home-normals/v5-sofa-relief.glb"
+    },
+    {
+      "key": "k-home-kitchen-sink-relief",
+      "kind": "model",
+      "src": "/art/home-normals/v5-sink-relief.glb"
+    },
+    {
+      "key": "cycles-workbench-relief-ao",
+      "kind": "model",
+      "src": "/art/home-ao/worktop-ao.glb"
+    },
+    {
+      "key": "baked-refined-k-home-low-wood-cabinet-relief-ao",
+      "kind": "model",
+      "src": "/art/home-ao/low-cabinet-ao.glb"
+    },
+    {
+      "key": "baked-refined-k-home-cream-wood-sofa-relief-ao",
+      "kind": "model",
+      "src": "/art/home-ao/v5-sofa-ao.glb"
+    },
+    {
+      "key": "k-home-round-wood-stool-relief-ao",
+      "kind": "model",
+      "src": "/art/home-ao/stool-ao.glb"
+    }
+  ],
+  "keys": [],
+  "links": {},
+  "manifest": {
+    "capabilities": [
+      "t2-keybind",
+      "t2-effect-apply"
+    ],
+    "entities": {
+      "key-place-table": {
+        "KeyBinding": {
+          "key": "place-table",
+          "signal": "place-table"
+        }
+      },
+      "place-table-plant-table": {
+        "Effect": {
+          "onSignal": "place-table",
+          "kind": "set-visible",
+          "targetEntity": "plant-table",
+          "value": true
+        }
+      },
+      "place-table-plant-floor": {
+        "Effect": {
+          "onSignal": "place-table",
+          "kind": "set-visible",
+          "targetEntity": "plant-floor",
+          "value": false
+        }
+      },
+      "place-table-mark-table": {
+        "Effect": {
+          "onSignal": "place-table",
+          "kind": "set-visible",
+          "targetEntity": "mark-table",
+          "value": true
+        }
+      },
+      "place-table-mark-floor": {
+        "Effect": {
+          "onSignal": "place-table",
+          "kind": "set-visible",
+          "targetEntity": "mark-floor",
+          "value": false
+        }
+      },
+      "key-place-floor": {
+        "KeyBinding": {
+          "key": "place-floor",
+          "signal": "place-floor"
+        }
+      },
+      "place-floor-plant-table": {
+        "Effect": {
+          "onSignal": "place-floor",
+          "kind": "set-visible",
+          "targetEntity": "plant-table",
+          "value": false
+        }
+      },
+      "place-floor-plant-floor": {
+        "Effect": {
+          "onSignal": "place-floor",
+          "kind": "set-visible",
+          "targetEntity": "plant-floor",
+          "value": true
+        }
+      },
+      "place-floor-mark-table": {
+        "Effect": {
+          "onSignal": "place-floor",
+          "kind": "set-visible",
+          "targetEntity": "mark-table",
+          "value": false
+        }
+      },
+      "place-floor-mark-floor": {
+        "Effect": {
+          "onSignal": "place-floor",
+          "kind": "set-visible",
+          "targetEntity": "mark-floor",
+          "value": true
+        }
+      },
+      "key-place-bag": {
+        "KeyBinding": {
+          "key": "place-bag",
+          "signal": "place-bag"
+        }
+      },
+      "place-bag-plant-table": {
+        "Effect": {
+          "onSignal": "place-bag",
+          "kind": "set-visible",
+          "targetEntity": "plant-table",
+          "value": false
+        }
+      },
+      "place-bag-plant-floor": {
+        "Effect": {
+          "onSignal": "place-bag",
+          "kind": "set-visible",
+          "targetEntity": "plant-floor",
+          "value": false
+        }
+      },
+      "place-bag-mark-table": {
+        "Effect": {
+          "onSignal": "place-bag",
+          "kind": "set-visible",
+          "targetEntity": "mark-table",
+          "value": false
+        }
+      },
+      "place-bag-mark-floor": {
+        "Effect": {
+          "onSignal": "place-bag",
+          "kind": "set-visible",
+          "targetEntity": "mark-floor",
+          "value": false
+        }
+      },
+      "ambient": {
+        "Light3D": {
+          "kind": "ambient",
+          "color": 16772825,
+          "intensity": 1.57
+        }
+      },
+      "sun": {
+        "Light3D": {
+          "kind": "directional",
+          "color": 16768940,
+          "intensity": 0.39,
+          "dirX": 0.4,
+          "dirY": -0.36,
+          "dirZ": 1,
+          "castShadow": true
+        }
+      },
+      "camera": {
+        "Camera3D": {
+          "mode": "orbit",
+          "yaw": 0,
+          "pitch": 0.267,
+          "distance": 4.35,
+          "projection": "perspective",
+          "fov": 35,
+          "pivotX": 0.02,
+          "pivotY": 0.8,
+          "pivotZ": -0.43
+        }
+      },
+      "left-wall": {
+        "Transform3D": {
+          "x": -2.86,
+          "y": 1.5,
+          "z": 0.55
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.13,
+          "height": 3,
+          "depth": 6.6,
+          "frontTint": 14992291
+        },
+        "Material3D": {
+          "color": 16777215,
+          "roughness": 0.83,
+          "surface": {
+            "pattern": "noise",
+            "tiles": 5,
+            "normal": 0.035,
+            "rough": 0.1
+          },
+          "map": "cycles-shell-left",
+          "emissiveMap": "cycles-shell-left",
+          "emissiveIntensity": 0.38,
+          "normalMap": "home-chalk-plaster-normal"
+        }
+      },
+      "right-wall": {
+        "Transform3D": {
+          "x": 3.56,
+          "y": 1.5,
+          "z": 0.55
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.13,
+          "height": 3,
+          "depth": 6.6,
+          "frontTint": 14992291
+        },
+        "Material3D": {
+          "color": 16777215,
+          "roughness": 0.83,
+          "map": "cycles-shell-right",
+          "emissiveMap": "cycles-shell-right",
+          "emissiveIntensity": 0.38,
+          "normalMap": "home-chalk-plaster-normal"
+        }
+      },
+      "back-left": {
+        "Transform3D": {
+          "x": -2.3225000000000002,
+          "y": 1.5,
+          "z": -2.6
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 1.095,
+          "height": 3,
+          "depth": 0.18,
+          "frontTint": 14992291
+        },
+        "Material3D": {
+          "color": 16777215,
+          "roughness": 0.83,
+          "surface": {
+            "pattern": "noise",
+            "tiles": 5,
+            "normal": 0.035,
+            "rough": 0.1
+          },
+          "map": "cycles-shell-back-left",
+          "emissiveMap": "cycles-shell-back-left",
+          "emissiveIntensity": 0.38,
+          "normalMap": "home-chalk-plaster-normal"
+        }
+      },
+      "back-right": {
+        "Transform3D": {
+          "x": 2.4075,
+          "y": 1.5,
+          "z": -2.6
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 2.425,
+          "height": 3,
+          "depth": 0.18,
+          "frontTint": 14992291
+        },
+        "Material3D": {
+          "color": 16777215,
+          "roughness": 0.83,
+          "surface": {
+            "pattern": "noise",
+            "tiles": 5,
+            "normal": 0.035,
+            "rough": 0.1
+          },
+          "map": "cycles-shell-back-right",
+          "emissiveMap": "cycles-shell-back-right",
+          "emissiveIntensity": 0.38,
+          "normalMap": "home-chalk-plaster-normal"
+        }
+      },
+      "back-under": {
+        "Transform3D": {
+          "x": -0.29,
+          "y": 0.48,
+          "z": -2.6
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 2.97,
+          "height": 0.96,
+          "depth": 0.18,
+          "frontTint": 16777215
+        },
+        "Material3D": {
+          "color": 16777215,
+          "roughness": 0.83,
+          "map": "cycles-shell-back-under",
+          "emissiveMap": "cycles-shell-back-under",
+          "emissiveIntensity": 0.38,
+          "normalMap": "home-chalk-plaster-normal"
+        }
+      },
+      "back-head": {
+        "Transform3D": {
+          "x": -0.29,
+          "y": 2.642,
+          "z": -2.6
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 2.97,
+          "height": 0.718,
+          "depth": 0.18,
+          "frontTint": 14992291
+        },
+        "Material3D": {
+          "color": 14992291,
+          "roughness": 0.83,
+          "surface": {
+            "pattern": "noise",
+            "tiles": 5,
+            "normal": 0.035,
+            "rough": 0.1
+          }
+        }
+      },
+      "skirting-back": {
+        "Transform3D": {
+          "x": 0.2,
+          "y": 0.047,
+          "z": -2.49
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 6.8,
+          "height": 0.094,
+          "depth": 0.046,
+          "frontTint": 9789760
+        },
+        "Material3D": {
+          "color": 9789760,
+          "roughness": 0.83
+        }
+      },
+      "skirting-left": {
+        "Transform3D": {
+          "x": -2.78,
+          "y": 0.047,
+          "z": 0.55
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.048,
+          "height": 0.094,
+          "depth": 6.2,
+          "frontTint": 9789760
+        },
+        "Material3D": {
+          "color": 9789760,
+          "roughness": 0.83
+        }
+      },
+      "skirting-right": {
+        "Transform3D": {
+          "x": 3.48,
+          "y": 0.047,
+          "z": 0.55
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.048,
+          "height": 0.094,
+          "depth": 6.2,
+          "frontTint": 9789760
+        },
+        "Material3D": {
+          "color": 9789760,
+          "roughness": 0.83
+        }
+      },
+      "v5-window": {
+        "Transform3D": {
+          "x": -0.29,
+          "y": 0.96,
+          "z": -2.78,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "cycles-window-open",
+          "scale": 1
+        }
+      },
+      "worktop": {
+        "Transform3D": {
+          "x": 0.04,
+          "y": 0,
+          "z": -0.47,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "cycles-workbench-relief-ao",
+          "scale": 1.04
+        }
+      },
+      "plant-table": {
+        "Transform3D": {
+          "x": 0.04,
+          "y": 0.8944,
+          "z": -0.47,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-daisy-pot",
+          "scale": 1.42
+        },
+        "Visibility": {
+          "visible": true,
+          "active": true
+        }
+      },
+      "plant-floor": {
+        "Transform3D": {
+          "x": 1.25,
+          "y": 0,
+          "z": 0.53,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-daisy-pot",
+          "scale": 1.42
+        },
+        "Visibility": {
+          "visible": false,
+          "active": true
+        }
+      },
+      "stool": {
+        "Transform3D": {
+          "x": 0.04,
+          "y": 0,
+          "z": 0.055,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-round-wood-stool-relief-ao",
+          "scale": 1.08
+        }
+      },
+      "low-cabinet": {
+        "Transform3D": {
+          "x": -2.16,
+          "y": 0,
+          "z": -2.22,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "baked-refined-k-home-low-wood-cabinet-relief-ao",
+          "scale": 1.13
+        }
+      },
+      "v5-painting": {
+        "Transform3D": {
+          "x": -2.12,
+          "y": 1.59,
+          "z": -2.504,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-botanical-painting",
+          "scale": 0.91
+        }
+      },
+      "v5-rug": {
+        "Transform3D": {
+          "x": -2.02,
+          "y": 0.001,
+          "z": 0.67,
+          "rotY": 1.570796
+        },
+        "Model3D": {
+          "modelKey": "k-home-woven-rug",
+          "scale": 1.13
+        }
+      },
+      "v5-sofa": {
+        "Transform3D": {
+          "x": -1.99,
+          "y": 0.011,
+          "z": 0.59,
+          "rotY": 1.42
+        },
+        "Model3D": {
+          "modelKey": "baked-refined-k-home-cream-wood-sofa-relief-ao",
+          "scale": 1.22
+        }
+      },
+      "v5-sink": {
+        "Transform3D": {
+          "x": 1.5555,
+          "y": 0,
+          "z": -2.23,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-kitchen-sink-relief",
+          "scale": 0.79
+        }
+      },
+      "v5-counter": {
+        "Transform3D": {
+          "x": 2.155,
+          "y": 0,
+          "z": -2.23,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-kitchen-counter",
+          "scale": 0.79
+        }
+      },
+      "v5-range": {
+        "Transform3D": {
+          "x": 2.636,
+          "y": 0,
+          "z": -2.23,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-kitchen-range",
+          "scale": 0.79
+        }
+      },
+      "v5-fridge": {
+        "Transform3D": {
+          "x": 3.1486,
+          "y": 0,
+          "z": -2.3,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-cream-fridge",
+          "scale": 0.79
+        }
+      },
+      "kitchen-tile-0-0": {
+        "Transform3D": {
+          "x": 1.3,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-0-1": {
+        "Transform3D": {
+          "x": 1.5,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-0-2": {
+        "Transform3D": {
+          "x": 1.7,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-0-3": {
+        "Transform3D": {
+          "x": 1.9,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-0-4": {
+        "Transform3D": {
+          "x": 2.1,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-0-5": {
+        "Transform3D": {
+          "x": 2.3,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-0-6": {
+        "Transform3D": {
+          "x": 2.5,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-0-7": {
+        "Transform3D": {
+          "x": 2.7,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-0-8": {
+        "Transform3D": {
+          "x": 2.9,
+          "y": 0.86,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-0": {
+        "Transform3D": {
+          "x": 1.3,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-1": {
+        "Transform3D": {
+          "x": 1.5,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-2": {
+        "Transform3D": {
+          "x": 1.7,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-3": {
+        "Transform3D": {
+          "x": 1.9,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-4": {
+        "Transform3D": {
+          "x": 2.1,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-5": {
+        "Transform3D": {
+          "x": 2.3,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-6": {
+        "Transform3D": {
+          "x": 2.5,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-7": {
+        "Transform3D": {
+          "x": 2.7,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-1-8": {
+        "Transform3D": {
+          "x": 2.9,
+          "y": 1.06,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-0": {
+        "Transform3D": {
+          "x": 1.3,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-1": {
+        "Transform3D": {
+          "x": 1.5,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-2": {
+        "Transform3D": {
+          "x": 1.7,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-3": {
+        "Transform3D": {
+          "x": 1.9,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-4": {
+        "Transform3D": {
+          "x": 2.1,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-5": {
+        "Transform3D": {
+          "x": 2.3,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-6": {
+        "Transform3D": {
+          "x": 2.5,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15059632
+        },
+        "Material3D": {
+          "color": 15059632,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-7": {
+        "Transform3D": {
+          "x": 2.7,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "kitchen-tile-2-8": {
+        "Transform3D": {
+          "x": 2.9,
+          "y": 1.26,
+          "z": -2.497
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.196,
+          "height": 0.196,
+          "depth": 0.018,
+          "frontTint": 15257269
+        },
+        "Material3D": {
+          "color": 15257269,
+          "roughness": 0.55
+        }
+      },
+      "pendant": {
+        "Transform3D": {
+          "x": 2.22,
+          "y": 2.64,
+          "z": -1.91,
+          "rotY": 0
+        },
+        "Model3D": {
+          "modelKey": "k-home-green-pendant",
+          "scale": 1.15
+        }
+      },
+      "sconce-glow": {
+        "Transform3D": {
+          "x": 2.22,
+          "y": 1.935,
+          "z": -1.91
+        },
+        "Mesh3D": {
+          "shape": "sphere",
+          "width": 0.095,
+          "height": 0.095,
+          "frontTint": 16768162
+        },
+        "Material3D": {
+          "color": 15189404,
+          "emissive": 16759655,
+          "emissiveIntensity": 0
+        },
+        "Light3D": {
+          "kind": "point",
+          "color": 16760707,
+          "intensity": 0,
+          "range": 2.1,
+          "decay": 2,
+          "castShadow": false
+        }
+      },
+      "mark-table": {
+        "Transform3D": {
+          "x": 0.04,
+          "y": 0.8974,
+          "z": -0.47,
+          "rotX": -1.570796
+        },
+        "Mesh3D": {
+          "shape": "plane",
+          "width": 0.87,
+          "height": 0.63,
+          "frontTint": 16777215
+        },
+        "Material3D": {
+          "map": "slot-outline",
+          "shading": "flat",
+          "transparent": true,
+          "alphaTest": 0.02
+        },
+        "Visibility": {
+          "visible": true,
+          "active": true
+        }
+      },
+      "mark-floor": {
+        "Transform3D": {
+          "x": 1.25,
+          "y": 0.003,
+          "z": 0.53,
+          "rotX": -1.570796
+        },
+        "Mesh3D": {
+          "shape": "plane",
+          "width": 0.58,
+          "height": 0.58,
+          "frontTint": 16777215
+        },
+        "Material3D": {
+          "map": "slot-outline",
+          "shading": "flat",
+          "transparent": true,
+          "alphaTest": 0.02
+        },
+        "Visibility": {
+          "visible": false,
+          "active": true
+        }
+      },
+      "key-finish": {
+        "KeyBinding": {
+          "key": "finish-placement",
+          "signal": "finish-placement"
+        }
+      },
+      "finish-mark-table": {
+        "Effect": {
+          "onSignal": "finish-placement",
+          "kind": "set-visible",
+          "targetEntity": "mark-table",
+          "value": false
+        }
+      },
+      "finish-mark-floor": {
+        "Effect": {
+          "onSignal": "finish-placement",
+          "kind": "set-visible",
+          "targetEntity": "mark-floor",
+          "value": false
+        }
+      },
+      "exterior-printed-card": {
+        "Transform3D": {
+          "x": -0.29,
+          "y": 1.66,
+          "z": -2.94
+        },
+        "Billboard3D": {
+          "tex": "home-exterior-card",
+          "width": 2.84,
+          "height": 1.365
+        }
+      },
+      "home-floor": {
+        "Transform3D": {
+          "x": 0.16,
+          "y": -0.06,
+          "z": 0.63
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 6.86,
+          "height": 0.12,
+          "depth": 6.3,
+          "frontTint": 16777215
+        },
+        "Material3D": {
+          "map": "cycles-shell-floor-oak",
+          "color": 16777215,
+          "roughness": 0.59,
+          "surface": {
+            "pattern": "scratches",
+            "tiles": 2,
+            "normal": 0.045,
+            "rough": 0.075
+          },
+          "emissiveMap": "cycles-shell-floor-oak",
+          "emissiveIntensity": 0.31,
+          "normalMap": "home-oak-floor-normal"
+        }
+      },
+      "baked-jamb-left": {
+        "Transform3D": {
+          "x": -1.727,
+          "y": 1.62,
+          "z": -2.65
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.122,
+          "height": 1.32,
+          "depth": 0.28,
+          "frontTint": 16777215
+        },
+        "Material3D": {
+          "color": 5593658,
+          "roughness": 0.83
+        }
+      },
+      "baked-jamb-right": {
+        "Transform3D": {
+          "x": 1.147,
+          "y": 1.62,
+          "z": -2.65
+        },
+        "Mesh3D": {
+          "shape": "box",
+          "width": 0.122,
+          "height": 1.32,
+          "depth": 0.28,
+          "frontTint": 16777215
+        },
+        "Material3D": {
+          "color": 5593658,
+          "roughness": 0.83
+        }
+      },
+      "home-contact-depth": {
+        "Post3D": {
+          "ao": {
+            "intensity": 0.57,
+            "radius": 0.43,
+            "scale": 0.72
+          },
+          "aa": true
+        }
+      },
+      "window-day-fill": {
+        "Light3D": {
+          "kind": "directional",
+          "color": 16771797,
+          "intensity": 1.02,
+          "dirX": 0.83,
+          "dirY": -0.38,
+          "dirZ": -0.72,
+          "castShadow": false
+        }
+      }
+    }
+  },
+  "layout": {
+    "id": "home-screen",
+    "type": "Screen",
+    "props": {},
+    "layout": {
+      "direction": "column",
+      "gap": 0,
+      "padding": 0
+    },
+    "children": [
+      {
+        "id": "home-overlay",
+        "type": "Panel",
+        "props": {
+          "bare": true
+        },
+        "layout": {
+          "direction": "overlay",
+          "flex": 1
+        },
+        "children": [
+          {
+            "id": "scene-stage",
+            "type": "Panel",
+            "props": {
+              "bare": true
+            },
+            "layout": {
+              "parentAnchor": {
+                "anchorMin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "anchorMax": {
+                  "x": 1,
+                  "y": 1
+                }
+              }
+            }
+          },
+          {
+            "id": "home-title-panel",
+            "type": "Panel",
+            "props": {
+              "bg": {
+                "custom": "#ffedcd"
+              },
+              "edge": "gold",
+              "shadow": {
+                "y": 2,
+                "color": "#987442"
+              }
+            },
+            "layout": {
+              "height": 50,
+              "allowOverlap": true,
+              "parentAnchor": {
+                "anchorMin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "anchorMax": {
+                  "x": 0,
+                  "y": 0
+                },
+                "pivot": {
+                  "x": 0,
+                  "y": 0
+                },
+                "offset": {
+                  "x": 16,
+                  "y": 14
+                }
+              },
+              "width": 156,
+              "align": "center",
+              "justify": "center",
+              "radius": 10,
+              "padding": 5
+            },
+            "children": [
+              {
+                "id": "home-title",
+                "type": "Label",
+                "props": {
+                  "text": "布置模式",
+                  "size": 21,
+                  "bold": true
+                }
+              }
+            ]
+          },
+          {
+            "id": "home-light-controls",
+            "type": "Panel",
+            "props": {
+              "bg": {
+                "custom": "#ffedcd"
+              },
+              "edge": "gold"
+            },
+            "layout": {
+              "height": 44,
+              "allowOverlap": true,
+              "parentAnchor": {
+                "anchorMin": {
+                  "x": 1,
+                  "y": 0
+                },
+                "anchorMax": {
+                  "x": 1,
+                  "y": 0
+                },
+                "pivot": {
+                  "x": 1,
+                  "y": 0
+                },
+                "offset": {
+                  "x": -16,
+                  "y": 14
+                }
+              },
+              "width": 144,
+              "direction": "row",
+              "align": "center",
+              "padding": 4,
+              "gap": 4
+            },
+            "children": [
+              {
+                "type": "Button",
+                "id": "lamp-on",
+                "layout": {
+                  "height": 40,
+                  "flex": 1,
+                  "radius": 8
+                },
+                "props": {
+                  "label": "灯亮",
+                  "kind": "quiet",
+                  "action": "lamp-on"
+                }
+              },
+              {
+                "type": "Button",
+                "id": "lamp-off",
+                "layout": {
+                  "height": 40,
+                  "flex": 1,
+                  "radius": 8
+                },
+                "props": {
+                  "label": "灯灭",
+                  "kind": "quiet",
+                  "action": "lamp-off"
+                }
+              }
+            ]
+          },
+          {
+            "id": "home-controls",
+            "type": "Panel",
+            "props": {
+              "bg": {
+                "custom": "#ffedcd"
+              },
+              "edge": "gold",
+              "shadow": {
+                "y": 3,
+                "color": "#8e6441"
+              }
+            },
+            "layout": {
+              "height": 66,
+              "allowOverlap": true,
+              "parentAnchor": {
+                "anchorMin": {
+                  "x": 0,
+                  "y": 1
+                },
+                "anchorMax": {
+                  "x": 1,
+                  "y": 1
+                },
+                "pivot": {
+                  "x": 0.5,
+                  "y": 1
+                },
+                "offset": {
+                  "x": 0,
+                  "y": -16
+                },
+                "insets": {
+                  "left": 12,
+                  "right": 12
+                }
+              },
+              "maxWidth": 820,
+              "direction": "row",
+              "gap": 5,
+              "padding": 6,
+              "align": "center",
+              "radius": 12
+            },
+            "children": [
+              {
+                "type": "Button",
+                "id": "place-bag",
+                "layout": {
+                  "height": 40,
+                  "flex": 1,
+                  "radius": 8
+                },
+                "props": {
+                  "label": "收回",
+                  "kind": "quiet",
+                  "action": "place-bag"
+                }
+              },
+              {
+                "type": "Panel",
+                "id": "home-inventory",
+                "props": {
+                  "bg": {
+                    "custom": "#e6e9b4"
+                  },
+                  "edge": "ok"
+                },
+                "layout": {
+                  "align": "center",
+                  "justify": "center",
+                  "height": 40,
+                  "flex": 1,
+                  "padding": 2,
+                  "radius": 8
+                },
+                "children": [
+                  {
+                    "type": "Image",
+                    "id": "inventory-daisy",
+                    "layout": {
+                      "width": 38,
+                      "height": 38
+                    },
+                    "props": {
+                      "src": "/art/home-v5/daisy-icon.png",
+                      "fit": "contain",
+                      "alt": "雏菊"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "Button",
+                "id": "place-floor",
+                "layout": {
+                  "height": 40,
+                  "flex": 1,
+                  "radius": 8
+                },
+                "props": {
+                  "label": "地面",
+                  "kind": "quiet",
+                  "action": "place-floor"
+                }
+              },
+              {
+                "type": "Button",
+                "id": "place-table",
+                "layout": {
+                  "height": 40,
+                  "flex": 1,
+                  "radius": 8
+                },
+                "props": {
+                  "label": "放置",
+                  "kind": "primary",
+                  "action": "place-table"
+                }
+              },
+              {
+                "type": "Button",
+                "id": "finish",
+                "layout": {
+                  "height": 40,
+                  "flex": 1,
+                  "radius": 8
+                },
+                "props": {
+                  "label": "完成",
+                  "kind": "quiet",
+                  "action": "finish-placement"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": "reference",
+  "narrowFrame": {
+    "aspect": 1.05,
+    "maxFov": 46
+  },
+  "environment": {
+    "initial": "lamp-off",
+    "durationMs": 180,
+    "presets": {
+      "lamp-off": {
+        "label": "关灯",
+        "patches": [
+          {
+            "entity": "sconce-glow",
+            "component": "Light3D",
+            "values": {
+              "intensity": 0
+            }
+          },
+          {
+            "entity": "sconce-glow",
+            "component": "Material3D",
+            "values": {
+              "emissiveIntensity": 0
+            }
+          }
+        ]
+      },
+      "lamp-on": {
+        "label": "开灯",
+        "patches": [
+          {
+            "entity": "sconce-glow",
+            "component": "Light3D",
+            "values": {
+              "intensity": 9
+            }
+          },
+          {
+            "entity": "sconce-glow",
+            "component": "Material3D",
+            "values": {
+              "emissiveIntensity": 2.5
+            }
+          }
+        ]
+      }
+    }
+  },
+  "theme": {
+    "bg2": "#ffedcd",
+    "bg3": "#fff6e0",
+    "text": "#643912",
+    "sub": "#75502e",
+    "line": "#b48850",
+    "jade": "#fff8e9",
+    "jadeWash": "#a84724",
+    "jadeLine": "#8e3018",
+    "gold": "#b1844c",
+    "ok": "#587a42",
+    "okWash": "#e6e9b4"
+  }
+}

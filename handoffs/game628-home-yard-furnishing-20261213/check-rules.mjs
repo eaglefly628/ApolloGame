@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import {commitFurniture,validFurniture} from './home-room.mjs';
+
+const state={location:'home-room',placed:{'home:table':'cup'}};
+const commit=(target,pose,previous=null)=>commitFurniture(state,{target,item:JSON.stringify({pose,previous})});
+assert.equal(validFurniture(undefined),true);
+assert.throws(()=>commit('table',{i:2,j:8,q:0}),/放不下/);
+assert.equal(state.homeFurniture,undefined);
+assert.throws(()=>commit('table',{i:9,j:18,q:0}),/放不下/);
+assert.throws(()=>commit('invalid',{i:15,j:10,q:0}),/放不下/);
+assert.throws(()=>commit('stool',{i:15,j:10,q:5}),/放不下/);
+const stool={i:16,j:10,q:0};
+commit('stool',stool);
+assert.throws(()=>commit('table',{i:15,j:10,q:0}),/放不下/);
+assert.throws(()=>commit('stool',{i:16,j:10,q:0}),/重新选位置/);
+const table={i:11,j:6,q:1};
+commit('table',table);
+assert.equal(validFurniture(state.homeFurniture),true);
+assert.deepEqual(state.placed,{'home:table':'cup'});
+assert.deepEqual(state.homeFurniture,{stool,table});
+state.location='crowd-street';
+assert.throws(()=>commit('table',table,table),/回小屋/);
+console.log('Furniture invariants passed');
