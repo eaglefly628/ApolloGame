@@ -1,0 +1,17 @@
+@media (orientation: landscape) and (min-width: 760px) and (min-height: 350px) {
+  #room-menu[role=dialog] > :is(#map-button,#profile-button,#account-button) {
+    background: #fff0d4 url('/town-paper/answer.svg') center / 100% 100% no-repeat !important;
+    color: #48301f !important;
+  }
+  #room-menu[role=dialog] > :is(#map-button,#profile-button,#account-button):is(:hover,:focus-visible) {
+    background: #ffd578 url('/town-paper/focus.svg') center / 100% 100% no-repeat !important;
+  }
+  #room-menu[role=dialog] > :is(#map-button,#profile-button,#account-button):active {
+    background: #e8b159 url('/town-paper/pressed.svg') center / 100% 100% no-repeat !important;
+  }
+  #room-menu[role=dialog] > #room-menu-close {
+    background: #586341 url('/town-paper/return.svg') center / 100% 100% no-repeat !important;
+    color: #fffae8 !important;
+    border-radius: 15px !important;
+  }
+}
