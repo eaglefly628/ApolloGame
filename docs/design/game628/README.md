@@ -4,6 +4,7 @@
 
 | 要了解什么 | 从哪里开始 |
 | --- | --- |
+| 从主线重建双街、角色和外置资产 | [主线运行入口](review/release-main-20261217/README.md) · [前街对话增量](review/dialogue-r1/street/README.md) |
 | 核对主线、场景底包与本机试玩版本 | [联合审片与版本核对](review/f-20261217/README.md) |
 | 确认光色、蜡笔材质和镜头 | [美术指导](wutong-art-direction.md) · [路线验收](wutong-visual-acceptance.md) |
 | 长线生活、主动接触世界和梧桐街的社会理想 | [基础定调](wutong-gdd.md#基础定调) |
