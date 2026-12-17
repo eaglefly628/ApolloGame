@@ -1,0 +1,3322 @@
+{
+  "source": {
+    "build": "G628-29cb0ff8ae60a64f",
+    "archive": "handoffs/game628-unified-motion-20261126/628-WUTONG-20261126-RUN-RIDE-LOCAL.zip",
+    "bytes": 456920472,
+    "sha256": "0ea3d109ba195d621e1016bd0bc80aa778901f7632e9de1159738c3e83987003",
+    "staticTreeSha256": "29cb0ff8ae60a64f68282020126dc2b5194fa252ce57decf299983aa3c500c54"
+  },
+  "distribution": "记录的是既有本机候选的依赖指纹。发布席按现有授权范围核准再分发，音频送审仅含此索引。",
+  "groups": {
+    "sources": {
+      "purpose": "编译标题、场景与现场对白需要的上游宿主源码和艺术外壳",
+      "files": [
+        {
+          "path": "handoffs/game628-unified-motion-20261126/serve.py",
+          "bytes": 2869,
+          "sha256": "df1662d348f2ca059d37f569c494e56e561c968daad26c2208d08099335b7c14"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/build-info.json",
+          "bytes": 2435,
+          "sha256": "9a35478e95fb366928bc2dd27547c96dd42f6d58cda36cbac7bc6769b653f4fc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/sprint.ts",
+          "bytes": 1759,
+          "sha256": "1de0a318c05f57e3a541016947beee014b65538e8d3e36e2acc12b52c02b702d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/block-camera.ts",
+          "bytes": 3780,
+          "sha256": "f3a236cda881ec6c58781364c0fc9a0fc051ece094512f366f69923437c421e2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/face-studio.css",
+          "bytes": 6119,
+          "sha256": "1ee84a7aafbffc36afb4214ceb45b113118a048ba9b53aa0d4f533abbaeaec1a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/face-style.ts",
+          "bytes": 1596,
+          "sha256": "ec1a65a55810696b66d753613f8d10bad8f61626d3bf05578428140c284a9dc1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/transition-layout.ts",
+          "bytes": 1863,
+          "sha256": "eeb32fa72faa432917bd387c38f3ad8eb3d2e06fb0a83ddddecfc372f50b932d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/environment.ts",
+          "bytes": 3710,
+          "sha256": "5e5803133192d560e331a30344c3bdf59a4b23bf4972eaf50621e6cf819f2071"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/character-presentation.ts",
+          "bytes": 4249,
+          "sha256": "29249a21746ff5d2d658dc7f5dcda172f3a43adc0a42813a38c1964bad0c667d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/face-handoff.ts",
+          "bytes": 639,
+          "sha256": "38341c64d203692e1aaa20b7c830fdb98555e7a8dab5d0833e4ed93836502f3b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/street-face.ts",
+          "bytes": 1981,
+          "sha256": "0d8ad371154908bf7d5ddb2cecd3616598d623bd1a3ab2b5c18ded396e168ed4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/street-face-assets.json",
+          "bytes": 150,
+          "sha256": "7c41189a2970f779314512abdafd969ed5c1a1745b1e2d81c4c168af405d60f0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/run-asset.json",
+          "bytes": 534,
+          "sha256": "151e3f168b2dee511f35adddd197feeb3da8bc085cb1e17e0188531d18a26743"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/style.css",
+          "bytes": 6145,
+          "sha256": "3a5283a6643050ca862cbfb88607183c7b935e5fed61e4934c5bd9158b89b967"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/curtain.css",
+          "bytes": 560,
+          "sha256": "2dc81047c35d4178fc51101c0f26228f59b651174f3547a7281218d2da405b01"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/title-street.jpg",
+          "bytes": 197442,
+          "sha256": "989d391396f9e0712ad5aa679684a67ba2b0a40f38da9047ee9bd7e980e7e5fb"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/main.ts",
+          "bytes": 12324,
+          "sha256": "9220e9f5a3209d3eb17033ed1a0d461a3605bc8c2bba427acfcb40ddde28948c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/host.ts",
+          "bytes": 19199,
+          "sha256": "4100927b42f0d93270daf39cf5a37c13daf20263ed3abfebcdbe3bd96243a5ef"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/index.html",
+          "bytes": 802,
+          "sha256": "5a51fdd3b03ad5f8b3ccb03560724d582ca3cec0803242de3e3b07ec3f15d553"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/prototype/index.html",
+          "bytes": 3807,
+          "sha256": "2bf6a41c882553f91625c556e8bc875a2414c9b512a3c599d1c84a7358b6c0c4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/ui-art/button-brick.svg",
+          "bytes": 656,
+          "sha256": "9303600cfecd9b0c8b14c112cf8c8ed2714ec604c2bf5bd0b0a8122195ff5c3f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/ui-art/button-cream.svg",
+          "bytes": 656,
+          "sha256": "b005e92d3aa17ada4a5d25916ebf8787e992cef7685c5c2558e629f0b0ea44f4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/ui-art/button-olive.svg",
+          "bytes": 656,
+          "sha256": "2d186220be091c4cb2d75b80ee8d1daef7172786388e26b6796403419c75c1af"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/ui-art/leaf.svg",
+          "bytes": 254,
+          "sha256": "0de5eaff3d1440585d605ead8b19782cda0d75ef83862a5f5e73a43bc048d2e9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/ui-art/workshop-backdrop.svg",
+          "bytes": 1314,
+          "sha256": "b9220570dcac6a205694591c7e028704b643bd667bd246d1c45d1c760b8d0c65"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/ui-art/workshop-frame.svg",
+          "bytes": 1098,
+          "sha256": "de6cce4dd3d3f5d48bc698396339f8a07798e2c4343e321e95d40089e21035d2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/ui-art/workshop-paper.svg",
+          "bytes": 875,
+          "sha256": "cf54f9ae153dd2f7b3cf523a8c861d95eb8ca038b04437a4dd5747bf46be0468"
+        },
+        {
+          "path": "handoffs/game628-interaction-pilot-20261120/interaction.ts",
+          "bytes": 10965,
+          "sha256": "9ced3461e7739be48d98264d2ccffe3643aafee99418265944657f8a6a2369d0"
+        }
+      ]
+    },
+    "street": {
+      "purpose": "双街、捏脸、天气及运行数据和美术",
+      "files": [
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/bakery-weather/puddle-east.png",
+          "bytes": 24100,
+          "sha256": "6180640100b806f33eeb597ca0a264cf600fec08052106e29dfc60258a602770"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/bakery-weather/puddle-west.png",
+          "bytes": 26171,
+          "sha256": "4059fc73d038408486b99e3c376cce28cf3171439971336ec05728b4616539c5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/facade-0.svg",
+          "bytes": 1453,
+          "sha256": "364bb61786d4f555177dd99f86811c604ae0596656b9e3f632da4b94831fbfbf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/facade-1.svg",
+          "bytes": 1442,
+          "sha256": "e71c7828e2f6e51abc9ffab1cdb7c44af8303aef2391722adefe476e071b778a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/facade-2.svg",
+          "bytes": 1446,
+          "sha256": "445995ca2b9b88e4c7b03d82049004d8b6dd20afa686a173c1c6e988beb95d57"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/facade-3.svg",
+          "bytes": 1452,
+          "sha256": "6a24fdbfbed6c0e994f6254a9930589c63449dac032203c11cd7a4b9dea618bc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/facade-4.svg",
+          "bytes": 1447,
+          "sha256": "f265fe4646d794a237d081f12e2deb6086348f86006631b45a7dcc5225a5dca6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0000.gltf",
+          "bytes": 194498,
+          "sha256": "445604581a0cf4195e069ed3947a6c08839b7bd171f7118b9bbfdbfb744e5ba1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0001.gltf",
+          "bytes": 194498,
+          "sha256": "5585b12180de01ef4bf11ba6cb4c2d625d98b273be1b29fc9872a7fa37649eb3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0002.gltf",
+          "bytes": 194498,
+          "sha256": "8ea55cb5dc15522d2693e26993fdaf837183312176ceed91077a8f083b60ff03"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0010.gltf",
+          "bytes": 194498,
+          "sha256": "4b3e1ad47872e471edb11af9c2bd31c7879db8ffb0952aeabb798a2123fb49ac"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0011.gltf",
+          "bytes": 194498,
+          "sha256": "757a56fba72e301567a4d111555484cc80b0406433639617de12a1e346f608fe"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0012.gltf",
+          "bytes": 194498,
+          "sha256": "22f5e539bc3c8af9b6baad8bd1425796f893664809c164442369cd1c5618acd5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0020.gltf",
+          "bytes": 194498,
+          "sha256": "dfd46195df15628d9aa821efc6bc31ffbbf2b7d244009888fe6c67425b63449c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0021.gltf",
+          "bytes": 194498,
+          "sha256": "ab35e51816c4ce6f235613326d2dfc6dea4db4054d5dba35debf66dcdc26d4e1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0022.gltf",
+          "bytes": 194498,
+          "sha256": "87265c6c848926fc738e3dfc8e4c47f62946c2fb233df589bd35af91e678c743"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0100.gltf",
+          "bytes": 194498,
+          "sha256": "c69a4aa32827c7eb277acb35dfe38e805711b7502b52ff9fc0b24242ca0b0978"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0101.gltf",
+          "bytes": 194498,
+          "sha256": "fff678ea14483ffc23a923080ac90b186ecc0e6abc5b0001c9e4bbee821bec42"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0102.gltf",
+          "bytes": 194498,
+          "sha256": "876bb63708f0b024974215f90de25cd4907ff23537be51ac95c6ba53fac1c52e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0110.gltf",
+          "bytes": 194498,
+          "sha256": "66710d41fda2916cb8904c2a9465807b1f24783693d4e7bf4413fd59db46a34b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0111.gltf",
+          "bytes": 194498,
+          "sha256": "4a90233627d83a7a0ac1dcc9a94c6a5ef14191697fbcfcae063ddb5ad8887706"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0112.gltf",
+          "bytes": 194498,
+          "sha256": "9872c8e25a388fdc811ecc7c7af2b1029c3a0076f1d49f04145ae8095c4fe208"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0120.gltf",
+          "bytes": 194498,
+          "sha256": "eac1acaf738086e90d8fef74405b46a6fec8a3bcc3ee02500a471e529c091058"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0121.gltf",
+          "bytes": 194498,
+          "sha256": "2d48ae774d944787fcd085fbad4416844a2a2559e03fe8b448d47b11cdd7cf63"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0122.gltf",
+          "bytes": 194498,
+          "sha256": "43cc89958ea26d81a7b6f6691f0fadb62f1e599c07d4b9bc13128bb66e119d52"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0200.gltf",
+          "bytes": 194498,
+          "sha256": "03841503db91d1a1e44e9b11de71d3ae6b2a505f6758a745dfe3e166d7e15264"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0201.gltf",
+          "bytes": 194498,
+          "sha256": "98aea693bec4225debaf7986e64f855eb2f7151b4af746a21bbad5034a703d3c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0202.gltf",
+          "bytes": 194498,
+          "sha256": "f26b5df6a7c7ce199bcb082c3d6f476057dd37441e09380b739d3c9c256f3bf9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0210.gltf",
+          "bytes": 194498,
+          "sha256": "ecd0d5a77553a4c96fe56549438761315d00639b6238f3f63913c4da0339bb34"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0211.gltf",
+          "bytes": 194498,
+          "sha256": "75dabf3cad8cd5662b488e90b1e66f7285d4b3768a480cb1fee06f413c1341d3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0212.gltf",
+          "bytes": 194498,
+          "sha256": "cf302fab45ebe6eed7275c8eacab0c87abbe7559375a27b81cfb060b8429669a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0220.gltf",
+          "bytes": 194498,
+          "sha256": "caa7b2d5ece014e10be03361a41a7f9941347a756887e21c2258c89fbf69c66a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0221.gltf",
+          "bytes": 194498,
+          "sha256": "9a792f225ab4d6411b6fff9de787dfe5288956397e949af27d12c03806f25312"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-0222.gltf",
+          "bytes": 194498,
+          "sha256": "e11256973fc192c301cdb75228419f017d50c9b233e6a7f0f845baa9331a10ae"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1000.gltf",
+          "bytes": 194498,
+          "sha256": "0fb732026d04749369310d00884232de57cafba76c1ecf3f017caaba2f8afbbe"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1001.gltf",
+          "bytes": 194498,
+          "sha256": "0dd3c068e7b04c6c2d83e5d90aa8e62e521dc4463cf24b14a266a46d307de7ea"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1002.gltf",
+          "bytes": 194498,
+          "sha256": "0301acf2f8d7a4644cf58d3d150a7dc1d1498b0003ce6947ba70149343f78e90"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1010.gltf",
+          "bytes": 194498,
+          "sha256": "8ddae77ab66b909edf6418b26fe28eaa59750993bdd7ec9f67544afb5a8d37a9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1011.gltf",
+          "bytes": 194498,
+          "sha256": "bd0b94c540e934f2aed9a1a0497b0131c50baebc98ddfb7c0a77d235743bc0f9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1012.gltf",
+          "bytes": 194498,
+          "sha256": "f4729adddd35f5803a7ea024b63b70cc9a3f8360d80c35a0b72c68a24abff788"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1020.gltf",
+          "bytes": 194498,
+          "sha256": "f2416d9c35f42f2766d2827892bf10b607cfbc8dd153428816ee2fa6ac480060"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1021.gltf",
+          "bytes": 194498,
+          "sha256": "11fef9e6fb66d6cb9305b2c5ed6e1cb156e07029f9942c9984e36fd058fe8baf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1022.gltf",
+          "bytes": 194498,
+          "sha256": "6ef36262990293ad6460901a97bceb4dc1cdee61b4e1f15ee94951574bed3d76"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1100.gltf",
+          "bytes": 194498,
+          "sha256": "4fd477d62a2df34c2be84345c3a64fc39d0278cc5ecfc853578df29d20d4f436"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1101.gltf",
+          "bytes": 194498,
+          "sha256": "3d3e95793fa18b6cbdc06883cf1efd723d9073c6ae364dca6a6317cf8e6c24f7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1102.gltf",
+          "bytes": 194498,
+          "sha256": "203ca70014fc8fb2bc6c1501b79a07846600cc5ddadb1020a5bfefcd971543ba"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1110.gltf",
+          "bytes": 194498,
+          "sha256": "8626a7264b078b0fd3de151e12d166c61c609fec8c38f1f5740b01ce3302c9f1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1111.gltf",
+          "bytes": 194498,
+          "sha256": "ee93c85c2433bdd2c65d89e9ed3721d016a170015e70a9abe36fa65cc509b809"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1112.gltf",
+          "bytes": 194498,
+          "sha256": "15e0e966025cbbe818acd3ba4e8049a3ea8a2cd260ef91c38876428103b49f1a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1120.gltf",
+          "bytes": 194498,
+          "sha256": "7acceadc34518945c09bb5831f81d51c1901166c1f4b074ce2ed4273db3ffb60"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1121.gltf",
+          "bytes": 194498,
+          "sha256": "f6482628a9b931d172967d867ca0ea6e76a2f6a5b05cddd3f5e605a8d7d5475a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1122.gltf",
+          "bytes": 194498,
+          "sha256": "951dff495e7f8b1cd2a071afa25431cf026fb0b64eb77e303d45743abac130a5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1200.gltf",
+          "bytes": 194498,
+          "sha256": "7ec29e19019dc4d2853f24605d2ea34d657876af0ddc4c24da6603a722cda13c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1201.gltf",
+          "bytes": 194498,
+          "sha256": "76a42e84214c23ba94b6b3a499b88e17f71160759192bc2b2f0138f0e96aef39"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1202.gltf",
+          "bytes": 194498,
+          "sha256": "2d3b81bc25c350f04b1523b85c4b6d42e461c8451deb4e98d2869fb4b46d1c12"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1210.gltf",
+          "bytes": 194498,
+          "sha256": "140338f96d260bc4eeb5ecfecdc42a46866494a7a6e250a9a9e2ea0b5becb760"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1211.gltf",
+          "bytes": 194498,
+          "sha256": "3b5bfb87e8b6cac03450a1a62dc0e73f96f4130cc5fe60f0c30477adf2b42c04"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1212.gltf",
+          "bytes": 194498,
+          "sha256": "50b87b8d3fe2745a228317eed90db4140538fdfafd74990b808e7b4a87d16d2f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1220.gltf",
+          "bytes": 194498,
+          "sha256": "f0a8ace64c8982553a1b5b8d15900f75837352d9a2685b097ac549d413d1da18"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1221.gltf",
+          "bytes": 194498,
+          "sha256": "ba027bb00604e155a07711350746d72bc6e074fce2844a14a83cbaa6cd93dc5a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-1222.gltf",
+          "bytes": 194498,
+          "sha256": "92a4eb882671e4882320acbac3e4600fc4d221a0327424b62a8a3dc51e607a7a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2000.gltf",
+          "bytes": 194498,
+          "sha256": "57117308208d1a3a40ab30e4d04a6e73726b972725a8270bc8cee742d49d8cf4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2001.gltf",
+          "bytes": 194498,
+          "sha256": "2b940a269e4a8a8afabbd29b378837c3593b93db6b22624b242dc05246ebf8b2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2002.gltf",
+          "bytes": 194498,
+          "sha256": "fca55b3f4b9542cc965605d3ffb5b55df79fa1b7858b3374d44c82ec60607e5c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2010.gltf",
+          "bytes": 194498,
+          "sha256": "914d209bc57bbd09e5d5ede38595d001d11fad7858d0e7cfc49225677ebf786a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2011.gltf",
+          "bytes": 194498,
+          "sha256": "3f76f5ac63db09b853e01e5b898791d8553e378379e9832ff1282de2017bac8d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2012.gltf",
+          "bytes": 194498,
+          "sha256": "c909333baf06b101db5ee6b0e36223045b7e19b0dc37c44300eabba48a4e5fc1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2020.gltf",
+          "bytes": 194498,
+          "sha256": "c470eca96471eb850cf96f93cc2182e30689ed01891868a07f7ab51f568e67cd"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2021.gltf",
+          "bytes": 194498,
+          "sha256": "d6b5526d54dea275be9d7a28a5af64918795ab20b13e6535bb4014c859b9df16"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2022.gltf",
+          "bytes": 194498,
+          "sha256": "6cb85ab1472393bf1a303cb20a9df903f0c8c5e5328694b4ac9ef05c7b80283c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2100.gltf",
+          "bytes": 194498,
+          "sha256": "e57be1218256538133a02e41b72b0fa784c62ba135166195839e0a3c43dec09b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2101.gltf",
+          "bytes": 194498,
+          "sha256": "c64538cb2a00d9f455959239d75ca0ef2ada28546e532b620900b7e1585c9860"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2102.gltf",
+          "bytes": 194498,
+          "sha256": "5c37f2c17f30f49eeaae4ace955d8c7061e2daaeb49a712765bcccac2bc3705e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2110.gltf",
+          "bytes": 194498,
+          "sha256": "54c77027cd7adaa2ce2bc8273102f0c54af9322f23fe5ee45ffc713da5bf77f4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2111.gltf",
+          "bytes": 194498,
+          "sha256": "8803467229503d9c167ddb034c8bdc18cce570da36b7b7151a193960fb7ba397"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2112.gltf",
+          "bytes": 194498,
+          "sha256": "1a72b91269d731d9a011770f75de49577dd130d5f58eff39cc834d6d0a23a4d5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2120.gltf",
+          "bytes": 194498,
+          "sha256": "7818b9f74ea318697ab0f678848bfebe0693134f36cfc0421dc7036bd6872fd4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2121.gltf",
+          "bytes": 194498,
+          "sha256": "dfe93481dedd89b0725132cfa5609f02bcf781d21f35d684815d3c115bbf1d26"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2122.gltf",
+          "bytes": 194498,
+          "sha256": "5c35d9385997ebf67040a17b256e1acfa827fef3713c29cc8f1c1b7ba52a0a0d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2200.gltf",
+          "bytes": 194498,
+          "sha256": "9e2feda985a71f166a7233287f5337ed1c2906ac374b954f705dd5c4cb6beff0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2201.gltf",
+          "bytes": 194498,
+          "sha256": "ace47b90ee4aec69a037039110997e171dfe0067538012151cb08f94fd2e6210"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2202.gltf",
+          "bytes": 194498,
+          "sha256": "770d9e2adc4c401dea09e79b680cce1e84224a9f68fc3dbb06abe46646837ff8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2210.gltf",
+          "bytes": 194498,
+          "sha256": "a5a93777b570fb874a0b85d02518d04aeae726314ce41a7b1f6f20b601fe394e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2211.gltf",
+          "bytes": 194498,
+          "sha256": "1bc29cc33d676acb998b7695600792e4462415a9af887772b455cf782b05a578"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2212.gltf",
+          "bytes": 194498,
+          "sha256": "03fe94917612eb63862b508569188428f6c5010e949cd946e493ac533cbfdb29"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2220.gltf",
+          "bytes": 194498,
+          "sha256": "6fde8bcd70f1d79c8048e8fee1c0e7cd09914a573501eccb05dc22993b04567e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2221.gltf",
+          "bytes": 194498,
+          "sha256": "6229f5e2bc07b76c3d53f8d36cbf1cda8923f96597969b38bcb697dafe56fa01"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/face-2222.gltf",
+          "bytes": 194498,
+          "sha256": "ae15c3dbffdad63c82c0bafb25be40b985dfe2be21b22c7d69c471d143aa4c0a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/npc-bakery.glb",
+          "bytes": 1430228,
+          "sha256": "4ee39298a222d99a637f41d03339bcd79ce5362f39edfc5660b08f867c792d4c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/npc-bikeshop.glb",
+          "bytes": 1430228,
+          "sha256": "c0af60995f2706c8d37580c261f790df2c9fb5c60612e92fd4335de19a257682"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/npc-catcafe.glb",
+          "bytes": 1430228,
+          "sha256": "0565424808f91764cad422717af13d025b685547589f9541052baee2c6fc897e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/npc-grocery.glb",
+          "bytes": 1430228,
+          "sha256": "dee1c552ea63fa731e66cce993a7d46e8ce53617bfc23ce0921500195c54ba72"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/npc-noodles.glb",
+          "bytes": 1430228,
+          "sha256": "f5bc04659587e1ae4a136d349d7de0b2a3eb32183394574b1d0df25d58a61820"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/face-studio-20261120/shared-body.bin",
+          "bytes": 1235752,
+          "sha256": "71985acc71f82dafa0943a7caff55ee225887ec57bb4602136bdbf8479138867"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/game628-k-props/k-market-crate-green-apple-only-v1r1.glb",
+          "bytes": 727500,
+          "sha256": "643357c3a59550fac2fcda680f5320c15c378ab9ba141a151473d5e920737417"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/game628-k-props/k-potted-bush-narrow-fixture-v2r1.glb",
+          "bytes": 185064,
+          "sha256": "554590e691b32c3bf3866a74df57c0c451c6e83df58b4ea9722242a17c1d3c87"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/game628-k-props/k-stool-v2.glb",
+          "bytes": 210900,
+          "sha256": "3a44304f35af9212fd59f549ea75ff9d9174af84b2f13b14740ab582a97a423e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/material-study-20261119/housing-a-bakery.glb",
+          "bytes": 26902948,
+          "sha256": "dbaa9e835c87eac10532a34849ebab6e3f67d45c0875116f31a6864b34c582ef"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/material-study-20261119/housing-a-bikeshop.glb",
+          "bytes": 26911832,
+          "sha256": "a1e293882272343312997a6a01bf3cc6cb030f5e297777852b3f5f3b8c0b2977"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/material-study-20261119/housing-d-noodles.glb",
+          "bytes": 23039152,
+          "sha256": "d8a41f81687d1385be1ee71747756468a8dbc7fe41fe85ee1290fd1b5b5e3af3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/material-study-20261119/housing-e-detail.glb",
+          "bytes": 20726748,
+          "sha256": "d1702f28878bbcb1dbda23ecf02a36093df978f6e5d1bb29f888efef4ea574bc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/material-study-20261119/housing-h-catcafe.glb",
+          "bytes": 28352732,
+          "sha256": "0349f22454e542aed32bf3a20b4a701a1744400082d0d37a8982ff865ae485b8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/custom/aircon.glb",
+          "bytes": 74576,
+          "sha256": "4081a36a0597963cce83123fc55b2637a62f8f2fe5811c74ab50139bc3937b53"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/custom/awning.glb",
+          "bytes": 87128,
+          "sha256": "2729a0ca164761f1309a807075f62acc13669271905ee1dc1d41c696e8420463"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/custom/balcony.glb",
+          "bytes": 83268,
+          "sha256": "ae097e2aed6ee7af2c35ec0c4d671993c4fa0802e8e8c42d0893618efdb11464"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/custom/bicycle.glb",
+          "bytes": 229404,
+          "sha256": "8a9e546f78030c5098bba9c77404b0747f33e66b176664c85545affe73708786"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/custom/broadleaf-tree.glb",
+          "bytes": 44056,
+          "sha256": "3f707faf264f7d4cfcc28b356bf92317ba87eef398c9e6be2a675188b55a34b1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/custom/shop-sign.glb",
+          "bytes": 49716,
+          "sha256": "5159f4e0c2340582ca7dbbadc42a8233e3311c4ba7f1ab9ba7672a0562b0ae3e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/bench.glb",
+          "bytes": 29808,
+          "sha256": "8c9666d2e46f6f11710a5bf62275750c7eb799e2ba4ac2954a19c14de946b5b5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/bread-tray.glb",
+          "bytes": 91484,
+          "sha256": "acc1d55ab98f93cde2664e2440ee3c1fe6e563471854a018c07ea9f00a7e3066"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/chair.glb",
+          "bytes": 62308,
+          "sha256": "edae654668350b7091ca5da62a5a64d4e3ceee3ebb70ae609f6c848415df0648"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/cooking-pot.glb",
+          "bytes": 177196,
+          "sha256": "b40f09daeff504a1f5b772ea6d9a6706bbd011e8f8cbc7d0d6e81a147142c4a9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/fruit-crate.glb",
+          "bytes": 155568,
+          "sha256": "78c2dbaf71e13462b7da7ce34df8897a6a2b9b593f19655d49258d2555deecc6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/housing-a.glb",
+          "bytes": 4392312,
+          "sha256": "e4f56e4c97910c65d8a22b9b0b8245a24802dcb50ead216ef480f8ca0c917451"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/housing-d.glb",
+          "bytes": 4557724,
+          "sha256": "5aca2a78a7fb5154d4b01146eab807f470495f16dbec01623cbce8bc6801b417"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/housing-e.glb",
+          "bytes": 3281564,
+          "sha256": "1992d215a60a05141d1ec5881509c36e88c02c24db32adb0ac55fa3e88b02c1c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/housing-h.glb",
+          "bytes": 5596456,
+          "sha256": "267bc979f5dfe5fbfb28a01d8c8485f8a20d6ce433644be242463352efa5f2e4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/market-crate.glb",
+          "bytes": 130976,
+          "sha256": "9f1a72b9c7f34e652023f5b267fc1c85e74bc29b74c24af919735a775f474bf3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/pavement-base.glb",
+          "bytes": 328672,
+          "sha256": "1af7733fa9b662fb196a64fba1775f899082cd5052489c862dc3480d9d76a36a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/potted-bush.glb",
+          "bytes": 149376,
+          "sha256": "2be54d715825407510413b8bbc9bacc23c29502ce1a3b3a1d19dd193966afee0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/shelf.glb",
+          "bytes": 14808,
+          "sha256": "8fc63a7ed330b3e68d6dad527eb87b5d6f2ad085340965d6a3a815690ca88785"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/neighborhood-v1/k-library/stool.glb",
+          "bytes": 38488,
+          "sha256": "62bd3efaa91acbf977f48b76e284076da0b3e88ef45a3afabb7b93ed52169a18"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/character/shopkeeper-v2.glb",
+          "bytes": 1084348,
+          "sha256": "8b576e90b7d617246b1321ed1a513eab857ba2dae79edc62e6bfa12b9c1c4f18"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/character/traveler-v4.glb",
+          "bytes": 1176124,
+          "sha256": "89848c4f0fa8eff8783b36af445e29a639fe5656c53ee84dae159e7754d55e8f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/background-reference-tintable.glb",
+          "bytes": 42624,
+          "sha256": "67d11099070c1daa4b081657e595634ff96ab375742c10ab4624c79f744f5030"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+          "bytes": 684700,
+          "sha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/cat-floor-idle.glb",
+          "bytes": 39932,
+          "sha256": "1ade7b4ce39fa70416ac2b5f79e527fba0b45c88e1d6e1a3f3157f622e9d35f4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/cat-floor-ik-study.glb",
+          "bytes": 245368,
+          "sha256": "b10fc93ceabf9a86b10d4fb7a647d493f8d813bc4ff5d467a47a4f330c46ed6a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/cat-ginger-cafe-visible.glb",
+          "bytes": 62584,
+          "sha256": "668aa02dafcaa1e5674aa3e8b7a2a85aa1efb8ab577db174a95a0c374f267c24"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/cat-ginger-idle.glb",
+          "bytes": 40056,
+          "sha256": "491591600080d9ae7a594c628b22aa746b0a64b704177611d84aa15203609db4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/cat-sleep-cafe-visible.glb",
+          "bytes": 66972,
+          "sha256": "c162d575be5b84c2e36b43cb13d740a80106df59b9c789e62fd297057f853d10"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/cat-sleep-idle.glb",
+          "bytes": 39820,
+          "sha256": "f147f747f498ef114d5cddb0a78118d93b152e7147ad3c06f2e3d07daaab8b33"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/storefront-details-art.glb",
+          "bytes": 1477712,
+          "sha256": "ab3471a83e5f63afe7282ca81d4ee98bb32a33ea370fe2198b0505eec0bb7e84"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/street-reference-art.glb",
+          "bytes": 23557032,
+          "sha256": "e74d6c009ca6d62aeeb8597e1ce78b6e45003b1c8037fa777f2a1b98ee521e36"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/street-reference-k-stools-grocery-fit.glb",
+          "bytes": 23625232,
+          "sha256": "fa350326ccf88fe84ebc26ed26627e6fc2ce7a053ce8589308c4fc65543c5278"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/street-reference-k-stools.glb",
+          "bytes": 23570432,
+          "sha256": "0754e5a89c9f718354d32e506588dc407109bcf24062b8297dc19ffaa0084eb9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/reference-rebuild-20261120/scene/street-reference-v4.glb",
+          "bytes": 21161340,
+          "sha256": "9830230781952c079e73431b693855d51e6f742a8774ddcd7259890e959d7381"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-eyes-angry.glb",
+          "bytes": 404852,
+          "sha256": "ffe9d3527c95fcb2b811b4e1019381554d6f89d7c95585b429fdbc6d869e36d2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-eyes-calm.glb",
+          "bytes": 404856,
+          "sha256": "f8cdb6e1d58675c0026d3ac687e8d79e1a264f8d1bff94c7e275a1e7a396eb3a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-eyes-joy.glb",
+          "bytes": 386064,
+          "sha256": "9bf0aaf26c885681146aa75af94dc0079a13afefe10c84abb4e6b16c35d2c01b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-eyes-sad.glb",
+          "bytes": 404848,
+          "sha256": "538b3ee6bcf88916f05e75427a20db96f262f4690fd5a6e773655c3d5c737a78"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-eyes-surprise.glb",
+          "bytes": 404852,
+          "sha256": "992acab8a57dc37406d8f7b7b1983975a108bbc1b45cf8ef33cc1b73fa4da547"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-minimal-angry.glb",
+          "bytes": 367172,
+          "sha256": "67f315a41eed2777cbfe80722fa73319828954e5ae88e656115d242c96b09995"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-minimal-calm.glb",
+          "bytes": 367176,
+          "sha256": "e0bfaf18c8861e2c3729935466a1b423f49d8f23d04b4bc4ef0e2626159b11c9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-minimal-joy.glb",
+          "bytes": 367176,
+          "sha256": "62af50960b5dc5b62af6ecd71c0dbd6c81760ffe1196c568da22711f7d20274d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-minimal-sad.glb",
+          "bytes": 367168,
+          "sha256": "29b08e6e4708d01c67d3bd5ccc9a88656e51726f6284b5bd4775f3698b57c4be"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-apricot-minimal-surprise.glb",
+          "bytes": 367172,
+          "sha256": "e8657f65af53727c8deb82b38fe2ec4e791507d9d7e6357a27841efbabf84f7c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-eyes-angry.glb",
+          "bytes": 442632,
+          "sha256": "e60e7b705965c16ede38e94b6f0f1b67bb6268580e977bb00a2c4eeb26fe4fd3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-eyes-calm.glb",
+          "bytes": 442640,
+          "sha256": "93f82b3e43f4573b68aff1f1c5e54572e64728adc0001ff65a170b14fde31b2b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-eyes-joy.glb",
+          "bytes": 423840,
+          "sha256": "e0680ee1777616b6bf660160f5052ee840597f1580a53661fd3350f4f8780859"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-eyes-sad.glb",
+          "bytes": 442632,
+          "sha256": "5431deffedc4146ed788133421bbcf0d7b20e4673b15da05f0502747c291a336"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-eyes-surprise.glb",
+          "bytes": 442632,
+          "sha256": "a9a1b7ba374e40e072813efd18e65d958c0ad87a8b71fac7dbd1b88cff942fd7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-minimal-angry.glb",
+          "bytes": 404936,
+          "sha256": "6f94794de3e76cd64dfe0ec643d00bab5661a87f3ecd82e70e7939f80c5326af"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-minimal-calm.glb",
+          "bytes": 404944,
+          "sha256": "2390a750a4c8cd3e551b500ce291b18cae213aaa04b17ccb33e4c71aac8ab8e9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-minimal-joy.glb",
+          "bytes": 404928,
+          "sha256": "d7cf5d33185741d17c6391440f365b3ff9b3189df549ab50119032fd76a627f2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-minimal-sad.glb",
+          "bytes": 404936,
+          "sha256": "8b6f7bff7ae52f4e06c5454a4bfa600f180651a8ed9b95129194739d1b68d8ed"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-indigo-minimal-surprise.glb",
+          "bytes": 404936,
+          "sha256": "c86353e48fb5fbc05b8c7ae9bba1d48a255fe1d0f0122e29b2897878ffdc85f9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-eyes-angry.glb",
+          "bytes": 442656,
+          "sha256": "898f5ebeb59c7f228ca6f24164b3ce1177c957dbc5b84c3bf9f823e62c6b64cc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-eyes-calm.glb",
+          "bytes": 442656,
+          "sha256": "6159ce01ec8e30a6a4a53cfd4a8c63c94f46257b555c19e5c892c0d4bd8269a4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-eyes-joy.glb",
+          "bytes": 423824,
+          "sha256": "aba3ca054b16d2600f7fc0d193e8285126172d0a95e77c1d507c52a66bdd53cc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-eyes-sad.glb",
+          "bytes": 442656,
+          "sha256": "00ee4db7670774a3ee51d81881561df343cae8ceecd3aea4c65d1d101c2a7941"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-eyes-surprise.glb",
+          "bytes": 442656,
+          "sha256": "5b6e3538bb0038977df8d3a8198794476b1190e2f1362cbddb1f3a434ee1f03c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-minimal-angry.glb",
+          "bytes": 404932,
+          "sha256": "e8a9c2acc84e9af9525ff88b3158678b5a6afe9add7c91e0049440510066ac84"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-minimal-calm.glb",
+          "bytes": 404932,
+          "sha256": "c726b732d853ddbf0103afcbc04d8187fa7d6e50821936fa77d041f49c8bf456"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-minimal-joy.glb",
+          "bytes": 404916,
+          "sha256": "c4b1e5a1fa4c3d892a0a73f4271be1d0953ff6498f935137f22824651cf36623"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-minimal-sad.glb",
+          "bytes": 404932,
+          "sha256": "33af5160ec682a513b16c856992fa51ba9a5e7676c988ea2cf6845a3c55eefb3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/resident-sage-minimal-surprise.glb",
+          "bytes": 404932,
+          "sha256": "92a90aa7966cbd5f709a1218b09e991373774ba2e2ab74c3549713893fcc98d8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/street-pedestrian-1.glb",
+          "bytes": 1430536,
+          "sha256": "01701a898200f543cf5b0cd797a2974a0992bd39ca728da54c5d09d59ceae7fa"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/street-pedestrian-2.glb",
+          "bytes": 1430532,
+          "sha256": "f0a40c557d7a54019d2eb2c0374e23bd8d96c8f825d85747bfa8b3f3865cd68a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/street-pedestrian-3.glb",
+          "bytes": 1430540,
+          "sha256": "8fed7b10656fe45eaa46027ac40f63a7500817509848c9fa89166af7530ed568"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/street-pedestrian-4.glb",
+          "bytes": 1430532,
+          "sha256": "de24e842af94a3b07315746199f5415508195ad570b9f07e9de9e7a20136508a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/traveler-martial-preview.glb",
+          "bytes": 2318488,
+          "sha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/traveler-martial-preview.glb.run.json",
+          "bytes": 534,
+          "sha256": "0da3093ab0c1c3712ddc587959b49c3a142b16c424f3ac9bcdfa3365fa26f880"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/traveler-martial-title-faces.glb",
+          "bytes": 2592080,
+          "sha256": "d3e094729ca829f6f905756d49713f5183bd3b2e87315e00ad48772d8a218e4a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/traveler-martial-title-faces.glb.run.json",
+          "bytes": 534,
+          "sha256": "2cab672293403518134b0d2aa0349d0960068ece64aeb9ecb6f9c833c8a0df18"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/art/street-performers/traveler-performances.glb",
+          "bytes": 2084340,
+          "sha256": "66e10c9603a2ce98c199e33648d8b05d53df36bc88f788029019c46db7f5269f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/assets/cannon-es-ChFB__rJ.js",
+          "bytes": 125047,
+          "sha256": "fdf7f60790cb9ba57eccaeab9881ff28cc76410148d9f810777c8a5f1c28da09"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/assets/index-BDHbC1ei.js",
+          "bytes": 2109128,
+          "sha256": "b1ec3e4b05b328f450c53a64e3b3b85291621c79cbb6d162f662293627aa5881"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/assets/jolt-physics.wasm-compat-W79szVDI.js",
+          "bytes": 3565941,
+          "sha256": "a5764202cc6478b8886cecaf00f81fb525711e5269eb33915e2077c1577633cf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/assets/physics-Cgx2UM6Y.js",
+          "bytes": 7410,
+          "sha256": "ba9f378f21349c10d10cda2f67d4a79f76408af308edfe176647072750d6061c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/entry-assets/index-DdrovAWd.js",
+          "bytes": 768975,
+          "sha256": "1e3b5ff9a24baf7079308a79c05aac670206d57f2e6a83f7ca53895055039237"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/entry-assets/index-U2Fbveb7.css",
+          "bytes": 2628,
+          "sha256": "6373e99cc9d3047154e27120e6993f5e7e4500634cfb1214186fabb2cb92bd29"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/entry-flow/alternate.json",
+          "bytes": 28058,
+          "sha256": "ea67b6bf12253fe618807e33932926c21e651aef66f85c1316b28b71d9d684e7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/entry-flow/button-brick.svg",
+          "bytes": 656,
+          "sha256": "9303600cfecd9b0c8b14c112cf8c8ed2714ec604c2bf5bd0b0a8122195ff5c3f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/entry-flow/default.json",
+          "bytes": 28033,
+          "sha256": "683ac84a9d54a38de400b5fe2bb26ee3b988b5190f3ae4457107d2542c89f1cc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/entry-flow/layout.json",
+          "bytes": 8354,
+          "sha256": "036cad5ff73319d5ece759023bc894546b0c90c78793209790897ebcea224581"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/entry-flow/workshop-paper.svg",
+          "bytes": 875,
+          "sha256": "cf54f9ae153dd2f7b3cf523a8c861d95eb8ca038b04437a4dd5747bf46be0468"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/index.html",
+          "bytes": 587,
+          "sha256": "05d1825ee1fc4383da19c76ca68b2013219225c8c78c9632850ae07785395c5f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/art-overview.json",
+          "bytes": 66078,
+          "sha256": "dfa73d9c9ffcb2cbc8937541ff52952ee6d266364b4bdaf2f8a8c271e89e02bd"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/art-parts.json",
+          "bytes": 25654,
+          "sha256": "e4b9712e7c7ee10cfe143dd01c50b7cc37d1a0056fde9da20ecef42676121eb7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/art-street.json",
+          "bytes": 66163,
+          "sha256": "2c74ef5f4c888cd9cf27efc5b5745e739d1ccc915194ddce43d16f0d99e110bb"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/cat-ik-comparison.json",
+          "bytes": 5219,
+          "sha256": "33a7c280801c8bff6540871fc6ce948c1d1eae2057bd4b460e38bc41ecdfb4cb"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/crowd-navigation.json",
+          "bytes": 2650645,
+          "sha256": "295976f4742633dfcccaecc2b1dbfd3a028e4ec56993ed247b72cb776f829967"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/crowd-street.json",
+          "bytes": 1884521,
+          "sha256": "3e8fea78fa89547721cc026e436a32813ab62b819b55528717379e6c77d13ed0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/face-gallery.json",
+          "bytes": 7335,
+          "sha256": "d5b55022bad4378c2536852cfc4aeb0cfc93419a2f3f6b4f45aa5c1939e0b4e3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/face-studio-alternate.json",
+          "bytes": 195238,
+          "sha256": "0fe3c54f8eb19a353a56adf159ec28ebda97ca368f35190ff5a85750f8599eda"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/face-studio.json",
+          "bytes": 195237,
+          "sha256": "723eae054ab8df4f1bb155a1cd64fcfac6f8a6f413a4ee974e4ff9254eb90695"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-close-detail-day.json",
+          "bytes": 16233,
+          "sha256": "a618317bed55c867e667360493f1a5a4e57ba29bb48f51dc9a991a8ddfbf1c90"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-close-detail-evening.json",
+          "bytes": 16273,
+          "sha256": "8ecec893b69a1c671aecb6dc68a5831cf56d65f49583aabd81f77836861ae94a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-close-original-day.json",
+          "bytes": 16222,
+          "sha256": "990714a74d36ecd3c3f3c783f96abbc6f1d16905aaea223201739a06e7b6b529"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-close-original-evening.json",
+          "bytes": 16262,
+          "sha256": "4fc5accfc6dda3070081d11abbdb1c8b19704b23d1f713818e0dfb77605fd36e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-detail-day.json",
+          "bytes": 16199,
+          "sha256": "5694e3c2fb214e6ea4378260e7c1e5bcb2e6bec1b13381c5bf67289df44ec6f5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-detail-evening.json",
+          "bytes": 16239,
+          "sha256": "24fb4de0ee572505e47c8faf4cfc62212c0622d24d521ce98f384b52157852ee"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-original-day.json",
+          "bytes": 16188,
+          "sha256": "46b3defbbf47fa539f57a6009daf60c1995ca84bb6f1c6612c0f0b8a527b59e7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-original-evening.json",
+          "bytes": 16228,
+          "sha256": "10da7a86bf8667d07a6060f271aeddbed423e4e835aec603b3736aa424f22e41"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/material-street.json",
+          "bytes": 66445,
+          "sha256": "ba7a4e57e5f6838e4617d612cd7e2fa19e16aa214116b685a682020a3cfb9e7c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/people.json",
+          "bytes": 31826,
+          "sha256": "5f716ec446899609ec2130e5ee473fd9506a1417ea67585ec8f60e29f50195f4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/reference-characters.json",
+          "bytes": 13092,
+          "sha256": "d82daff54d9e9a563e737e55bc69e3f958ecb423813dabff097bd2f39f47725a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/reference-lighting.json",
+          "bytes": 1215871,
+          "sha256": "5b567849f8a73921630b78c9530f1e34da7a0bbfac2f207c9ad99dc07328110f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/reference-street.json",
+          "bytes": 1219957,
+          "sha256": "7b905c8f847800b7d3a55427a0f730a425c7a28ed171d121e40bb0935c508ebf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/reference-walk.json",
+          "bytes": 1220041,
+          "sha256": "33f4cc43ba843ddb9671172da5b440bfbdedf1980583ad1f66b28d6502941d55"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/street-2-east.json",
+          "bytes": 69568,
+          "sha256": "a3c6dad6dcc42290ae383d7b14dbd3115704493534ec090c4680731f12512c2c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/street-2-west.json",
+          "bytes": 69576,
+          "sha256": "4aedc7d25c264f7efa742bdad85bc191e584f0d63e29c70e497b1e1d5dfd7d3f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/street-3-east.json",
+          "bytes": 65317,
+          "sha256": "72debc2c50f947046f3c8f6e89857666c966186bf57291cfd844d5cd539ad4d1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/street-3-west.json",
+          "bytes": 65325,
+          "sha256": "a209272b011acc9a267a26936dd46b675511e6b33dfd88c395d259bbedae6874"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/streets-east.json",
+          "bytes": 65281,
+          "sha256": "cf5c7b94902917e1d5a7df447362b5886a8e46475eff0ed58d1410c5a581c674"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/streets-west.json",
+          "bytes": 65289,
+          "sha256": "80b7826cf00296fe60c3fd69d77dc5d0ac45a76b717813b551cd5c672db95951"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/scenes/streets.json",
+          "bytes": 32199,
+          "sha256": "fc569a16ab51077f48adccf2a662591ed3254042ed5ffb19a7a9513d1792504e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/weather-cases/alternate/scenes/crowd-street.json",
+          "bytes": 1884529,
+          "sha256": "ddb3763e2b2b884a1bc678b1bf5829b928005d48ab3c97ca89d2ff4d84019512"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/weather-cases/index.json",
+          "bytes": 97,
+          "sha256": "896ff6ae661f7649fd0e2a5277a07ecfc4344ecd1b5514e380aedf2c7e7c7ebf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/wutong-evening.jpg",
+          "bytes": 136540,
+          "sha256": "60ccc4b6414d1cc35c9e5943c95e67f090c030ad41b21a51155dea0f16a8cf1a"
+        }
+      ]
+    },
+    "ride": {
+      "purpose": "经标题启动的车道骑行候选",
+      "files": [
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/bicycle.glb",
+          "bytes": 229404,
+          "sha256": "8a9e546f78030c5098bba9c77404b0747f33e66b176664c85545affe73708786"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/blocks/block-center.json",
+          "bytes": 495,
+          "sha256": "6c4a97bfdd0390ee1d3fb4e64e2ff4df1ebcdcdc889ab9f54b6b5e4c4fc76b6a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/blocks/block-east-1.json",
+          "bytes": 501,
+          "sha256": "dd2b601a5b68a2d35a9682426bca029d3764ba2f47021ff655e6c4d112a426ba"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/blocks/block-east-2.json",
+          "bytes": 501,
+          "sha256": "640f337507096c695b7607ada710361518cb0f870a4efb6b8cbdaa7b595f01a5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/blocks/block-west-1.json",
+          "bytes": 507,
+          "sha256": "c9af4cb60470f7a886859ec7855c2f5dc3ffad20659d37ad6aff954907c9eb85"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/blocks/block-west-2.json",
+          "bytes": 507,
+          "sha256": "b2cb7f0bd01caa0e248d4e761ba810af3a9e2a4ec1fa4ea5b9888b0401e609d7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/build/assets/cannon-es-ChFB__rJ.js",
+          "bytes": 125047,
+          "sha256": "fdf7f60790cb9ba57eccaeab9881ff28cc76410148d9f810777c8a5f1c28da09"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/build/assets/index-GI4HdS3T.js",
+          "bytes": 2154259,
+          "sha256": "b1b1cd2a2c158ce1a284fe0fb75fa0a5806dadaddb4752d2f7c04b18f7c9ff1f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/build/assets/jolt-physics.wasm-compat-ByJk1T2J.js",
+          "bytes": 3565941,
+          "sha256": "1cf108c4bb9dae207317e5a9501ce55c95d2b0e46b46948551f6d4eb8b254b64"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/build/assets/physics-f2ct4m3s.js",
+          "bytes": 7410,
+          "sha256": "28acb7535437675225f7c276fcf5a8c73539f4f7474fce5dd68bb97ad0c30f4f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/build/index.html",
+          "bytes": 439,
+          "sha256": "33d2522117d89c16c53ca1c79d5df72d95137d5a93c2a61d18f65962382a6ae1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/crowd/art/pedestrian-life/resident-01.glb",
+          "bytes": 1709508,
+          "sha256": "6d8e138eb4a3378a8a938b4e16773fd3a68f5bcfecb757b394a715a0d40c8007"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/crowd/art/pedestrian-life/resident-02.glb",
+          "bytes": 1852252,
+          "sha256": "c2e69217cc22a04f7c25261004908758eca95672216dadcc6da3febcd1d45077"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/crowd/art/pedestrian-life/resident-03.glb",
+          "bytes": 1852256,
+          "sha256": "7eb97db82cf650079d40d2d4142f63dbf8f1804f0b80d0665b6640fabddc40ce"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/crowd/art/pedestrian-life/resident-04.glb",
+          "bytes": 1771996,
+          "sha256": "5943dcf569267070f48f25fa64de2147f06bf260dcc02d5bc73caa36113d763d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/crowd/scenes/crowd-navigation.json",
+          "bytes": 917652,
+          "sha256": "5e8a05a4c9e79233c891e6154c71df2827d76472e00332d8b4c521d2372039a7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/crowd/scenes/crowd-street.json",
+          "bytes": 682336,
+          "sha256": "4fb062106a8f44d7ac4b554330ac4c6d325c16221a18a48eac591232b1d1b357"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/crowd-street.json",
+          "bytes": 694410,
+          "sha256": "70e4d22a1b0f464c1b715dfc2c1f6d0f842ab31527a79c48cc9e82555f34a91b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/facade-0.svg",
+          "bytes": 1453,
+          "sha256": "364bb61786d4f555177dd99f86811c604ae0596656b9e3f632da4b94831fbfbf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/facade-1.svg",
+          "bytes": 1442,
+          "sha256": "e71c7828e2f6e51abc9ffab1cdb7c44af8303aef2391722adefe476e071b778a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/facade-2.svg",
+          "bytes": 1446,
+          "sha256": "445995ca2b9b88e4c7b03d82049004d8b6dd20afa686a173c1c6e988beb95d57"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/facade-3.svg",
+          "bytes": 1452,
+          "sha256": "6a24fdbfbed6c0e994f6254a9930589c63449dac032203c11cd7a4b9dea618bc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/facade-4.svg",
+          "bytes": 1447,
+          "sha256": "f265fe4646d794a237d081f12e2deb6086348f86006631b45a7dcc5225a5dca6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0000.gltf",
+          "bytes": 194498,
+          "sha256": "445604581a0cf4195e069ed3947a6c08839b7bd171f7118b9bbfdbfb744e5ba1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0001.gltf",
+          "bytes": 194498,
+          "sha256": "5585b12180de01ef4bf11ba6cb4c2d625d98b273be1b29fc9872a7fa37649eb3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0002.gltf",
+          "bytes": 194498,
+          "sha256": "8ea55cb5dc15522d2693e26993fdaf837183312176ceed91077a8f083b60ff03"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0010.gltf",
+          "bytes": 194498,
+          "sha256": "4b3e1ad47872e471edb11af9c2bd31c7879db8ffb0952aeabb798a2123fb49ac"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0011.gltf",
+          "bytes": 194498,
+          "sha256": "757a56fba72e301567a4d111555484cc80b0406433639617de12a1e346f608fe"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0012.gltf",
+          "bytes": 194498,
+          "sha256": "22f5e539bc3c8af9b6baad8bd1425796f893664809c164442369cd1c5618acd5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0020.gltf",
+          "bytes": 194498,
+          "sha256": "dfd46195df15628d9aa821efc6bc31ffbbf2b7d244009888fe6c67425b63449c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0021.gltf",
+          "bytes": 194498,
+          "sha256": "ab35e51816c4ce6f235613326d2dfc6dea4db4054d5dba35debf66dcdc26d4e1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0022.gltf",
+          "bytes": 194498,
+          "sha256": "87265c6c848926fc738e3dfc8e4c47f62946c2fb233df589bd35af91e678c743"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0100.gltf",
+          "bytes": 194498,
+          "sha256": "c69a4aa32827c7eb277acb35dfe38e805711b7502b52ff9fc0b24242ca0b0978"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0101.gltf",
+          "bytes": 194498,
+          "sha256": "fff678ea14483ffc23a923080ac90b186ecc0e6abc5b0001c9e4bbee821bec42"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0102.gltf",
+          "bytes": 194498,
+          "sha256": "876bb63708f0b024974215f90de25cd4907ff23537be51ac95c6ba53fac1c52e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0110.gltf",
+          "bytes": 194498,
+          "sha256": "66710d41fda2916cb8904c2a9465807b1f24783693d4e7bf4413fd59db46a34b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0111.gltf",
+          "bytes": 194498,
+          "sha256": "4a90233627d83a7a0ac1dcc9a94c6a5ef14191697fbcfcae063ddb5ad8887706"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0112.gltf",
+          "bytes": 194498,
+          "sha256": "9872c8e25a388fdc811ecc7c7af2b1029c3a0076f1d49f04145ae8095c4fe208"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0120.gltf",
+          "bytes": 194498,
+          "sha256": "eac1acaf738086e90d8fef74405b46a6fec8a3bcc3ee02500a471e529c091058"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0121.gltf",
+          "bytes": 194498,
+          "sha256": "2d48ae774d944787fcd085fbad4416844a2a2559e03fe8b448d47b11cdd7cf63"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0122.gltf",
+          "bytes": 194498,
+          "sha256": "43cc89958ea26d81a7b6f6691f0fadb62f1e599c07d4b9bc13128bb66e119d52"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0200.gltf",
+          "bytes": 194498,
+          "sha256": "03841503db91d1a1e44e9b11de71d3ae6b2a505f6758a745dfe3e166d7e15264"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0201.gltf",
+          "bytes": 194498,
+          "sha256": "98aea693bec4225debaf7986e64f855eb2f7151b4af746a21bbad5034a703d3c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0202.gltf",
+          "bytes": 194498,
+          "sha256": "f26b5df6a7c7ce199bcb082c3d6f476057dd37441e09380b739d3c9c256f3bf9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0210.gltf",
+          "bytes": 194498,
+          "sha256": "ecd0d5a77553a4c96fe56549438761315d00639b6238f3f63913c4da0339bb34"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0211.gltf",
+          "bytes": 194498,
+          "sha256": "75dabf3cad8cd5662b488e90b1e66f7285d4b3768a480cb1fee06f413c1341d3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0212.gltf",
+          "bytes": 194498,
+          "sha256": "cf302fab45ebe6eed7275c8eacab0c87abbe7559375a27b81cfb060b8429669a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0220.gltf",
+          "bytes": 194498,
+          "sha256": "caa7b2d5ece014e10be03361a41a7f9941347a756887e21c2258c89fbf69c66a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0221.gltf",
+          "bytes": 194498,
+          "sha256": "9a792f225ab4d6411b6fff9de787dfe5288956397e949af27d12c03806f25312"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-0222.gltf",
+          "bytes": 194498,
+          "sha256": "e11256973fc192c301cdb75228419f017d50c9b233e6a7f0f845baa9331a10ae"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1000.gltf",
+          "bytes": 194498,
+          "sha256": "0fb732026d04749369310d00884232de57cafba76c1ecf3f017caaba2f8afbbe"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1001.gltf",
+          "bytes": 194498,
+          "sha256": "0dd3c068e7b04c6c2d83e5d90aa8e62e521dc4463cf24b14a266a46d307de7ea"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1002.gltf",
+          "bytes": 194498,
+          "sha256": "0301acf2f8d7a4644cf58d3d150a7dc1d1498b0003ce6947ba70149343f78e90"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1010.gltf",
+          "bytes": 194498,
+          "sha256": "8ddae77ab66b909edf6418b26fe28eaa59750993bdd7ec9f67544afb5a8d37a9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1011.gltf",
+          "bytes": 194498,
+          "sha256": "bd0b94c540e934f2aed9a1a0497b0131c50baebc98ddfb7c0a77d235743bc0f9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1012.gltf",
+          "bytes": 194498,
+          "sha256": "f4729adddd35f5803a7ea024b63b70cc9a3f8360d80c35a0b72c68a24abff788"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1020.gltf",
+          "bytes": 194498,
+          "sha256": "f2416d9c35f42f2766d2827892bf10b607cfbc8dd153428816ee2fa6ac480060"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1021.gltf",
+          "bytes": 194498,
+          "sha256": "11fef9e6fb66d6cb9305b2c5ed6e1cb156e07029f9942c9984e36fd058fe8baf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1022.gltf",
+          "bytes": 194498,
+          "sha256": "6ef36262990293ad6460901a97bceb4dc1cdee61b4e1f15ee94951574bed3d76"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1100.gltf",
+          "bytes": 194498,
+          "sha256": "4fd477d62a2df34c2be84345c3a64fc39d0278cc5ecfc853578df29d20d4f436"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1101.gltf",
+          "bytes": 194498,
+          "sha256": "3d3e95793fa18b6cbdc06883cf1efd723d9073c6ae364dca6a6317cf8e6c24f7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1102.gltf",
+          "bytes": 194498,
+          "sha256": "203ca70014fc8fb2bc6c1501b79a07846600cc5ddadb1020a5bfefcd971543ba"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1110.gltf",
+          "bytes": 194498,
+          "sha256": "8626a7264b078b0fd3de151e12d166c61c609fec8c38f1f5740b01ce3302c9f1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1111.gltf",
+          "bytes": 194498,
+          "sha256": "ee93c85c2433bdd2c65d89e9ed3721d016a170015e70a9abe36fa65cc509b809"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1112.gltf",
+          "bytes": 194498,
+          "sha256": "15e0e966025cbbe818acd3ba4e8049a3ea8a2cd260ef91c38876428103b49f1a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1120.gltf",
+          "bytes": 194498,
+          "sha256": "7acceadc34518945c09bb5831f81d51c1901166c1f4b074ce2ed4273db3ffb60"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1121.gltf",
+          "bytes": 194498,
+          "sha256": "f6482628a9b931d172967d867ca0ea6e76a2f6a5b05cddd3f5e605a8d7d5475a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1122.gltf",
+          "bytes": 194498,
+          "sha256": "951dff495e7f8b1cd2a071afa25431cf026fb0b64eb77e303d45743abac130a5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1200.gltf",
+          "bytes": 194498,
+          "sha256": "7ec29e19019dc4d2853f24605d2ea34d657876af0ddc4c24da6603a722cda13c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1201.gltf",
+          "bytes": 194498,
+          "sha256": "76a42e84214c23ba94b6b3a499b88e17f71160759192bc2b2f0138f0e96aef39"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1202.gltf",
+          "bytes": 194498,
+          "sha256": "2d3b81bc25c350f04b1523b85c4b6d42e461c8451deb4e98d2869fb4b46d1c12"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1210.gltf",
+          "bytes": 194498,
+          "sha256": "140338f96d260bc4eeb5ecfecdc42a46866494a7a6e250a9a9e2ea0b5becb760"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1211.gltf",
+          "bytes": 194498,
+          "sha256": "3b5bfb87e8b6cac03450a1a62dc0e73f96f4130cc5fe60f0c30477adf2b42c04"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1212.gltf",
+          "bytes": 194498,
+          "sha256": "50b87b8d3fe2745a228317eed90db4140538fdfafd74990b808e7b4a87d16d2f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1220.gltf",
+          "bytes": 194498,
+          "sha256": "f0a8ace64c8982553a1b5b8d15900f75837352d9a2685b097ac549d413d1da18"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1221.gltf",
+          "bytes": 194498,
+          "sha256": "ba027bb00604e155a07711350746d72bc6e074fce2844a14a83cbaa6cd93dc5a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-1222.gltf",
+          "bytes": 194498,
+          "sha256": "92a4eb882671e4882320acbac3e4600fc4d221a0327424b62a8a3dc51e607a7a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2000.gltf",
+          "bytes": 194498,
+          "sha256": "57117308208d1a3a40ab30e4d04a6e73726b972725a8270bc8cee742d49d8cf4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2001.gltf",
+          "bytes": 194498,
+          "sha256": "2b940a269e4a8a8afabbd29b378837c3593b93db6b22624b242dc05246ebf8b2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2002.gltf",
+          "bytes": 194498,
+          "sha256": "fca55b3f4b9542cc965605d3ffb5b55df79fa1b7858b3374d44c82ec60607e5c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2010.gltf",
+          "bytes": 194498,
+          "sha256": "914d209bc57bbd09e5d5ede38595d001d11fad7858d0e7cfc49225677ebf786a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2011.gltf",
+          "bytes": 194498,
+          "sha256": "3f76f5ac63db09b853e01e5b898791d8553e378379e9832ff1282de2017bac8d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2012.gltf",
+          "bytes": 194498,
+          "sha256": "c909333baf06b101db5ee6b0e36223045b7e19b0dc37c44300eabba48a4e5fc1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2020.gltf",
+          "bytes": 194498,
+          "sha256": "c470eca96471eb850cf96f93cc2182e30689ed01891868a07f7ab51f568e67cd"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2021.gltf",
+          "bytes": 194498,
+          "sha256": "d6b5526d54dea275be9d7a28a5af64918795ab20b13e6535bb4014c859b9df16"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2022.gltf",
+          "bytes": 194498,
+          "sha256": "6cb85ab1472393bf1a303cb20a9df903f0c8c5e5328694b4ac9ef05c7b80283c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2100.gltf",
+          "bytes": 194498,
+          "sha256": "e57be1218256538133a02e41b72b0fa784c62ba135166195839e0a3c43dec09b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2101.gltf",
+          "bytes": 194498,
+          "sha256": "c64538cb2a00d9f455959239d75ca0ef2ada28546e532b620900b7e1585c9860"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2102.gltf",
+          "bytes": 194498,
+          "sha256": "5c37f2c17f30f49eeaae4ace955d8c7061e2daaeb49a712765bcccac2bc3705e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2110.gltf",
+          "bytes": 194498,
+          "sha256": "54c77027cd7adaa2ce2bc8273102f0c54af9322f23fe5ee45ffc713da5bf77f4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2111.gltf",
+          "bytes": 194498,
+          "sha256": "8803467229503d9c167ddb034c8bdc18cce570da36b7b7151a193960fb7ba397"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2112.gltf",
+          "bytes": 194498,
+          "sha256": "1a72b91269d731d9a011770f75de49577dd130d5f58eff39cc834d6d0a23a4d5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2120.gltf",
+          "bytes": 194498,
+          "sha256": "7818b9f74ea318697ab0f678848bfebe0693134f36cfc0421dc7036bd6872fd4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2121.gltf",
+          "bytes": 194498,
+          "sha256": "dfe93481dedd89b0725132cfa5609f02bcf781d21f35d684815d3c115bbf1d26"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2122.gltf",
+          "bytes": 194498,
+          "sha256": "5c35d9385997ebf67040a17b256e1acfa827fef3713c29cc8f1c1b7ba52a0a0d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2200.gltf",
+          "bytes": 194498,
+          "sha256": "9e2feda985a71f166a7233287f5337ed1c2906ac374b954f705dd5c4cb6beff0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2201.gltf",
+          "bytes": 194498,
+          "sha256": "ace47b90ee4aec69a037039110997e171dfe0067538012151cb08f94fd2e6210"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2202.gltf",
+          "bytes": 194498,
+          "sha256": "770d9e2adc4c401dea09e79b680cce1e84224a9f68fc3dbb06abe46646837ff8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2210.gltf",
+          "bytes": 194498,
+          "sha256": "a5a93777b570fb874a0b85d02518d04aeae726314ce41a7b1f6f20b601fe394e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2211.gltf",
+          "bytes": 194498,
+          "sha256": "1bc29cc33d676acb998b7695600792e4462415a9af887772b455cf782b05a578"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2212.gltf",
+          "bytes": 194498,
+          "sha256": "03fe94917612eb63862b508569188428f6c5010e949cd946e493ac533cbfdb29"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2220.gltf",
+          "bytes": 194498,
+          "sha256": "6fde8bcd70f1d79c8048e8fee1c0e7cd09914a573501eccb05dc22993b04567e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2221.gltf",
+          "bytes": 194498,
+          "sha256": "6229f5e2bc07b76c3d53f8d36cbf1cda8923f96597969b38bcb697dafe56fa01"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/face-2222.gltf",
+          "bytes": 194498,
+          "sha256": "ae15c3dbffdad63c82c0bafb25be40b985dfe2be21b22c7d69c471d143aa4c0a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/npc-bakery.glb",
+          "bytes": 1430228,
+          "sha256": "4ee39298a222d99a637f41d03339bcd79ce5362f39edfc5660b08f867c792d4c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/npc-bikeshop.glb",
+          "bytes": 1430228,
+          "sha256": "c0af60995f2706c8d37580c261f790df2c9fb5c60612e92fd4335de19a257682"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/npc-catcafe.glb",
+          "bytes": 1430228,
+          "sha256": "0565424808f91764cad422717af13d025b685547589f9541052baee2c6fc897e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/npc-grocery.glb",
+          "bytes": 1430228,
+          "sha256": "dee1c552ea63fa731e66cce993a7d46e8ce53617bfc23ce0921500195c54ba72"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/npc-noodles.glb",
+          "bytes": 1430228,
+          "sha256": "f5bc04659587e1ae4a136d349d7de0b2a3eb32183394574b1d0df25d58a61820"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/face-studio-20261120/shared-body.bin",
+          "bytes": 1235752,
+          "sha256": "71985acc71f82dafa0943a7caff55ee225887ec57bb4602136bdbf8479138867"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/material-study-20261119/housing-a-bakery.glb",
+          "bytes": 26902948,
+          "sha256": "dbaa9e835c87eac10532a34849ebab6e3f67d45c0875116f31a6864b34c582ef"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/material-study-20261119/housing-a-bikeshop.glb",
+          "bytes": 26911832,
+          "sha256": "a1e293882272343312997a6a01bf3cc6cb030f5e297777852b3f5f3b8c0b2977"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/material-study-20261119/housing-d-noodles.glb",
+          "bytes": 23039152,
+          "sha256": "d8a41f81687d1385be1ee71747756468a8dbc7fe41fe85ee1290fd1b5b5e3af3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/material-study-20261119/housing-e-detail.glb",
+          "bytes": 20726748,
+          "sha256": "d1702f28878bbcb1dbda23ecf02a36093df978f6e5d1bb29f888efef4ea574bc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/material-study-20261119/housing-h-catcafe.glb",
+          "bytes": 28352732,
+          "sha256": "0349f22454e542aed32bf3a20b4a701a1744400082d0d37a8982ff865ae485b8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/custom/aircon.glb",
+          "bytes": 74576,
+          "sha256": "4081a36a0597963cce83123fc55b2637a62f8f2fe5811c74ab50139bc3937b53"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/custom/awning.glb",
+          "bytes": 87128,
+          "sha256": "2729a0ca164761f1309a807075f62acc13669271905ee1dc1d41c696e8420463"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/custom/balcony.glb",
+          "bytes": 83268,
+          "sha256": "ae097e2aed6ee7af2c35ec0c4d671993c4fa0802e8e8c42d0893618efdb11464"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/custom/bicycle.glb",
+          "bytes": 229404,
+          "sha256": "8a9e546f78030c5098bba9c77404b0747f33e66b176664c85545affe73708786"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/custom/broadleaf-tree.glb",
+          "bytes": 44056,
+          "sha256": "3f707faf264f7d4cfcc28b356bf92317ba87eef398c9e6be2a675188b55a34b1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/custom/shop-sign.glb",
+          "bytes": 49716,
+          "sha256": "5159f4e0c2340582ca7dbbadc42a8233e3311c4ba7f1ab9ba7672a0562b0ae3e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/bench.glb",
+          "bytes": 29808,
+          "sha256": "8c9666d2e46f6f11710a5bf62275750c7eb799e2ba4ac2954a19c14de946b5b5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/bread-tray.glb",
+          "bytes": 91484,
+          "sha256": "acc1d55ab98f93cde2664e2440ee3c1fe6e563471854a018c07ea9f00a7e3066"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/chair.glb",
+          "bytes": 62308,
+          "sha256": "edae654668350b7091ca5da62a5a64d4e3ceee3ebb70ae609f6c848415df0648"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/cooking-pot.glb",
+          "bytes": 177196,
+          "sha256": "b40f09daeff504a1f5b772ea6d9a6706bbd011e8f8cbc7d0d6e81a147142c4a9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/fruit-crate.glb",
+          "bytes": 155568,
+          "sha256": "78c2dbaf71e13462b7da7ce34df8897a6a2b9b593f19655d49258d2555deecc6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/housing-a.glb",
+          "bytes": 4392312,
+          "sha256": "e4f56e4c97910c65d8a22b9b0b8245a24802dcb50ead216ef480f8ca0c917451"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/housing-d.glb",
+          "bytes": 4557724,
+          "sha256": "5aca2a78a7fb5154d4b01146eab807f470495f16dbec01623cbce8bc6801b417"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/housing-e.glb",
+          "bytes": 3281564,
+          "sha256": "1992d215a60a05141d1ec5881509c36e88c02c24db32adb0ac55fa3e88b02c1c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/housing-h.glb",
+          "bytes": 5596456,
+          "sha256": "267bc979f5dfe5fbfb28a01d8c8485f8a20d6ce433644be242463352efa5f2e4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/market-crate.glb",
+          "bytes": 130976,
+          "sha256": "9f1a72b9c7f34e652023f5b267fc1c85e74bc29b74c24af919735a775f474bf3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/pavement-base.glb",
+          "bytes": 328672,
+          "sha256": "1af7733fa9b662fb196a64fba1775f899082cd5052489c862dc3480d9d76a36a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/potted-bush.glb",
+          "bytes": 149376,
+          "sha256": "2be54d715825407510413b8bbc9bacc23c29502ce1a3b3a1d19dd193966afee0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/shelf.glb",
+          "bytes": 14808,
+          "sha256": "8fc63a7ed330b3e68d6dad527eb87b5d6f2ad085340965d6a3a815690ca88785"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/neighborhood-v1/k-library/stool.glb",
+          "bytes": 38488,
+          "sha256": "62bd3efaa91acbf977f48b76e284076da0b3e88ef45a3afabb7b93ed52169a18"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/character/shopkeeper-v2.glb",
+          "bytes": 1084348,
+          "sha256": "8b576e90b7d617246b1321ed1a513eab857ba2dae79edc62e6bfa12b9c1c4f18"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/character/traveler-v4.glb",
+          "bytes": 1176124,
+          "sha256": "89848c4f0fa8eff8783b36af445e29a639fe5656c53ee84dae159e7754d55e8f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/background-reference-tintable.glb",
+          "bytes": 42624,
+          "sha256": "67d11099070c1daa4b081657e595634ff96ab375742c10ab4624c79f744f5030"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+          "bytes": 684700,
+          "sha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/cat-floor-idle.glb",
+          "bytes": 39932,
+          "sha256": "1ade7b4ce39fa70416ac2b5f79e527fba0b45c88e1d6e1a3f3157f622e9d35f4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/cat-floor-ik-study.glb",
+          "bytes": 245368,
+          "sha256": "b10fc93ceabf9a86b10d4fb7a647d493f8d813bc4ff5d467a47a4f330c46ed6a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/cat-ginger-cafe-visible.glb",
+          "bytes": 62584,
+          "sha256": "668aa02dafcaa1e5674aa3e8b7a2a85aa1efb8ab577db174a95a0c374f267c24"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/cat-ginger-idle.glb",
+          "bytes": 40056,
+          "sha256": "491591600080d9ae7a594c628b22aa746b0a64b704177611d84aa15203609db4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/cat-sleep-cafe-visible.glb",
+          "bytes": 66972,
+          "sha256": "c162d575be5b84c2e36b43cb13d740a80106df59b9c789e62fd297057f853d10"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/cat-sleep-idle.glb",
+          "bytes": 39820,
+          "sha256": "f147f747f498ef114d5cddb0a78118d93b152e7147ad3c06f2e3d07daaab8b33"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/reference-rebuild-20261120/scene/street-reference-v4.glb",
+          "bytes": 21161340,
+          "sha256": "9830230781952c079e73431b693855d51e6f742a8774ddcd7259890e959d7381"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-eyes-angry.glb",
+          "bytes": 404852,
+          "sha256": "ffe9d3527c95fcb2b811b4e1019381554d6f89d7c95585b429fdbc6d869e36d2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-eyes-calm.glb",
+          "bytes": 404856,
+          "sha256": "f8cdb6e1d58675c0026d3ac687e8d79e1a264f8d1bff94c7e275a1e7a396eb3a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-eyes-joy.glb",
+          "bytes": 386064,
+          "sha256": "9bf0aaf26c885681146aa75af94dc0079a13afefe10c84abb4e6b16c35d2c01b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-eyes-sad.glb",
+          "bytes": 404848,
+          "sha256": "538b3ee6bcf88916f05e75427a20db96f262f4690fd5a6e773655c3d5c737a78"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-eyes-surprise.glb",
+          "bytes": 404852,
+          "sha256": "992acab8a57dc37406d8f7b7b1983975a108bbc1b45cf8ef33cc1b73fa4da547"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-minimal-angry.glb",
+          "bytes": 367172,
+          "sha256": "67f315a41eed2777cbfe80722fa73319828954e5ae88e656115d242c96b09995"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-minimal-calm.glb",
+          "bytes": 367176,
+          "sha256": "e0bfaf18c8861e2c3729935466a1b423f49d8f23d04b4bc4ef0e2626159b11c9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-minimal-joy.glb",
+          "bytes": 367176,
+          "sha256": "62af50960b5dc5b62af6ecd71c0dbd6c81760ffe1196c568da22711f7d20274d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-minimal-sad.glb",
+          "bytes": 367168,
+          "sha256": "29b08e6e4708d01c67d3bd5ccc9a88656e51726f6284b5bd4775f3698b57c4be"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-apricot-minimal-surprise.glb",
+          "bytes": 367172,
+          "sha256": "e8657f65af53727c8deb82b38fe2ec4e791507d9d7e6357a27841efbabf84f7c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-eyes-angry.glb",
+          "bytes": 442632,
+          "sha256": "e60e7b705965c16ede38e94b6f0f1b67bb6268580e977bb00a2c4eeb26fe4fd3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-eyes-calm.glb",
+          "bytes": 442640,
+          "sha256": "93f82b3e43f4573b68aff1f1c5e54572e64728adc0001ff65a170b14fde31b2b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-eyes-joy.glb",
+          "bytes": 423840,
+          "sha256": "e0680ee1777616b6bf660160f5052ee840597f1580a53661fd3350f4f8780859"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-eyes-sad.glb",
+          "bytes": 442632,
+          "sha256": "5431deffedc4146ed788133421bbcf0d7b20e4673b15da05f0502747c291a336"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-eyes-surprise.glb",
+          "bytes": 442632,
+          "sha256": "a9a1b7ba374e40e072813efd18e65d958c0ad87a8b71fac7dbd1b88cff942fd7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-minimal-angry.glb",
+          "bytes": 404936,
+          "sha256": "6f94794de3e76cd64dfe0ec643d00bab5661a87f3ecd82e70e7939f80c5326af"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-minimal-calm.glb",
+          "bytes": 404944,
+          "sha256": "2390a750a4c8cd3e551b500ce291b18cae213aaa04b17ccb33e4c71aac8ab8e9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-minimal-joy.glb",
+          "bytes": 404928,
+          "sha256": "d7cf5d33185741d17c6391440f365b3ff9b3189df549ab50119032fd76a627f2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-minimal-sad.glb",
+          "bytes": 404936,
+          "sha256": "8b6f7bff7ae52f4e06c5454a4bfa600f180651a8ed9b95129194739d1b68d8ed"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-indigo-minimal-surprise.glb",
+          "bytes": 404936,
+          "sha256": "c86353e48fb5fbc05b8c7ae9bba1d48a255fe1d0f0122e29b2897878ffdc85f9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-eyes-angry.glb",
+          "bytes": 442656,
+          "sha256": "898f5ebeb59c7f228ca6f24164b3ce1177c957dbc5b84c3bf9f823e62c6b64cc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-eyes-calm.glb",
+          "bytes": 442656,
+          "sha256": "6159ce01ec8e30a6a4a53cfd4a8c63c94f46257b555c19e5c892c0d4bd8269a4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-eyes-joy.glb",
+          "bytes": 423824,
+          "sha256": "aba3ca054b16d2600f7fc0d193e8285126172d0a95e77c1d507c52a66bdd53cc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-eyes-sad.glb",
+          "bytes": 442656,
+          "sha256": "00ee4db7670774a3ee51d81881561df343cae8ceecd3aea4c65d1d101c2a7941"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-eyes-surprise.glb",
+          "bytes": 442656,
+          "sha256": "5b6e3538bb0038977df8d3a8198794476b1190e2f1362cbddb1f3a434ee1f03c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-minimal-angry.glb",
+          "bytes": 404932,
+          "sha256": "e8a9c2acc84e9af9525ff88b3158678b5a6afe9add7c91e0049440510066ac84"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-minimal-calm.glb",
+          "bytes": 404932,
+          "sha256": "c726b732d853ddbf0103afcbc04d8187fa7d6e50821936fa77d041f49c8bf456"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-minimal-joy.glb",
+          "bytes": 404916,
+          "sha256": "c4b1e5a1fa4c3d892a0a73f4271be1d0953ff6498f935137f22824651cf36623"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-minimal-sad.glb",
+          "bytes": 404932,
+          "sha256": "33af5160ec682a513b16c856992fa51ba9a5e7676c988ea2cf6845a3c55eefb3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/resident-sage-minimal-surprise.glb",
+          "bytes": 404932,
+          "sha256": "92a90aa7966cbd5f709a1218b09e991373774ba2e2ab74c3549713893fcc98d8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/street-performers/street-pedestrian-1.glb",
+          "bytes": 1430536,
+          "sha256": "01701a898200f543cf5b0cd797a2974a0992bd39ca728da54c5d09d59ceae7fa"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/street-performers/street-pedestrian-2.glb",
+          "bytes": 1430532,
+          "sha256": "f0a40c557d7a54019d2eb2c0374e23bd8d96c8f825d85747bfa8b3f3865cd68a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/street-performers/street-pedestrian-3.glb",
+          "bytes": 1430540,
+          "sha256": "8fed7b10656fe45eaa46027ac40f63a7500817509848c9fa89166af7530ed568"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/street-performers/street-pedestrian-4.glb",
+          "bytes": 1430532,
+          "sha256": "de24e842af94a3b07315746199f5415508195ad570b9f07e9de9e7a20136508a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/street-performers/traveler-martial-preview.glb",
+          "bytes": 2196856,
+          "sha256": "f6a7f769e4f5848acc4e12c7d85ad16b6f853a2e1c3222ded037f73c613f2bc0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/art/street-performers/traveler-performances.glb",
+          "bytes": 2084340,
+          "sha256": "66e10c9603a2ce98c199e33648d8b05d53df36bc88f788029019c46db7f5269f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/assets/cannon-es-ChFB__rJ.js",
+          "bytes": 125047,
+          "sha256": "fdf7f60790cb9ba57eccaeab9881ff28cc76410148d9f810777c8a5f1c28da09"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/assets/index-BDHbC1ei.js",
+          "bytes": 2109128,
+          "sha256": "b1ec3e4b05b328f450c53a64e3b3b85291621c79cbb6d162f662293627aa5881"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/assets/jolt-physics.wasm-compat-W79szVDI.js",
+          "bytes": 3565941,
+          "sha256": "a5764202cc6478b8886cecaf00f81fb525711e5269eb33915e2077c1577633cf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/assets/physics-Cgx2UM6Y.js",
+          "bytes": 7410,
+          "sha256": "ba9f378f21349c10d10cda2f67d4a79f76408af308edfe176647072750d6061c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/entry-assets/index-DdrovAWd.js",
+          "bytes": 768975,
+          "sha256": "1e3b5ff9a24baf7079308a79c05aac670206d57f2e6a83f7ca53895055039237"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/entry-assets/index-U2Fbveb7.css",
+          "bytes": 2628,
+          "sha256": "6373e99cc9d3047154e27120e6993f5e7e4500634cfb1214186fabb2cb92bd29"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/index.html",
+          "bytes": 587,
+          "sha256": "05d1825ee1fc4383da19c76ca68b2013219225c8c78c9632850ae07785395c5f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/prototype/index.html",
+          "bytes": 550,
+          "sha256": "bb61d92094dabc8b72f7362f4721800859073a1f0bc2fe27d84967749cf8092e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/qa/cat-capture.html",
+          "bytes": 4702,
+          "sha256": "77990a392594c87472108a61ddff7c29e4cf4e2d395afc14a9cc243416ff7003"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/qa/cat-day.webm",
+          "bytes": 5633410,
+          "sha256": "b42c3c54f135b7760fc67339e981d4f60521ec3ad3c4d0296fd710708da930ca"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/qa/cat-night.webm",
+          "bytes": 3501913,
+          "sha256": "4d9d91061d3aeecc5957ea716fc6423df73347b6d457bfd7468e932ca035c8aa"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/qa/cat-review.html",
+          "bytes": 1470,
+          "sha256": "5e1dec6aebf14e31667688c4292230581a484cd7c7863a37d15a00bf56ae1481"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/qa/webm.mjs",
+          "bytes": 2044,
+          "sha256": "2473529d40d9d667e874fc32af9d4c91c9df92ad32a213f2334365776474380c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/qa/wide.html",
+          "bytes": 1409,
+          "sha256": "d4347b68d606c0a6546aa82130f58906e177464d381b735a96415b3e81f52f4b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/art-overview.json",
+          "bytes": 63909,
+          "sha256": "d57d8a70919d8dacb39545c143e0c40ae7dd8e2681bd7868f8c63fffd6e16545"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/art-parts.json",
+          "bytes": 25654,
+          "sha256": "e4b9712e7c7ee10cfe143dd01c50b7cc37d1a0056fde9da20ecef42676121eb7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/art-street.json",
+          "bytes": 63994,
+          "sha256": "c3a89f1a55687f528ebed041eda965c51acbf23e2643497657e75a691f07f75d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/cat-ik-comparison.json",
+          "bytes": 5219,
+          "sha256": "33a7c280801c8bff6540871fc6ce948c1d1eae2057bd4b460e38bc41ecdfb4cb"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/crowd-navigation.json",
+          "bytes": 2359204,
+          "sha256": "b89e7feb2ca11789e3dce4699ffe6eecbd157075879fe174dbf5edf64be8b50a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/crowd-street.json",
+          "bytes": 1545089,
+          "sha256": "29a5cba5b341dbee672a7b87ca32c57049593f0a96ab0f7641673d6367dfa11d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/face-gallery.json",
+          "bytes": 7335,
+          "sha256": "d5b55022bad4378c2536852cfc4aeb0cfc93419a2f3f6b4f45aa5c1939e0b4e3"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/face-studio.json",
+          "bytes": 195237,
+          "sha256": "723eae054ab8df4f1bb155a1cd64fcfac6f8a6f413a4ee974e4ff9254eb90695"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-close-detail-day.json",
+          "bytes": 16233,
+          "sha256": "a618317bed55c867e667360493f1a5a4e57ba29bb48f51dc9a991a8ddfbf1c90"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-close-detail-evening.json",
+          "bytes": 16273,
+          "sha256": "8ecec893b69a1c671aecb6dc68a5831cf56d65f49583aabd81f77836861ae94a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-close-original-day.json",
+          "bytes": 16222,
+          "sha256": "990714a74d36ecd3c3f3c783f96abbc6f1d16905aaea223201739a06e7b6b529"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-close-original-evening.json",
+          "bytes": 16262,
+          "sha256": "4fc5accfc6dda3070081d11abbdb1c8b19704b23d1f713818e0dfb77605fd36e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-detail-day.json",
+          "bytes": 16199,
+          "sha256": "5694e3c2fb214e6ea4378260e7c1e5bcb2e6bec1b13381c5bf67289df44ec6f5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-detail-evening.json",
+          "bytes": 16239,
+          "sha256": "24fb4de0ee572505e47c8faf4cfc62212c0622d24d521ce98f384b52157852ee"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-original-day.json",
+          "bytes": 16188,
+          "sha256": "46b3defbbf47fa539f57a6009daf60c1995ca84bb6f1c6612c0f0b8a527b59e7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-original-evening.json",
+          "bytes": 16228,
+          "sha256": "10da7a86bf8667d07a6060f271aeddbed423e4e835aec603b3736aa424f22e41"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/material-street.json",
+          "bytes": 64277,
+          "sha256": "ac4cad080531dbd85018e38c6fc6305d7e411ced9ad8c7f9a72848f284f4ffd5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/people.json",
+          "bytes": 31826,
+          "sha256": "5f716ec446899609ec2130e5ee473fd9506a1417ea67585ec8f60e29f50195f4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/reference-characters.json",
+          "bytes": 11459,
+          "sha256": "96b8adf5b41df339fbe9f7597022196dadc25d0a6a61e5d22d187fbf26647c44"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/reference-lighting.json",
+          "bytes": 924308,
+          "sha256": "18bdbfb260afc88f9a29b1615b9ec5c94f589bea7d75a9b80eced8fffd466dc5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/reference-street.json",
+          "bytes": 928516,
+          "sha256": "e50d7b5e66035e153c6dd3a58e6ef8c14eae220f8794fdbf8cb08cd74bccd5b5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/reference-walk.json",
+          "bytes": 928600,
+          "sha256": "a7dd7e9f60881d0fe2ebcfd7f089d0607daa1331227e10b571af281795768595"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/street-2-east.json",
+          "bytes": 69568,
+          "sha256": "a3c6dad6dcc42290ae383d7b14dbd3115704493534ec090c4680731f12512c2c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/street-2-west.json",
+          "bytes": 69576,
+          "sha256": "4aedc7d25c264f7efa742bdad85bc191e584f0d63e29c70e497b1e1d5dfd7d3f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/street-3-east.json",
+          "bytes": 65317,
+          "sha256": "72debc2c50f947046f3c8f6e89857666c966186bf57291cfd844d5cd539ad4d1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/street-3-west.json",
+          "bytes": 65325,
+          "sha256": "a209272b011acc9a267a26936dd46b675511e6b33dfd88c395d259bbedae6874"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/streets-east.json",
+          "bytes": 65281,
+          "sha256": "cf5c7b94902917e1d5a7df447362b5886a8e46475eff0ed58d1410c5a581c674"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/streets-west.json",
+          "bytes": 65289,
+          "sha256": "80b7826cf00296fe60c3fd69d77dc5d0ac45a76b717813b551cd5c672db95951"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/scenes/streets.json",
+          "bytes": 32199,
+          "sha256": "fc569a16ab51077f48adccf2a662591ed3254042ed5ffb19a7a9513d1792504e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/shell/wutong-evening.jpg",
+          "bytes": 136540,
+          "sha256": "60ccc4b6414d1cc35c9e5943c95e67f090c030ad41b21a51155dea0f16a8cf1a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/storefronts/alley.glb",
+          "bytes": 3132568,
+          "sha256": "e87174419f66714810a06c8fa8612deba47476777a21ed6b8fe7b27219eb0a02"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/storefronts/bakery.glb",
+          "bytes": 7151740,
+          "sha256": "b1b1ee3a3d00015b22bd43aa9787d5e6a6060a78d52d12d80f981e409b6f46f6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/storefronts/catcafe.glb",
+          "bytes": 7589476,
+          "sha256": "b4643f632c2cb019001170e6fd12ae929a84d4ac7280f9b45c12525d3c020348"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/storefronts/grocery.glb",
+          "bytes": 9327152,
+          "sha256": "bfaa7f659fe57e40cf7c044672f39a628a392da1dee97f2548259a4bc626099b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/storefronts/noodles.glb",
+          "bytes": 9003348,
+          "sha256": "227e7efcc95cefc2d1ce7accb57426166bfef5ee318448a7499ca579fb116fcc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/storefronts/repair.glb",
+          "bytes": 8092100,
+          "sha256": "f6d405c37889268a0ae49f6216d3828bd1ce3e5a1d892807735afa91ec5b20b9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/storefronts/street-core.glb",
+          "bytes": 6945232,
+          "sha256": "fa920ff1e5f64b32af44b8f6fdf4150145f8511397f517bdc5cadf1f13996aa9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/stream-index.json",
+          "bytes": 928,
+          "sha256": "9d1ba73238eec43ff618d36d3a3040349a1bbe5982e3fe8def55b105710387b9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/ride/traveler-run.glb",
+          "bytes": 2338768,
+          "sha256": "438d5350d81bea94b246cb7a5b67660c6996826c732249883e22717f52792a56"
+        }
+      ]
+    },
+    "avatar": {
+      "purpose": "经标题启动的全身编辑工作台",
+      "files": [
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0000.gltf",
+          "bytes": 194839,
+          "sha256": "6953496a82a2fe1efa37016a5a6463aca2905041aa22bfaf4a4e753d8db97205"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0001.gltf",
+          "bytes": 194840,
+          "sha256": "aa8eac3e7a131e9af4c2f1ea2e327af24b2173a8146d56b024448618a58f8298"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0010.gltf",
+          "bytes": 194833,
+          "sha256": "2266f2540febd61119125b9cdd39c6b71f7f5a8afa5f0573681f9ca3930638f6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0011.gltf",
+          "bytes": 194834,
+          "sha256": "8a57e9c0441be589df65cc44ed0554cd051ce41045f402add4603452b49963a0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0100.gltf",
+          "bytes": 194849,
+          "sha256": "a75802fa66d2309efae23b56c8089882f3918d00a9ee98c10bffd34b56a480b4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0101.gltf",
+          "bytes": 194850,
+          "sha256": "1a7fb0e390dc2dbc24f8466ac3e9f7dc6dfe0547cc7f376bf8df6a07c2399a3e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0110.gltf",
+          "bytes": 194843,
+          "sha256": "ea0539ae3da02128162847ea74695f95e94ae34b79dbb572cd875f1d3aa99603"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0111.gltf",
+          "bytes": 194844,
+          "sha256": "1a44d9f8c237902295693c45f9b429b3c66740a71db8b16f39006ce8c1a1554b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0200.gltf",
+          "bytes": 194853,
+          "sha256": "c33ad4741fd07e17b21833a01a819c95c81b0ec75e016d96c14cb5635c5380db"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0201.gltf",
+          "bytes": 194854,
+          "sha256": "5a9f09517cea611bb9a16e3b0cfbe37440873adcd55bdfd0f49b4eb0258a351a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0210.gltf",
+          "bytes": 194847,
+          "sha256": "d3204994e949cd152e07563281bf656886bb00badb49a0f9fa935ea0b7fe7d82"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-0211.gltf",
+          "bytes": 194848,
+          "sha256": "121cc9a2d3c62b5dec7ccbe35e790136e4bbd8d8389fd2becd748387980cfe61"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1000.gltf",
+          "bytes": 194839,
+          "sha256": "b3347ea90a23419142e4360e65c4e175d52ed41c08619f3c3a325163aba05b94"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1001.gltf",
+          "bytes": 194840,
+          "sha256": "45bdf83cd9bf15ade60d236605794fc807aa929fd0bd1d8e4caab5fbd7ee3432"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1010.gltf",
+          "bytes": 194833,
+          "sha256": "e7fd4f68622114da0c21d7ccfd9b1077215ed316bddd2ead942e9ddcde0a7cb8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1011.gltf",
+          "bytes": 194834,
+          "sha256": "8d226d5e3599a22e44e09bda3836bf7c008d29f654f2a5db7a6015b549ca1516"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1100.gltf",
+          "bytes": 194849,
+          "sha256": "734bcc26808468f6d7d39bae00110a297aa5bd369f98975125c0842473324c1a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1101.gltf",
+          "bytes": 194850,
+          "sha256": "e996e8430ee51381f4c7764c676f4ae158b94ef4a2f73a7dbe79ac1dc9cba88e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1110.gltf",
+          "bytes": 194843,
+          "sha256": "47a424d78d7776be6b608708b3535125082edf21fe1782882479ac9f91920076"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1111.gltf",
+          "bytes": 194844,
+          "sha256": "2cfed4c0c1b6352ad3e2976c86d05072394eb0b951b92ad022718269208e47fb"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1200.gltf",
+          "bytes": 194853,
+          "sha256": "0a534ce95b1557880938dd8f04867a80b182871fbbcc51f88589e1b09e6b257d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1201.gltf",
+          "bytes": 194854,
+          "sha256": "549b7f1e12b04b9c8c216b9cbe4e45942462a9885a83b09d3965986e80581eca"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1210.gltf",
+          "bytes": 194847,
+          "sha256": "38dfdf74b21580febbe86faed4d523797d2b245c41c776c7094032c953fd78b0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-1211.gltf",
+          "bytes": 194848,
+          "sha256": "eda5985b076ab611b2a52519973a6ae7014ddd07e06ee680bd3ea7b6d7003ea4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2000.gltf",
+          "bytes": 194839,
+          "sha256": "6ead0481b9b05af5a35c35037537c0d5cfd1596d67a8f9a739cf9c601073bcda"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2001.gltf",
+          "bytes": 194840,
+          "sha256": "487c9e0bbd29aaae0c90d5c85995dd0547d28598e0aaf53e66f6c1734e8b84fc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2010.gltf",
+          "bytes": 194833,
+          "sha256": "2e732dd890cf947765f511549db832f33b633eb4c53bb3a9b8542209d7ca712f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2011.gltf",
+          "bytes": 194834,
+          "sha256": "ec58949cb3bd62aae59190a25e487fcecdb129cac0ab7d7c658e9cd8e406bb08"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2100.gltf",
+          "bytes": 194849,
+          "sha256": "0191ec8ed42c2496334923cebae63e3ecfd648d78ae8ace6f0b3ae5281c29dfc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2101.gltf",
+          "bytes": 194850,
+          "sha256": "0a75d4293a2b5847d0be1796a4ed5a1e5fad2c7c3556889a2a1f9e414a2a2ba6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2110.gltf",
+          "bytes": 194843,
+          "sha256": "c2a4e59ce3ccc4983c2ae945b7f7273535be0286e99f1289f2561979ab3de085"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2111.gltf",
+          "bytes": 194844,
+          "sha256": "f245e05370f33288c7e57e4427e2668b296326ea90238a7076749eebda8aefa6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2200.gltf",
+          "bytes": 194853,
+          "sha256": "9046052824191a68020dbc70bad6643cb9314f4058753d71fdd4dcbfa2a44261"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2201.gltf",
+          "bytes": 194854,
+          "sha256": "353c7eefea69aa2581c6ceb279af23ef838ae0cb23200bd06d9312a8317d80a8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2210.gltf",
+          "bytes": 194847,
+          "sha256": "150b4825b1369281c4093887f6cf93969560b8d891895408503799ff7f318c2a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/avatar-2211.gltf",
+          "bytes": 194848,
+          "sha256": "8079d36023c16f7eee2fb64bacaad6e8af162461ff2a298cf1258cdbc74470fc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/body-full.gltf",
+          "bytes": 194853,
+          "sha256": "c33ad4741fd07e17b21833a01a819c95c81b0ec75e016d96c14cb5635c5380db"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/body-regular.gltf",
+          "bytes": 194849,
+          "sha256": "a75802fa66d2309efae23b56c8089882f3918d00a9ee98c10bffd34b56a480b4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/body-slim.gltf",
+          "bytes": 194839,
+          "sha256": "6953496a82a2fe1efa37016a5a6463aca2905041aa22bfaf4a4e753d8db97205"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-00.bin",
+          "bytes": 43648,
+          "sha256": "5fd7340a9527851a6e024451f437db272c838c4992029fd7450dbc56ff7c646b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-00.gltf",
+          "bytes": 200289,
+          "sha256": "2b1daaa46ee3c64ac9ccf115303c8b814b279857dc5cd282641a53af1a9e4c15"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-01.bin",
+          "bytes": 43648,
+          "sha256": "8c792996b6dde0a9ef80938fa8c0dc31cd27fce5bebc6840acc36ec11769d7e2"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-01.gltf",
+          "bytes": 200291,
+          "sha256": "fee8a115ddebcf27beee6dced4989b5a20b6f711da18ce9fe941cd49af915459"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-10.bin",
+          "bytes": 43648,
+          "sha256": "c581e6bb15c8ea5c65698ac3cbf4adcada87a9ef2c2d6555cdd8b947ee64f1e6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-10.gltf",
+          "bytes": 200299,
+          "sha256": "afa264857c0761bd0f0c2bc189b569590f7909ed1d39f9a43573a24a53b89947"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-11.bin",
+          "bytes": 43648,
+          "sha256": "c23ec5b7f1c47802f84b09367abe7fe778c66a073ada72baef8ea3894b43656a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-11.gltf",
+          "bytes": 200300,
+          "sha256": "d52051df598a2c631824124a451287a7a88dfa97ce172babcb52e0c8137edd46"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-20.bin",
+          "bytes": 43648,
+          "sha256": "6e8e82cf720a185001cab290029ccaee94e89f85a7d1755fd802de01c3cb6ff0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-20.gltf",
+          "bytes": 200305,
+          "sha256": "a8fdf182dc3361965e30417716edb3f3adb57a1aadd379a0bcb40f888bccfd36"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-21.bin",
+          "bytes": 43648,
+          "sha256": "be3096b0fb03ef1034179babfa033446790072bab728983da86d363eb9b0035d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-cup-21.gltf",
+          "bytes": 200301,
+          "sha256": "00045b5d225f7f12aa86d9d1b2a755e5875c5ada4592d96899d425c945fd020f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-00.bin",
+          "bytes": 69328,
+          "sha256": "5471be09406324e9d0d76f340fe06a2c305f065dec2a93925142c9dc0c4061b8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-00.gltf",
+          "bytes": 202335,
+          "sha256": "2e6ac9c2e2fcfee67b0b28be7e0a36a853b28699e3723159a3e1a4bceb487d53"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-01.bin",
+          "bytes": 69328,
+          "sha256": "79dee1a190a2a7376e9d8c998dde25f202957e4fbbf5c122b3c125ba0a2e7969"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-01.gltf",
+          "bytes": 202335,
+          "sha256": "c5a30f7f7a780216cc7599a3b57386c72e229ffa49f7e5fb0c782300000a3352"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-10.bin",
+          "bytes": 69328,
+          "sha256": "c2ff979923b4d1261618d4a5b446164d947ee8d17181c5ad4bbbae4b9a507c5a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-10.gltf",
+          "bytes": 202348,
+          "sha256": "2bc3568efe6cacf06bad3de45aa8bf3334cbccee50f033cd8edf8956bf8a1a3d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-11.bin",
+          "bytes": 69328,
+          "sha256": "504758210dec4e356c89b42d855c42e4a7834ec1080955d1565f9a139ed52887"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-11.gltf",
+          "bytes": 202351,
+          "sha256": "b3489abb53fc33aef09207ef8b8850395d4395371fa36f58f3efaed7ebaa6f83"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-20.bin",
+          "bytes": 69328,
+          "sha256": "0d08cac178c6d8925e065fad7904c5067d41992507be670a3f82e6379dcd8036"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-20.gltf",
+          "bytes": 202351,
+          "sha256": "d92ca497711c25c8899e5466aa6e3f9a8dfe49201e7a6d935d0e8a0b17680e17"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-21.bin",
+          "bytes": 69328,
+          "sha256": "6531174296fdd3ebc0a48f9220b3c314ad39c57d61467e4b418116df49421b37"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-handoff-21.gltf",
+          "bytes": 202349,
+          "sha256": "56e01d19825752ef21672a9ed1f8dc270cf28c74cbdef5a4de629b8092b2052e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-00.bin",
+          "bytes": 22048,
+          "sha256": "f1bd227872b236b1f4a4555cc4b4e9b24b4246b577b670b87662003453bf387f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-00.gltf",
+          "bytes": 198958,
+          "sha256": "ba3f82461291d29064b6f712f621df472fe9e1324394a66271f03cf9fafdc404"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-01.bin",
+          "bytes": 22048,
+          "sha256": "fc6899c783c064f092b5631e9eef6f692dc03e4244ec24710f879430bb733463"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-01.gltf",
+          "bytes": 198955,
+          "sha256": "8d9aca8ad648ef90c3aaf4568d80b3fcb6265ad07155a0c2753f11a2e200e0e6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-10.bin",
+          "bytes": 22048,
+          "sha256": "1abf4f47386f1bb57e519da726f696c2595993011b84044fbcb2a6919e108eb1"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-10.gltf",
+          "bytes": 198967,
+          "sha256": "192d117bed06bbb08c9bd4c15e35c8c5475b4b7dcac7d65c747310a70da32364"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-11.bin",
+          "bytes": 22048,
+          "sha256": "4047b53e1132ac8a07cc2b001c577d7853a4abd0a4cecb0728aaf149a6c93486"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-11.gltf",
+          "bytes": 198967,
+          "sha256": "62b53d74bb9ae9287f1b1d24aaf8d4d363c932a8da13b9df994c2efa1ebbba7f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-20.bin",
+          "bytes": 22048,
+          "sha256": "ca16152b7878310c03ca549c84a3e02f17e8d8dc6e1d49c9862bf6992a30cc05"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-20.gltf",
+          "bytes": 198973,
+          "sha256": "24d46fb9a82d7a9256f56a201e8088e72d72fb3d27e998cd890f1bd19e62e0b5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-21.bin",
+          "bytes": 22048,
+          "sha256": "c2bb17d3d39b1247009d6adb0f7247e68e79d52e79f4d5285f325630cfbe2d3f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/contact-press-21.gltf",
+          "bytes": 198972,
+          "sha256": "de83b5d42f6c9f787c5c8e5f92f559abb1bb716fe9282f27046f8b9236cd59dc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0000.gltf",
+          "bytes": 194849,
+          "sha256": "a75802fa66d2309efae23b56c8089882f3918d00a9ee98c10bffd34b56a480b4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0001.gltf",
+          "bytes": 194849,
+          "sha256": "9e27078d4ccd6e3bc65c2c7c03b90c70be7227848711c525936b96a9f4c3d111"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0002.gltf",
+          "bytes": 194849,
+          "sha256": "cb106a3d2275aacc438ae86b925c5ef3dcf581051c6212d57d7b9855dd81391c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0010.gltf",
+          "bytes": 194849,
+          "sha256": "30b14ebd4ef82cf8bc4b8d1969d876e95dabae13f7c3dca15569cdaf2445d8ae"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0011.gltf",
+          "bytes": 194849,
+          "sha256": "b483af93207da335db2fa9e17cb55dca6b6671c1a817cadbd866e4822c91a7bc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0012.gltf",
+          "bytes": 194849,
+          "sha256": "a397a3133e40c2cdcb6584eff3e54ace86b63a70a76fa8b1d0ea4e1923e8d9d4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0020.gltf",
+          "bytes": 194849,
+          "sha256": "cc112ebb55bfd6ac54ca6d718a9efdd24c5e580f03367fd8a4a18e671b5a193b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0021.gltf",
+          "bytes": 194849,
+          "sha256": "4cfd443c1a7c05f1ddb7ce363284b648a026c72cb30abee3eb36eb4567d84b9f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0022.gltf",
+          "bytes": 194849,
+          "sha256": "c64e1aceefef1eaa11d77f8eaba9f116b92e235b49877330ff621ac4d1ffeb48"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0100.gltf",
+          "bytes": 194849,
+          "sha256": "9d74f0dd93b7a949f87650683aa54d5a9e1e10d0c84e4894a1fb158b63f26e76"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0101.gltf",
+          "bytes": 194849,
+          "sha256": "ce4e112c8769fbbcb20f91407e03182a49938d90378cf5a3c2af96aff7bc65b9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0102.gltf",
+          "bytes": 194849,
+          "sha256": "2f4876f578e4cdf4ed43a08c6bbf4dd9f3b330e629392b280b5db661773908bc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0110.gltf",
+          "bytes": 194849,
+          "sha256": "1d7e36ad86b32f31edd022fb1231af91b9654eec08a604d42ab290d34b632ae9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0111.gltf",
+          "bytes": 194849,
+          "sha256": "0e56236d6017bfe4a2eaedd2267138784badf82c51c45b536deb56410371dd0d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0112.gltf",
+          "bytes": 194849,
+          "sha256": "3deba9889064b262e67e5eb9c41e33197569e53025d22d4307b7f6acfdafa4e0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0120.gltf",
+          "bytes": 194849,
+          "sha256": "01344766496fc0754ec25a5dd92c1497f440ea3b0943175b905dba00a7d06cd6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0121.gltf",
+          "bytes": 194849,
+          "sha256": "6377c50cde386161162b3287b7d663b6ac8407d95236f6a9acfe1a21f49c7055"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0122.gltf",
+          "bytes": 194849,
+          "sha256": "a136a951a7fa1c6cd030448e557b870d1247bb5945025efb8b75b70c2673983d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0200.gltf",
+          "bytes": 194849,
+          "sha256": "847c965d348848847cb6f74f5258482aacf6f5a4172053b7ae87011b8b7c514c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0201.gltf",
+          "bytes": 194849,
+          "sha256": "dc64b1eb8802fa677927b5cd8ae9c089a0133de2f97c0710a8907d6d6be6702a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0202.gltf",
+          "bytes": 194849,
+          "sha256": "3e50283aa2a5601dfc4746aa345dc3dd5cccab7f0bb4cbd42604ad3cdd32e6cd"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0210.gltf",
+          "bytes": 194849,
+          "sha256": "d0ac9563a13fb82631dc3f312295016ff3258cc01d941e2d4e1b34b918a98545"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0211.gltf",
+          "bytes": 194849,
+          "sha256": "278941556eec7f4a3b68ccedd041f256c2af3ec5afeacf808617edb01f58da9a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0212.gltf",
+          "bytes": 194849,
+          "sha256": "9c355c9e3be86353a489691b458620f3572bf6c6378ed8830b96a9b645f33fd9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0220.gltf",
+          "bytes": 194849,
+          "sha256": "96209405bad3c0311feb12241e099afbe4dde583a5d7c32433baee26824d5752"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0221.gltf",
+          "bytes": 194849,
+          "sha256": "3d2b8e9a2581e3c5fb5d8cb50b026cff87e79369b8ab186ffa8c2d4d905a9c8d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-0222.gltf",
+          "bytes": 194849,
+          "sha256": "b0adedfa3950c34c1a3de511877d7dfc6fd90ad17b4c2d0034a1d9b7ecb5cb4e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1000.gltf",
+          "bytes": 194849,
+          "sha256": "513d4144ae3bf246b5a39bc12a8a85caa9d75f63228341d0b48f2667945b493c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1001.gltf",
+          "bytes": 194849,
+          "sha256": "0a9bb2a6e1d7cf81eec117eaf363864dc7e824908874d17214ce3f5c33e60d21"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1002.gltf",
+          "bytes": 194849,
+          "sha256": "f15bfb9a36f6589e9e386e2f00396f680096d6ddb07134dc67543e4562f3d9fc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1010.gltf",
+          "bytes": 194849,
+          "sha256": "8bedfa7b6ea08002e3a8f755e93150a817e130bab5c7906b310530af70221d33"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1011.gltf",
+          "bytes": 194849,
+          "sha256": "fa711701d7c8d7c5706951c154619be0d3b82fe6703d2aa0f3f215aee0cb5365"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1012.gltf",
+          "bytes": 194849,
+          "sha256": "dc75118eb19ecdb79fa32f77bdb4af154a6fef4528eea3bc4610d3b6c60cf7d8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1020.gltf",
+          "bytes": 194849,
+          "sha256": "bbea0b443429e0be8c706020e46239daf23306d8d84596331e715e043e0124d5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1021.gltf",
+          "bytes": 194849,
+          "sha256": "4e02cde3c4dd1147649d85c9dfafa91496e7778c5b44498b72f72d8716026887"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1022.gltf",
+          "bytes": 194849,
+          "sha256": "4aaea4810616b9d914a98714c7db6f529d1f15b710a60372c5a6ac2be63a44a8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1100.gltf",
+          "bytes": 194849,
+          "sha256": "734bcc26808468f6d7d39bae00110a297aa5bd369f98975125c0842473324c1a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1101.gltf",
+          "bytes": 194849,
+          "sha256": "4899b53d9baf7b629001718cd5d06068bd122767fb3da66f078a60b1a3d92247"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1102.gltf",
+          "bytes": 194849,
+          "sha256": "b53a840f12cc7bdc18b54209df74019f3a4934281683999a48826928b8ccee96"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1110.gltf",
+          "bytes": 194849,
+          "sha256": "5942505169e36457fd2e2c80e6631392253e91f8178e9939bf84ab9c22db1289"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1111.gltf",
+          "bytes": 194849,
+          "sha256": "77b4aeb0a16727d762af7426e799c353fcd75cad53812d705fc2844a789623c4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1112.gltf",
+          "bytes": 194849,
+          "sha256": "3779d263c78f956c401c16b34d12b203fc61d1288f2fe2927d3fa5f3275b1abc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1120.gltf",
+          "bytes": 194849,
+          "sha256": "cbc2edccbb80e3d6d153e651f64570882dda5469cf2a81931e70a7f350875ba6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1121.gltf",
+          "bytes": 194849,
+          "sha256": "2534ba216c76fce76904f0dc59873a0b044ea62b80ac80c18401a8c9bc1df5f4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1122.gltf",
+          "bytes": 194849,
+          "sha256": "431117895790984cb87b615005dd303eef0c01449c73fca5d5f6020c3f4d232b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1200.gltf",
+          "bytes": 194849,
+          "sha256": "fc910a9e86e8a6e279c9e73754160fa75fd91ca2c6b83d405a78ca1af4984d13"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1201.gltf",
+          "bytes": 194849,
+          "sha256": "666ae2bf110aa03f97bfbe31f228bd1ed77331ca6db662804c40b73fee4b8651"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1202.gltf",
+          "bytes": 194849,
+          "sha256": "f0778eb475547272c31c30f87fc64758e595a933d12505cc83559f61ae3f6075"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1210.gltf",
+          "bytes": 194849,
+          "sha256": "50c08a446d1317d4eacc6a0ef7a5dac4896ba91e61b51e961e8e98742d26cd96"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1211.gltf",
+          "bytes": 194849,
+          "sha256": "bbc5b4eec87af689282f31c629e1878cc0b825d3f17f57b699df3b0c9bed6364"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1212.gltf",
+          "bytes": 194849,
+          "sha256": "24d4f3563388e9180bf994d6a03906229fa1bd3543a431ce81e1c142409f00d0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1220.gltf",
+          "bytes": 194849,
+          "sha256": "6f61537d68b911177862f4a6b100479e53ab50c2cb3ced3d287f087c3bab38d8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1221.gltf",
+          "bytes": 194849,
+          "sha256": "f98258ee779238935dcb77ef0c15ef1c25552ed0deda2b004c3d1aff4314ac8e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-1222.gltf",
+          "bytes": 194849,
+          "sha256": "685010c7b630ee9b85ee1a2bc118d999a3ffb02b82d7d3e6bbe862e5db895c7e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2000.gltf",
+          "bytes": 194849,
+          "sha256": "cf4ff957fe33770eb02d088fd2fd6a4c2ddf496ff42ca5af567bdf6cae8d8d6f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2001.gltf",
+          "bytes": 194849,
+          "sha256": "34ec66e04650252bf8903c9dcb2460a7f187cfb83b00b50b03af648d30525bd8"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2002.gltf",
+          "bytes": 194849,
+          "sha256": "68451c47063fea8c030d4ad9b98325c15281f8e1239ba3089fe9e8f1dcc1107f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2010.gltf",
+          "bytes": 194849,
+          "sha256": "86a18fa7845dfb32a6313e7217d19b9aaae87e28da3ec51823faa90d225b28eb"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2011.gltf",
+          "bytes": 194849,
+          "sha256": "fc2b2fac5e03dcf0364daeea8eba51c325c432b024f1572578fb4748154ac2d4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2012.gltf",
+          "bytes": 194849,
+          "sha256": "2c9bb32ea599eb6f632afc8ea009ea9b8946b9ab5b5a75db0003b008b993e353"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2020.gltf",
+          "bytes": 194849,
+          "sha256": "cb759afacb1a03820fb3c40a8382a13a69af4c8db1a2b4ef37dd92807d76b6fe"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2021.gltf",
+          "bytes": 194849,
+          "sha256": "e596d7c7ef00dee7a776b1de83589533053deab75b62633413438265f07736bd"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2022.gltf",
+          "bytes": 194849,
+          "sha256": "0191ec8ed42c2496334923cebae63e3ecfd648d78ae8ace6f0b3ae5281c29dfc"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2100.gltf",
+          "bytes": 194849,
+          "sha256": "34b9678a898fef331d78180cf13a4a233c921f2636a91392c0b2d65d2460e76c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2101.gltf",
+          "bytes": 194849,
+          "sha256": "1be0a60fca4beb7cb64bc684b2819ed936e965dcabd2f4322a4c2f41d00738b0"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2102.gltf",
+          "bytes": 194849,
+          "sha256": "1517b109e3de8fd15d29d53e2f704c74a44cc6eb973338c90be61fb4754547c5"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2110.gltf",
+          "bytes": 194849,
+          "sha256": "818cffc81c0c65f5cab4bf438684f8ed5cf59a5f3c69e0f1ec8fe54993a0e187"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2111.gltf",
+          "bytes": 194849,
+          "sha256": "8b4c73604e09ce68cb77bdb538e80740d343c1f409a1f4e3e710e032a73d7570"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2112.gltf",
+          "bytes": 194849,
+          "sha256": "09c36a87eb6713038f4819dfb74176e55c4fd37c9ab95959e0a3fd159cdb653f"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2120.gltf",
+          "bytes": 194849,
+          "sha256": "1856ec0f9b8d101736d6eed2f7a8d35c61a14d402b62cb44d71aebdd7d2f5ed4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2121.gltf",
+          "bytes": 194849,
+          "sha256": "bad19ef970a4a3f7c781f001141cc65d8a2823296052ff84ce913f0048f1c63c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2122.gltf",
+          "bytes": 194849,
+          "sha256": "5a17dcbe76d9a52a276d126fac1d59b97da95511404ef538e2383d66ab5b589c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2200.gltf",
+          "bytes": 194849,
+          "sha256": "62208b18f956bbf62b8153eb62bc9ba6f75d6d818001d6f2617f2a200b59db4c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2201.gltf",
+          "bytes": 194849,
+          "sha256": "b4f7b03df2ff66b00d33ba444fe0f7371408a5c09aadd49f975fef25b8c3e9e9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2202.gltf",
+          "bytes": 194849,
+          "sha256": "f93790a2c368697c0734984359a836216a0c63a1b39d92171b461064458f8e9e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2210.gltf",
+          "bytes": 194849,
+          "sha256": "d8b20b421442d5f4d6feefec760cc822d183b76acc7a63d923fbf044c696b183"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2211.gltf",
+          "bytes": 194849,
+          "sha256": "5bda3da4427c40491818a7ef642c591e21c47a395bfa6c1014769599e27047cf"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2212.gltf",
+          "bytes": 194849,
+          "sha256": "2dc8718a0aab46ba4faa5f089fcbaf726d922e43fbec6bb297ec99d42280062d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2220.gltf",
+          "bytes": 194849,
+          "sha256": "c05be65089777b3e20ccafa2c50f189d1cfb27c5e1da5de23e851098169362d9"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2221.gltf",
+          "bytes": 194849,
+          "sha256": "0b309a08bf1e08c91ad47cb28c8d993069626f81e3219122dc9a8f7e7faea3a7"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/face-2222.gltf",
+          "bytes": 194849,
+          "sha256": "0249b916880f02ea5ea0d73dbf395d9afb2f3a8eaa7a3b5b2aa5dff287033a53"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/npc-bakery.glb",
+          "bytes": 1430228,
+          "sha256": "4ee39298a222d99a637f41d03339bcd79ce5362f39edfc5660b08f867c792d4c"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/npc-bikeshop.glb",
+          "bytes": 1430228,
+          "sha256": "c0af60995f2706c8d37580c261f790df2c9fb5c60612e92fd4335de19a257682"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/npc-catcafe.glb",
+          "bytes": 1430228,
+          "sha256": "0565424808f91764cad422717af13d025b685547589f9541052baee2c6fc897e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/npc-grocery.glb",
+          "bytes": 1430228,
+          "sha256": "dee1c552ea63fa731e66cce993a7d46e8ce53617bfc23ce0921500195c54ba72"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/npc-noodles.glb",
+          "bytes": 1430228,
+          "sha256": "f5bc04659587e1ae4a136d349d7de0b2a3eb32183394574b1d0df25d58a61820"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/art/face-studio-20261120/shared-body.bin",
+          "bytes": 1235752,
+          "sha256": "71985acc71f82dafa0943a7caff55ee225887ec57bb4602136bdbf8479138867"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/assets/cannon-es-ChFB__rJ.js",
+          "bytes": 125047,
+          "sha256": "fdf7f60790cb9ba57eccaeab9881ff28cc76410148d9f810777c8a5f1c28da09"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/assets/index-DdweofDc.js",
+          "bytes": 2111179,
+          "sha256": "40aca4a03e8f3e07cfeaa32d0bf5697154f375fdad6a8d709e9bec29a31ace6d"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/assets/jolt-physics.wasm-compat-BbHz2Oj9.js",
+          "bytes": 3565941,
+          "sha256": "adb2414bccaa01ba47622ec79621abfd9555e993a2752366e92e5ec2f3d1cf24"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/assets/physics-BUB374bm.js",
+          "bytes": 7410,
+          "sha256": "6c0601d3a20eb34e78b09f7330f591bff3656ab32e5c6633ec06f6c5cfd25100"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/index.html",
+          "bytes": 437,
+          "sha256": "f267a2503dbefbecdb60cb6672f32b4959dd62b308b1ae3e0ebe47aee1e1455b"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/scenes/avatar-studio.json",
+          "bytes": 257955,
+          "sha256": "1d8730e38218c5039910fa0bae2b8733b64c2c9d3bf5026e29e142f771b3f0d4"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/scenes/body-study.json",
+          "bytes": 5589,
+          "sha256": "6287504e02cf66c1854e30f949c2f650f744762cf51a3974869df0b15d61ae33"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/scenes/face-gallery.json",
+          "bytes": 6648,
+          "sha256": "aaa542fb08b7cfd6af2cf2d9b74b021cef8979772c09050185ad879dcb6b896e"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/scenes/face-studio.json",
+          "bytes": 222817,
+          "sha256": "ee5e760569d9e36e259aec5ac640b062719b5c74527e65e2ecb84716d64497be"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/scenes/hands-handoff.json",
+          "bytes": 34920,
+          "sha256": "70b7c71d57d9d9a8ee647452acd90505a2831abb5bfbc1f7980fd03af4d676e6"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/scenes/hands-lab.json",
+          "bytes": 34618,
+          "sha256": "45ae368c42e1dd16a3b94d78fedc1574ccfbe87610f15c1f28aa8a1bf982cc9a"
+        },
+        {
+          "path": "handoffs/game628-unified-motion-20261126/site/avatar/scenes/hands-press.json",
+          "bytes": 34769,
+          "sha256": "956f81591c8f5513630cb603578c914f4886c97fe6c3042c7521620d08ba07a7"
+        }
+      ]
+    }
+  }
+}

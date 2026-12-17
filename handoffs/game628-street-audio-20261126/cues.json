@@ -1,0 +1,73 @@
+{
+  "mixer": {
+    "effect": 0.78,
+    "voice": 0.9,
+    "duck": 0.43,
+    "background": {
+      "interior": {
+        "music": 0.4,
+        "ambience": 0.26
+      },
+      "street": {
+        "music": 0.17,
+        "ambience": 0.16
+      },
+      "rain": {
+        "music": 0.13,
+        "ambience": 0.1
+      }
+    },
+    "streetVoicing": {
+      "softenFromHz": 390,
+      "upperRegisterHz": 760,
+      "upperRegisterGain": 0.42
+    }
+  },
+  "front": {
+    "music": "street-day",
+    "ambience": "front-day",
+    "surface": "stone"
+  },
+  "back": {
+    "music": "back-street",
+    "ambience": "back-day",
+    "surface": "stone"
+  },
+  "weather": {
+    "env.evening": {
+      "music": "street-evening",
+      "ambience": "street-night"
+    },
+    "env.night": {
+      "music": "street-evening",
+      "ambience": "street-night"
+    },
+    "weather.rain": {
+      "music": "rain",
+      "ambience": "rain-street",
+      "covered": "rain-awning",
+      "surface": "puddle"
+    },
+    "weather.snow": {
+      "music": "snow",
+      "ambience": "snow-street",
+      "surface": "snow"
+    }
+  },
+  "entryEffects": {
+    "start": "ui.confirm",
+    "confirm": "avatar.apply",
+    "menu": "ui.pause",
+    "settings": "ui.confirm",
+    "continue": "ui.resume",
+    "resume-settings": "ui.resume",
+    "title": "ui.cancel",
+    "cancel": "ui.cancel"
+  },
+  "footstep": {
+    "walkMeters": 0.6,
+    "runMeters": 0.79,
+    "minimumMeters": 0.001,
+    "resetMeters": 0.35
+  }
+}

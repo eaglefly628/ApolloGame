@@ -1,0 +1,194 @@
+--- a/main.ts
++++ b/main.ts
+@@ -1,3 +1,5 @@
+-import './style.css';
+-import './curtain.css';
+-import {faceParameter,isFaceId} from './face-handoff.js';
++import {GameAudio} from './game-audio.js';
++import cues from './cues.json';
++import '../game628-unified-motion-20261126/style.css';
++import '../game628-unified-motion-20261126/curtain.css';
++import {faceParameter,isFaceId} from '../game628-unified-motion-20261126/face-handoff.js';
+@@ -70,2 +72,11 @@
+-let volume=65, chosen='', status='', loadId=0;
+-let sound:AudioContext|undefined;
++const audio = new GameAudio();
++window.game628Audio = audio;
++let volume=audio.volume, chosen='', status='', loadId=0;
++const entryEffects = cues.entryEffects as Record<string, string>;
++function unlockAudio() {
++  audio.unlock();
++  if (view.screen === 'home') audio.background('title');
++  if (view.screen === 'face') audio.background('wardrobe');
++}
++document.addEventListener('pointerdown', unlockAudio, {capture: true});
++document.addEventListener('keydown', unlockAudio, {capture: true});
+@@ -81 +92 @@
+-  if(gain)gain.props={...gain.props,value:volume};
++  if(gain)gain.props={...gain.props,label:'总音量',value:volume};
+@@ -114 +125 @@
+-  chrome.querySelector('#gain input')?.setAttribute('aria-label','音效音量');
++  chrome.querySelector('#gain input')?.setAttribute('aria-label','总音量');
+@@ -174,0 +186 @@
++  audio.play('scene.arrive');
+@@ -199,0 +212,2 @@
++    audio.speak();
++    audio.background('title');
+@@ -204,0 +219 @@
++  audio.background('wardrobe');
+@@ -239,0 +255 @@
++    audio.play(view.overlay ? 'ui.cancel' : 'ui.pause');
+@@ -246,9 +261,0 @@
+-async function chime(){
+-  try{
+-    sound??=new AudioContext();await sound.resume();
+-    const tone=sound.createOscillator(), gain=sound.createGain(), now=sound.currentTime;
+-    tone.type='sine';tone.frequency.setValueAtTime(523,now);
+-    gain.gain.setValueAtTime(volume/100*.13,now);gain.gain.linearRampToValueAtTime(0,now+.28);
+-    tone.connect(gain);gain.connect(sound.destination);tone.start(now);tone.stop(now+.3);
+-  }catch(error){console.warn('[628-ui] audio unavailable',error);}
+-}
+@@ -259,0 +267 @@
++    audio.setVolume(next);
+@@ -264 +272 @@
+-  sound:()=>void chime(),
++  sound:()=>audio.play('ui.notification'),
+@@ -269,0 +278,2 @@
++    url.searchParams.set('audio-volume',String(audio.volume));
++    if(params.has('audio-probe'))url.searchParams.set('audio-probe','1');
+@@ -285,0 +296,2 @@
++  const effect=Object.hasOwn(entryEffects,name) ? entryEffects[name] : undefined;
++  if(effect)audio.play(effect);
+@@ -303,0 +316 @@
++  audio.setPaused(Boolean(view.overlay));
+@@ -310 +323 @@
+-window.addEventListener('pagehide',()=>engine.stop());
++window.addEventListener('pagehide',()=>{engine.stop();audio.dispose();});
+--- a/host.ts
++++ b/host.ts
+@@ -1,2 +1,5 @@
+-import {bindSprint} from './sprint.js';
+-import {BlockCamera} from './block-camera.js';
++import {GameAudio} from './game-audio.js';
++import {StreetSound} from './street-sound.js';
++import {conversationPanel, prepareStreetConversation, readConversation, type Conversation} from './street-conversation.js';
++import {bindSprint} from '../game628-unified-motion-20261126/sprint.js';
++import {BlockCamera} from '../game628-unified-motion-20261126/block-camera.js';
+@@ -4,2 +7,2 @@
+-import './face-studio.css';
+-import {dressFaceStudio,faceSkins} from './face-style.js';
++import '../game628-unified-motion-20261126/face-studio.css';
++import {dressFaceStudio,faceSkins} from '../game628-unified-motion-20261126/face-style.js';
+@@ -14,7 +17,7 @@
+-import type {Camera3D,Transform,Transform3D} from '../../src/engine/protocol/components.js';
+-import {sceneLayout,SceneCompositor} from './transition-layout.js';
+-import {RenderEnvironment,type EnvironmentSpec} from './environment.js';
+-import {CharacterPresentation} from './character-presentation.js';
+-import {readConfirmedFace} from './face-handoff.js';
+-import {selectStreetFace} from './street-face.js';
+-import streetFace from './street-face-assets.json';
++import type {Camera3D,Controllable,State,Transform,Transform3D} from '../../src/engine/protocol/components.js';
++import {sceneLayout,SceneCompositor} from '../game628-unified-motion-20261126/transition-layout.js';
++import {RenderEnvironment,type EnvironmentSpec} from '../game628-unified-motion-20261126/environment.js';
++import {CharacterPresentation} from '../game628-unified-motion-20261126/character-presentation.js';
++import {readConfirmedFace} from '../game628-unified-motion-20261126/face-handoff.js';
++import {selectStreetFace} from '../game628-unified-motion-20261126/street-face.js';
++import streetFace from '../game628-unified-motion-20261126/street-face-assets.json';
+@@ -25,0 +29,3 @@
++ const parentAudio = window.parent !== window ? window.parent.game628Audio : undefined;
++ const audio = parentAudio ?? new GameAudio();
++ const streetSound = new StreetSound(audio);
+@@ -95 +101,2 @@
+-       if(active&&hadSelection&&!reducedMotion.matches){
++       if(active&&hadSelection)audio.play('avatar.step');
++     if(active&&hadSelection&&!reducedMotion.matches){
+@@ -103 +110 @@
+- type View={page:string;config:any;slot:number;engine:Engine;renderer:ThreeRenderer;keys:KeyboardInputSource;sprint?:ReturnType<typeof bindSprint>;queue:QueuedInputSource;enabled:boolean;blocked:Set<string>;environment?:RenderEnvironment;characters?:CharacterPresentation;blockCamera?:BlockCamera;frontSceneryVisible?:boolean;blockLocation?:string;off:()=>void};
++ type View={page:string;config:any;slot:number;engine:Engine;renderer:ThreeRenderer;keys:KeyboardInputSource;sprint?:ReturnType<typeof bindSprint>;queue:QueuedInputSource;enabled:boolean;blocked:Set<string>;environment?:RenderEnvironment;characters?:CharacterPresentation;blockCamera?:BlockCamera;frontSceneryVisible?:boolean;blockLocation?:string;conversation?:Conversation;off:()=>void};
+@@ -105,0 +113,8 @@
++ function layoutFor(v:View) {
++  const tree=sceneLayout(v.config.layout);
++  if(v.conversation){
++   const panel=conversationPanel(v.conversation,v.engine.world.readView());
++   tree.children!.splice(tree.children!.findIndex(child=>child.id==='scene-stage')+1,0,panel);
++  }
++  return tree;
++ }
+@@ -107 +122 @@
+- const ui=mountUI(document.getElementById('root')!,sceneLayout(initial.layout),navigation,apolloOnyx,{enqueueAction:(name,value)=>{if(!active?.enabled)return;const target=active.config.links[name];if(target){void switchScene(target);return;}if(!active.characters?.select(name,performance.now()))active.queue.enqueueAction(name,value);}});
++ const ui=mountUI(document.getElementById('root')!,sceneLayout(initial.layout),navigation,apolloOnyx,{enqueueAction:(name,value)=>{if(!active?.enabled)return;const target=active.config.links[name];if(target){void switchScene(target);return;}if(name==='interaction.choose')audio.play('dialogue.choice');if(!active.characters?.select(name,performance.now()))active.queue.enqueueAction(name,value);}});
+@@ -155 +170 @@
+-    if(label&&label.props.text!==place){label.props.text=place;ui.update(sceneLayout(v.config.layout));}
++    if(label&&label.props.text!==place){label.props.text=place;ui.update(layoutFor(v));}
+@@ -199 +214,25 @@
+- function dispose(v:View){v.enabled=false;v.off();v.keys.dispose();v.sprint?.dispose();v.engine.stop();v.renderer.destroy(true);views.delete(v);}
++ function syncStreet(v:View){
++  if(v.page!=='crowd-street')return;
++  const world=v.engine.world.readView();
++  const old=v.conversation;
++  const next=readConversation(world);
++  if(old?.key!==next.key){
++   v.conversation=next;
++   const layout=layoutFor(v);
++   const issues=validateLayoutNode(layout);
++   if(issues.length)throw Error(JSON.stringify(issues));
++   ui.update(layout);
++   if(next.node && next.line?.kind==='choice'){
++    document.querySelector<HTMLButtonElement>('#street-dialogue-choices button:not(:disabled)')?.focus({preventScroll:true});
++   }else if(old?.target && !next.target){
++    document.getElementById('conversation-open')?.focus({preventScroll:true});
++   }
++  }
++  const position=world.getComponent<Transform>('player','Transform');
++  const climate=world.getComponent<State>('weather-preset','State')?.current ?? '';
++  const running=(world.getComponent<Controllable>('player','Controllable')?.speed ?? 0)>.03;
++  if(position && (parentAudio ? Boolean(search.get('entryAttempt')) : true)){
++   streetSound.sync(position,v.blockLocation??'A 前街',climate,running,next);
++  }
++ }
++ function dispose(v:View){v.enabled=false;v.off();v.keys.dispose();v.sprint?.dispose();v.engine.stop();v.renderer.destroy();views.delete(v);}
+@@ -201 +240,3 @@
+-  const config=await configFor(name),blueprint=parseManifest(config.manifest),queue=new QueuedInputSource('p1');
++  const config=await configFor(name),queue=new QueuedInputSource('p1');
++  const street=name==='crowd-street';
++  const blueprint=street?prepareStreetConversation(config.manifest):parseManifest(config.manifest);
+@@ -212 +253 @@
+-  const keys=new KeyboardInputSource('p1',window,config.keys);input=new MultiInputSource([keys,queue]);
++  const keys=new KeyboardInputSource('p1',window,street?{...config.keys,KeyE:{action:'interaction.confirm'}}:config.keys);input=new MultiInputSource([keys,queue]);
+@@ -223,0 +265 @@
++    syncStreet(v);
+@@ -249 +291 @@
+-  transitioning=true;const previous=active;previous.enabled=false;let next:View|undefined;
++  transitioning=true;const previous=active;previous.enabled=false;streetSound.stop();let next:View|undefined;
+@@ -256 +298 @@
+-   ui.update(sceneLayout(next.config.layout));await compositor.blend(previous.slot,next.slot,BLEND_MS);
++   ui.update(layoutFor(next));await compositor.blend(previous.slot,next.slot,BLEND_MS);
+@@ -281,0 +324,25 @@
++ function unlockAudio(){
++  audio.unlock();
++  if(page==='face-studio')audio.background('wardrobe');
++ }
++ function interactionUp(event:KeyboardEvent){
++  if(event.code==='KeyE' && active?.page==='crowd-street'){
++   active.queue.enqueue({source:'p1',key:'interaction.confirm',phase:'up'});
++  }
++ }
++ function cancelConversation(event:KeyboardEvent){
++  if(event.key!=='Escape' || event.repeat || !active?.conversation?.target)return;
++  event.preventDefault();
++  event.stopImmediatePropagation();
++  active.queue.enqueueAction('interaction.cancel');
++ }
++ function releaseConversation(){
++  if(active?.page!=='crowd-street')return;
++  active.queue.enqueue({source:'p1',key:'interaction.confirm',phase:'up'});
++  if(active.conversation?.target)active.queue.enqueueAction('interaction.cancel');
++ }
++ window.addEventListener('pointerdown',unlockAudio,{capture:true});
++ window.addEventListener('keydown',unlockAudio,{capture:true});
++ window.addEventListener('keydown',cancelConversation,{capture:true});
++ window.addEventListener('keyup',interactionUp);
++ window.addEventListener('blur',releaseConversation);
+@@ -293 +360 @@
+- window.addEventListener('pagehide',()=>{stopped=true;observer.disconnect();cancelAnimationFrame(resizeFrame);for(const v of [...views])dispose(v);ui();assets.clear();});
++ window.addEventListener('pagehide',()=>{stopped=true;streetSound.stop();if(!parentAudio)audio.dispose();observer.disconnect();cancelAnimationFrame(resizeFrame);for(const v of [...views])dispose(v);ui();assets.clear();});

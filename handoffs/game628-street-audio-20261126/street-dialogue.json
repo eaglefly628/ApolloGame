@@ -1,0 +1,95 @@
+{
+  "shopkeeper-1": {
+    "label": "面包房店主",
+    "voice": "baker",
+    "entry": "hello",
+    "music": "shop-bakery",
+    "script": {
+      "fsmId": "shopkeeper-1-dialogue",
+      "nodes": {
+        "hello": {
+          "kind": "line",
+          "speaker": "面包房店主",
+          "text": "早上好，今天的第一炉面包刚出炉。站在门口也能闻见吧？",
+          "next": "pick"
+        },
+        "pick": {
+          "kind": "choice",
+          "speaker": "面包房店主",
+          "prompt": "想聊些什么？",
+          "options": [
+            {
+              "text": "今天的街上怎么样？",
+              "next": "street"
+            },
+            {
+              "text": "我先去逛逛，回头见。",
+              "next": "bye"
+            }
+          ]
+        },
+        "street": {
+          "kind": "line",
+          "speaker": "面包房店主",
+          "text": "梧桐树下已经有人摆好了椅子。晚一点再来，街上会更热闹。",
+          "next": "bye"
+        },
+        "bye": {
+          "kind": "line",
+          "speaker": "面包房店主",
+          "text": "慢慢逛，等会儿见。",
+          "next": null
+        }
+      }
+    },
+    "counterFrontZ": 0.35
+  },
+  "shopkeeper-0": {
+    "label": "杂货铺店主",
+    "voice": "grocer",
+    "entry": "greet",
+    "music": null,
+    "script": {
+      "fsmId": "shopkeeper-0-dialogue",
+      "nodes": {
+        "greet": {
+          "kind": "line",
+          "speaker": "杂货铺店主",
+          "text": "这个花盆结实。放窗边正好。",
+          "next": "closed"
+        },
+        "closed": {
+          "kind": "line",
+          "speaker": "杂货铺店主",
+          "text": "明早再来，我给你留一只。",
+          "next": null
+        }
+      }
+    },
+    "counterFrontZ": 0.35
+  },
+  "shopkeeper-3": {
+    "label": "猫咖照料者",
+    "voice": "cafe",
+    "entry": "greet",
+    "music": "cat-cafe",
+    "script": {
+      "fsmId": "shopkeeper-3-dialogue",
+      "nodes": {
+        "greet": {
+          "kind": "line",
+          "speaker": "猫咖照料者",
+          "text": "先把手放低一点。它会自己过来。",
+          "next": "return"
+        },
+        "return": {
+          "kind": "line",
+          "speaker": "猫咖照料者",
+          "text": "它记得你。今天又坐在这个窗边呢。",
+          "next": null
+        }
+      }
+    },
+    "counterFrontZ": 0.35
+  }
+}
