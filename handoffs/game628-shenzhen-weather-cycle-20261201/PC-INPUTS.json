@@ -1,0 +1,571 @@
+{
+  "baseline": "G628-1bcea57758dc4a59",
+  "releasePack": "Game628-Base-Art-20261129-r1.zip",
+  "scope": "双街默认和 alternate，游客直接入街。海边、河口、捏脸、标题和骑行使用各负责席交付。",
+  "files": [
+    {
+      "path": "appearance-catalog.json",
+      "bytes": 151532,
+      "sha256": "a3382a3d202b34d026664607c0690c0b5e989b4ebd8cec17462f661833e6a5b4",
+      "source": "handoffs/game628-backstreet-camera-20261127/appearance-catalog.json",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/appearance-catalog.json"
+    },
+    {
+      "path": "avatar-handoff.ts",
+      "bytes": 2246,
+      "sha256": "70da389f3647e848b4d55bb42fff4140abdc968635e0392099ba0d37ae128b70",
+      "source": "handoffs/game628-backstreet-camera-20261127/avatar-handoff.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/avatar-handoff.ts"
+    },
+    {
+      "path": "avatar-motion.ts",
+      "bytes": 1521,
+      "sha256": "c7361fe0e86fa8effed356d6e5adbf1247d5673192018a7b95de480c2c3ef7e2",
+      "source": "handoffs/game628-backstreet-camera-20261127/avatar-motion.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/avatar-motion.ts"
+    },
+    {
+      "path": "block-camera.ts",
+      "bytes": 4290,
+      "sha256": "f6d0f10a02ea1f747384b96caf75ef9fb25be0a60cf91c97038822fd12fd7e41",
+      "source": "handoffs/game628-backstreet-camera-20261127/block-camera.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "character-presentation.ts",
+      "bytes": 4249,
+      "sha256": "29249a21746ff5d2d658dc7f5dcda172f3a43adc0a42813a38c1964bad0c667d",
+      "source": "handoffs/game628-backstreet-camera-20261127/character-presentation.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "environment.ts",
+      "bytes": 3710,
+      "sha256": "5e5803133192d560e331a30344c3bdf59a4b23bf4972eaf50621e6cf819f2071",
+      "source": "handoffs/game628-backstreet-camera-20261127/environment.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/environment.ts"
+    },
+    {
+      "path": "face-handoff.ts",
+      "bytes": 639,
+      "sha256": "38341c64d203692e1aaa20b7c830fdb98555e7a8dab5d0833e4ed93836502f3b",
+      "source": "handoffs/game628-backstreet-camera-20261127/face-handoff.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-remediation-f1-20261125/face-handoff.ts"
+    },
+    {
+      "path": "face-studio.css",
+      "bytes": 6119,
+      "sha256": "1ee84a7aafbffc36afb4214ceb45b113118a048ba9b53aa0d4f533abbaeaec1a",
+      "source": "handoffs/game628-backstreet-camera-20261127/face-studio.css",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/face-studio.css"
+    },
+    {
+      "path": "face-style.ts",
+      "bytes": 1596,
+      "sha256": "ec1a65a55810696b66d753613f8d10bad8f61626d3bf05578428140c284a9dc1",
+      "source": "handoffs/game628-backstreet-camera-20261127/face-style.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/face-style.ts"
+    },
+    {
+      "path": "host.ts",
+      "bytes": 20163,
+      "sha256": "ab5c45d458f952ad9e36ffa7490e57a9dbb08ced50e200b6e645c828080ecb0a",
+      "source": "handoffs/game628-backstreet-camera-20261127/host.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "prototype/index.html",
+      "bytes": 3807,
+      "sha256": "2bf6a41c882553f91625c556e8bc875a2414c9b512a3c599d1c84a7358b6c0c4",
+      "source": "handoffs/game628-backstreet-camera-20261127/prototype/index.html",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-entry-fade-20261122/prototype/index.html"
+    },
+    {
+      "path": "run-asset.json",
+      "bytes": 534,
+      "sha256": "151e3f168b2dee511f35adddd197feeb3da8bc085cb1e17e0188531d18a26743",
+      "source": "handoffs/game628-backstreet-camera-20261127/run-asset.json",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "site/art/bakery-weather/puddle-east.png",
+      "bytes": 24100,
+      "sha256": "6180640100b806f33eeb597ca0a264cf600fec08052106e29dfc60258a602770",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/bakery-weather/puddle-east.png",
+      "purpose": "bakery-puddle-east",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/bakery-weather/puddle-west.png",
+      "bytes": 26171,
+      "sha256": "4059fc73d038408486b99e3c376cce28cf3171439971336ec05728b4616539c5",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/bakery-weather/puddle-west.png",
+      "purpose": "bakery-puddle-west",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/face-studio-20261120/npc-bakery.glb",
+      "bytes": 1430228,
+      "sha256": "4ee39298a222d99a637f41d03339bcd79ce5362f39edfc5660b08f867c792d4c",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/face-studio-20261120/npc-bakery.glb",
+      "purpose": "npc-face-bakery",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/face-studio-20261120/npc-bikeshop.glb",
+      "bytes": 1430228,
+      "sha256": "c0af60995f2706c8d37580c261f790df2c9fb5c60612e92fd4335de19a257682",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/face-studio-20261120/npc-bikeshop.glb",
+      "purpose": "npc-face-bikeshop",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/face-studio-20261120/npc-catcafe.glb",
+      "bytes": 1430228,
+      "sha256": "0565424808f91764cad422717af13d025b685547589f9541052baee2c6fc897e",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/face-studio-20261120/npc-catcafe.glb",
+      "purpose": "npc-face-catcafe",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/face-studio-20261120/npc-grocery.glb",
+      "bytes": 1430228,
+      "sha256": "dee1c552ea63fa731e66cce993a7d46e8ce53617bfc23ce0921500195c54ba72",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/face-studio-20261120/npc-grocery.glb",
+      "purpose": "npc-face-grocery",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/face-studio-20261120/npc-noodles.glb",
+      "bytes": 1430228,
+      "sha256": "f5bc04659587e1ae4a136d349d7de0b2a3eb32183394574b1d0df25d58a61820",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/face-studio-20261120/npc-noodles.glb",
+      "purpose": "npc-face-noodles",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/game628-k-props/k-market-crate-green-apple-only-v1r1.glb",
+      "bytes": 727500,
+      "sha256": "643357c3a59550fac2fcda680f5320c15c378ab9ba141a151473d5e920737417",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/game628-k-props/k-market-crate-green-apple-only-v1r1.glb",
+      "purpose": "k-market-crate-green-apple-only",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/game628-k-props/k-potted-bush-narrow-fixture-v2r1.glb",
+      "bytes": 185064,
+      "sha256": "554590e691b32c3bf3866a74df57c0c451c6e83df58b4ea9722242a17c1d3c87",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/game628-k-props/k-potted-bush-narrow-fixture-v2r1.glb",
+      "purpose": "k-potted-bush-narrow-fixture",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/game628-k-props/k-stool-v2.glb",
+      "bytes": 210900,
+      "sha256": "3a44304f35af9212fd59f549ea75ff9d9174af84b2f13b14740ab582a97a423e",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/game628-k-props/k-stool-v2.glb",
+      "purpose": "k-stool-v2-install",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/neighborhood-v1/custom/broadleaf-tree.glb",
+      "bytes": 44056,
+      "sha256": "3f707faf264f7d4cfcc28b356bf92317ba87eef398c9e6be2a675188b55a34b1",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/neighborhood-v1/custom/broadleaf-tree.glb",
+      "purpose": "rear-tree",
+      "offlineScope": "发布席与相应资产负责席核实许可后，仅供项目内部 PC 恢复。待核对项不进入 U 盘包。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "site/art/neighborhood-v1/k-library/bench.glb",
+      "bytes": 29808,
+      "sha256": "8c9666d2e46f6f11710a5bf62275750c7eb799e2ba4ac2954a19c14de946b5b5",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/neighborhood-v1/k-library/bench.glb",
+      "purpose": "rear-bench",
+      "offlineScope": "发布席与相应资产负责席核实许可后，仅供项目内部 PC 恢复。待核对项不进入 U 盘包。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "site/art/neighborhood-v1/k-library/potted-bush.glb",
+      "bytes": 149376,
+      "sha256": "2be54d715825407510413b8bbc9bacc23c29502ce1a3b3a1d19dd193966afee0",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/neighborhood-v1/k-library/potted-bush.glb",
+      "purpose": "rear-pot",
+      "offlineScope": "发布席与相应资产负责席核实许可后，仅供项目内部 PC 恢复。待核对项不进入 U 盘包。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "site/art/reference-rebuild-20261120/character/shopkeeper-v2.glb",
+      "bytes": 1084348,
+      "sha256": "8b576e90b7d617246b1321ed1a513eab857ba2dae79edc62e6bfa12b9c1c4f18",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/reference-rebuild-20261120/character/shopkeeper-v2.glb",
+      "purpose": "reference-shopkeeper",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/reference-rebuild-20261120/character/traveler-v4.glb",
+      "bytes": 1176124,
+      "sha256": "89848c4f0fa8eff8783b36af445e29a639fe5656c53ee84dae159e7754d55e8f",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/reference-rebuild-20261120/character/traveler-v4.glb",
+      "purpose": "reference-traveler",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/reference-rebuild-20261120/scene/background-reference-tintable.glb",
+      "bytes": 42624,
+      "sha256": "67d11099070c1daa4b081657e595634ff96ab375742c10ab4624c79f744f5030",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/reference-rebuild-20261120/scene/background-reference-tintable.glb",
+      "purpose": "reference-background",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+      "bytes": 684700,
+      "sha256": "582e39a8b97c2a06745dd0dabec48d033d2144136202b97ddc88f18664da2d63",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/reference-rebuild-20261120/scene/cat-floor-cafe-visible.glb",
+      "purpose": "reference-cat-floor-idle",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/reference-rebuild-20261120/scene/cat-ginger-cafe-visible.glb",
+      "bytes": 62584,
+      "sha256": "668aa02dafcaa1e5674aa3e8b7a2a85aa1efb8ab577db174a95a0c374f267c24",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/reference-rebuild-20261120/scene/cat-ginger-cafe-visible.glb",
+      "purpose": "reference-cat-ginger-idle",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/reference-rebuild-20261120/scene/cat-sleep-cafe-visible.glb",
+      "bytes": 66972,
+      "sha256": "c162d575be5b84c2e36b43cb13d740a80106df59b9c789e62fd297057f853d10",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/reference-rebuild-20261120/scene/cat-sleep-cafe-visible.glb",
+      "purpose": "reference-cat-sleep-idle",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/reference-rebuild-20261120/scene/storefront-details-art.glb",
+      "bytes": 1477712,
+      "sha256": "ab3471a83e5f63afe7282ca81d4ee98bb32a33ea370fe2198b0505eec0bb7e84",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/reference-rebuild-20261120/scene/storefront-details-art.glb",
+      "purpose": "storefront-details-art",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/reference-rebuild-20261120/scene/street-reference-k-stools-grocery-fit.glb",
+      "bytes": 23625232,
+      "sha256": "fa350326ccf88fe84ebc26ed26627e6fc2ce7a053ce8589308c4fc65543c5278",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/reference-rebuild-20261120/scene/street-reference-k-stools-grocery-fit.glb",
+      "purpose": "reference-street-k-props",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/snow-slice/awning-snow.glb",
+      "bytes": 298076,
+      "sha256": "ec5c5c5a49c15433f1737d479d11b5f928814fc7ea6b7676edfa760c02f64e5d",
+      "source": "handoffs/game628-wutong-snow-slice/site/art/snow-slice/awning-snow.glb",
+      "purpose": "snow-awning-cover",
+      "offlineScope": "本席棚顶与路边雪样、脚印贴图。仅供 Game628 项目内部 PC 恢复，经发布席交 U 盘。",
+      "matchesReleaseR1": false,
+      "matchesWeatherSnowR1": true
+    },
+    {
+      "path": "site/art/snow-slice/print-left.png",
+      "bytes": 8317,
+      "sha256": "73a7bdbca4d4ed2a0aa9c4c2af4efb67617d3f1f3f4e858132ee6f0809198365",
+      "source": "handoffs/game628-wutong-snow-slice/site/art/snow-slice/print-left.png",
+      "purpose": "snow-print-left",
+      "offlineScope": "本席棚顶与路边雪样、脚印贴图。仅供 Game628 项目内部 PC 恢复，经发布席交 U 盘。",
+      "matchesReleaseR1": true,
+      "matchesWeatherSnowR1": true
+    },
+    {
+      "path": "site/art/snow-slice/print-right.png",
+      "bytes": 8571,
+      "sha256": "205564924df78e10af57da18a487361fce3d0d4552f154d3a4e877aaaf5a74c2",
+      "source": "handoffs/game628-wutong-snow-slice/site/art/snow-slice/print-right.png",
+      "purpose": "snow-print-right",
+      "offlineScope": "本席棚顶与路边雪样、脚印贴图。仅供 Game628 项目内部 PC 恢复，经发布席交 U 盘。",
+      "matchesReleaseR1": true,
+      "matchesWeatherSnowR1": true
+    },
+    {
+      "path": "site/art/street-performers/street-pedestrian-1.glb",
+      "bytes": 1430536,
+      "sha256": "01701a898200f543cf5b0cd797a2974a0992bd39ca728da54c5d09d59ceae7fa",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/street-performers/street-pedestrian-1.glb",
+      "purpose": "street-pedestrian-1",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/street-performers/street-pedestrian-2.glb",
+      "bytes": 1430532,
+      "sha256": "f0a40c557d7a54019d2eb2c0374e23bd8d96c8f825d85747bfa8b3f3865cd68a",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/street-performers/street-pedestrian-2.glb",
+      "purpose": "street-pedestrian-2",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/street-performers/street-pedestrian-3.glb",
+      "bytes": 1430540,
+      "sha256": "8fed7b10656fe45eaa46027ac40f63a7500817509848c9fa89166af7530ed568",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/street-performers/street-pedestrian-3.glb",
+      "purpose": "street-pedestrian-3",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/street-performers/street-pedestrian-4.glb",
+      "bytes": 1430532,
+      "sha256": "de24e842af94a3b07315746199f5415508195ad570b9f07e9de9e7a20136508a",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/street-performers/street-pedestrian-4.glb",
+      "purpose": "street-pedestrian-4",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/art/street-performers/traveler-martial-preview.glb",
+      "bytes": 2318488,
+      "sha256": "e2f67a471b7b83eb123335742e3dfe1e014a9fd5e5bcaa53a99b11cfb1111ec3",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/street-performers/traveler-martial-preview.glb",
+      "purpose": "street-player-performances-martial",
+      "offlineScope": "发布席 r1 USB 基础包中有相同字节。仅供已获权限的项目机器内部恢复。",
+      "matchesReleaseR1": true
+    },
+    {
+      "path": "site/scenes/crowd-street.json",
+      "bytes": 2193379,
+      "sha256": "f6941f9c1df5d2d609361e68b4c77875c8d35feb8bd81977006d84545beea1a3",
+      "source": "handoffs/game628-backstreet-camera-20261127/site/scenes/crowd-street.json",
+      "purpose": "默认或 alternate 天气接线的冻结输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "site/weather-cases/alternate/scenes/crowd-street.json",
+      "bytes": 2193387,
+      "sha256": "1e8bb5a75751a6400fc73c5302dfb0fdcef2f35890e2f21ccbb46469a7b65027",
+      "source": "handoffs/game628-backstreet-camera-20261127/site/weather-cases/alternate/scenes/crowd-street.json",
+      "purpose": "默认或 alternate 天气接线的冻结输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "site/weather-cases/index.json",
+      "bytes": 97,
+      "sha256": "896ff6ae661f7649fd0e2a5277a07ecfc4344ecd1b5514e380aedf2c7e7c7ebf",
+      "source": "handoffs/game628-backstreet-camera-20261127/site/weather-cases/index.json",
+      "purpose": "默认或 alternate 天气接线的冻结输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "sprint.ts",
+      "bytes": 1804,
+      "sha256": "48a9ffa6ae4ceb6678766a126f0610f61f8b214f003679b7817ac1556b88f340",
+      "source": "handoffs/game628-backstreet-camera-20261127/sprint.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "street-face-assets.json",
+      "bytes": 150,
+      "sha256": "7c41189a2970f779314512abdafd969ed5c1a1745b1e2d81c4c168af405d60f0",
+      "source": "handoffs/game628-backstreet-camera-20261127/street-face-assets.json",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-remediation-f1-20261125/street-face-assets.json"
+    },
+    {
+      "path": "street-face.ts",
+      "bytes": 1981,
+      "sha256": "0d8ad371154908bf7d5ddb2cecd3616598d623bd1a3ab2b5c18ded396e168ed4",
+      "source": "handoffs/game628-backstreet-camera-20261127/street-face.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-remediation-f1-20261125/street-face.ts"
+    },
+    {
+      "path": "street-motion.json",
+      "bytes": 78773,
+      "sha256": "3fa70dab2cb0358e7c5b31a82a57906f6a4eea9eedae9b00cb7c3aa8be4ee1c1",
+      "source": "handoffs/game628-backstreet-camera-20261127/street-motion.json",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false
+    },
+    {
+      "path": "transition-layout.ts",
+      "bytes": 1863,
+      "sha256": "eeb32fa72faa432917bd387c38f3ad8eb3d2e06fb0a83ddddecfc372f50b932d",
+      "source": "handoffs/game628-backstreet-camera-20261127/transition-layout.ts",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-avatar-edit-20261120/transition-layout.ts"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 104,
+      "sha256": "ff531efea758c0e69c0b939aacbf9700fdb51d9458bd307c8d9925679d88954d",
+      "source": "handoffs/game628-backstreet-camera-20261127/tsconfig.json",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/tsconfig.json"
+    },
+    {
+      "path": "ui-art/button-brick.svg",
+      "bytes": 656,
+      "sha256": "9303600cfecd9b0c8b14c112cf8c8ed2714ec604c2bf5bd0b0a8122195ff5c3f",
+      "source": "handoffs/game628-backstreet-camera-20261127/ui-art/button-brick.svg",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/site/entry-flow/button-brick.svg"
+    },
+    {
+      "path": "ui-art/button-cream.svg",
+      "bytes": 656,
+      "sha256": "b005e92d3aa17ada4a5d25916ebf8787e992cef7685c5c2558e629f0b0ea44f4",
+      "source": "handoffs/game628-backstreet-camera-20261127/ui-art/button-cream.svg",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/ui-art/button-cream.svg"
+    },
+    {
+      "path": "ui-art/button-olive.svg",
+      "bytes": 656,
+      "sha256": "2d186220be091c4cb2d75b80ee8d1daef7172786388e26b6796403419c75c1af",
+      "source": "handoffs/game628-backstreet-camera-20261127/ui-art/button-olive.svg",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/ui-art/button-olive.svg"
+    },
+    {
+      "path": "ui-art/leaf.svg",
+      "bytes": 254,
+      "sha256": "0de5eaff3d1440585d605ead8b19782cda0d75ef83862a5f5e73a43bc048d2e9",
+      "source": "handoffs/game628-backstreet-camera-20261127/ui-art/leaf.svg",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/ui-art/leaf.svg"
+    },
+    {
+      "path": "ui-art/workshop-backdrop.svg",
+      "bytes": 1314,
+      "sha256": "b9220570dcac6a205694591c7e028704b643bd667bd246d1c45d1c760b8d0c65",
+      "source": "handoffs/game628-backstreet-camera-20261127/ui-art/workshop-backdrop.svg",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/ui-art/workshop-backdrop.svg"
+    },
+    {
+      "path": "ui-art/workshop-frame.svg",
+      "bytes": 1098,
+      "sha256": "de6cce4dd3d3f5d48bc698396339f8a07798e2c4343e321e95d40089e21035d2",
+      "source": "handoffs/game628-backstreet-camera-20261127/ui-art/workshop-frame.svg",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/ui-art/workshop-frame.svg"
+    },
+    {
+      "path": "ui-art/workshop-paper.svg",
+      "bytes": 875,
+      "sha256": "cf54f9ae153dd2f7b3cf523a8c861d95eb8ca038b04437a4dd5747bf46be0468",
+      "source": "handoffs/game628-backstreet-camera-20261127/ui-art/workshop-paper.svg",
+      "purpose": "11 月 27 日 G628-1bcea57758dc4a59 宿主或构建输入",
+      "offlineScope": "冻结宿主的项目开发依赖。由宿主负责席确认后，仅复制给 Jun 的开发 PC。",
+      "matchesReleaseR1": false,
+      "repositoryPath": "handoffs/game628-unified-appearance-20261126/site/entry-flow/workshop-paper.svg"
+    }
+  ],
+  "snowAuthoringInputs": [
+    {
+      "path": "snow-authoring/crust.png",
+      "bytes": 5656,
+      "sha256": "25b14b89f5f0a52efc81178dedae9d78ce391d9a2e7fe80d610c2fc3f03f732f",
+      "source": "handoffs/game628-wutong-snow-slice/site/art/snow-slice/crust.png",
+      "offlineScope": "本席棚顶与路边雪样、脚印贴图。仅供 Game628 项目内部 PC 恢复，经发布席交 U 盘。"
+    },
+    {
+      "path": "snow-authoring/pavement-0.png",
+      "bytes": 22437,
+      "sha256": "dc99632dc01568c2d666654c0a5fa6c15f9e114c2f94188106dc947eb85e8e1f",
+      "source": "handoffs/game628-wutong-snow-slice/site/art/snow-slice/pavement-0.png",
+      "offlineScope": "本席棚顶与路边雪样、脚印贴图。仅供 Game628 项目内部 PC 恢复，经发布席交 U 盘。"
+    },
+    {
+      "path": "snow-authoring/pavement-1.png",
+      "bytes": 22805,
+      "sha256": "a34bb23ac8899c2c538b6d74acfab4a5aaade732f3e02096624d89580286d33a",
+      "source": "handoffs/game628-wutong-snow-slice/site/art/snow-slice/pavement-1.png",
+      "offlineScope": "本席棚顶与路边雪样、脚印贴图。仅供 Game628 项目内部 PC 恢复，经发布席交 U 盘。"
+    }
+  ],
+  "weatherSnowPack": {
+    "name": "Game628-Weather-Snow-20261204-r1.zip",
+    "bytes": 291315,
+    "sha256": "324ae85ae0aba2a015d83d0d259dfdaf08e0d3643422cdc52196591fda32e1cb"
+  },
+  "repositoryBaseline": "40768c08be5477c0ad887f3771c7cad8110c9794"
+}

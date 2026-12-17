@@ -1,0 +1,12 @@
+{
+  "build": "G628-R3-SKY-GUARD-b1797db13044dc59",
+  "parent": "G628-FRONT-CLOUD-2cc408a67f7ded48",
+  "overlay": {
+    "assets/town-canopy-489d0255f80a.js": "8a7dbfff259b5d600681b706388fd4faff04b31b1914c5ca280cce719a752af3",
+    "art/weather-clouds/sky-clouds.mjs": "ba83c7a7b83758cd832585f8a554282259592edb9847764d175f09683fceea96"
+  },
+  "sources": {
+    "apply.py": "db837bb2ac2c823deed647fbcd28f03046239763eb8ca903866070c85c12a363",
+    "increment/sky-clouds.mjs": "ba83c7a7b83758cd832585f8a554282259592edb9847764d175f09683fceea96"
+  }
+}

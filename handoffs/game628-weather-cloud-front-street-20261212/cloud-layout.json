@@ -1,0 +1,156 @@
+{
+  "textureSize": [
+    1024,
+    512
+  ],
+  "strip": {
+    "top": 232,
+    "height": 48
+  },
+  "clusters": [
+    {
+      "sprite": 0,
+      "center": [
+        66,
+        251
+      ],
+      "size": [
+        23,
+        8
+      ],
+      "opacity": 0.91
+    },
+    {
+      "sprite": 2,
+      "center": [
+        111,
+        258
+      ],
+      "size": [
+        13,
+        4
+      ],
+      "opacity": 0.86
+    },
+    {
+      "sprite": 1,
+      "center": [
+        238,
+        246
+      ],
+      "size": [
+        26,
+        8
+      ],
+      "opacity": 0.96
+    },
+    {
+      "sprite": 3,
+      "center": [
+        355,
+        252
+      ],
+      "size": [
+        25,
+        9
+      ],
+      "opacity": 0.94
+    },
+    {
+      "sprite": 2,
+      "center": [
+        396,
+        257
+      ],
+      "size": [
+        13,
+        4
+      ],
+      "opacity": 0.86
+    },
+    {
+      "sprite": 0,
+      "center": [
+        523,
+        250
+      ],
+      "size": [
+        26,
+        10
+      ],
+      "opacity": 0.94
+    },
+    {
+      "sprite": 2,
+      "center": [
+        558,
+        256
+      ],
+      "size": [
+        13,
+        4
+      ],
+      "opacity": 0.85
+    },
+    {
+      "sprite": 1,
+      "center": [
+        723,
+        255
+      ],
+      "size": [
+        21,
+        7
+      ],
+      "opacity": 0.95
+    },
+    {
+      "sprite": 2,
+      "center": [
+        750,
+        258
+      ],
+      "size": [
+        11,
+        4
+      ],
+      "opacity": 0.88
+    },
+    {
+      "sprite": 0,
+      "center": [
+        803,
+        237
+      ],
+      "size": [
+        15,
+        10
+      ],
+      "opacity": 0.96
+    },
+    {
+      "sprite": 2,
+      "center": [
+        826,
+        243
+      ],
+      "size": [
+        10,
+        5
+      ],
+      "opacity": 0.84
+    },
+    {
+      "sprite": 1,
+      "center": [
+        918,
+        249
+      ],
+      "size": [
+        22,
+        8
+      ],
+      "opacity": 0.91
+    }
+  ]
+}

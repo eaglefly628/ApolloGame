@@ -1,0 +1,35 @@
+{
+  "build": "G628-FIRST-WEEK-WEATHER-38d2ebfa7f62f0b9",
+  "parent": "G628-HOME-PLACEMENT-d8929a37e6d23a17",
+  "baselineSources": {
+    "host.ts": "3038063f2bd112f87e90b895860d18a80c3276ef48f80c2a3686c0c2c1c9a3d5",
+    "morning.ts": "9cc18fcc01061a218d73efed4c4d7d276e47e79d776994c890c72a8a72e5e7f1",
+    "public/world.json": "12b3610730787b441ce0859b8a67b76648d6454b3d549f75b073cea46a8de35b",
+    "public/room-presentation.json": "ca6c3a8c15a0173293d0f657ac83c492d6b6dc274322fc663332a0da79500169",
+    "public/stream-index.json": "4c2e0bb9fced8872e76f8f9a45123b78ef5c89852eb92980119455adee39cd6f",
+    "planner.v0.json": "e5d0cdce5bc3fe1c88ad9755338143d68ec5f03f8605064e718bc68661040c2b",
+    "transit.ts": "6e9abe00300f5246734d27dec39587505a956361c8f12acf3969d22e7dc638d2",
+    "life-runtime.ts": "d6b8b14804cb7119af5c31a7711f03c1045229cc888dbf986138b444dfb1ed0e"
+  },
+  "weatherOverlay": {
+    "host.ts": "8fe6a03295d1d8ced8cbc0874b8f9d43cba0f90d749bdfc3f4c1803efee91af7",
+    "morning.ts": "52174df9e170afe742184cb7ea62b91e5568ef9619284207124067c618ce186e",
+    "town-weather.ts": "1f09a186fae4b918c8a3004eb5f1fef75a37eeda7247d1d4234680b678012e0d",
+    "weather-palette.ts": "2a8ce7ffa71dec46e081579ec7245f1e6017e68d5881fd6bdc10e37f7bba7d3b",
+    "weather-week.json": "265099fd9ce7521765b9e1f640cc6cdfd68b1842f6f45537e45ebed7f2b5af17",
+    "host-weather.patch": "997c775145f7de7bbb58c7d1cd906a13e0c9ccdb3f72b72b484a0a24b2083812",
+    "public/art/weather-cycle/index.json": "b589e5e0158232a9c25d995e6ccd61ce6a5243c5e00ad2ec5d93ef7163eefd17",
+    "public/art/weather-cycle/moon.png": "fb8d6691d715929b36e8d016c170099b3d74a3dcb518fa07a7104ad88eb9144c",
+    "public/art/weather-cycle/stars.png": "734bf1ae64598b1b1ba99ce27554c0eff1777c2f03f6a9baf4b2f3c67d3fe828"
+  },
+  "httpVerified": [
+    "index.html",
+    "play.html",
+    "world.json",
+    "room-presentation.json",
+    "stream-index.json",
+    "art/weather-cycle/moon.png",
+    "art/weather-cycle/stars.png",
+    "assets/town-ChxYaqFh.js"
+  ]
+}

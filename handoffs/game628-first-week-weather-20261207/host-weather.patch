@@ -1,0 +1,91 @@
+--- a/host.ts
++++ b/host.ts
+@@ -1,3 +1,5 @@
++import {TownWeather} from './town-weather.js';
++import {regimes,type Regime} from './weather-palette.js';
+ import {streetAlley,frontGateClearance} from './street-camera-r2.js';
+ import {Engine} from '@runtime/engine.js';
+ import {parseManifest} from '@assembly/manifest.js';
+@@ -128,6 +130,8 @@
+     else if(!kind||kind==='model')assets.register({key,src,kind:'model'});
+     else throw Error('Unsupported town asset kind '+kind);
+   }
++  for(const key of ['moon','stars'])assets.register({kind:'texture',key:'cycle-'+key,src:'/art/weather-cycle/'+key+'.png'});
++  await Promise.all(['cycle-moon','cycle-stars'].map(key=>assets.load(key)));
+   if(appearance)assets.register(appearance.asset);
+   await Promise.all([modelKey,'town-bus','morning-baker','morning-driver','planter','bench',...Object.keys(index.assets).filter(key=>key.startsWith('resident-look-')||key.startsWith('home-')||key.startsWith('k-home-')||key.startsWith('baked-'))].map(key=>assets.load(key)));
+   const keymap={
+@@ -173,7 +177,7 @@
+   const ambient=world.getComponent<Light3D>('ambient','Light3D')!;
+   const sunStreet={...sun},ambientStreet={...ambient};
+   let homeLighting:boolean|undefined;
+-  let lightingMinute=-1;
++  let lightPlace:Morning['place']|undefined;
+   Object.assign(bus,{x:pose.x,z:pose.z,rotY:pose.yaw});
+   Object.assign(camera,{pivotX:player.x,pivotZ:player.y-1.25});
+   const stream=new StorefrontStream(world,assets,index);
+@@ -322,6 +326,9 @@
+   const renderer=new ThreeRenderer({width:surface.clientWidth,height:surface.clientHeight,assets,
+     dprCap:1.35,shadowMapSize:1024,background:0xb7d4db});
+   engine.attachRenderer(renderer,surface);
++  const forcedWeather=qa?query.get('weather'):null;
++  const weather=new TownWeather(world,sun,ambient,color=>renderer.setBackground(color),
++    forcedWeather&&Object.hasOwn(regimes,forcedWeather)?forcedWeather as Regime:undefined);
+   function waitOrBoard(canUseDefault:boolean) {
+     if(!near||aboard||crossing||map||account||profile||morning.confirmation||life.busy())return;
+     if(canUseDefault&&pose.boardable&&pose.station===near.id){
+@@ -475,7 +482,6 @@
+     const minute=morning.minute();
+     if(homeLighting!==insideHome){
+       homeLighting=insideHome;
+-      lightingMinute=-1;
+       Object.assign(ambient,insideHome?room.lights.ambient:ambientStreet);
+       Object.assign(sun,insideHome?room.lights.sun:sunStreet);
+       for(const [id,light] of Object.entries(room.lights)){
+@@ -492,14 +498,12 @@
+         }else world.removeComponent(id,'Post3D');
+       }
+     }
+-    if(!insideHome&&lightingMinute!==minute){
+-      lightingMinute=minute;
+-      const sunset=smooth(Math.min(1,Math.max(0,(minute-1060)/55)));
+-      sun.intensity=lerp(2.1,1.44,sunset);
+-      sun.dirY=lerp(-1,-.40,sunset);
+-      sun.color=sunset>.6?0xffc08d:0xffe994;
+-      ambient.intensity=lerp(ambientStreet.intensity,ambientStreet.intensity*.72,sunset);
+-    }
++    if(morning.place==='bakery'&&lightPlace!=='bakery'){
++      Object.assign(sun,sunStreet);
++      Object.assign(ambient,ambientStreet);
++    }
++    lightPlace=morning.place;
++    weather.update(life.state().townDay,minute,elapsed,morning.place,x,z,viewX,viewZ);
+     crowd.tick(life.state().townDay,minute,elapsed,dt,{x,y:0,z},pose);
+     if(!presented&&currentFrame().frame>=4&&currentFrame().models.includes('player')){
+       presented=true;
+@@ -516,7 +520,7 @@
+   });
+   Object.defineProperty(window,'townSlice',{value:()=>({
+     time,x:player.x,z:player.y,visibleX:attachPose&&world.getComponent('player','Transform3D')?attachPose.x:player.x,
+-    speed,modelKey,motion:playerMotion.clip,stage:currentFrame(),camera:{...camera},rearGateDepth:frontGateClearance(camera.pivotZ??0,camera.pivotY??0),clock:townClock(time),trace:findDebugTrace(world)?.events.slice(),morning:morning.snapshot(),bus:{...pose},near:near?.id,waiting:waiting?.id,aboard:aboard?.id,crossing:crossing?.kind,
++    speed,modelKey,motion:playerMotion.clip,stage:currentFrame(),camera:{...camera},rearGateDepth:frontGateClearance(camera.pivotZ??0,camera.pivotY??0),clock:townClock(time),trace:findDebugTrace(world)?.events.slice(),morning:morning.snapshot(),weather:weather.snapshot(),bus:{...pose},near:near?.id,waiting:waiting?.id,aboard:aboard?.id,crossing:crossing?.kind,
+     peakHeap,peakGeometries,peakTextures,viewYaw,stream:stream.snapshot(),events:[...busEvents],models:renderer.readStats().models,
+     permanent:{player:!!world.getComponent('player','Transform'),bus:!!world.getComponent('bus','Model3D'),
+       curb:!!world.getComponent('road-curb','Shape'),passes:town.street.passages.every(p=>!!world.getComponent(p.id,'Mesh3D'))},
+--- a/morning.ts
++++ b/morning.ts
+@@ -103,8 +103,12 @@
+   cash(){const s=this.life.state();return s.wallet[currency(s)];}
+   bank(){const s=this.life.state();return s.bank[currency(s)];}
+   stock(){return availableStock(this.life.state(),'wholemeal');}
+-  minute(){return Math.min(1439,Math.floor(this.minuteAnchor+(this.held?0:(this.elapsed-this.clockAnchor)/this.settings().clock.activeTownMinutePerRealSeconds)));}
+-  time(){return (this.minuteAnchor-town.route.startMinute)*this.settings().clock.activeTownMinutePerRealSeconds+(this.held?0:this.elapsed-this.clockAnchor);}
++  private townMinute(){
++    const delta=this.held?0:(this.elapsed-this.clockAnchor)/this.settings().clock.activeTownMinutePerRealSeconds;
++    return Math.min(1439,this.minuteAnchor+delta);
++  }
++  minute(){return Math.floor(this.townMinute()+1e-8);}
++  time(){return (this.townMinute()-town.route.startMinute)*this.settings().clock.activeTownMinutePerRealSeconds;}
+   preTick(elapsed:number){this.elapsed=elapsed;}
+
+   record(event:string,detail:string,kind:'decision'|'transition'|'reject'|'commit'='transition'){

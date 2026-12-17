@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "cycle-moon",
+      "type": "texture",
+      "description": "天气全天预览 moon",
+      "status": "filled",
+      "path": "moon.png",
+      "spec": {
+        "usage": "sprite",
+        "colorSpace": "srgb",
+        "wrap": "clamp"
+      }
+    },
+    {
+      "id": "cycle-stars",
+      "type": "texture",
+      "description": "天气全天预览 stars",
+      "status": "filled",
+      "path": "stars.png",
+      "spec": {
+        "usage": "sprite",
+        "colorSpace": "srgb",
+        "wrap": "clamp"
+      }
+    }
+  ]
+}

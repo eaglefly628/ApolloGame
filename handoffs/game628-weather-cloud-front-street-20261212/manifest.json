@@ -1,0 +1,29 @@
+{
+  "build": "G628-FRONT-CLOUD-2cc408a67f7ded48",
+  "parent": "G628-CANOPY-HAIR-7a8c2085601289f5",
+  "overlay": {
+    "art/weather-clouds/cloud-belt.png": "9b69cc7635c4b639dec6dcccc885e5ce7fa307dd6b5c9efa78bd2ffdc4770838"
+  },
+  "sources": {
+    "apply.py": {
+      "bytes": 1498,
+      "sha256": "5f95dd34e844567ce7a1b3d58dda34929c3f254d30ab561ad3abb58febb3553b"
+    },
+    "cloud-layout.json": {
+      "bytes": 1953,
+      "sha256": "5049de39e713100a80641d4ea01caa565741873b681a36b5c7cf91d99f8a4775"
+    },
+    "cloud-source.png": {
+      "bytes": 874620,
+      "sha256": "6fa1a8e776b6fa5a5d0d67d2be29b0a084c9a16b0914f56d52278b79d52834a8"
+    },
+    "pack-clouds.py": {
+      "bytes": 1103,
+      "sha256": "4e27e9da49c18d5b47384e542a0dfaf034412dfdc20153d78537ba09476696c8"
+    },
+    "increment/art/weather-clouds/cloud-belt.png": {
+      "bytes": 4821,
+      "sha256": "9b69cc7635c4b639dec6dcccc885e5ce7fa307dd6b5c9efa78bd2ffdc4770838"
+    }
+  }
+}

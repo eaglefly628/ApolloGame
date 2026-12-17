@@ -1,0 +1,9 @@
+[
+  [[0, "clear"], [425, "shower"], [655, "cloudy"], [1060, "clear"]],
+  [[0, "wind"], [690, "cloudy"], [920, "rain"]],
+  [[0, "humid"], [660, "cloudy"], [965, "clear"]],
+  [[0, "cloudy"], [720, "storm"], [1040, "rain"]],
+  [[0, "rain"], [650, "typhoon"], [1150, "cloudy"]],
+  [[0, "cloudy"], [710, "wind"], [990, "clear"]],
+  [[0, "clear"], [815, "shower"], [985, "clear"]]
+]

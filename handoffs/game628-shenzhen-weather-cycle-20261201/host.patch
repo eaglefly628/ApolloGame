@@ -1,0 +1,61 @@
+--- a/host.ts
++++ b/host.ts
+@@ -0,0 +1 @@
++import {WeatherCycle,regimes,type Regime} from './weather-cycle.js';
+@@ -114 +115 @@
+- type View={page:string;config:any;slot:number;engine:Engine;renderer:ThreeRenderer;keys:KeyboardInputSource;sprint?:ReturnType<typeof bindSprint>;queue:QueuedInputSource;enabled:boolean;blocked:Set<string>;environment?:RenderEnvironment;snowFootprints?:SnowFootprints;characters?:CharacterPresentation;blockCamera?:BlockCamera;frontSceneryVisible?:boolean;blockLocation?:string;off:()=>void};
++ type View={page:string;config:any;slot:number;engine:Engine;renderer:ThreeRenderer;keys:KeyboardInputSource;sprint?:ReturnType<typeof bindSprint>;queue:QueuedInputSource;enabled:boolean;blocked:Set<string>;environment?:RenderEnvironment;weatherCycle?:WeatherCycle;snowFootprints?:SnowFootprints;characters?:CharacterPresentation;blockCamera?:BlockCamera;frontSceneryVisible?:boolean;blockLocation?:string;off:()=>void};
+@@ -118 +119,14 @@
+- const ui=mountUI(document.getElementById('root')!,sceneLayout(initial.layout),navigation,apolloOnyx,{enqueueAction:(name,value)=>{if(!active?.enabled)return;const target=active.config.links[name];if(target){void switchScene(target);return;}if(!active.characters?.select(name,performance.now()))active.queue.enqueueAction(name,value);}});
++ const ui=mountUI(document.getElementById('root')!,sceneLayout(initial.layout),navigation,apolloOnyx,{enqueueAction:(name,value)=>{if(!active?.enabled)return;
++  const cycle=active.weatherCycle;
++  if(cycle && name.startsWith('cycle.')){
++   if(name.startsWith('cycle.weather.')){
++    const mode=name.slice('cycle.weather.'.length);
++    if(Object.hasOwn(regimes,mode))active.queue.enqueueAction(cycle.setMode(mode as Regime,performance.now()));
++   }else if(name==='cycle.time')cycle.setTime(Number(value?.arg));
++   else if(name.startsWith('cycle.at.'))cycle.setTime(Number(name.slice('cycle.at.'.length)));
++   else if(name==='cycle.auto')cycle.playing=!cycle.playing;
++   else if(name==='cycle.sky')cycle.skyView=!cycle.skyView;
++   refreshCycleUi(active,true);
++   return;
++  }
++  const target=active.config.links[name];if(target){void switchScene(target);return;}if(!active.characters?.select(name,performance.now()))active.queue.enqueueAction(name,value);}});
+@@ -119,0 +134,23 @@
++ let clockUi='';
++ function refreshCycleUi(view:View,force=false){
++  const cycle=view.weatherCycle;
++  if(!cycle||view!==active)return;
++  const minute=Math.floor(cycle.minutes);
++  const stamp=String(Math.floor(minute/60)).padStart(2,'0')+':'+String(minute%60).padStart(2,'0');
++  const key=Math.floor(minute/5)+'/'+cycle.mode+'/'+cycle.playing+'/'+cycle.skyView;
++  if(!force&&clockUi===key)return;
++  clockUi=key;
++  const tree=sceneLayout(view.config.layout);
++  const children=tree.children?.find(node=>node.id==='footer')?.children??[];
++  for(const node of children){
++   if(node.id==='cycle-clock')node.props={text:stamp+' · '+regimes[cycle.mode].label,size:14,color:'text'};
++   if(node.id==='cycle-time')node.props={...node.props,value:minute};
++   if(node.id==='cycle-auto')node.props={...node.props,label:cycle.playing?'暂停':'全天播放'};
++   if(node.id==='cycle-sky')node.props={...node.props,label:cycle.skyView?'看街景':'看天空'};
++  }
++  ui.update(tree);
++  const slider=document.querySelector<HTMLInputElement>('#cycle-time input');
++  slider?.setAttribute('aria-label','游戏时间');
++  slider?.setAttribute('aria-valuetext',stamp);
++ }
++
+@@ -210 +247 @@
+- function dispose(v:View){v.enabled=false;v.off();v.keys.dispose();v.sprint?.dispose();v.engine.stop();v.renderer.destroy(true);views.delete(v);}
++ function dispose(v:View){v.enabled=false;v.off();v.keys.dispose();v.sprint?.dispose();v.engine.stop();v.renderer.destroy();views.delete(v);}
+@@ -226 +263 @@
+-  try{renderer=new ThreeRenderer({width:container.clientWidth,height:container.clientHeight,assets,background:embeddedFace&&name==='face-studio'?0xe8d4b6:0xece4d5,dprCap:config.quality==='reference'?2:1.5,shadowMapSize:config.quality==='reference'?4096:1024});}
++  try{renderer=new ThreeRenderer({width:container.clientWidth,height:container.clientHeight,assets,background:embeddedFace&&name==='face-studio'?0xe8d4b6:0xece4d5,dprCap:config.quality==='reference'?2:1.5,shadowMapSize:config.weatherCycle?1024:config.quality==='reference'?4096:1024});}
+@@ -231,0 +269 @@
++   if(config.weatherCycle)v.weatherCycle=new WeatherCycle(engine.world);
+@@ -235,0 +274,5 @@
++    if(v.weatherCycle){
++     const camera=v.engine.world.getComponent<Camera3D>('camera','Camera3D')!;
++     v.weatherCycle.tick(performance.now(),camera);
++     refreshCycleUi(v);
++    }

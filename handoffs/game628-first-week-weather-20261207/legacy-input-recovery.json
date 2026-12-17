@@ -1,0 +1,113 @@
+{
+  "scope": "12 月 4 日旧双街天气包的 12 项依赖。12 月 7 日天气候选走 20935 首周宿主，无须还原这 12 项。",
+  "inputs": [
+    {
+      "path": "block-camera.ts",
+      "bytes": 4290,
+      "sha256": "f6d0f10a02ea1f747384b96caf75ef9fb25be0a60cf91c97038822fd12fd7e41",
+      "owner": "Game628@场景与发布席",
+      "source": "handoffs/game628-backstreet-camera-20261127/block-camera.ts",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "character-presentation.ts",
+      "bytes": 4249,
+      "sha256": "29249a21746ff5d2d658dc7f5dcda172f3a43adc0a42813a38c1964bad0c667d",
+      "owner": "Game628@动画与宿主，发布席汇总",
+      "source": "handoffs/game628-backstreet-camera-20261127/character-presentation.ts",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "host.ts",
+      "bytes": 20163,
+      "sha256": "ab5c45d458f952ad9e36ffa7490e57a9dbb08ced50e200b6e645c828080ecb0a",
+      "owner": "Game628@场景与发布席",
+      "source": "handoffs/game628-backstreet-camera-20261127/host.ts",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "run-asset.json",
+      "bytes": 534,
+      "sha256": "151e3f168b2dee511f35adddd197feeb3da8bc085cb1e17e0188531d18a26743",
+      "owner": "Game628@动画与宿主，发布席汇总",
+      "source": "handoffs/game628-backstreet-camera-20261127/run-asset.json",
+      "verifiedReuse": "handoffs/game628-home-placement-20261206/run-asset.json",
+      "state": "same-bytes alternate source"
+    },
+    {
+      "path": "site/art/neighborhood-v1/custom/broadleaf-tree.glb",
+      "bytes": 44056,
+      "sha256": "3f707faf264f7d4cfcc28b356bf92317ba87eef398c9e6be2a675188b55a34b1",
+      "owner": "Game628@场景与 K 资产负责人，发布席核对内部复制范围",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/neighborhood-v1/custom/broadleaf-tree.glb",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "site/art/neighborhood-v1/k-library/bench.glb",
+      "bytes": 29808,
+      "sha256": "8c9666d2e46f6f11710a5bf62275750c7eb799e2ba4ac2954a19c14de946b5b5",
+      "owner": "Game628@场景与 K 资产负责人，发布席核对内部复制范围",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/neighborhood-v1/k-library/bench.glb",
+      "verifiedReuse": "handoffs/Game628-PC-USB-20261204/Game628-Art/R4/art/bench.glb",
+      "state": "same-bytes alternate source"
+    },
+    {
+      "path": "site/art/neighborhood-v1/k-library/potted-bush.glb",
+      "bytes": 149376,
+      "sha256": "2be54d715825407510413b8bbc9bacc23c29502ce1a3b3a1d19dd193966afee0",
+      "owner": "Game628@场景与 K 资产负责人，发布席核对内部复制范围",
+      "source": "handoffs/game628-shenzhen-weather-cycle-20261201/site/art/neighborhood-v1/k-library/potted-bush.glb",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "site/scenes/crowd-street.json",
+      "bytes": 2193379,
+      "sha256": "f6941f9c1df5d2d609361e68b4c77875c8d35feb8bd81977006d84545beea1a3",
+      "owner": "Game628@场景与发布席",
+      "source": "handoffs/game628-backstreet-camera-20261127/site/scenes/crowd-street.json",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "site/weather-cases/alternate/scenes/crowd-street.json",
+      "bytes": 2193387,
+      "sha256": "1e8bb5a75751a6400fc73c5302dfb0fdcef2f35890e2f21ccbb46469a7b65027",
+      "owner": "Game628@场景与发布席",
+      "source": "handoffs/game628-backstreet-camera-20261127/site/weather-cases/alternate/scenes/crowd-street.json",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "site/weather-cases/index.json",
+      "bytes": 97,
+      "sha256": "896ff6ae661f7649fd0e2a5277a07ecfc4344ecd1b5514e380aedf2c7e7c7ebf",
+      "owner": "Game628@场景与发布席",
+      "source": "handoffs/game628-backstreet-camera-20261127/site/weather-cases/index.json",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "sprint.ts",
+      "bytes": 1804,
+      "sha256": "48a9ffa6ae4ceb6678766a126f0610f61f8b214f003679b7817ac1556b88f340",
+      "owner": "Game628@动画与宿主，发布席汇总",
+      "source": "handoffs/game628-backstreet-camera-20261127/sprint.ts",
+      "verifiedReuse": null,
+      "state": "frozen local source found; release handoff pending"
+    },
+    {
+      "path": "street-motion.json",
+      "bytes": 78773,
+      "sha256": "3fa70dab2cb0358e7c5b31a82a57906f6a4eea9eedae9b00cb7c3aa8be4ee1c1",
+      "owner": "Game628@动画与宿主，发布席汇总",
+      "source": "handoffs/game628-backstreet-camera-20261127/street-motion.json",
+      "verifiedReuse": "handoffs/game628-home-placement-20261206/street-motion.json",
+      "state": "same-bytes alternate source"
+    }
+  ]
+}
