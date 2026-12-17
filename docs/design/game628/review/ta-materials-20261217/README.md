@@ -4,7 +4,7 @@
 
 ## F 材质与 UI
 
-`f/f-style.mjs` 和 `f/f-profiles.mjs` 是物体局部坐标的基础实现。合版器在场景主绘制前调用 `createStyle().sync(renderView, enabled, ShaderMaterial)`。后续已合入的居民 ID、地面和树木增量沿用联合版。按 [UI 规范](f/UI.md) 将 `createFTheme(STARTER_THEME)` 传给现有组件。可运行 `node --test f/contract.test.mjs` 验证基础分族与保护规则。
+`f/f-style.mjs` 和 `f/f-profiles.mjs` 是物体局部坐标的基础实现。合版器在场景主绘制前调用 `createStyle().sync(renderView, enabled, ShaderMaterial)`。后续已合入的居民 ID、地面和树木增量沿用联合版。按 [UI 规范](f/UI.md) 将 `createFTheme(STARTER_THEME)` 传给现有组件。可运行 `node --test f/contract-check.mjs` 验证基础分族与保护规则。
 
 ## 木桌、斗柜、床、卫浴
 
