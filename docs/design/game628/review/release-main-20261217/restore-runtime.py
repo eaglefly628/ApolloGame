@@ -15,24 +15,34 @@ def matches(path, item):
         return file_digest(stream, "sha256").hexdigest() == item["sha256"]
 
 
+def runtime_path(root, relative):
+    path = Path(relative)
+    if not path.parts or path.is_absolute() or ".." in path.parts or "\\" in relative or ":" in relative:
+        raise ValueError(f"Invalid manifest path: {relative}")
+    entry = root / path
+    if not entry.resolve().is_relative_to(root):
+        raise ValueError(f"Manifest path resolves outside its root: {relative}")
+    return entry
+
+
 def check_inputs(repo, source=None):
     manifest = json.loads((repo / ENTRY / "runtime-inputs.json").read_bytes())
     pending = []
     missing = []
     for item in manifest["files"]:
-        rel = Path(item["path"])
-        if rel.is_absolute() or ".." in rel.parts:
-            raise ValueError(f"Invalid manifest path: {rel}")
-        target = repo / rel
+        rel = item["path"]
+        target = runtime_path(repo, rel)
         if matches(target, item):
             continue
         if source is None:
             missing.append(str(rel))
             continue
-        if target.exists():
+        if target.exists() or target.is_symlink():
             missing.append(f"{rel} (destination files differ)")
             continue
-        incoming = source / rel
+        incoming = runtime_path(source, rel)
+        if not matches(incoming, item) and item.get("sourcePath"):
+            incoming = runtime_path(source, item["sourcePath"])
         if not matches(incoming, item):
             missing.append(str(rel))
             continue
