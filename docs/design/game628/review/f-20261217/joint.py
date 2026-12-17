@@ -11,7 +11,8 @@ src=args.source.resolve()/'handoffs'
 out=args.output.resolve()
 parent=src/'game628-home-navigation-20261217/atelier/dist'
 overlay=src/'game628-f-scene-20261217/G628-F-TOWN-d437998b1e0ba813-overlay.zip'
-walk=args.walk.resolve() if args.walk else src/'game628-f-walk-check-20261217'
+tracked=here.parents[4]/'handoffs/game628-f-walk-check-20261217'
+walk=args.walk.resolve() if args.walk else (tracked if (tracked/'apply.py').is_file() else src/tracked.name)
 pin=json.loads((here/'inputs.json').read_text())
 if out.exists() or any(root in out.parents for root in [parent,walk,overlay.parent]):
     raise SystemExit('Use a new output outside the input trees')
@@ -20,7 +21,9 @@ if not (parent/'build-info.json').is_file() or json.loads((parent/'build-info.js
 if any(p.is_symlink() for p in parent.rglob('*')):
     raise SystemExit('Unexpected symlink inside parent')
 for p,sha in [(overlay,pin['overlay'])]+[(walk/k,v) for k,v in pin['walk'].items()]:
-    if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=sha:
+    allowed=[sha]
+    if p==walk/'apply.py': allowed.append(pin['portableApply'])
+    if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() not in allowed:
         raise SystemExit(f'Missing or wrong input {p}')
 out.parent.mkdir(parents=True,exist_ok=True)
 def run(script,*params):
