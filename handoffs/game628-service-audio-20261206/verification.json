@@ -1,0 +1,340 @@
+{
+  "build": {
+    "buildId": "G628-service-audio-65bfca5f5ccdbd",
+    "roots": {
+      "street": "street/handoffs/game628-shop-floor-20261201",
+      "board": "board/handoffs/game628-street-boardclub-20261201",
+      "fishing": "fishing/handoffs/game628-fishing-polish-20261128",
+      "bus": "bus/handoffs/game628-town-circulation-slice-20261201"
+    },
+    "baseline": "G628-unified-audio-223e4edfd6dbb3"
+  },
+  "fixture": "committed service actions on the real title/street audio candidate",
+  "steps": [
+    {
+      "place": "town-bank",
+      "visit": "service-qa-0",
+      "before": 0.325,
+      "during": 0.13975,
+      "after": 0.325
+    },
+    {
+      "place": "town-clinic",
+      "visit": "service-qa-1",
+      "before": 0.325,
+      "during": 0.13975,
+      "after": 0.325
+    },
+    {
+      "place": "town-bank",
+      "visit": "service-qa-2",
+      "before": 0.325,
+      "during": 0.13975,
+      "after": 0.325
+    },
+    {
+      "place": "town-clinic",
+      "visit": "service-qa-3",
+      "before": 0.325,
+      "during": 0.13975,
+      "after": 0.325
+    }
+  ],
+  "starts": [
+    {
+      "at": 0.30133333333333334,
+      "frames": 1097142
+    },
+    {
+      "at": 0.30133333333333334,
+      "frames": 1097142
+    },
+    {
+      "at": 0.30133333333333334,
+      "frames": 1097142
+    },
+    {
+      "at": 0.30133333333333334,
+      "frames": 1097142
+    },
+    {
+      "at": 0.30133333333333334,
+      "frames": 1097142
+    }
+  ],
+  "stops": 0,
+  "events": [
+    {
+      "type": "effect",
+      "id": "ui.confirm"
+    },
+    {
+      "type": "stem-start",
+      "id": "silent",
+      "reason": "title",
+      "at": 0.30133333333333334,
+      "frames": 1097142,
+      "tracks": 5
+    },
+    {
+      "type": "effect",
+      "id": "ui.confirm"
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 3.872761904761905,
+      "beat": 5,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "stem-state",
+      "id": "silent",
+      "reason": "town-bank",
+      "at": 6.015619047619047,
+      "beat": 8,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed": true
+    },
+    {
+      "type": "effect",
+      "id": "door.open"
+    },
+    {
+      "type": "service",
+      "id": "town-bank",
+      "dialogue": false
+    },
+    {
+      "type": "service",
+      "id": "town-bank",
+      "dialogue": true
+    },
+    {
+      "type": "service",
+      "id": "town-bank",
+      "dialogue": false
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 8.158476190476192,
+      "beat": 11,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "effect",
+      "id": "door.close"
+    },
+    {
+      "type": "service",
+      "id": "outside",
+      "dialogue": false
+    },
+    {
+      "type": "stem-state",
+      "id": "silent",
+      "reason": "town-clinic",
+      "at": 8.872761904761905,
+      "beat": 12,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed": true
+    },
+    {
+      "type": "effect",
+      "id": "door.open"
+    },
+    {
+      "type": "service",
+      "id": "town-clinic",
+      "dialogue": false
+    },
+    {
+      "type": "service",
+      "id": "town-clinic",
+      "dialogue": true
+    },
+    {
+      "type": "service",
+      "id": "town-clinic",
+      "dialogue": false
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 10.301333333333334,
+      "beat": 14,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "effect",
+      "id": "door.close"
+    },
+    {
+      "type": "service",
+      "id": "outside",
+      "dialogue": false
+    },
+    {
+      "type": "stem-state",
+      "id": "silent",
+      "reason": "town-bank",
+      "at": 11.01561904761905,
+      "beat": 15,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed": true
+    },
+    {
+      "type": "effect",
+      "id": "door.open"
+    },
+    {
+      "type": "service",
+      "id": "town-bank",
+      "dialogue": false
+    },
+    {
+      "type": "service",
+      "id": "town-bank",
+      "dialogue": true
+    },
+    {
+      "type": "service",
+      "id": "town-bank",
+      "dialogue": false
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 13.158476190476192,
+      "beat": 18,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "effect",
+      "id": "door.close"
+    },
+    {
+      "type": "service",
+      "id": "outside",
+      "dialogue": false
+    },
+    {
+      "type": "stem-state",
+      "id": "silent",
+      "reason": "town-clinic",
+      "at": 13.872761904761905,
+      "beat": 19,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed": true
+    },
+    {
+      "type": "effect",
+      "id": "door.open"
+    },
+    {
+      "type": "service",
+      "id": "town-clinic",
+      "dialogue": false
+    },
+    {
+      "type": "service",
+      "id": "town-clinic",
+      "dialogue": true
+    },
+    {
+      "type": "service",
+      "id": "town-clinic",
+      "dialogue": false
+    },
+    {
+      "type": "stem-state",
+      "id": "rest",
+      "reason": "street-still",
+      "at": 15.301333333333334,
+      "beat": 21,
+      "origin": 0.30133333333333334,
+      "targets": [
+        0.75,
+        0.64,
+        0.06,
+        0.26,
+        0.12
+      ],
+      "changed": true
+    },
+    {
+      "type": "effect",
+      "id": "door.close"
+    },
+    {
+      "type": "service",
+      "id": "outside",
+      "dialogue": false
+    }
+  ]
+}

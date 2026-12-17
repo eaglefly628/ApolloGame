@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>梧桐街 · 配乐分轨试听</title>
+<style>
+:root {color:#302720;background:#f0e6d5;font:16px/1.55 system-ui,sans-serif}
+body {margin:0}
+main {box-sizing:border-box;max-width:740px;margin:8vh auto;padding:24px}
+h1 {font-size:clamp(1.6rem,6vw,2.7rem);line-height:1.18}
+button {font:inherit;color:#302720;background:#fff8ea;border:1px solid #9f856a;border-radius:8px;padding:.6rem .85rem;min-height:44px}
+button[aria-pressed="true"],#transport {background:#74422f;color:#fff8ea;border-color:#74422f}
+button:focus-visible {outline:3px solid #74422f;outline-offset:3px}
+fieldset {padding:12px;border:1px solid #b49b81;border-radius:8px;margin:18px 0}
+#states {display:flex;flex-wrap:wrap;gap:8px}
+#status {min-height:2em}
+</style>
+<main>
+  <h1>同一首歌，四种状态</h1>
+  <p>播放后随时切换。状态在下一拍改变各声部的响度，旋律继续往下走。</p>
+  <button id="transport" type="button" disabled>播放</button>
+  <fieldset>
+    <legend>街区状态</legend>
+    <div id="states"></div>
+  </fieldset>
+  <p id="status" role="status"></p>
+  <p><a href="state-mix.m4a">下载状态切换试听</a> · <a href="interaction-reel.m4a">下载交互音效连听</a></p>
+</main>
+<script type="module" src="./audition.js"></script>
+</html>

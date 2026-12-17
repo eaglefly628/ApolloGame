@@ -1,0 +1,72 @@
+[
+  {
+    "file": "street-mix.m4a",
+    "bytes": 352859,
+    "sha256": "3a8fd93a3516e18035fd825a51432dd96333e9db6a3ee841df94090275a3175d"
+  },
+  {
+    "file": "voice-reel.m4a",
+    "bytes": 199026,
+    "sha256": "8cf9901860ceff93fc23d0b275d7e44507ac5bcea5217c4bd917f9325fb7a197"
+  },
+  {
+    "file": "ambience/front-day.flac",
+    "bytes": 1588795,
+    "sha256": "da1e7222a26e79c117d24ae759147ae572a09707e2d7c8e26c0627656a5915d1"
+  },
+  {
+    "file": "ambience/back-day.flac",
+    "bytes": 1588740,
+    "sha256": "61514373c74f8de16949d5cd37e4575fc891f9af1b1bd252402a48aae465e820"
+  },
+  {
+    "file": "ambience/street-night.flac",
+    "bytes": 1597649,
+    "sha256": "67a5b084198d33f609443b943e3c15fcbfc88949cb27da89fac0b5ea84e7c93b"
+  },
+  {
+    "file": "ambience/rain-street.flac",
+    "bytes": 2787340,
+    "sha256": "bc8ca23e0ce626b033d55df703a853c20d4c8094341dc250950de091e66332ed"
+  },
+  {
+    "file": "ambience/rain-awning.flac",
+    "bytes": 1899183,
+    "sha256": "1735ca4c6f5c8afc7a77221793e424d4108a804ef20da9e3db528176338fdbaa"
+  },
+  {
+    "file": "ambience/snow-street.flac",
+    "bytes": 1451253,
+    "sha256": "2fad6f6d7ec9c2b126f737da7356bd78c6a7187037600ac904e87eaa641406e5"
+  },
+  {
+    "file": "wutong-day-night/day.flac",
+    "bytes": 2003256,
+    "sha256": "a5ff96782583381bda45780ed1676864888b6ee7e653503eac412466996590c0"
+  },
+  {
+    "file": "wutong-day-night/night.flac",
+    "bytes": 1853062,
+    "sha256": "c7acb9d35baa0efcb704f5d5090e865ae33dfdf0e5c39563ebb1ef176282d4d7"
+  },
+  {
+    "file": "wutong-acoustic/fresh-bread-connected.flac",
+    "bytes": 2228077,
+    "sha256": "701571f4f053202568e0c7eed776cb8bac720691febe279b6ec6198d6559186f"
+  },
+  {
+    "file": "wutong-acoustic/afternoon-shade-connected.flac",
+    "bytes": 2368227,
+    "sha256": "34f608369d31de63d8a11779cf5616df71e6996294c92db7165e90a2929d5583"
+  },
+  {
+    "file": "wutong-acoustic/last-shop-light-connected.flac",
+    "bytes": 2652339,
+    "sha256": "a1a45d9cf7dd74c6cb11968f428f564398ea5490d7062f25a010ddee954c24c3"
+  },
+  {
+    "file": "wutong-acoustic/moon-over-wutong-connected.flac",
+    "bytes": 2078712,
+    "sha256": "e5575a08c1a9b0f8edbaff7a17701ba0114a0dd20578f78a2f8caac677037608"
+  }
+]

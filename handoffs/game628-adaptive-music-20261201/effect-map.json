@@ -1,0 +1,12 @@
+{
+  "ui.focus":"menu.move",
+  "ui.confirm":"menu.accept",
+  "ui.cancel":"menu.back",
+  "shop.no-funds":"shop.insufficient",
+  "shop.checkout":"shop.purchase",
+  "tea.cup-set":"object.ceramic-set",
+  "resident.chess-piece":"board.stone",
+  "table.card-deal":"board.card",
+  "bus.door-open":"bus.door",
+  "fishing.bite":"fish.bite"
+}

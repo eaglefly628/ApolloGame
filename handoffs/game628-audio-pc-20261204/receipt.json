@@ -1,0 +1,16 @@
+{
+  "file": "Game628-Adaptive-Audio-PC-20261204.zip",
+  "bytes": 327818813,
+  "sha256": "04959d73482d8c02af75f8490209655d2f5b5fde537fe6ba548b7f5aff92b772",
+  "build": "G628-unified-audio-223e4edfd6dbb3",
+  "files": 641,
+  "transferScope": "Game628 project internal preview restore through release seat. Approve included visual-asset rights before making the USB copy. No public distribution.",
+  "origins": {
+    "street": "handoffs/game628-world-interaction-20261126/site (frozen street art and scene data), shop G628-34f20d4b134af7a1",
+    "board": "handoffs/game628-street-boardclub-20261201 (audio candidate)",
+    "fishing": "handoffs/game628-fishing-polish-20261128 (estuary audio candidate)",
+    "bus": "handoffs/game628-town-circulation-slice-20261201 (audio candidate)",
+    "audio": "public/games/game628/audio (rendered Game628 audio and candidate presets)"
+  },
+  "fileIndex": "runtime-manifest.json (inside archive and alongside it for the release seat)"
+}

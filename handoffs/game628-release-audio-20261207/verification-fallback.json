@@ -1,0 +1,989 @@
+{
+  "build": "G628-RELEASE-AUDIO-d5840c450f807c6e",
+  "mode": "missing piano and delayed street bed (fault injection)",
+  "stages": {
+    "title": {
+      "volume": 0.14300000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 0.331782,
+      "plays": 1
+    },
+    "home": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 2.694188,
+      "plays": 1
+    },
+    "street": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 1.670444,
+      "plays": 1
+    },
+    "fallback": {
+      "volume": 0.22100000000000003,
+      "loop": true,
+      "paused": false,
+      "time": 6.820167,
+      "plays": 1
+    }
+  },
+  "stems": [],
+  "stops": 0,
+  "route": [
+    {
+      "scene": "home",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "home",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "home",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": false,
+      "dialogue": false
+    }
+  ],
+  "crossfades": [
+    {
+      "from": "home",
+      "to": "street",
+      "samples": [
+        {
+          "elapsed": 0,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 288,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 359,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 391,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 427,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 459,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 497,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 527,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 580,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 612,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 642,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 676,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 708,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 743,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 779,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 810,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 849,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 896,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 949,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 982,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1026,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1063,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1096,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1128,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1161,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1193,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1227,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1259,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1316,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1360,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1391,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1425,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1459,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1491,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1528,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1559,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1592,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1626,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1659,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1692,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1727,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1759,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1794,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1843,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1875,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1910,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1944,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1976,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2009,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2044,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2075,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2108,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2141,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2175,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2214,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2267,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2316,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2364,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2394,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2426,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2460,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2517,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2565,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2614,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2659,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2691,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2724,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2757,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2791,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2825,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2858,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2894,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2926,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2958,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2991,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3026,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3064,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3094,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3127,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3159,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3193,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3226,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3260,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3291,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3350,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3394,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3436,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3496,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3542,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3592,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3627,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3657,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3691,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3725,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3756,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3791,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3827,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3861,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3896,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3929,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3975,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4009,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4043,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4074,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4109,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4143,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4175,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4214,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4263,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4295,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4326,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4359,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4393,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4425,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4460,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4495,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4527,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4566,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4608,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4643,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4675,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4709,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4743,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4774,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4811,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4842,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4877,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4911,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4949,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 4984,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5035,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5088,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5133,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5164,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5209,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5240,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5278,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5313,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5355,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5394,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5453,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5493,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 5526,
+          "gains": {
+            "home-room.flac": 0.1431,
+            "clear-ambience.flac": 0.0064
+          }
+        },
+        {
+          "elapsed": 5560,
+          "gains": {
+            "home-room.flac": 0.1275,
+            "clear-ambience.flac": 0.022
+          }
+        },
+        {
+          "elapsed": 5591,
+          "gains": {
+            "home-room.flac": 0.112,
+            "clear-ambience.flac": 0.0375
+          }
+        },
+        {
+          "elapsed": 5627,
+          "gains": {
+            "home-room.flac": 0.0964,
+            "clear-ambience.flac": 0.0531
+          }
+        },
+        {
+          "elapsed": 5661,
+          "gains": {
+            "home-room.flac": 0.0808,
+            "clear-ambience.flac": 0.0687
+          }
+        },
+        {
+          "elapsed": 5694,
+          "gains": {
+            "home-room.flac": 0.0653,
+            "clear-ambience.flac": 0.0842
+          }
+        },
+        {
+          "elapsed": 5753,
+          "gains": {
+            "home-room.flac": 0.0419,
+            "clear-ambience.flac": 0.1076
+          }
+        },
+        {
+          "elapsed": 5813,
+          "gains": {
+            "home-room.flac": 0.0185,
+            "clear-ambience.flac": 0.131
+          }
+        },
+        {
+          "elapsed": 5858,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        }
+      ],
+      "complete": true
+    }
+  ],
+  "playCalls": [
+    "title.m4a",
+    "home-room.flac",
+    "clear.flac",
+    "clear-ambience.flac",
+    "door.close.m4a"
+  ],
+  "errors": []
+}

@@ -1,0 +1,1124 @@
+{
+  "build": "G628-RELEASE-AUDIO-d5840c450f807c6e",
+  "mode": "normal title and ordinary world actions",
+  "stages": {
+    "title": {
+      "volume": 0.14300000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 1.097207,
+      "plays": 1
+    },
+    "home": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 1.373478,
+      "plays": 1
+    },
+    "street": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 0.803009,
+      "plays": 1
+    },
+    "mute": {
+      "volume": 0,
+      "loop": true,
+      "paused": false,
+      "time": 2.841388,
+      "plays": 1
+    },
+    "settings": {
+      "volume": 0.06428500000000001,
+      "loop": true,
+      "paused": false,
+      "time": 10.081503,
+      "plays": 1
+    },
+    "resumed": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 23.944307,
+      "plays": 1
+    },
+    "bakery": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 0.323449,
+      "plays": 1
+    },
+    "streetRestored": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 8.172399,
+      "plays": 1
+    },
+    "busDialogue": {
+      "file": "bus-cabin.flac",
+      "route": {
+        "scene": "bus",
+        "moving": false,
+        "dialogue": true
+      },
+      "volume": 0.06428500000000001,
+      "time": 0.372829,
+      "detail": "周启明：早上好。到河边公园，下一站下车。"
+    },
+    "busRestored": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 1.507942,
+      "plays": 1
+    },
+    "park": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 4.855026,
+      "plays": 1
+    }
+  },
+  "stems": [
+    {
+      "at": 0.9093333333333333,
+      "frames": 1097142
+    },
+    {
+      "at": 0.9093333333333333,
+      "frames": 1097142
+    },
+    {
+      "at": 0.9093333333333333,
+      "frames": 1097142
+    },
+    {
+      "at": 0.9093333333333333,
+      "frames": 1097142
+    },
+    {
+      "at": 0.9093333333333333,
+      "frames": 1097142
+    }
+  ],
+  "stops": 0,
+  "route": [
+    {
+      "scene": "home",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "home",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "home",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "bakery",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "bakery",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "street",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "bus",
+      "moving": true,
+      "dialogue": true
+    },
+    {
+      "scene": "bus",
+      "moving": false,
+      "dialogue": true
+    },
+    {
+      "scene": "bus",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "bus",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "bus",
+      "moving": false,
+      "dialogue": false
+    },
+    {
+      "scene": "bus",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "park",
+      "moving": true,
+      "dialogue": false
+    },
+    {
+      "scene": "park",
+      "moving": false,
+      "dialogue": false
+    }
+  ],
+  "crossfades": [
+    {
+      "from": "home",
+      "to": "street",
+      "samples": [
+        {
+          "elapsed": 0,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1390,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1463,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1507,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1539,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1573,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1612,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1679,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1712,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1760,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1856,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1962,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2012,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2086,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2227,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2351,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2397,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2434,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2473,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2528,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2593,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2633,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2672,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2703,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2748,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2792,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2823,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2855,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2890,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2924,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2956,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 2989,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3024,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3057,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3093,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3140,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3173,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3259,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3332,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3376,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3415,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3447,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3479,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3533,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3595,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3639,
+          "gains": {
+            "home-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 3678,
+          "gains": {
+            "home-room.flac": 0.1416,
+            "clear-ambience.flac": 0.0079
+          }
+        },
+        {
+          "elapsed": 3708,
+          "gains": {
+            "home-room.flac": 0.126,
+            "clear-ambience.flac": 0.0235
+          }
+        },
+        {
+          "elapsed": 3742,
+          "gains": {
+            "home-room.flac": 0.1104,
+            "clear-ambience.flac": 0.0391
+          }
+        },
+        {
+          "elapsed": 3772,
+          "gains": {
+            "home-room.flac": 0.1026,
+            "clear-ambience.flac": 0.0469
+          }
+        },
+        {
+          "elapsed": 3822,
+          "gains": {
+            "home-room.flac": 0.0948,
+            "clear-ambience.flac": 0.0547
+          }
+        },
+        {
+          "elapsed": 3888,
+          "gains": {
+            "home-room.flac": 0.0559,
+            "clear-ambience.flac": 0.0936
+          }
+        },
+        {
+          "elapsed": 3938,
+          "gains": {
+            "home-room.flac": 0.0248,
+            "clear-ambience.flac": 0.1247
+          }
+        },
+        {
+          "elapsed": 3989,
+          "gains": {
+            "home-room.flac": 0.0014,
+            "clear-ambience.flac": 0.1481
+          }
+        },
+        {
+          "elapsed": 4019,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        }
+      ],
+      "complete": true
+    },
+    {
+      "from": "street",
+      "to": "bakery",
+      "samples": [
+        {
+          "elapsed": 0,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 38,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 80,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 111,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 142,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 179,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 214,
+          "gains": {
+            "clear-ambience.flac": 0.1409,
+            "bakery-room.flac": 0.0086
+          }
+        },
+        {
+          "elapsed": 249,
+          "gains": {
+            "clear-ambience.flac": 0.1253,
+            "bakery-room.flac": 0.0242
+          }
+        },
+        {
+          "elapsed": 281,
+          "gains": {
+            "clear-ambience.flac": 0.1096,
+            "bakery-room.flac": 0.0399
+          }
+        },
+        {
+          "elapsed": 314,
+          "gains": {
+            "clear-ambience.flac": 0.0941,
+            "bakery-room.flac": 0.0554
+          }
+        },
+        {
+          "elapsed": 345,
+          "gains": {
+            "clear-ambience.flac": 0.0785,
+            "bakery-room.flac": 0.071
+          }
+        },
+        {
+          "elapsed": 379,
+          "gains": {
+            "clear-ambience.flac": 0.063,
+            "bakery-room.flac": 0.0865
+          }
+        },
+        {
+          "elapsed": 409,
+          "gains": {
+            "clear-ambience.flac": 0.0474,
+            "bakery-room.flac": 0.1021
+          }
+        },
+        {
+          "elapsed": 443,
+          "gains": {
+            "clear-ambience.flac": 0.0318,
+            "bakery-room.flac": 0.1177
+          }
+        },
+        {
+          "elapsed": 477,
+          "gains": {
+            "clear-ambience.flac": 0.0163,
+            "bakery-room.flac": 0.1332
+          }
+        },
+        {
+          "elapsed": 514,
+          "gains": {
+            "bakery-room.flac": 0.1488
+          }
+        }
+      ],
+      "complete": true
+    },
+    {
+      "from": "bakery",
+      "to": "street",
+      "samples": [
+        {
+          "elapsed": 0,
+          "gains": {
+            "bakery-room.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 56,
+          "gains": {
+            "clear-ambience.flac": 0.0128,
+            "bakery-room.flac": 0.1367
+          }
+        },
+        {
+          "elapsed": 101,
+          "gains": {
+            "clear-ambience.flac": 0.0362,
+            "bakery-room.flac": 0.1133
+          }
+        },
+        {
+          "elapsed": 144,
+          "gains": {
+            "clear-ambience.flac": 0.0595,
+            "bakery-room.flac": 0.09
+          }
+        },
+        {
+          "elapsed": 176,
+          "gains": {
+            "clear-ambience.flac": 0.0751,
+            "bakery-room.flac": 0.0744
+          }
+        },
+        {
+          "elapsed": 242,
+          "gains": {
+            "clear-ambience.flac": 0.0984,
+            "bakery-room.flac": 0.0511
+          }
+        },
+        {
+          "elapsed": 296,
+          "gains": {
+            "clear-ambience.flac": 0.1296,
+            "bakery-room.flac": 0.0199
+          }
+        },
+        {
+          "elapsed": 343,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        }
+      ],
+      "complete": true
+    },
+    {
+      "from": "street",
+      "to": "bus",
+      "samples": [
+        {
+          "elapsed": 0,
+          "gains": {
+            "clear-ambience.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 97,
+          "gains": {
+            "clear-ambience.flac": 0.0643
+          }
+        },
+        {
+          "elapsed": 197,
+          "gains": {
+            "clear-ambience.flac": 0.0643
+          }
+        },
+        {
+          "elapsed": 302,
+          "gains": {
+            "clear-ambience.flac": 0.0643
+          }
+        },
+        {
+          "elapsed": 371,
+          "gains": {
+            "clear-ambience.flac": 0.0567,
+            "bus-cabin.flac": 0.0076
+          }
+        },
+        {
+          "elapsed": 408,
+          "gains": {
+            "clear-ambience.flac": 0.05,
+            "bus-cabin.flac": 0.0143
+          }
+        },
+        {
+          "elapsed": 465,
+          "gains": {
+            "clear-ambience.flac": 0.0366,
+            "bus-cabin.flac": 0.0277
+          }
+        },
+        {
+          "elapsed": 503,
+          "gains": {
+            "clear-ambience.flac": 0.03,
+            "bus-cabin.flac": 0.0343
+          }
+        },
+        {
+          "elapsed": 542,
+          "gains": {
+            "clear-ambience.flac": 0.0232,
+            "bus-cabin.flac": 0.041
+          }
+        },
+        {
+          "elapsed": 597,
+          "gains": {
+            "clear-ambience.flac": 0.0098,
+            "bus-cabin.flac": 0.0544
+          }
+        },
+        {
+          "elapsed": 630,
+          "gains": {
+            "clear-ambience.flac": 0.0032,
+            "bus-cabin.flac": 0.0611
+          }
+        },
+        {
+          "elapsed": 684,
+          "gains": {
+            "bus-cabin.flac": 0.0643
+          }
+        }
+      ],
+      "complete": true
+    },
+    {
+      "from": "bus",
+      "to": "park",
+      "samples": [
+        {
+          "elapsed": 0,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 63,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 103,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 176,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 206,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 317,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 379,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 417,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 463,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 505,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 564,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 622,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 692,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 729,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 763,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 794,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 824,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 902,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 969,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1029,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1073,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1104,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1136,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1168,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1202,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1237,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1270,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1307,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1337,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1368,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1403,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1438,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1470,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1503,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1536,
+          "gains": {
+            "bus-cabin.flac": 0.1495
+          }
+        },
+        {
+          "elapsed": 1570,
+          "gains": {
+            "bus-cabin.flac": 0.1431,
+            "pond.flac": 0.0064
+          }
+        },
+        {
+          "elapsed": 1610,
+          "gains": {
+            "bus-cabin.flac": 0.1275,
+            "pond.flac": 0.022
+          }
+        },
+        {
+          "elapsed": 1641,
+          "gains": {
+            "bus-cabin.flac": 0.1119,
+            "pond.flac": 0.0376
+          }
+        },
+        {
+          "elapsed": 1695,
+          "gains": {
+            "bus-cabin.flac": 0.0886,
+            "pond.flac": 0.0609
+          }
+        },
+        {
+          "elapsed": 1738,
+          "gains": {
+            "bus-cabin.flac": 0.0652,
+            "pond.flac": 0.0843
+          }
+        },
+        {
+          "elapsed": 1771,
+          "gains": {
+            "bus-cabin.flac": 0.0496,
+            "pond.flac": 0.0999
+          }
+        },
+        {
+          "elapsed": 1808,
+          "gains": {
+            "bus-cabin.flac": 0.0341,
+            "pond.flac": 0.1154
+          }
+        },
+        {
+          "elapsed": 1853,
+          "gains": {
+            "bus-cabin.flac": 0.0185,
+            "pond.flac": 0.131
+          }
+        },
+        {
+          "elapsed": 1908,
+          "gains": {
+            "pond.flac": 0.1495
+          }
+        }
+      ],
+      "complete": true
+    }
+  ],
+  "playCalls": [
+    "title.m4a",
+    "home-room.flac",
+    "clear-ambience.flac",
+    "door.close.m4a",
+    "bakery-room.flac",
+    "door.open.m4a",
+    "door.close.m4a",
+    "bus-cabin.flac",
+    "pond.flac"
+  ],
+  "errors": []
+}

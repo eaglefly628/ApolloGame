@@ -1,0 +1,291 @@
+[
+  {
+    "origin": "http://127.0.0.1:22029/",
+    "mode": "first completed foreground leg",
+    "build": "G628-BUS-CUE-7699460d4c14e5c6",
+    "stage": "alight-riverside-park",
+    "clock": "08:05",
+    "wallet": 38,
+    "events": [
+      {
+        "event": "board-start",
+        "station": "wutong-east",
+        "time": 155.18333333333334,
+        "clock": "07:28",
+        "playerX": 114.88000000000818
+      },
+      {
+        "event": "board-start",
+        "station": "wutong-east",
+        "time": 249.58333333333334,
+        "clock": "07:52",
+        "playerX": 114.88000000000818
+      },
+      {
+        "event": "board",
+        "station": "wutong-east",
+        "time": 258.96666666666664,
+        "clock": "07:54",
+        "playerX": 114.88000000000818
+      },
+      {
+        "event": "alight-start",
+        "station": "riverside-park",
+        "time": 301.5,
+        "clock": "08:05",
+        "playerX": 114.88000000000818
+      }
+    ],
+    "messages": [
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797087701383.3,
+        "receivedAt": 1797087701453.3,
+        "visibility": "visible"
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797087701383.3,
+        "receivedAt": 1797087716097.6,
+        "visibility": "visible"
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797087701383.3,
+        "receivedAt": 1797087716097.8,
+        "visibility": "visible"
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797087744790.9001,
+        "receivedAt": 1797087744792,
+        "visibility": "visible"
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797087744790.9001,
+        "receivedAt": 1797087744914.3,
+        "visibility": "visible"
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797087744790.9001,
+        "receivedAt": 1797087744914.4001,
+        "visibility": "visible"
+      }
+    ],
+    "audio": [
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 301503.90000000596,
+        "nativeStarted": true,
+        "startedAt": 303980.10000000894
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 301504.10000000894,
+        "nativeStarted": true,
+        "startedAt": 301815.90000000596
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 344841.90000000596,
+        "playedSeconds": 8.702823
+      }
+    ],
+    "pcm": {
+      "sequence": 2,
+      "committedAt": 1797087744790.9001,
+      "receivedAt": 1797087744792,
+      "scheduledAt": 1797087744796.1,
+      "visibility": "visible",
+      "clock": {
+        "contextTime": 189.18620966666666,
+        "performanceTime": 344841.200000003
+      },
+      "baseLatency": 0.005333333333333333,
+      "outputLatency": 0.024,
+      "sampleContextTime": 189.21689583333333,
+      "estimatedOutputAt": 1797087744822.1863,
+      "observedAt": 1797087744797.5
+    },
+    "commitToOutputMs": 31.29,
+    "callbackAt": 1797087744797.5,
+    "harnessFollowUp": "Error: Please use browser.newContext()"
+  },
+  {
+    "origin": "http://127.0.0.1:22029/",
+    "mode": "first completed foreground leg",
+    "build": "G628-BUS-CUE-7699460d4c14e5c6",
+    "stage": "alight-riverside-park",
+    "clock": "07:41",
+    "wallet": 38,
+    "events": [
+      {
+        "event": "board-start",
+        "station": "wutong-east",
+        "time": 150.35,
+        "clock": "07:27",
+        "playerX": 114.84000000000817
+      },
+      {
+        "event": "board",
+        "station": "wutong-east",
+        "time": 156.66666666666666,
+        "clock": "07:29",
+        "playerX": 114.84000000000817
+      },
+      {
+        "event": "alight-start",
+        "station": "riverside-park",
+        "time": 201.5,
+        "clock": "07:40",
+        "playerX": 114.84000000000817
+      },
+      {
+        "event": "alight",
+        "station": "riverside-park",
+        "time": 202.33333333333334,
+        "clock": "07:40",
+        "playerX": 295
+      }
+    ],
+    "messages": [
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797088587087.2998,
+        "receivedAt": 1797088587194.8,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797088587087.2998,
+        "receivedAt": 1797088626432.8,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797088587087.2998,
+        "receivedAt": 1797088626433,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797088633067.7,
+        "receivedAt": 1797088633072.4001,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797088633067.7,
+        "receivedAt": 1797088636855.4001,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797088633067.7,
+        "receivedAt": 1797088636855.6,
+        "visibility": "visible",
+        "focused": true
+      }
+    ],
+    "audio": [
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 242079.90000000596,
+        "nativeStarted": true,
+        "startedAt": 253822.90000000596
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 242080.79999999702,
+        "nativeStarted": true,
+        "startedAt": 247799.20000000298
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 287956.5,
+        "playedSeconds": 2.014241
+      }
+    ],
+    "pcm": {
+      "sequence": 2,
+      "committedAt": 1797088633067.7,
+      "receivedAt": 1797088633072.4001,
+      "scheduledAt": 1797088633073.7002,
+      "visibility": "visible",
+      "focused": true,
+      "clock": {
+        "contextTime": 134.27422966666666,
+        "performanceTime": 287944.200000003
+      },
+      "baseLatency": 0.005333333333333333,
+      "outputLatency": 0.024,
+      "sampleContextTime": 134.30489583333335,
+      "estimatedOutputAt": 1797088633090.9663,
+      "observedAt": 1797088633244.9001
+    },
+    "commitToOutputMs": 23.27,
+    "callbackAt": 1797088633244.9001,
+    "harnessFollowUp": "frame.evaluate: Error: Did not board at riverside-park; 08:44 [{\"clock\":\"08:05\",\"station\":\"riverside-park\",\"near\":\"riverside-park\"},{\"clock\":\"08:06\",\"station\":\"riverside-park\",\"near\":\"riverside-park\",\"label\":\"E · 前往梧桐街东站\"},{\"clock\":\"08:30\",\"station\":\"riverside-park\",\"near\":\"riverside-park\"},{\"clock\":\"08:31\",\"station\":\"riverside-park\",\"near\":\"riverside-park\",\"label\":\"E · 前往梧桐街东站\"}]"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "buildId": "G628-RELEASE-AUDIO-d5840c450f807c6e",
+  "staticSha256": "d5840c450f807c6e9994370205fb3e949283ad20b19635032a13cb89fdb9a9d0",
+  "baseBuild": "G628-FIRST-WEEK-R2-160bed52aeedb9d1",
+  "audioReference": "G628-service-audio-65bfca5f5ccdbd",
+  "engine": "daa00abb25b9891f5e2afc83cdfc463ef3749e4a",
+  "serviceBindings": {
+    "town-bank": null,
+    "town-clinic": null
+  },
+  "delta": {
+    "assets/apollo-kit-B80CwTeM.js": "f512b7d5457695e757981a21e46ac039c9d773c67ed0322524f3de3e7d6b3932",
+    "assets/physics--QIz_YrJ.js": "ba5e003af59c1caf1eda1fd46e5be0e3ccad38d1422dfe52ba88d1d4bcad5ac8",
+    "assets/title-giEjNurK.js": "29b4eabab77410d17ac98560dc4c929586dd81e31fa6c64b0b623eae0b5e8fe9",
+    "assets/town-DCVZ6uwy.js": "7ba1a6efc3153083dfb51fbe13769200e968cb298f209356df26418cd6cf33e8",
+    "games/game628/audio/AUDIO-CREDITS.md": "feb5c73e749eea87819004d5fdca249d0d8aa08a9d1350f6e4f8028bbbde804d",
+    "games/game628/audio/activity-20261201/clear-ambience.flac": "1a63c45831863dc8678bb60b0ba4a2b41e1c051b9a073f902e16f0c28ec59059",
+    "games/game628/audio/activity-20261201/clear.flac": "db9d1fb4c3ab3a6cb2c982a133f8b71a41a9a64e1d055d70625b538821e4de06",
+    "games/game628/audio/adaptive-20261201/bass.flac": "e91d975582054997213bdea6442546ace4381e7ddc803b01039a2366f5a0d3c2",
+    "games/game628/audio/adaptive-20261201/cello.flac": "7216dc373eea2e00ca536abd59aa0ed39b04e68bb2d7f5c6919cba0182911a0f",
+    "games/game628/audio/adaptive-20261201/guitar.flac": "f98fde94fed175d8e30bc37d66653668fb1469ecd0b20729ca6ee670160b3282",
+    "games/game628/audio/adaptive-20261201/harmony.flac": "19b2819c0107664b6babb482e38ae383899435179aea3ef6792ae8c6fade7072",
+    "games/game628/audio/adaptive-20261201/piano.flac": "f37c73866c05d7912728d4d8fdcfa5c9bf2590d4643f558b4f3631bd7cc39ee3",
+    "games/game628/audio/ambience/bakery-room.flac": "2c229368b99345014c4e2ead7870d786d9340a925a38795c3b68ca9b51890ab6",
+    "games/game628/audio/ambience/bus-cabin.flac": "f2f2bb8e5c0677f3c1286c856df4f665b1c847b65776998703bdb422d8eaf236",
+    "games/game628/audio/ambience/home-room.flac": "6b5854ba8957a0b822c81b8faae1e0aac07a9f229cc1f52147ea167bbd6d0c7a",
+    "games/game628/audio/ambience/pond.flac": "d76c91a99ba6826eb83819b78915facf58fbd4a0143b7665ba8372bba6679424",
+    "games/game628/audio/bank-hospital-20261201/bank.flac": "94c32e865b8bbafad164b75fe6e7363df60bc194ed15b3b7e0ec041828db24ab",
+    "games/game628/audio/bank-hospital-20261201/hospital.flac": "275be61a5d7f5a67129cf7c87307c0af9c8ae6695c318f20e36fc0adb2f7946a",
+    "games/game628/audio/effects/door.close.m4a": "73562b17abada3d91185880369cde8aed25e157d2d1d5f97b50a2de24fa65f40",
+    "games/game628/audio/effects/door.open.m4a": "9bf7173cf622c1ad2c31c75e73510b40a97611679f5f1734c90e9869e1030688",
+    "games/game628/audio/music/title.m4a": "9272444669abf7fc706fda0d0ba559ff1c98c29ef533d7cc2ffe1286dd2d868a",
+    "index.html": "3170c6656b9756fa7b62a05c2a5fc95d846e8f8753427a6aa1b318e98cb0bbe1",
+    "play.html": "c1f22dca2223ecd1dd7715bec90ee1e650f4f832fcaa98ea04848ce2c6cd9a56"
+  },
+  "overlay": {
+    "name": "Game628-R2-audio-overlay.zip",
+    "bytes": 15639952,
+    "sha256": "b66f96dcef77971f49c61770b7b0fac360178688bb930b8c16840697ee0b9c51",
+    "paths": 24
+  }
+}

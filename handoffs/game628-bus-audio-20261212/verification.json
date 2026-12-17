@@ -1,0 +1,721 @@
+{
+  "build": "G628-BUS-AUDIO-5d567113abf14a55",
+  "origin": "http://127.0.0.1:22028/",
+  "checks": [
+    {
+      "name": "waiting-east",
+      "x": 114.84000000000817,
+      "z": 3.289999999999782,
+      "wallet": 40,
+      "clock": "07:09",
+      "transport": [],
+      "evidence": {
+        "messages": [],
+        "audio": []
+      }
+    },
+    {
+      "name": "board-wutong-east",
+      "x": 114.84000000000817,
+      "z": 3.289999999999782,
+      "wallet": 38,
+      "clock": "07:28",
+      "aboard": "riverside-park",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 149.58333333333334,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 151.53333333333333,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        }
+      ],
+      "evidence": {
+        "messages": [
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 195369.79999999702
+          }
+        ],
+        "audio": [
+          {
+            "action": "play",
+            "asset": "bus-cabin.flac",
+            "ready": 1,
+            "volume": 0.14950000000000002,
+            "loop": true,
+            "at": 195370.29999999702,
+            "nativeStarted": true,
+            "startedAt": 196369.09999999404
+          },
+          {
+            "action": "play",
+            "asset": "bus.stop-jingle.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 195370.39999999106,
+            "nativeStarted": true,
+            "startedAt": 195949.19999998808
+          }
+        ]
+      }
+    },
+    {
+      "name": "alight-riverside-park",
+      "x": 295,
+      "z": 18.880000000000003,
+      "wallet": 38,
+      "clock": "07:40",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 149.58333333333334,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 151.53333333333333,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight-start",
+          "station": "riverside-park",
+          "time": 201.5,
+          "clock": "07:40",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight",
+          "station": "riverside-park",
+          "time": 202.3,
+          "clock": "07:40",
+          "playerX": 295
+        }
+      ],
+      "evidence": {
+        "messages": [
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 195369.79999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 199897.29999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 199897.29999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "alight",
+            "sequence": 2,
+            "at": 246537.5
+          }
+        ],
+        "audio": [
+          {
+            "action": "play",
+            "asset": "bus-cabin.flac",
+            "ready": 1,
+            "volume": 0.14950000000000002,
+            "loop": true,
+            "at": 195370.29999999702,
+            "nativeStarted": true,
+            "startedAt": 196369.09999999404
+          },
+          {
+            "action": "play",
+            "asset": "bus.stop-jingle.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 195370.39999999106,
+            "nativeStarted": true,
+            "startedAt": 195949.19999998808
+          },
+          {
+            "action": "pause",
+            "asset": "bus-cabin.flac",
+            "at": 246537.59999999404,
+            "playedSeconds": 18.1916
+          },
+          {
+            "action": "play",
+            "asset": "bus.arrive.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 246537.79999999702,
+            "nativeStarted": true,
+            "startedAt": 246762.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "board-riverside-park",
+      "x": 295,
+      "z": 18.880000000000003,
+      "wallet": 36,
+      "clock": "08:06",
+      "aboard": "wutong-east",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 149.58333333333334,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 151.53333333333333,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight-start",
+          "station": "riverside-park",
+          "time": 201.5,
+          "clock": "07:40",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight",
+          "station": "riverside-park",
+          "time": 202.3,
+          "clock": "07:40",
+          "playerX": 295
+        },
+        {
+          "event": "board-start",
+          "station": "riverside-park",
+          "time": 301.5833333333333,
+          "clock": "08:05",
+          "playerX": 295
+        },
+        {
+          "event": "board",
+          "station": "riverside-park",
+          "time": 304.6333333333333,
+          "clock": "08:06",
+          "playerX": 295
+        }
+      ],
+      "evidence": {
+        "messages": [
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 195369.79999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 199897.29999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 199897.29999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "alight",
+            "sequence": 2,
+            "at": 246537.5
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "alight",
+            "sequence": 2,
+            "at": 250513.39999999106
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "alight",
+            "sequence": 2,
+            "at": 250513.5
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 3,
+            "at": 351454.09999999404
+          }
+        ],
+        "audio": [
+          {
+            "action": "play",
+            "asset": "bus-cabin.flac",
+            "ready": 1,
+            "volume": 0.14950000000000002,
+            "loop": true,
+            "at": 195370.29999999702,
+            "nativeStarted": true,
+            "startedAt": 196369.09999999404
+          },
+          {
+            "action": "play",
+            "asset": "bus.stop-jingle.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 195370.39999999106,
+            "nativeStarted": true,
+            "startedAt": 195949.19999998808
+          },
+          {
+            "action": "pause",
+            "asset": "bus-cabin.flac",
+            "at": 246537.59999999404,
+            "playedSeconds": 18.1916
+          },
+          {
+            "action": "play",
+            "asset": "bus.arrive.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 246537.79999999702,
+            "nativeStarted": true,
+            "startedAt": 246762.5
+          },
+          {
+            "action": "play",
+            "asset": "bus-cabin.flac",
+            "ready": 1,
+            "volume": 0.14950000000000002,
+            "loop": true,
+            "at": 351454.299999997,
+            "nativeStarted": true,
+            "startedAt": 351483.6999999881
+          },
+          {
+            "action": "play",
+            "asset": "bus.stop-jingle.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 351454.39999999106,
+            "nativeStarted": true,
+            "startedAt": 351483.6999999881
+          }
+        ]
+      }
+    },
+    {
+      "name": "alight-wutong-east",
+      "x": 115,
+      "z": 3.3199999999999994,
+      "wallet": 36,
+      "clock": "08:21",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 149.58333333333334,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 151.53333333333333,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight-start",
+          "station": "riverside-park",
+          "time": 201.5,
+          "clock": "07:40",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight",
+          "station": "riverside-park",
+          "time": 202.3,
+          "clock": "07:40",
+          "playerX": 295
+        },
+        {
+          "event": "board-start",
+          "station": "riverside-park",
+          "time": 301.5833333333333,
+          "clock": "08:05",
+          "playerX": 295
+        },
+        {
+          "event": "board",
+          "station": "riverside-park",
+          "time": 304.6333333333333,
+          "clock": "08:06",
+          "playerX": 295
+        },
+        {
+          "event": "alight-start",
+          "station": "wutong-east",
+          "time": 349.51666666666665,
+          "clock": "08:17",
+          "playerX": 295
+        },
+        {
+          "event": "alight",
+          "station": "wutong-east",
+          "time": 350.31666666666666,
+          "clock": "08:17",
+          "playerX": 115
+        }
+      ],
+      "evidence": {
+        "messages": [
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 195369.79999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 199897.29999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 1,
+            "at": 199897.29999999702
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "alight",
+            "sequence": 2,
+            "at": 246537.5
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "alight",
+            "sequence": 2,
+            "at": 250513.39999999106
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "alight",
+            "sequence": 2,
+            "at": 250513.5
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 3,
+            "at": 351454.09999999404
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 3,
+            "at": 354940.59999999404
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "board",
+            "sequence": 3,
+            "at": 354940.6999999881
+          },
+          {
+            "kind": "game628-bus-audio",
+            "attempt": "2",
+            "crossing": "alight",
+            "sequence": 4,
+            "at": 409438.89999999106
+          }
+        ],
+        "audio": [
+          {
+            "action": "play",
+            "asset": "bus-cabin.flac",
+            "ready": 1,
+            "volume": 0.14950000000000002,
+            "loop": true,
+            "at": 195370.29999999702,
+            "nativeStarted": true,
+            "startedAt": 196369.09999999404
+          },
+          {
+            "action": "play",
+            "asset": "bus.stop-jingle.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 195370.39999999106,
+            "nativeStarted": true,
+            "startedAt": 195949.19999998808
+          },
+          {
+            "action": "pause",
+            "asset": "bus-cabin.flac",
+            "at": 246537.59999999404,
+            "playedSeconds": 18.1916
+          },
+          {
+            "action": "play",
+            "asset": "bus.arrive.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 246537.79999999702,
+            "nativeStarted": true,
+            "startedAt": 246762.5
+          },
+          {
+            "action": "play",
+            "asset": "bus-cabin.flac",
+            "ready": 1,
+            "volume": 0.14950000000000002,
+            "loop": true,
+            "at": 351454.299999997,
+            "nativeStarted": true,
+            "startedAt": 351483.6999999881
+          },
+          {
+            "action": "play",
+            "asset": "bus.stop-jingle.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 351454.39999999106,
+            "nativeStarted": true,
+            "startedAt": 351483.6999999881
+          },
+          {
+            "action": "pause",
+            "asset": "bus-cabin.flac",
+            "at": 409439.09999999404,
+            "playedSeconds": 25.353409
+          },
+          {
+            "action": "play",
+            "asset": "bus.arrive.m4a",
+            "ready": 1,
+            "volume": 0.273,
+            "loop": false,
+            "at": 409439.59999999404,
+            "nativeStarted": true,
+            "startedAt": 411994.6999999881
+          }
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "messages": [
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "at": 195369.79999999702
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "at": 199897.29999999702
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "at": 199897.29999999702
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "at": 246537.5
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "at": 250513.39999999106
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "at": 250513.5
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 3,
+        "at": 351454.09999999404
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 3,
+        "at": 354940.59999999404
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 3,
+        "at": 354940.6999999881
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 4,
+        "at": 409438.89999999106
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 4,
+        "at": 437833.39999999106
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 4,
+        "at": 437833.59999999404
+      }
+    ],
+    "audio": [
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 195370.29999999702,
+        "nativeStarted": true,
+        "startedAt": 196369.09999999404
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 195370.39999999106,
+        "nativeStarted": true,
+        "startedAt": 195949.19999998808
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 246537.59999999404,
+        "playedSeconds": 18.1916
+      },
+      {
+        "action": "play",
+        "asset": "bus.arrive.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 246537.79999999702,
+        "nativeStarted": true,
+        "startedAt": 246762.5
+      },
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 351454.299999997,
+        "nativeStarted": true,
+        "startedAt": 351483.6999999881
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 351454.39999999106,
+        "nativeStarted": true,
+        "startedAt": 351483.6999999881
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 409439.09999999404,
+        "playedSeconds": 25.353409
+      },
+      {
+        "action": "play",
+        "asset": "bus.arrive.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 409439.59999999404,
+        "nativeStarted": true,
+        "startedAt": 411994.6999999881
+      }
+    ]
+  },
+  "errors": []
+}

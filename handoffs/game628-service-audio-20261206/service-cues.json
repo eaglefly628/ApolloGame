@@ -1,0 +1,25 @@
+{
+  "actions": {
+    "enter": "service.enter",
+    "exit": "service.exit",
+    "dialogue": "service.dialogue"
+  },
+  "mix": {
+    "interior": 0.5,
+    "dialogue": 0.43
+  },
+  "places": {
+    "town-bank": {
+      "music": "bank",
+      "file": "bank-hospital-20261201/bank.flac",
+      "enter": "door.open",
+      "exit": "door.close"
+    },
+    "town-clinic": {
+      "music": "clinic",
+      "file": "bank-hospital-20261201/hospital.flac",
+      "enter": "door.open",
+      "exit": "door.close"
+    }
+  }
+}

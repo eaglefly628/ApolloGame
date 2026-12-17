@@ -1,0 +1,429 @@
+{
+  "shop": {
+    "build": {
+      "baseline": "G628-34f20d4b134af7a1",
+      "buildId": "G628-activity-audio-8b2e20a812f8d8"
+    },
+    "events": [
+      {
+        "type": "effect",
+        "id": "ui.confirm"
+      },
+      {
+        "type": "effect",
+        "id": "ui.confirm"
+      },
+      {
+        "type": "music",
+        "id": "clear"
+      },
+      {
+        "type": "ambience",
+        "id": "clear-ambience"
+      },
+      {
+        "type": "music",
+        "id": "drizzle"
+      },
+      {
+        "type": "ambience",
+        "id": "drizzle-ambience"
+      },
+      {
+        "type": "music",
+        "id": "heavy-snow"
+      },
+      {
+        "type": "ambience",
+        "id": "heavy-snow-ambience"
+      },
+      {
+        "type": "music",
+        "id": "lyric-night"
+      },
+      {
+        "type": "ambience",
+        "id": "street-night"
+      },
+      {
+        "type": "music",
+        "id": "clear"
+      },
+      {
+        "type": "ambience",
+        "id": "clear-ambience"
+      },
+      {
+        "type": "effect",
+        "id": "shop.door-bell"
+      },
+      {
+        "type": "music",
+        "id": "milk-tea"
+      },
+      {
+        "type": "ambience",
+        "id": ""
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.1"
+      },
+      {
+        "type": "effect",
+        "id": "tea.cup-set"
+      },
+      {
+        "type": "effect",
+        "id": "shop.checkout"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.3"
+      },
+      {
+        "type": "effect",
+        "id": "tea.cup-set"
+      },
+      {
+        "type": "effect",
+        "id": "shop.checkout"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.3"
+      },
+      {
+        "type": "effect",
+        "id": "shop.no-funds"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.wood.1"
+      },
+      {
+        "type": "effect",
+        "id": "door.close"
+      },
+      {
+        "type": "music",
+        "id": "clear"
+      },
+      {
+        "type": "ambience",
+        "id": "clear-ambience"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.2"
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.3"
+      },
+      {
+        "type": "effect",
+        "id": "dialogue.open"
+      },
+      {
+        "type": "voice",
+        "id": "bakery-talk/line-0"
+      },
+      {
+        "type": "voice",
+        "id": "bakery-talk/line-1"
+      },
+      {
+        "type": "effect",
+        "id": "ui.cancel"
+      }
+    ],
+    "playingMedia": [
+      "/games/game628/audio/activity-20261201/clear.flac",
+      "/games/game628/audio/activity-20261201/clear-ambience.flac",
+      "/games/game628/audio/activity-20261201/drizzle.flac",
+      "/games/game628/audio/activity-20261201/drizzle-ambience.flac",
+      "/games/game628/audio/activity-20261201/heavy-snow-ambience.flac",
+      "/games/game628/audio/activity-20261201/heavy-snow.flac",
+      "/games/game628/audio/activity-20261201/lyric-night.flac",
+      "/games/game628/audio/ambience/street-night.flac",
+      "/games/game628/audio/activity-20261201/clear.flac",
+      "/games/game628/audio/activity-20261201/clear-ambience.flac",
+      "/games/game628/audio/activity-20261201/milk-tea.flac",
+      "/games/game628/audio/activity-20261201/clear.flac",
+      "/games/game628/audio/activity-20261201/clear-ambience.flac"
+    ],
+    "oscillators": 128
+  },
+  "board": {
+    "events": [
+      {
+        "type": "music",
+        "id": "chess-table"
+      },
+      {
+        "type": "effect",
+        "id": "table.ready"
+      },
+      {
+        "type": "effect",
+        "id": "resident.chess-piece"
+      },
+      {
+        "type": "effect",
+        "id": "resident.chess-piece"
+      },
+      {
+        "type": "music",
+        "id": ""
+      },
+      {
+        "type": "music",
+        "id": "card-table"
+      },
+      {
+        "type": "effect",
+        "id": "table.card-deal"
+      },
+      {
+        "type": "effect",
+        "id": "table.chip"
+      },
+      {
+        "type": "effect",
+        "id": "table.chip"
+      },
+      {
+        "type": "effect",
+        "id": "table.chip"
+      },
+      {
+        "type": "effect",
+        "id": "table.chip"
+      },
+      {
+        "type": "effect",
+        "id": "table.chip"
+      },
+      {
+        "type": "effect",
+        "id": "table.card-deal"
+      },
+      {
+        "type": "effect",
+        "id": "table.card-deal"
+      },
+      {
+        "type": "effect",
+        "id": "table.card-deal"
+      },
+      {
+        "type": "effect",
+        "id": "table.chip"
+      },
+      {
+        "type": "effect",
+        "id": "table.chip"
+      },
+      {
+        "type": "effect",
+        "id": "table.end"
+      },
+      {
+        "type": "music",
+        "id": ""
+      },
+      {
+        "type": "music",
+        "id": "card-table"
+      },
+      {
+        "type": "effect",
+        "id": "table.tile"
+      },
+      {
+        "type": "effect",
+        "id": "table.tile"
+      }
+    ],
+    "media": [
+      "http://127.0.0.1:20945/games/game628/audio/play-music-20261201/chess-table.flac",
+      "http://127.0.0.1:20945/games/game628/audio/play-music-20261201/card-table.flac",
+      "http://127.0.0.1:20945/games/game628/audio/play-music-20261201/card-table.flac"
+    ],
+    "oscillators": 31
+  },
+  "fishing": {
+    "events": [
+      {
+        "type": "music",
+        "id": "fishing-pond"
+      },
+      {
+        "type": "ambience",
+        "id": "pond"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.cast"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.land"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.bite"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.hook"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.reel-loose"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.reel-loose"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.reel-loose"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.reel-loose"
+      },
+      {
+        "type": "effect",
+        "id": "fishing.catch"
+      }
+    ],
+    "media": [
+      "http://127.0.0.1:20944/games/game628/audio/play-music-20261201/fishing-pond.flac",
+      "http://127.0.0.1:20944/games/game628/audio/ambience/pond.flac"
+    ],
+    "oscillators": 53
+  },
+  "bus": {
+    "events": [
+      {
+        "type": "effect",
+        "id": "ui.confirm"
+      },
+      {
+        "type": "effect",
+        "id": "bus.arrive"
+      },
+      {
+        "type": "effect",
+        "id": "bus.door-open"
+      },
+      {
+        "type": "effect",
+        "id": "bus.stop-jingle"
+      },
+      {
+        "type": "ambience",
+        "id": "bus-cabin"
+      },
+      {
+        "type": "effect",
+        "id": "bus.door-close"
+      },
+      {
+        "type": "effect",
+        "id": "bus.depart"
+      },
+      {
+        "type": "effect",
+        "id": "bus.arrive"
+      },
+      {
+        "type": "effect",
+        "id": "bus.door-open"
+      },
+      {
+        "type": "ambience",
+        "id": ""
+      },
+      {
+        "type": "effect",
+        "id": "footstep.stone.1"
+      }
+    ],
+    "media": [
+      "http://127.0.0.1:20946/games/game628/audio/ambience/bus-cabin.flac"
+    ],
+    "oscillators": 27
+  }
+}

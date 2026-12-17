@@ -1,0 +1,12 @@
+{
+  "mix": {"title": 0.22, "street": 0.34, "bed": 0.23, "door": 0.42, "fadeMs": 320},
+  "music": {"title": "music/title.m4a", "fallback": "activity-20261201/clear.flac"},
+  "beds": {
+    "home": "ambience/home-room.flac",
+    "street": "activity-20261201/clear-ambience.flac",
+    "bakery": "ambience/bakery-room.flac",
+    "bus": "ambience/bus-cabin.flac",
+    "park": "ambience/pond.flac"
+  },
+  "doors": {"door.open": "effects/door.open.m4a", "door.close": "effects/door.close.m4a"}
+}

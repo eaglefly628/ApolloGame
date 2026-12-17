@@ -1,0 +1,88 @@
+{
+  "build": "G628-RELEASE-AUDIO-d5840c450f807c6e",
+  "reference": "G628-service-audio-65bfca5f5ccdbd",
+  "verified": [
+    {
+      "path": "games/game628/audio/bank-hospital-20261201/bank.flac",
+      "sha256": "94c32e865b8bbafad164b75fe6e7363df60bc194ed15b3b7e0ec041828db24ab",
+      "bytes": 1364835,
+      "sameBytesAs20960": true
+    },
+    {
+      "path": "games/game628/audio/bank-hospital-20261201/hospital.flac",
+      "sha256": "275be61a5d7f5a67129cf7c87307c0af9c8ae6695c318f20e36fc0adb2f7946a",
+      "bytes": 1543692,
+      "sameBytesAs20960": true
+    },
+    {
+      "path": "games/game628/audio/adaptive-20261201/piano.flac",
+      "sha256": "f37c73866c05d7912728d4d8fdcfa5c9bf2590d4643f558b4f3631bd7cc39ee3",
+      "bytes": 644483
+    },
+    {
+      "path": "games/game628/audio/adaptive-20261201/harmony.flac",
+      "sha256": "19b2819c0107664b6babb482e38ae383899435179aea3ef6792ae8c6fade7072",
+      "bytes": 719197
+    },
+    {
+      "path": "games/game628/audio/adaptive-20261201/guitar.flac",
+      "sha256": "f98fde94fed175d8e30bc37d66653668fb1469ecd0b20729ca6ee670160b3282",
+      "bytes": 595415
+    },
+    {
+      "path": "games/game628/audio/adaptive-20261201/cello.flac",
+      "sha256": "7216dc373eea2e00ca536abd59aa0ed39b04e68bb2d7f5c6919cba0182911a0f",
+      "bytes": 635983
+    },
+    {
+      "path": "games/game628/audio/adaptive-20261201/bass.flac",
+      "sha256": "e91d975582054997213bdea6442546ace4381e7ddc803b01039a2366f5a0d3c2",
+      "bytes": 388330
+    },
+    {
+      "path": "games/game628/audio/ambience/home-room.flac",
+      "sha256": "6b5854ba8957a0b822c81b8faae1e0aac07a9f229cc1f52147ea167bbd6d0c7a",
+      "bytes": 1281397
+    },
+    {
+      "path": "games/game628/audio/activity-20261201/clear-ambience.flac",
+      "sha256": "1a63c45831863dc8678bb60b0ba4a2b41e1c051b9a073f902e16f0c28ec59059",
+      "bytes": 989480
+    },
+    {
+      "path": "games/game628/audio/ambience/bakery-room.flac",
+      "sha256": "2c229368b99345014c4e2ead7870d786d9340a925a38795c3b68ca9b51890ab6",
+      "bytes": 1278688
+    },
+    {
+      "path": "games/game628/audio/ambience/bus-cabin.flac",
+      "sha256": "f2f2bb8e5c0677f3c1286c856df4f665b1c847b65776998703bdb422d8eaf236",
+      "bytes": 1319593
+    },
+    {
+      "path": "games/game628/audio/ambience/pond.flac",
+      "sha256": "d76c91a99ba6826eb83819b78915facf58fbd4a0143b7665ba8372bba6679424",
+      "bytes": 2523034
+    },
+    {
+      "path": "games/game628/audio/music/title.m4a",
+      "sha256": "9272444669abf7fc706fda0d0ba559ff1c98c29ef533d7cc2ffe1286dd2d868a",
+      "bytes": 667767
+    },
+    {
+      "path": "games/game628/audio/activity-20261201/clear.flac",
+      "sha256": "db9d1fb4c3ab3a6cb2c982a133f8b71a41a9a64e1d055d70625b538821e4de06",
+      "bytes": 869767
+    },
+    {
+      "path": "games/game628/audio/effects/door.open.m4a",
+      "sha256": "9bf7173cf622c1ad2c31c75e73510b40a97611679f5f1734c90e9869e1030688",
+      "bytes": 6135
+    },
+    {
+      "path": "games/game628/audio/effects/door.close.m4a",
+      "sha256": "73562b17abada3d91185880369cde8aed25e157d2d1d5f97b50a2de24fa65f40",
+      "bytes": 5769
+    }
+  ]
+}

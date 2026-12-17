@@ -1,0 +1,123 @@
+{
+  "build": "G628-RELEASE-AUDIO-19020c0dd59528fb",
+  "scope": "Normal title, real bakery entrance and exit, fare and alight; stage playback observations",
+  "stages": {
+    "title": {
+      "volume": 0.14300000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 0.086832,
+      "plays": 1
+    },
+    "home": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 0.402721,
+      "plays": 1
+    },
+    "street": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 0.276933,
+      "plays": 1
+    },
+    "mute": {
+      "volume": 0,
+      "loop": true,
+      "paused": false,
+      "time": 0.454081,
+      "plays": 1
+    },
+    "settings": {
+      "volume": 0.06428500000000001,
+      "loop": true,
+      "paused": false,
+      "time": 0.458546,
+      "plays": 1
+    },
+    "resumed": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 0.520229,
+      "plays": 1
+    },
+    "bakery": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 0.134503,
+      "plays": 1
+    },
+    "streetRestored": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 3.041836,
+      "plays": 1
+    },
+    "busDialogue": {
+      "file": "bus-cabin.flac",
+      "route": {
+        "scene": "bus",
+        "moving": false,
+        "dialogue": true
+      },
+      "volume": 0.06428500000000001,
+      "time": 0.106622,
+      "detail": "周启明：早上好。到河边公园，下一站下车。"
+    },
+    "busRestored": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 1.499801,
+      "plays": 1
+    },
+    "park": {
+      "volume": 0.14950000000000002,
+      "loop": true,
+      "paused": false,
+      "time": 7.278454,
+      "plays": 1
+    }
+  },
+  "lastScene": {
+    "scene": "park",
+    "moving": false,
+    "dialogue": false
+  },
+  "events": [
+    {
+      "event": "board-start",
+      "station": "wutong-east",
+      "time": 149.71666666666667,
+      "clock": "07:27",
+      "playerX": 114.84000000000786
+    },
+    {
+      "event": "board",
+      "station": "wutong-east",
+      "time": 150.9,
+      "clock": "07:27",
+      "playerX": 114.84000000000786
+    },
+    {
+      "event": "alight-start",
+      "station": "riverside-park",
+      "time": 201.5,
+      "clock": "07:40",
+      "playerX": 114.84000000000786
+    },
+    {
+      "event": "alight",
+      "station": "riverside-park",
+      "time": 202.31666666666666,
+      "clock": "07:40",
+      "playerX": 295
+    }
+  ],
+  "browserErrors": []
+}

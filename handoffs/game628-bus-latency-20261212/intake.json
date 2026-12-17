@@ -1,0 +1,16 @@
+{
+  "parent": "G628-BUS-AUDIO-5d567113abf14a55",
+  "build": "G628-BUS-CUE-7699460d4c14e5c6",
+  "fingerprint": "7699460d4c14e5c6014fae67098f2cf6edd744f09667eb06beb61c58d86f0ccc",
+  "delta": {
+    "assets/g628-bus-audio.mjs": {
+      "before": "1df7917dbcf79c71053575014b3c05765e6072d4a7c44fd0ce7bcf79446ae288",
+      "after": "b8ae97961b859807fc5878c4ec6591e2e10f35f171e7166091294a73ae061988"
+    }
+  },
+  "overlay": {
+    "name": "Game628-22028-bus-cue-7699460d.zip",
+    "bytes": 18875,
+    "sha256": "af312ce0f3543411ce75f0c7bf9169cfbc702c081a343054f7bbfa043b555d67"
+  }
+}

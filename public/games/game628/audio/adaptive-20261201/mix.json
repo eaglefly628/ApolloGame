@@ -1,0 +1,13 @@
+{
+  "bpm": 84,
+  "beatsPerBar": 4,
+  "bars": 8,
+  "transitionBeats": 1,
+  "stems": ["piano", "harmony", "guitar", "cello", "bass"],
+  "states": [
+    {"id":"rest","label":"安静停留","description":"柔钢琴和和弦，远处带一点大提琴。","levels":[0.75,0.64,0.06,0.26,0.12]},
+    {"id":"walk","label":"轻快散步","description":"尼龙吉他接上弱拍，拨弦低音加入。","levels":[0.85,0.72,0.82,0.14,0.56]},
+    {"id":"chat","label":"与街坊聊天","description":"留下轻和弦，旋律和拨弦同时给对白让位。","levels":[0.24,0.43,0.05,0.15,0.07]},
+    {"id":"focus","label":"专注等一等","description":"拨弦退下，大提琴拉长音，留出落子或咬钩的空间。","levels":[0.53,0.56,0,0.62,0.16]}
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "kind": "same-origin protocol fixture, no gameplay",
+  "inactive": {
+    "messages": [
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797093265242.9001,
+        "receivedAt": 1797093265243.2998,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265300.4,
+        "visibility": "visible",
+        "focused": false
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265405.0999,
+        "visibility": "visible",
+        "focused": false
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265405.0999,
+        "visibility": "visible",
+        "focused": false
+      }
+    ],
+    "audio": [
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 444.40000000596046,
+        "nativeStarted": true,
+        "startedAt": 444.6000000089407
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 444.5,
+        "nativeStarted": true,
+        "startedAt": 444.6000000089407
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 501.1000000089407,
+        "playedSeconds": 0.012228
+      }
+    ],
+    "pcm": [
+      {
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265300.4,
+        "scheduledAt": 1797093265300.9,
+        "visibility": "visible",
+        "focused": false,
+        "clock": {
+          "contextTime": 0.04487733333333333,
+          "performanceTime": 500
+        },
+        "baseLatency": 0.005333333333333333,
+        "outputLatency": 0.024,
+        "sampleContextTime": 0.0755625,
+        "observedAt": 1797093265305.2,
+        "clockAtObservation": {
+          "contextTime": 0.050189666666666674,
+          "performanceTime": 505.40000000596046
+        },
+        "estimatedOutputAt": 1797093265330.1726,
+        "outputClockStatus": "projected"
+      }
+    ],
+    "errors": [],
+    "decoded": true
+  },
+  "resumed": {
+    "messages": [
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797093265242.9001,
+        "receivedAt": 1797093265243.2998,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265300.4,
+        "visibility": "visible",
+        "focused": false
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265405.0999,
+        "visibility": "visible",
+        "focused": false
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265405.0999,
+        "visibility": "visible",
+        "focused": false
+      }
+    ],
+    "audio": [
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 444.40000000596046,
+        "nativeStarted": true,
+        "startedAt": 444.6000000089407
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 444.5,
+        "nativeStarted": true,
+        "startedAt": 444.6000000089407
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 501.1000000089407,
+        "playedSeconds": 0.012228
+      }
+    ],
+    "pcm": [
+      {
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265300.4,
+        "scheduledAt": 1797093265300.9,
+        "visibility": "visible",
+        "focused": false,
+        "clock": {
+          "contextTime": 0.04487733333333333,
+          "performanceTime": 500
+        },
+        "baseLatency": 0.005333333333333333,
+        "outputLatency": 0.024,
+        "sampleContextTime": 0.0755625,
+        "observedAt": 1797093265305.2,
+        "clockAtObservation": {
+          "contextTime": 0.050189666666666674,
+          "performanceTime": 505.40000000596046
+        },
+        "estimatedOutputAt": 1797093265330.1726,
+        "outputClockStatus": "projected"
+      }
+    ],
+    "errors": [],
+    "decoded": true
+  },
+  "evidence": {
+    "messages": [
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797093265242.9001,
+        "receivedAt": 1797093265243.2998,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265300.4,
+        "visibility": "visible",
+        "focused": false
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265405.0999,
+        "visibility": "visible",
+        "focused": false
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265405.0999,
+        "visibility": "visible",
+        "focused": false
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "board",
+        "sequence": 3,
+        "committedAt": 1797093265417.6,
+        "receivedAt": 1797093265417.7,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "audio-fixture",
+        "crossing": "alight",
+        "sequence": 4,
+        "committedAt": 1797093265428.4001,
+        "receivedAt": 1797093265428.5,
+        "visibility": "visible",
+        "focused": true
+      }
+    ],
+    "audio": [
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 444.40000000596046,
+        "nativeStarted": true,
+        "startedAt": 444.6000000089407
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 444.5,
+        "nativeStarted": true,
+        "startedAt": 444.6000000089407
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 501.1000000089407,
+        "playedSeconds": 0.012228
+      },
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 618.5,
+        "nativeStarted": true,
+        "startedAt": 618.9000000059605
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 618.5,
+        "nativeStarted": true,
+        "startedAt": 619.4000000059605
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 629.1000000089407,
+        "playedSeconds": 0.006273
+      }
+    ],
+    "pcm": [
+      {
+        "sequence": 2,
+        "committedAt": 1797093265300.3,
+        "receivedAt": 1797093265300.4,
+        "scheduledAt": 1797093265300.9,
+        "visibility": "visible",
+        "focused": false,
+        "clock": {
+          "contextTime": 0.04487733333333333,
+          "performanceTime": 500
+        },
+        "baseLatency": 0.005333333333333333,
+        "outputLatency": 0.024,
+        "sampleContextTime": 0.0755625,
+        "observedAt": 1797093265305.2,
+        "clockAtObservation": {
+          "contextTime": 0.050189666666666674,
+          "performanceTime": 505.40000000596046
+        },
+        "estimatedOutputAt": 1797093265330.1726,
+        "outputClockStatus": "projected"
+      },
+      {
+        "sequence": 4,
+        "committedAt": 1797093265428.4001,
+        "receivedAt": 1797093265428.5,
+        "scheduledAt": 1797093265428.5999,
+        "visibility": "visible",
+        "focused": true,
+        "clock": {
+          "contextTime": 0.17288833333333334,
+          "performanceTime": 628
+        },
+        "baseLatency": 0.005333333333333333,
+        "outputLatency": 0.024,
+        "sampleContextTime": 0.2035625,
+        "observedAt": 1797093265433,
+        "clockAtObservation": {
+          "contextTime": 0.17818866666666666,
+          "performanceTime": 633.4000000059605
+        },
+        "estimatedOutputAt": 1797093265458.1736,
+        "outputClockStatus": "projected"
+      }
+    ],
+    "errors": [],
+    "decoded": true
+  }
+}

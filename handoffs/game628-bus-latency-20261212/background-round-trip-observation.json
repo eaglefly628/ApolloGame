@@ -1,0 +1,448 @@
+{
+  "build": "G628-BUS-CUE-7699460d4c14e5c6",
+  "entry": "http://127.0.0.1:22029/",
+  "test": "normal title and actual two-leg trip; inactive original tab at first alight",
+  "assertion": "Gameplay and one cue per committed alight passed. The process exited 1 because the inactive first cue had a stale output timestamp before commit.",
+  "checks": [
+    {
+      "name": "waiting-east",
+      "x": 114.84000000000817,
+      "z": 3.329999999999782,
+      "wallet": 40,
+      "clock": "07:02",
+      "transport": []
+    },
+    {
+      "name": "board-wutong-east",
+      "x": 114.84000000000817,
+      "z": 3.329999999999782,
+      "wallet": 38,
+      "clock": "07:28",
+      "aboard": "riverside-park",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 150.3,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 152.25,
+          "clock": "07:28",
+          "playerX": 114.84000000000817
+        }
+      ]
+    },
+    {
+      "name": "focused-again",
+      "x": 295,
+      "z": 18.880000000000003,
+      "wallet": 38,
+      "clock": "07:50",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 150.3,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 152.25,
+          "clock": "07:28",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight-start",
+          "station": "riverside-park",
+          "time": 201.5,
+          "clock": "07:40",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight",
+          "station": "riverside-park",
+          "time": 202.3,
+          "clock": "07:40",
+          "playerX": 295
+        }
+      ]
+    },
+    {
+      "name": "alight-riverside-park",
+      "x": 295,
+      "z": 18.880000000000003,
+      "wallet": 38,
+      "clock": "07:50",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 150.3,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 152.25,
+          "clock": "07:28",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight-start",
+          "station": "riverside-park",
+          "time": 201.5,
+          "clock": "07:40",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight",
+          "station": "riverside-park",
+          "time": 202.3,
+          "clock": "07:40",
+          "playerX": 295
+        }
+      ]
+    },
+    {
+      "name": "board-riverside-park",
+      "x": 295,
+      "z": 18.880000000000003,
+      "wallet": 36,
+      "clock": "08:05",
+      "aboard": "wutong-east",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 150.3,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 152.25,
+          "clock": "07:28",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight-start",
+          "station": "riverside-park",
+          "time": 201.5,
+          "clock": "07:40",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight",
+          "station": "riverside-park",
+          "time": 202.3,
+          "clock": "07:40",
+          "playerX": 295
+        },
+        {
+          "event": "board-start",
+          "station": "riverside-park",
+          "time": 301.54999999999995,
+          "clock": "08:05",
+          "playerX": 295
+        },
+        {
+          "event": "board",
+          "station": "riverside-park",
+          "time": 302.43333333333334,
+          "clock": "08:05",
+          "playerX": 295
+        }
+      ]
+    },
+    {
+      "name": "alight-wutong-east",
+      "x": 115,
+      "z": 3.3199999999999994,
+      "wallet": 36,
+      "clock": "08:17",
+      "transport": [
+        {
+          "event": "board-start",
+          "station": "wutong-east",
+          "time": 150.3,
+          "clock": "07:27",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "board",
+          "station": "wutong-east",
+          "time": 152.25,
+          "clock": "07:28",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight-start",
+          "station": "riverside-park",
+          "time": 201.5,
+          "clock": "07:40",
+          "playerX": 114.84000000000817
+        },
+        {
+          "event": "alight",
+          "station": "riverside-park",
+          "time": 202.3,
+          "clock": "07:40",
+          "playerX": 295
+        },
+        {
+          "event": "board-start",
+          "station": "riverside-park",
+          "time": 301.54999999999995,
+          "clock": "08:05",
+          "playerX": 295
+        },
+        {
+          "event": "board",
+          "station": "riverside-park",
+          "time": 302.43333333333334,
+          "clock": "08:05",
+          "playerX": 295
+        },
+        {
+          "event": "alight-start",
+          "station": "wutong-east",
+          "time": 349.5,
+          "clock": "08:17",
+          "playerX": 295
+        },
+        {
+          "event": "alight",
+          "station": "wutong-east",
+          "time": 350.31666666666666,
+          "clock": "08:17",
+          "playerX": 115
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "messages": [
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797093005932.4,
+        "receivedAt": 1797093005985.3,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797093005932.4,
+        "receivedAt": 1797093011275.9001,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 1,
+        "committedAt": 1797093005932.4,
+        "receivedAt": 1797093011276.1,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093056621.9,
+        "receivedAt": 1797093056625.3,
+        "visibility": "visible",
+        "focused": false
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093056621.9,
+        "receivedAt": 1797093095398.1,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 2,
+        "committedAt": 1797093056621.9,
+        "receivedAt": 1797093095398.3,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 3,
+        "committedAt": 1797093156813.8,
+        "receivedAt": 1797093156814,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 3,
+        "committedAt": 1797093156813.8,
+        "receivedAt": 1797093156929.5,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "board",
+        "sequence": 3,
+        "committedAt": 1797093156813.8,
+        "receivedAt": 1797093156929.7002,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 4,
+        "committedAt": 1797093205220.7,
+        "receivedAt": 1797093205223.2002,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 4,
+        "committedAt": 1797093205220.7,
+        "receivedAt": 1797093205717.5,
+        "visibility": "visible",
+        "focused": true
+      },
+      {
+        "kind": "game628-bus-audio",
+        "attempt": "2",
+        "crossing": "alight",
+        "sequence": 4,
+        "committedAt": 1797093205220.7,
+        "receivedAt": 1797093205717.6,
+        "visibility": "visible",
+        "focused": true
+      }
+    ],
+    "audio": [
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 173776.69999998808,
+        "nativeStarted": true,
+        "startedAt": 174317.29999999702
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 173776.89999999106,
+        "nativeStarted": true,
+        "startedAt": 174020
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 224416.39999999106,
+        "playedSeconds": 17.992675
+      },
+      {
+        "action": "play",
+        "asset": "bus-cabin.flac",
+        "ready": 1,
+        "volume": 0.14950000000000002,
+        "loop": true,
+        "at": 324605.1999999881,
+        "nativeStarted": true,
+        "startedAt": 324620.59999999404
+      },
+      {
+        "action": "play",
+        "asset": "bus.stop-jingle.m4a",
+        "ready": 1,
+        "volume": 0.273,
+        "loop": false,
+        "at": 324605.299999997,
+        "nativeStarted": true,
+        "startedAt": 324620.6999999881
+      },
+      {
+        "action": "pause",
+        "asset": "bus-cabin.flac",
+        "at": 373014.299999997,
+        "playedSeconds": 16.319973
+      }
+    ],
+    "pcm": [
+      {
+        "sequence": 2,
+        "committedAt": 1797093056621.9,
+        "receivedAt": 1797093056625.3,
+        "scheduledAt": 1797093056626.2002,
+        "visibility": "visible",
+        "focused": false,
+        "clock": {
+          "contextTime": 125.71421766666666,
+          "performanceTime": 224348.29999999702
+        },
+        "baseLatency": 0.005333333333333333,
+        "outputLatency": 0.024,
+        "sampleContextTime": 125.74489583333333,
+        "estimatedOutputAt": 1797093056588.0784,
+        "observedAt": 1797093056647.2002
+      },
+      {
+        "sequence": 4,
+        "committedAt": 1797093205220.7,
+        "receivedAt": 1797093205223.2002,
+        "scheduledAt": 1797093205223.7002,
+        "visibility": "visible",
+        "focused": true,
+        "clock": {
+          "contextTime": 274.1941796666666,
+          "performanceTime": 373010.89999999106
+        },
+        "baseLatency": 0.005333333333333333,
+        "outputLatency": 0.024,
+        "sampleContextTime": 274.22489583333333,
+        "estimatedOutputAt": 1797093205250.716,
+        "observedAt": 1797093205272.6
+      }
+    ],
+    "errors": [],
+    "decoded": true
+  },
+  "errors": []
+}

@@ -1,0 +1,149 @@
+{
+  "credits": "AUDIO-CREDITS.md",
+  "assets": [
+    {
+      "path": "public/games/game628/audio/bank-hospital-20261201/bank.flac",
+      "purpose": "town-bank score (reserved until the physical scene is bound)",
+      "bytes": 1364835,
+      "sha256": "94c32e865b8bbafad164b75fe6e7363df60bc194ed15b3b7e0ec041828db24ab",
+      "source": "handoffs/game628-bank-hospital-music-20261201/README.md",
+      "inputs": "Original composition; credited instrument one-shots",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/bank-hospital-20261201/hospital.flac",
+      "purpose": "town-clinic score (reserved until the physical scene is bound)",
+      "bytes": 1543692,
+      "sha256": "275be61a5d7f5a67129cf7c87307c0af9c8ae6695c318f20e36fc0adb2f7946a",
+      "source": "handoffs/game628-bank-hospital-music-20261201/README.md",
+      "inputs": "Original composition; credited instrument one-shots",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/adaptive-20261201/piano.flac",
+      "purpose": "Outdoor synchronized stem piano",
+      "bytes": 644483,
+      "sha256": "f37c73866c05d7912728d4d8fdcfa5c9bf2590d4643f558b4f3631bd7cc39ee3",
+      "source": "handoffs/game628-adaptive-music-20261201/README.md",
+      "inputs": "Original arrangement; credited instrument one-shots",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/adaptive-20261201/harmony.flac",
+      "purpose": "Outdoor synchronized stem harmony",
+      "bytes": 719197,
+      "sha256": "19b2819c0107664b6babb482e38ae383899435179aea3ef6792ae8c6fade7072",
+      "source": "handoffs/game628-adaptive-music-20261201/README.md",
+      "inputs": "Original arrangement; credited instrument one-shots",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/adaptive-20261201/guitar.flac",
+      "purpose": "Outdoor synchronized stem guitar",
+      "bytes": 595415,
+      "sha256": "f98fde94fed175d8e30bc37d66653668fb1469ecd0b20729ca6ee670160b3282",
+      "source": "handoffs/game628-adaptive-music-20261201/README.md",
+      "inputs": "Original arrangement; credited instrument one-shots",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/adaptive-20261201/cello.flac",
+      "purpose": "Outdoor synchronized stem cello",
+      "bytes": 635983,
+      "sha256": "7216dc373eea2e00ca536abd59aa0ed39b04e68bb2d7f5c6919cba0182911a0f",
+      "source": "handoffs/game628-adaptive-music-20261201/README.md",
+      "inputs": "Original arrangement; credited instrument one-shots",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/adaptive-20261201/bass.flac",
+      "purpose": "Outdoor synchronized stem bass",
+      "bytes": 388330,
+      "sha256": "e91d975582054997213bdea6442546ace4381e7ddc803b01039a2366f5a0d3c2",
+      "source": "handoffs/game628-adaptive-music-20261201/README.md",
+      "inputs": "Original arrangement; credited instrument one-shots",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/ambience/home-room.flac",
+      "purpose": "home ambience",
+      "bytes": 1281397,
+      "sha256": "6b5854ba8957a0b822c81b8faae1e0aac07a9f229cc1f52147ea167bbd6d0c7a",
+      "source": "handoffs/game628-audio-20261126/render.py and public/games/game628/audio/catalog.json",
+      "inputs": "Existing game ambience render",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/activity-20261201/clear-ambience.flac",
+      "purpose": "street ambience",
+      "bytes": 989480,
+      "sha256": "1a63c45831863dc8678bb60b0ba4a2b41e1c051b9a073f902e16f0c28ec59059",
+      "source": "handoffs/game628-activity-audio-20261201/README.md",
+      "inputs": "Existing game ambience render",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/ambience/bakery-room.flac",
+      "purpose": "bakery ambience",
+      "bytes": 1278688,
+      "sha256": "2c229368b99345014c4e2ead7870d786d9340a925a38795c3b68ca9b51890ab6",
+      "source": "handoffs/game628-audio-20261126/render.py and public/games/game628/audio/catalog.json",
+      "inputs": "Existing game ambience render",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/ambience/bus-cabin.flac",
+      "purpose": "bus ambience",
+      "bytes": 1319593,
+      "sha256": "f2f2bb8e5c0677f3c1286c856df4f665b1c847b65776998703bdb422d8eaf236",
+      "source": "handoffs/game628-audio-20261126/render.py and public/games/game628/audio/catalog.json",
+      "inputs": "Existing game ambience render",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/ambience/pond.flac",
+      "purpose": "park ambience",
+      "bytes": 2523034,
+      "sha256": "d76c91a99ba6826eb83819b78915facf58fbd4a0143b7665ba8372bba6679424",
+      "source": "handoffs/game628-audio-20261126/render.py and public/games/game628/audio/catalog.json",
+      "inputs": "Existing game ambience render",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/music/title.m4a",
+      "purpose": "Title loop",
+      "bytes": 667767,
+      "sha256": "9272444669abf7fc706fda0d0ba559ff1c98c29ef533d7cc2ffe1286dd2d868a",
+      "source": "handoffs/game628-audio-20261126/render.py and public/games/game628/audio/catalog.json",
+      "inputs": "Existing Game628 synthesized score render",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/activity-20261201/clear.flac",
+      "purpose": "Outdoor score if stem loading fails",
+      "bytes": 869767,
+      "sha256": "db9d1fb4c3ab3a6cb2c982a133f8b71a41a9a64e1d055d70625b538821e4de06",
+      "source": "handoffs/game628-activity-audio-20261201/README.md",
+      "inputs": "Original composition; credited instrument one-shots",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/effects/door.open.m4a",
+      "purpose": "door.open",
+      "bytes": 6135,
+      "sha256": "9bf7173cf622c1ad2c31c75e73510b40a97611679f5f1734c90e9869e1030688",
+      "source": "handoffs/game628-audio-20261126/render.py and public/games/game628/audio/catalog.json",
+      "inputs": "Existing Game628 synthesized cue render",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    },
+    {
+      "path": "public/games/game628/audio/effects/door.close.m4a",
+      "purpose": "door.close",
+      "bytes": 5769,
+      "sha256": "73562b17abada3d91185880369cde8aed25e157d2d1d5f97b50a2de24fa65f40",
+      "source": "handoffs/game628-audio-20261126/render.py and public/games/game628/audio/catalog.json",
+      "inputs": "Existing Game628 synthesized cue render",
+      "distribution": "Game628 internal candidate runtime; retain AUDIO-CREDITS.md"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "base": "G628-WALK-TRAVEL-8031d529a3a3ba2d",
+  "build": "G628-BUS-AUDIO-5d567113abf14a55",
+  "fingerprint": "5d567113abf14a552a4eccb573a498e21e3e43c88dd90b5d3c114550decb4417",
+  "delta": {
+    "assets/g628-bus-audio.mjs": {
+      "before": null,
+      "after": "1df7917dbcf79c71053575014b3c05765e6072d4a7c44fd0ce7bcf79446ae288"
+    },
+    "assets/physics-bus-audio-1e430c17325e.js": {
+      "before": null,
+      "after": "a7493b6fb09d740caa1a45e23fb31d3613b3077f44aca49846294ec07d697f48"
+    },
+    "assets/title-bus-audio-69f107812354.js": {
+      "before": null,
+      "after": "69f107812354d8ff58b48c6d3e7e5400bee7493b1d5d4d464870f4f62fd81e34"
+    },
+    "assets/town-bus-audio-1e430c17325e.js": {
+      "before": null,
+      "after": "9e5ff75c5a3dcbda1756b15c1416d802b9de2cc06877e1ee3072372e8f57c918"
+    },
+    "games/game628/audio/ambience/bus-cabin.flac": {
+      "before": null,
+      "after": "f2f2bb8e5c0677f3c1286c856df4f665b1c847b65776998703bdb422d8eaf236"
+    },
+    "games/game628/audio/effects/bus.arrive.m4a": {
+      "before": null,
+      "after": "79510028e78020df72f72334dfcf5aba6e36219f8976dc4ed06b17b5c38080b4"
+    },
+    "games/game628/audio/effects/bus.stop-jingle.m4a": {
+      "before": null,
+      "after": "f161330dd778887ff755358b38cc1be3bf1bb75f2250d210a18f13707a2f48ec"
+    },
+    "index.html": {
+      "before": "9e56b667985f889e3651935fb97e130d4eab9b8fea381dc8490f372d6ca69069",
+      "after": "c33e2f961eb5a070baec4c34557e79b4c0e35fd63f7b73344ba092eb702ebb9f"
+    },
+    "play.html": {
+      "before": "0da640b59a371ab606a8ed4fd4a38b7817ad739b4d665a90c348596d78f1b09b",
+      "after": "bebbfd4733be5182acdee47aa3c1be2e1d0b45deb26fd67a13410b7931a1fe00"
+    }
+  },
+  "overlay": {
+    "archive": "Game628-21460-bus-audio-overlay-5d567113.zip",
+    "bytes": 1754816,
+    "sha256": "af85717443df3fb6ae1ead8fd3ed9d6435cc03ef3e453a517019572a9ff0c952",
+    "files": 10
+  },
+  "approvedAudio": [
+    {
+      "path": "effects/bus.stop-jingle.m4a",
+      "bytes": 6979,
+      "sha256": "f161330dd778887ff755358b38cc1be3bf1bb75f2250d210a18f13707a2f48ec"
+    },
+    {
+      "path": "effects/bus.arrive.m4a",
+      "bytes": 11078,
+      "sha256": "79510028e78020df72f72334dfcf5aba6e36219f8976dc4ed06b17b5c38080b4"
+    },
+    {
+      "path": "ambience/bus-cabin.flac",
+      "bytes": 1319593,
+      "sha256": "f2f2bb8e5c0677f3c1286c856df4f665b1c847b65776998703bdb422d8eaf236"
+    }
+  ]
+}
