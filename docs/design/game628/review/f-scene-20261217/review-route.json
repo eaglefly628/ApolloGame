@@ -1,0 +1,259 @@
+{
+  "build": "G628-F-TOWN-d437998b1e0ba813",
+  "pass": true,
+  "errors": [],
+  "steps": {
+    "home": {
+      "x": 49,
+      "z": -61.5,
+      "place": "home",
+      "clock": "06:50",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": -0.09,
+        "pitch": 0.57,
+        "distance": 8.42,
+        "fov": 44,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 48.31,
+        "pivotY": 0.68,
+        "pivotZ": -61.92,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "rear": {
+      "x": 49,
+      "z": -14.350000000000003,
+      "place": "street",
+      "clock": "06:50",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 49,
+        "pivotY": 2.35,
+        "pivotZ": -15.852317821877078,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "lane": {
+      "x": 52.00000000000047,
+      "z": 1.1699999999997803,
+      "place": "street",
+      "clock": "06:54",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 52.00000000000048,
+        "pivotY": 2.35,
+        "pivotZ": -0.33763040848675785,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "wax": {
+      "x": 59.900000000001704,
+      "z": 2.209999999999781,
+      "place": "street",
+      "clock": "06:56",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 59.90006765457997,
+        "pivotY": 2.35,
+        "pivotZ": 0.702401445092419,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "base": {
+      "x": 59.900000000001704,
+      "z": 2.209999999999781,
+      "place": "street",
+      "clock": "06:56",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 59.90000062876187,
+        "pivotY": 2.35,
+        "pivotZ": 0.7099293831017643,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "again": {
+      "x": 59.900000000001704,
+      "z": 2.209999999999781,
+      "place": "street",
+      "clock": "06:56",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 59.90000000670514,
+        "pivotY": 2.35,
+        "pivotZ": 0.7099992471277492,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "door": {
+      "x": 60.00000000000172,
+      "z": 0.9699999999997799,
+      "place": "street",
+      "clock": "07:00",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 60.00000000000175,
+        "pivotY": 2.35,
+        "pivotZ": -0.5300000000002196,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "inside": {
+      "x": 60,
+      "z": -38.839999999999996,
+      "place": "bakery",
+      "clock": "07:00",
+      "room": true,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.245,
+        "distance": 15.016,
+        "fov": 16.6,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 60,
+        "pivotY": 0.88,
+        "pivotZ": -41.02,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "inside-base": {
+      "x": 60,
+      "z": -38.839999999999996,
+      "place": "bakery",
+      "clock": "07:00",
+      "room": true,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.245,
+        "distance": 15.016,
+        "fov": 16.6,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 60,
+        "pivotY": 0.88,
+        "pivotZ": -41.02,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "front-west": {
+      "x": 28.96000000000066,
+      "z": 1.7800000000000007,
+      "place": "street",
+      "clock": "07:04",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 28.92464998849516,
+        "pivotY": 2.35,
+        "pivotZ": 0.2799999999999998,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "front-east": {
+      "x": 105.0220779827636,
+      "z": 1.5602509856997406,
+      "place": "street",
+      "clock": "07:12",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 105.05742795068052,
+        "pivotY": 2.35,
+        "pivotZ": 0.06025101561742585,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    },
+    "rear-east": {
+      "x": 105.0220779827636,
+      "z": -13.839749014300143,
+      "place": "street",
+      "clock": "07:14",
+      "room": false,
+      "camera": {
+        "mode": "orbit",
+        "yaw": 0,
+        "pitch": 0.145,
+        "distance": 10.6,
+        "fov": 40,
+        "near": 0.1,
+        "far": 450,
+        "pivotX": 105.02207798276366,
+        "pivotY": 2.35,
+        "pivotZ": -15.324488197321065,
+        "type": "Camera3D",
+        "projection": "perspective"
+      }
+    }
+  }
+}
