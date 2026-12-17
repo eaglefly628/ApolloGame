@@ -1,0 +1,9 @@
+{
+  "path": "game628-f-rich-20261217/unified",
+  "buildId": "G628-F-WALK-be780fd7f52a73c3",
+  "port": 21992,
+  "manifest": "files-be780fd7.json",
+  "sha256": "7ea1f7f42b9d0a6fa99d2578e97e6355b501aaf195a9dd173db9cfbcc36f1ad4",
+  "count": 461,
+  "status": "local-integration-candidate"
+}

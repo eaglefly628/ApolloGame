@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="256" viewBox="0 0 490 256">
+<defs>
+<pattern id="fibres" width="29" height="23" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
+<path d="M0 3h29 M0 9h29 M0 15h29 M0 21h29" stroke="#fff" opacity=".15" stroke-width=".65"/>
+<path d="M3 0v23 M9 0v23 M14 0v23 M21 0v23 M27 0v23" stroke="#733d19" opacity=".05" stroke-width=".6"/>
+<path d="M2 2l2 1m13 7l4 -2m-10 10l2 1m13 -4l1 2M6 11h1" stroke="#692d0e" opacity=".095" stroke-width=".8" stroke-linecap="round"/>
+<path d="M5 13l2 -1m4 -6l2 2m12 13l2 -2M20 2l1 1" stroke="#fff8d3" opacity=".35" stroke-linecap="round"/>
+</pattern>
+<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff1d8"/><stop offset=".44" stop-color="#ffe4c3"/><stop offset=".71" stop-color="#ffebd0"/><stop offset="1" stop-color="#ffe0bd"/></linearGradient>
+<radialGradient id="sun" cx=".26" cy=".34" r=".8"><stop stop-color="#fff9dc" stop-opacity=".23"/><stop offset="1" stop-color="#fff3bb" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M40 1.3  H450 Q488.7 1.3 488.7 40 V216 Q488.7 254.7 450 254.7 H40 Q1.3 254.7 1.3 216 V40 Q1.3 1.3 40 1.3Z" fill="url(#paper)" stroke="#dfa068" stroke-width="2.4"/><path d="M40 2  H450 Q488 2 488 40 V216 Q488 254 450 254 H40 Q2 254 2 216 V40 Q2 2 40 2Z" fill="url(#sun)"/><path d="M40 2  H450 Q488 2 488 40 V216 Q488 254 450 254 H40 Q2 254 2 216 V40 Q2 2 40 2Z" fill="url(#fibres)"/><path d="M40 3.1  H450 Q486.9 3.1 486.9 40 V216 Q486.9 252.9 450 252.9 H40 Q3.1 252.9 3.1 216 V40 Q3.1 3.1 40 3.1Z" fill="none" stroke="#fffbed" stroke-width="2.4" opacity="0.89"/><path d="M40 9  H450 Q481 9 481 40 V216 Q481 247 450 247 H40 Q9 247 9 216 V40 Q9 9 40 9Z" fill="none" stroke="#dc8846" stroke-width="1.45" stroke-dasharray="7 5" stroke-linecap="round" opacity=".93"/>
+</svg>
