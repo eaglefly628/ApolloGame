@@ -1,0 +1,11 @@
+{
+  "parent": "G628-ATELIER-678f84618495f2df",
+  "overlay": "17f20e549e7d43bf21497af4151376431b0c4a5d04c4586235243180d3fd6ec3",
+  "walk": {
+    "apply.py": "3f900d04cc7354ef0f25fa6116f4f84e3a08da942e73c2d382c0f4867b2887bd",
+    "step-driver.mjs": "39a38fb553f0fd0a245f4e2ee460c57750c3e912dfb3c2b04aaebcee27d69f23",
+    "pivot-pose.mjs": "99bbc4c73be9b83e7eb344cc59aa21a2d687a8edfb319939727d727cde68e38c",
+    "presentation.mjs": "3a9d2288968196d6c0ec4bef1d37caf474cd8f657c028badbaa0e98e712114f5",
+    "ground-blend.mjs": "875878891bf824c336d18cde06d6908b2d22df9af7ff6bb9e1931f8e5c134828"
+  }
+}
