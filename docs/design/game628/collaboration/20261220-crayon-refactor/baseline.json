@@ -1,0 +1,18 @@
+{
+  "contractVersion": "g628-art-collab/1",
+  "date": "2026-12-20",
+  "timezone": "Asia/Hong_Kong",
+  "buildId": "G628-STREET-ART-564da152df870857",
+  "fingerprint": "564da152df8708577f51c996dd8db7c14355514709dacc4ea9e79aa85a51cc62",
+  "releaseRepository": "eaglefly628/Game628-PC",
+  "releaseTag": "wutong-pc-street-564da152df870857",
+  "archive": {"name": "Game628-Street-564da152df870857.zip", "bytes": 63447604, "sha256": "4bdee229ecba4e1fbb58071cddcf20417519339d71c2a2e3853bff5f794607a2"},
+  "verifiedGameFiles": 418,
+  "recordedSourceCommit": "4bc3cc65401c6aa66fc17fb228c2198ae1fdd843",
+  "recordedSourceReachability": "not-verified-in-ApolloGame-remote",
+  "documentationParentCommit": "b7934c78835dd5425e1d7c5a87038297273922b8",
+  "styleGuide": "docs/design/game628/wutong-art-direction.md",
+  "runtimePortReference": 24968,
+  "windowsBaselineEvidence": {"route": ["title", "avatar-confirmed", "home", "rear-street", "middle-passage", "front-street", "rear-street", "home"], "failedHttpRequests": 0, "pageErrors": 0},
+  "preserve": ["appearance IDs and codec", "game628.appearance.v1", "homeFurniture table/stool i,j,q", "legacy placed data", "door and interaction anchors", "collision and navigation rules", "user saves", "existing preview services"]
+}

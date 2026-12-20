@@ -1,0 +1,13 @@
+{
+  "contractVersion": "g628-facade-kit/1",
+  "exampleOnly": true,
+  "units": "meter",
+  "upAxis": "+Y",
+  "frontAxis": "+Z",
+  "modules": [
+    {"id": "door-example-v1", "assetKey": "g628/facade/entrance/example/v1", "file": "art/crayon-r1/facade/door-example.glb", "slot": "entrance", "sizeClass": "EXAMPLE-1p2x2p2", "pivot": [0, 0, 0], "bounds": {"min": [-0.6, 0, -0.1], "max": [0.6, 2.2, 0.1]}, "anchors": {"mount": {"position": [0, 0, 0], "normal": [0, 0, 1], "sizeClass": "EXAMPLE-1p2x2p2"}}, "materialFamilies": ["wood", "glass"], "compatibleTags": ["EXAMPLE-rect-opening"], "logicProxyPolicy": "preserve-existing"}
+  ],
+  "assemblies": [
+    {"id": "EXAMPLE-shop", "existingLogicId": "REPLACE_WITH_REAL_EXISTING_SHOP_ID", "root": {"position": [0, 0, 0], "rotationY": 0, "scale": 1}, "parts": [{"slot": "entrance", "moduleId": "door-example-v1", "attachTo": "EXAMPLE-shell/entry", "transform": {"position": [0, 0, 0], "rotationY": 0, "scale": 1}}], "protectedAnchors": ["REPLACE_WITH_REAL_LOGIC_DOOR_ID"]}
+  ]
+}

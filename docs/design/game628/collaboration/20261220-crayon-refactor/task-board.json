@@ -1,0 +1,12 @@
+{
+  "contractVersion": "g628-art-collab/1",
+  "baselineFile": "baseline.json",
+  "statusMeaning": "Task specifications published; no production owner has been assigned or contacted by this document.",
+  "tasks": [
+    {"id": "G628-ART-00", "role": "art-direction-ta", "document": "resource-contract.md", "status": "specified", "owner": null, "machine": null, "claimedAt": null, "reviewer": null, "dependsOn": [], "deliverable": "shared styleRevision and material samples"},
+    {"id": "G628-ART-01", "role": "face", "document": "task-face.md", "status": "specified", "owner": null, "machine": null, "claimedAt": null, "reviewer": null, "dependsOn": ["G628-ART-00:sample-accepted"], "deliverable": "avatar resources, material bindings, portrait UI delta, compatibility evidence"},
+    {"id": "G628-ART-02", "role": "home", "document": "task-home.md", "status": "specified", "owner": null, "machine": null, "claimedAt": null, "reviewer": null, "dependsOn": ["G628-ART-00:sample-accepted"], "deliverable": "home and furniture modules, anchors, material bindings, layout and save evidence"},
+    {"id": "G628-ART-03", "role": "facade", "document": "task-facade.md", "status": "specified", "owner": null, "machine": null, "claimedAt": null, "reviewer": null, "dependsOn": ["G628-ART-00:sample-accepted"], "deliverable": "module library, assemblies, three differentiated shops and swapping evidence"},
+    {"id": "G628-ART-04", "role": "integration-and-independent-qa", "document": "handoff-and-integration.md", "status": "specified", "owner": null, "machine": null, "claimedAt": null, "reviewer": null, "dependsOn": ["G628-ART-01:independent-review", "G628-ART-02:independent-review", "G628-ART-03:independent-review"], "deliverable": "one merged candidate, Mac and Windows receipts, private release and owner visual acceptance"}
+  ]
+}

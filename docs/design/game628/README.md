@@ -4,6 +4,7 @@
 
 | 要了解什么 | 从哪里开始 |
 | --- | --- |
+| 捏脸、小屋与店面模块化的跨机器协作 | [2026-12-20 任务包：分工、资源契约与合版验收](collaboration/20261220-crayon-refactor/README.md) |
 | 从主线重建双街、角色和外置资产 | [主线运行入口](review/release-main-20261217/README.md) · [前街对话增量](review/dialogue-r1/street/README.md) |
 | 核对主线、场景底包与本机试玩版本 | [联合审片与版本核对](review/f-20261217/README.md) |
 | 确认光色、蜡笔材质和镜头 | [美术指导](wutong-art-direction.md) · [路线验收](wutong-visual-acceptance.md) |

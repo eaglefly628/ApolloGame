@@ -1,0 +1,16 @@
+{
+  "contractVersion": "g628-art-delivery/1",
+  "exampleOnly": true,
+  "taskId": "G628-ART-03",
+  "version": "r01",
+  "author": {"name": "REPLACE_WITH_OWNER", "machine": "REPLACE_WITH_MACHINE", "os": "macOS"},
+  "parent": {"buildId": "G628-STREET-ART-564da152df870857", "fingerprint": "564da152df8708577f51c996dd8db7c14355514709dacc4ea9e79aa85a51cc62"},
+  "styleRevision": "EXAMPLE_NOT_APPROVED",
+  "dependencies": [],
+  "files": [
+    {"path": "overlay/art/crayon-r1/facade/door-example.glb", "kind": "runtime", "operation": "add", "bytes": 0, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "source": "Example only; replace with actual authored source", "license": "Example only; replace with verified project-internal provenance"}
+  ],
+  "sceneEdits": [],
+  "evidence": ["evidence/REPLACE_WITH_REAL_REPORT.json"],
+  "review": {"authorVerified": false, "independentReviewer": null, "status": "draft", "notTested": ["This is a format example. No files or evidence are supplied by this example."]}
+}

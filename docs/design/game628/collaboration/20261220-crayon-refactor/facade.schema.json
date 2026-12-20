@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game628 facade production contract; requires mapping to existing scene data",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contractVersion", "exampleOnly", "units", "upAxis", "frontAxis", "modules", "assemblies"],
+  "properties": {
+    "contractVersion": {"const": "g628-facade-kit/1"},
+    "exampleOnly": {"type": "boolean"},
+    "units": {"const": "meter"},
+    "upAxis": {"const": "+Y"},
+    "frontAxis": {"const": "+Z"},
+    "modules": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["id", "assetKey", "file", "slot", "sizeClass", "pivot", "bounds", "anchors", "materialFamilies", "compatibleTags", "logicProxyPolicy"], "properties": {
+      "id": {"type": "string", "minLength": 1}, "assetKey": {"type": "string", "pattern": "^g628/facade/"}, "file": {"$ref": "#/$defs/path"},
+      "slot": {"enum": ["shell", "entrance", "window", "sign", "awning", "base", "display", "trim"]},
+      "sizeClass": {"type": "string", "minLength": 1}, "pivot": {"$ref": "#/$defs/vec3"},
+      "bounds": {"type": "object", "additionalProperties": false, "required": ["min", "max"], "properties": {"min": {"$ref": "#/$defs/vec3"}, "max": {"$ref": "#/$defs/vec3"}}},
+      "anchors": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "object", "additionalProperties": false, "required": ["position", "normal", "sizeClass"], "properties": {"position": {"$ref": "#/$defs/vec3"}, "normal": {"$ref": "#/$defs/vec3"}, "sizeClass": {"type": "string", "minLength": 1}}}},
+      "materialFamilies": {"type": "array", "minItems": 1, "items": {"type": "string"}}, "compatibleTags": {"type": "array", "items": {"type": "string"}},
+      "logicProxyPolicy": {"enum": ["preserve-existing", "visual-only"]}
+    }}},
+    "assemblies": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["id", "existingLogicId", "root", "parts", "protectedAnchors"], "properties": {
+      "id": {"type": "string", "minLength": 1}, "existingLogicId": {"type": "string", "minLength": 1}, "root": {"$ref": "#/$defs/transform"},
+      "parts": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["slot", "moduleId", "attachTo", "transform"], "properties": {"slot": {"type": "string", "minLength": 1}, "moduleId": {"type": "string", "minLength": 1}, "attachTo": {"type": "string", "minLength": 1}, "transform": {"$ref": "#/$defs/transform"}}}},
+      "protectedAnchors": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+    }}}
+  },
+  "$defs": {
+    "path": {"type": "string", "minLength": 1, "pattern": "^(?!/)(?!.*\\\\)(?!.*:)(?!.*(?:^|/)\\.\\.?(?:/|$))(?!.*//)[A-Za-z0-9_./-]+$"},
+    "vec3": {"type": "array", "prefixItems": [{"type": "number"}, {"type": "number"}, {"type": "number"}], "items": false, "minItems": 3, "maxItems": 3},
+    "transform": {"type": "object", "additionalProperties": false, "required": ["position", "rotationY", "scale"], "properties": {"position": {"$ref": "#/$defs/vec3"}, "rotationY": {"type": "number", "description": "radians"}, "scale": {"type": "number", "exclusiveMinimum": 0}}}
+  }
+}
