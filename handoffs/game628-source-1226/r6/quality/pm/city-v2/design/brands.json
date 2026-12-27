@@ -1,0 +1,1480 @@
+[
+  {
+    "id": "guori",
+    "name": "果日",
+    "en": "Sunpeel",
+    "category": "鲜果",
+    "zone": "front",
+    "slot": "front-01",
+    "type": "store",
+    "mark": "半轮橙瓣日出与一片青叶",
+    "ink": "#C95215",
+    "props": [
+      "果筐",
+      "当季价牌",
+      "网兜"
+    ],
+    "extensions": [
+      "早熟桃",
+      "晚熟桃",
+      "今天刚好桃"
+    ],
+    "idea": "把每日一果缩成日历上的太阳",
+    "hosts": [],
+    "status": "aligned",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "guori.type",
+      "logo": "guori.mark",
+      "props": [
+        {
+          "id": "guori.prop.1",
+          "label": "果筐"
+        },
+        {
+          "id": "guori.prop.2",
+          "label": "当季价牌"
+        },
+        {
+          "id": "guori.prop.3",
+          "label": "网兜"
+        }
+      ]
+    }
+  },
+  {
+    "id": "banjia",
+    "name": "半家便利",
+    "en": "Halfway Mart",
+    "category": "便利零售",
+    "zone": "front",
+    "slot": "front-02",
+    "type": "store",
+    "mark": "钴蓝半屋购物袋与黄绿挑角",
+    "ink": "#2445A3",
+    "props": [
+      "周转箱",
+      "夜灯",
+      "便当贴"
+    ],
+    "extensions": [
+      "半份晚餐",
+      "单只鸡蛋",
+      "借伞袋"
+    ],
+    "idea": "全家少一半，给一个人留半份",
+    "hosts": [],
+    "status": "aligned",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "banjia.type",
+      "logo": "banjia.mark",
+      "props": [
+        {
+          "id": "banjia.prop.1",
+          "label": "周转箱"
+        },
+        {
+          "id": "banjia.prop.2",
+          "label": "夜灯"
+        },
+        {
+          "id": "banjia.prop.3",
+          "label": "便当贴"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zhijian",
+    "name": "纸间",
+    "en": "Paper Gap",
+    "category": "文具",
+    "zone": "front",
+    "slot": "front-03",
+    "type": "store",
+    "mark": "两层纸错开露出朱红铅笔尖",
+    "ink": "#D44335",
+    "props": [
+      "铅笔立牌",
+      "信纸架",
+      "样本夹"
+    ],
+    "extensions": [
+      "写错也行橡皮",
+      "未寄信笺",
+      "短铅笔回收筒"
+    ],
+    "idea": "指尖落到两张纸之间",
+    "hosts": [],
+    "status": "aligned",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "zhijian.type",
+      "logo": "zhijian.mark",
+      "props": [
+        {
+          "id": "zhijian.prop.1",
+          "label": "铅笔立牌"
+        },
+        {
+          "id": "zhijian.prop.2",
+          "label": "信纸架"
+        },
+        {
+          "id": "zhijian.prop.3",
+          "label": "样本夹"
+        }
+      ]
+    }
+  },
+  {
+    "id": "yichi",
+    "name": "一尺有余",
+    "en": "Spare Span",
+    "category": "布料",
+    "zone": "front",
+    "slot": "front-04",
+    "type": "store",
+    "mark": "卷尺末端卷成一粒纽扣",
+    "ink": "#495587",
+    "props": [
+      "布卷",
+      "样布册"
+    ],
+    "extensions": [
+      "窗帘尾布",
+      "拼布垫"
+    ],
+    "idea": "量完一尺多留一寸",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "yichi.type",
+      "logo": "yichi.mark",
+      "props": [
+        {
+          "id": "yichi.prop.1",
+          "label": "布卷"
+        },
+        {
+          "id": "yichi.prop.2",
+          "label": "样布册"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gaiming",
+    "name": "改明儿裁缝",
+    "en": "Hem Tomorrow",
+    "category": "改衣",
+    "zone": "front",
+    "slot": "front-05",
+    "type": "store",
+    "mark": "针线缝出日历折角",
+    "ink": "#894842",
+    "props": [
+      "取衣号",
+      "半身衣架"
+    ],
+    "extensions": [
+      "改裤脚",
+      "内袋绣名"
+    ],
+    "idea": "改明儿取也能今天改",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "gaiming.type",
+      "logo": "gaiming.mark",
+      "props": [
+        {
+          "id": "gaiming.prop.1",
+          "label": "取衣号"
+        },
+        {
+          "id": "gaiming.prop.2",
+          "label": "半身衣架"
+        }
+      ]
+    }
+  },
+  {
+    "id": "yizhi",
+    "name": "枝会一声",
+    "en": "Stem Hello",
+    "category": "花艺",
+    "zone": "front",
+    "slot": "front-06",
+    "type": "store",
+    "mark": "一根花枝托着对话气泡",
+    "ink": "#9F3659",
+    "props": [
+      "花桶",
+      "留言夹"
+    ],
+    "extensions": [
+      "道歉花束",
+      "没什么事花束"
+    ],
+    "idea": "知会变枝会",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "yizhi.type",
+      "logo": "yizhi.mark",
+      "props": [
+        {
+          "id": "yizhi.prop.1",
+          "label": "花桶"
+        },
+        {
+          "id": "yizhi.prop.2",
+          "label": "留言夹"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zaodian",
+    "name": "早一点面包房",
+    "en": "Early Crumb",
+    "category": "烘焙",
+    "zone": "front",
+    "slot": "front-07",
+    "type": "store",
+    "mark": "面包割口组成清晨时针",
+    "ink": "#235D49",
+    "props": [
+      "绿立牌",
+      "长凳",
+      "花盆",
+      "逐只面包"
+    ],
+    "extensions": [
+      "老样子全麦",
+      "晚一点餐包",
+      "隔夜布丁"
+    ],
+    "idea": "早点既是时间也是早餐",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "zaodian.type",
+      "logo": "zaodian.mark",
+      "props": [
+        {
+          "id": "zaodian.prop.1",
+          "label": "绿立牌"
+        },
+        {
+          "id": "zaodian.prop.2",
+          "label": "长凳"
+        },
+        {
+          "id": "zaodian.prop.3",
+          "label": "花盆"
+        },
+        {
+          "id": "zaodian.prop.4",
+          "label": "逐只面包"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manpao",
+    "name": "慢泡茶庄",
+    "en": "Slow Steep",
+    "category": "茶饮",
+    "zone": "front",
+    "slot": "front-08",
+    "type": "store",
+    "mark": "两叶绕杯走成跑道",
+    "ink": "#426946",
+    "props": [
+      "茶罐",
+      "试饮杯"
+    ],
+    "extensions": [
+      "慢泡冷茶",
+      "急也没用乌龙"
+    ],
+    "idea": "把慢跑换成慢泡",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "manpao.type",
+      "logo": "manpao.mark",
+      "props": [
+        {
+          "id": "manpao.prop.1",
+          "label": "茶罐"
+        },
+        {
+          "id": "manpao.prop.2",
+          "label": "试饮杯"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jianmian",
+    "name": "见面汤面",
+    "en": "Meet Noodles",
+    "category": "面食",
+    "zone": "front",
+    "slot": "front-09",
+    "type": "store",
+    "mark": "一根面条绕成两把相向的椅子",
+    "ink": "#A23E27",
+    "props": [
+      "汤锅盖",
+      "菜单夹"
+    ],
+    "extensions": [
+      "碰面双拼",
+      "老夜市晚班面"
+    ],
+    "idea": "约见面也能点一碗面",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "jianmian.type",
+      "logo": "jianmian.mark",
+      "props": [
+        {
+          "id": "jianmian.prop.1",
+          "label": "汤锅盖"
+        },
+        {
+          "id": "jianmian.prop.2",
+          "label": "菜单夹"
+        }
+      ]
+    }
+  },
+  {
+    "id": "taoqi",
+    "name": "陶气社",
+    "en": "Clay Mischief",
+    "category": "陶瓷",
+    "zone": "front",
+    "slot": "front-10",
+    "type": "store",
+    "mark": "歪杯耳勾住泥点",
+    "ink": "#975231",
+    "props": [
+      "陶坯",
+      "晾架"
+    ],
+    "extensions": [
+      "左手杯",
+      "歪一点系列"
+    ],
+    "idea": "把淘气烧进杯子",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "taoqi.type",
+      "logo": "taoqi.mark",
+      "props": [
+        {
+          "id": "taoqi.prop.1",
+          "label": "陶坯"
+        },
+        {
+          "id": "taoqi.prop.2",
+          "label": "晾架"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maoshang",
+    "name": "猫上班",
+    "en": "Purr Shift",
+    "category": "猫咖",
+    "zone": "front",
+    "slot": "front-11",
+    "type": "store",
+    "mark": "打卡钟伸出两只猫耳",
+    "ink": "#6D506E",
+    "props": [
+      "翻牌",
+      "猫垫",
+      "杯碟"
+    ],
+    "extensions": [
+      "带薪打盹杯",
+      "今日值班卡"
+    ],
+    "idea": "人来休息猫来上班",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "maoshang.type",
+      "logo": "maoshang.mark",
+      "props": [
+        {
+          "id": "maoshang.prop.1",
+          "label": "翻牌"
+        },
+        {
+          "id": "maoshang.prop.2",
+          "label": "猫垫"
+        },
+        {
+          "id": "maoshang.prop.3",
+          "label": "杯碟"
+        }
+      ]
+    }
+  },
+  {
+    "id": "liubai",
+    "name": "留白装裱",
+    "en": "Room to Frame",
+    "category": "装裱",
+    "zone": "front",
+    "slot": "front-12",
+    "type": "store",
+    "mark": "两只斜切框角围出空白",
+    "ink": "#37605D",
+    "props": [
+      "样框",
+      "取件签"
+    ],
+    "extensions": [
+      "票根框",
+      "第一张画"
+    ],
+    "idea": "留白按空出来的地方起名",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "liubai.type",
+      "logo": "liubai.mark",
+      "props": [
+        {
+          "id": "liubai.prop.1",
+          "label": "样框"
+        },
+        {
+          "id": "liubai.prop.2",
+          "label": "取件签"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zaizhuan",
+    "name": "再转一圈",
+    "en": "One More Turn",
+    "category": "单车零售",
+    "zone": "front",
+    "slot": "front-13",
+    "type": "store",
+    "mark": "双轮共用一段回转箭头",
+    "ink": "#146483",
+    "props": [
+      "试骑车",
+      "车篮",
+      "铃铛"
+    ],
+    "extensions": [
+      "通勤车",
+      "绕远车篮"
+    ],
+    "idea": "最后一圈永远还有一圈",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "zaizhuan.type",
+      "logo": "zaizhuan.mark",
+      "props": [
+        {
+          "id": "zaizhuan.prop.1",
+          "label": "试骑车"
+        },
+        {
+          "id": "zaizhuan.prop.2",
+          "label": "车篮"
+        },
+        {
+          "id": "zaizhuan.prop.3",
+          "label": "铃铛"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dongzao",
+    "name": "东街生鲜",
+    "en": "East Market",
+    "category": "生鲜菜场",
+    "zone": "front",
+    "slot": "front-14",
+    "type": "store",
+    "mark": "一捆葱长成东方天际线",
+    "ink": "#32755B",
+    "props": [
+      "菜筐",
+      "秤",
+      "冰盘"
+    ],
+    "extensions": [
+      "一锅菜",
+      "末班菜篮"
+    ],
+    "idea": "早市到东街找东早",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "dongzao.type",
+      "logo": "dongzao.mark",
+      "props": [
+        {
+          "id": "dongzao.prop.1",
+          "label": "菜筐"
+        },
+        {
+          "id": "dongzao.prop.2",
+          "label": "秤"
+        },
+        {
+          "id": "dongzao.prop.3",
+          "label": "冰盘"
+        }
+      ]
+    }
+  },
+  {
+    "id": "baijian",
+    "name": "百件小事",
+    "en": "Little Hundreds",
+    "category": "百货",
+    "zone": "front",
+    "slot": "front-15",
+    "type": "store",
+    "mark": "抽屉里探出一截卷尺",
+    "ink": "#925320",
+    "props": [
+      "杂货架",
+      "灯罩",
+      "衣架"
+    ],
+    "extensions": [
+      "松动把手",
+      "万能挂钩"
+    ],
+    "idea": "百货专管一百件小事",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "baijian.type",
+      "logo": "baijian.mark",
+      "props": [
+        {
+          "id": "baijian.prop.1",
+          "label": "杂货架"
+        },
+        {
+          "id": "baijian.prop.2",
+          "label": "灯罩"
+        },
+        {
+          "id": "baijian.prop.3",
+          "label": "衣架"
+        }
+      ]
+    }
+  },
+  {
+    "id": "budui",
+    "name": "补个对",
+    "en": "Pair Again",
+    "category": "修鞋",
+    "zone": "south",
+    "slot": "south-01",
+    "type": "store",
+    "mark": "鞋底缺口嵌一枚补片",
+    "ink": "#6F492E",
+    "props": [
+      "鞋楦",
+      "取鞋票"
+    ],
+    "extensions": [
+      "单脚补底",
+      "旧靴换带"
+    ],
+    "idea": "丢一只就不成对",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "budui.type",
+      "logo": "budui.mark",
+      "props": [
+        {
+          "id": "budui.prop.1",
+          "label": "鞋楦"
+        },
+        {
+          "id": "budui.prop.2",
+          "label": "取鞋票"
+        }
+      ]
+    }
+  },
+  {
+    "id": "yiquan",
+    "name": "洗一圈",
+    "en": "Spin Around",
+    "category": "自助洗衣",
+    "zone": "south",
+    "slot": "south-02",
+    "type": "store",
+    "mark": "滚筒口绕出一只袜子",
+    "ink": "#147A90",
+    "props": [
+      "洗衣篮",
+      "袜子夹"
+    ],
+    "extensions": [
+      "拼色洗袋",
+      "单袜认领墙"
+    ],
+    "idea": "洗完一圈正好散步回来",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "yiquan.type",
+      "logo": "yiquan.mark",
+      "props": [
+        {
+          "id": "yiquan.prop.1",
+          "label": "洗衣篮"
+        },
+        {
+          "id": "yiquan.prop.2",
+          "label": "袜子夹"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ganjing",
+    "name": "干净利落",
+    "en": "Neat Press",
+    "category": "干洗",
+    "zone": "south",
+    "slot": "south-03",
+    "type": "store",
+    "mark": "衣架下悬一颗折成菱形的水滴",
+    "ink": "#454976",
+    "props": [
+      "套袋",
+      "衣签"
+    ],
+    "extensions": [
+      "大衣护理",
+      "礼服熨烫"
+    ],
+    "idea": "干洗完连折痕都利落",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "ganjing.type",
+      "logo": "ganjing.mark",
+      "props": [
+        {
+          "id": "ganjing.prop.1",
+          "label": "套袋"
+        },
+        {
+          "id": "ganjing.prop.2",
+          "label": "衣签"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mali",
+    "name": "MALI",
+    "en": "MALI Thai Kitchen",
+    "category": "泰餐",
+    "zone": "south",
+    "slot": "south-04",
+    "type": "store",
+    "mark": "白色花瓣围住一颗金色花心",
+    "ink": "#006553",
+    "props": [
+      "饮料缸",
+      "红凳",
+      "菜单板"
+    ],
+    "extensions": [
+      "青柠冰茶",
+      "罗勒饭",
+      "双人外带"
+    ],
+    "idea": "把白花的香气带到夜市",
+    "hosts": [],
+    "status": "reference",
+    "subtitle": "THAI KITCHEN",
+    "layers": {
+      "wordmark": "mali.type",
+      "logo": "mali.mark",
+      "props": [
+        {
+          "id": "mali.prop.1",
+          "label": "饮料缸"
+        },
+        {
+          "id": "mali.prop.2",
+          "label": "红凳"
+        },
+        {
+          "id": "mali.prop.3",
+          "label": "菜单板"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hiyori",
+    "name": "日和食堂",
+    "en": "Hiyori Kitchen",
+    "category": "日式定食",
+    "zone": "south",
+    "slot": "south-05",
+    "type": "store",
+    "mark": "三缕热气从白饭碗升起",
+    "ink": "#243E72",
+    "props": [
+      "蓝暖帘",
+      "灯笼",
+      "伞桶"
+    ],
+    "extensions": [
+      "今日烤鱼",
+      "明日饭团"
+    ],
+    "idea": "天气每天变定食也跟着换",
+    "hosts": [],
+    "status": "reference",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "hiyori.type",
+      "logo": "hiyori.mark",
+      "props": [
+        {
+          "id": "hiyori.prop.1",
+          "label": "蓝暖帘"
+        },
+        {
+          "id": "hiyori.prop.2",
+          "label": "灯笼"
+        },
+        {
+          "id": "hiyori.prop.3",
+          "label": "伞桶"
+        }
+      ]
+    }
+  },
+  {
+    "id": "guobian",
+    "name": "锅边见",
+    "en": "Meet at the Rim",
+    "category": "地锅鸡",
+    "zone": "south",
+    "slot": "south-06",
+    "type": "store",
+    "mark": "锅边贴一圈放射状饼片",
+    "ink": "#963B20",
+    "props": [
+      "铁锅",
+      "板凳",
+      "饼篮"
+    ],
+    "extensions": [
+      "边角饼",
+      "加一圈饼"
+    ],
+    "idea": "约饭地点就是锅边",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "guobian.type",
+      "logo": "guobian.mark",
+      "props": [
+        {
+          "id": "guobian.prop.1",
+          "label": "铁锅"
+        },
+        {
+          "id": "guobian.prop.2",
+          "label": "板凳"
+        },
+        {
+          "id": "guobian.prop.3",
+          "label": "饼篮"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sanbu",
+    "name": "散场不散",
+    "en": "After Credits",
+    "category": "影院",
+    "zone": "south",
+    "slot": "south-07",
+    "type": "store",
+    "mark": "两张相连票根像半开的幕布",
+    "ink": "#893450",
+    "props": [
+      "海报架",
+      "排片牌"
+    ],
+    "extensions": [
+      "彩蛋场",
+      "双人票根"
+    ],
+    "idea": "散场还可以坐下聊",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "sanbu.type",
+      "logo": "sanbu.mark",
+      "props": [
+        {
+          "id": "sanbu.prop.1",
+          "label": "海报架"
+        },
+        {
+          "id": "sanbu.prop.2",
+          "label": "排片牌"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dengdian",
+    "name": "等电来",
+    "en": "Charge Back",
+    "category": "手机维修",
+    "zone": "south",
+    "slot": "south-08",
+    "type": "store",
+    "mark": "插头与一颗等待的省略点",
+    "ink": "#285B86",
+    "props": [
+      "工具盘",
+      "取机牌"
+    ],
+    "extensions": [
+      "旧机换电",
+      "备用机套"
+    ],
+    "idea": "等电来也是等来电",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "dengdian.type",
+      "logo": "dengdian.mark",
+      "props": [
+        {
+          "id": "dengdian.prop.1",
+          "label": "工具盘"
+        },
+        {
+          "id": "dengdian.prop.2",
+          "label": "取机牌"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zhuanji",
+    "name": "转机车铺",
+    "en": "Spoke Again",
+    "category": "单车维修",
+    "zone": "south",
+    "slot": "south-09",
+    "type": "store",
+    "mark": "扳手开口咬合半圈辐条",
+    "ink": "#2A6559",
+    "props": [
+      "修车架",
+      "气筒"
+    ],
+    "extensions": [
+      "补胎",
+      "铃声调试"
+    ],
+    "idea": "坏车也有转机",
+    "hosts": [],
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "zhuanji.type",
+      "logo": "zhuanji.mark",
+      "props": [
+        {
+          "id": "zhuanji.prop.1",
+          "label": "修车架"
+        },
+        {
+          "id": "zhuanji.prop.2",
+          "label": "气筒"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zheye",
+    "name": "折页书店",
+    "en": "Fold & Flight",
+    "category": "书店",
+    "zone": "expansion",
+    "slot": null,
+    "type": "futureStore",
+    "hosts": [],
+    "mark": "一摞翻开的红书页向右折成飞鸟",
+    "ink": "#244D38",
+    "props": [
+      "书车",
+      "帆布袋",
+      "户外坐垫"
+    ],
+    "extensions": [
+      "折角地图",
+      "读者留条",
+      "回信书签"
+    ],
+    "idea": "翻一页就飞去另一个地方",
+    "status": "reference",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "zheye.type",
+      "logo": "zheye.mark",
+      "props": [
+        {
+          "id": "zheye.prop.1",
+          "label": "书车"
+        },
+        {
+          "id": "zheye.prop.2",
+          "label": "帆布袋"
+        },
+        {
+          "id": "zheye.prop.3",
+          "label": "户外坐垫"
+        }
+      ]
+    }
+  },
+  {
+    "id": "banmu",
+    "name": "半亩可乐",
+    "en": "Half Acre Fizz",
+    "category": "饮料",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "banjia",
+      "dongzao"
+    ],
+    "mark": "田埂里冒出三粒气泡",
+    "ink": "#753D76",
+    "props": [
+      "瓶盖",
+      "回收筐"
+    ],
+    "extensions": [
+      "青梅汽泡",
+      "桂花汽泡"
+    ],
+    "idea": "把大瓶快乐缩到半亩果园",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "banmu.type",
+      "logo": "banmu.mark",
+      "props": [
+        {
+          "id": "banmu.prop.1",
+          "label": "瓶盖"
+        },
+        {
+          "id": "banmu.prop.2",
+          "label": "回收筐"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pianyi",
+    "name": "偏一口",
+    "en": "One Bite Off",
+    "category": "零食",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "banjia",
+      "baijian"
+    ],
+    "mark": "一片饼干少一角露出月牙",
+    "ink": "#AE5525",
+    "props": [
+      "纸筒",
+      "试吃盒"
+    ],
+    "extensions": [
+      "缺角薄饼",
+      "偏咸苏打"
+    ],
+    "idea": "每次说只吃一口都偏了",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "pianyi.type",
+      "logo": "pianyi.mark",
+      "props": [
+        {
+          "id": "pianyi.prop.1",
+          "label": "纸筒"
+        },
+        {
+          "id": "pianyi.prop.2",
+          "label": "试吃盒"
+        }
+      ]
+    }
+  },
+  {
+    "id": "xingban",
+    "name": "醒一半",
+    "en": "Half Awake",
+    "category": "咖啡",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "maoshang",
+      "banjia"
+    ],
+    "mark": "一只半开的眼睛托着杯沿",
+    "ink": "#804A33",
+    "props": [
+      "豆袋",
+      "杯套"
+    ],
+    "extensions": [
+      "半醒拿铁",
+      "睡回笼低因"
+    ],
+    "idea": "速溶变成慢醒",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "xingban.type",
+      "logo": "xingban.mark",
+      "props": [
+        {
+          "id": "xingban.prop.1",
+          "label": "豆袋"
+        },
+        {
+          "id": "xingban.prop.2",
+          "label": "杯套"
+        }
+      ]
+    }
+  },
+  {
+    "id": "youshu",
+    "name": "有数家居",
+    "en": "Room to Count",
+    "category": "家居",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "baijian",
+      "yichi"
+    ],
+    "mark": "标了尺寸的矮柜抽屉",
+    "ink": "#536D38",
+    "props": [
+      "抱枕",
+      "尺带"
+    ],
+    "extensions": [
+      "半格柜",
+      "刚好一平米地毯"
+    ],
+    "idea": "无印的反义是把尺寸印上去",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "youshu.type",
+      "logo": "youshu.mark",
+      "props": [
+        {
+          "id": "youshu.prop.1",
+          "label": "抱枕"
+        },
+        {
+          "id": "youshu.prop.2",
+          "label": "尺带"
+        }
+      ]
+    }
+  },
+  {
+    "id": "youdai",
+    "name": "有袋衣社",
+    "en": "Pocket Plenty",
+    "category": "服装",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "baijian",
+      "gaiming"
+    ],
+    "mark": "两只错位口袋拼成衣领",
+    "ink": "#4D527E",
+    "props": [
+      "布标",
+      "折衣架"
+    ],
+    "extensions": [
+      "六袋外套",
+      "车票暗袋裙"
+    ],
+    "idea": "把优衣的好处说具体，衣服真的有口袋",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "youdai.type",
+      "logo": "youdai.mark",
+      "props": [
+        {
+          "id": "youdai.prop.1",
+          "label": "布标"
+        },
+        {
+          "id": "youdai.prop.2",
+          "label": "折衣架"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zuoyou",
+    "name": "左右同学",
+    "en": "Left Meets Right",
+    "category": "鞋袜",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "baijian",
+      "budui"
+    ],
+    "mark": "相向的两枚鞋印围成括号",
+    "ink": "#814263",
+    "props": [
+      "鞋盒",
+      "袜卡"
+    ],
+    "extensions": [
+      "单只补购袜",
+      "左右异色鞋"
+    ],
+    "idea": "买一送一原来是一双",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "zuoyou.type",
+      "logo": "zuoyou.mark",
+      "props": [
+        {
+          "id": "zuoyou.prop.1",
+          "label": "鞋盒"
+        },
+        {
+          "id": "zuoyou.prop.2",
+          "label": "袜卡"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jindao",
+    "name": "近道",
+    "en": "Short Cut",
+    "category": "单车配件",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "zaizhuan",
+      "zhuanji"
+    ],
+    "mark": "自行车铃里折一条近路",
+    "ink": "#166766",
+    "props": [
+      "铃铛",
+      "车篮扣"
+    ],
+    "extensions": [
+      "叮一下车铃",
+      "防水坐垫"
+    ],
+    "idea": "原本要骑远方最后去买菜",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "jindao.type",
+      "logo": "jindao.mark",
+      "props": [
+        {
+          "id": "jindao.prop.1",
+          "label": "铃铛"
+        },
+        {
+          "id": "jindao.prop.2",
+          "label": "车篮扣"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lizi",
+    "name": "梨子电器",
+    "en": "Pear Signal",
+    "category": "数码硬件",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "baijian",
+      "dengdian"
+    ],
+    "mark": "三枚种子排成信号格",
+    "ink": "#206477",
+    "props": [
+      "包装纸套",
+      "维修垫"
+    ],
+    "extensions": [
+      "梨子小屏机",
+      "梨子随身听",
+      "梨子充电盒"
+    ],
+    "idea": "水果数码改卖一颗能接电话的梨",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "lizi.type",
+      "logo": "lizi.mark",
+      "props": [
+        {
+          "id": "lizi.prop.1",
+          "label": "包装纸套"
+        },
+        {
+          "id": "lizi.prop.2",
+          "label": "维修垫"
+        }
+      ]
+    }
+  },
+  {
+    "id": "youxian",
+    "name": "有线青年",
+    "en": "Cord Club",
+    "category": "数码配件",
+    "zone": "south",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "dengdian",
+      "banjia"
+    ],
+    "mark": "一圈线结勾成耳朵",
+    "ink": "#4056A0",
+    "props": [
+      "线轴",
+      "挂卡"
+    ],
+    "extensions": [
+      "不缠线耳机",
+      "能借的充电线"
+    ],
+    "idea": "无线流行时认真收好一根线",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "youxian.type",
+      "logo": "youxian.mark",
+      "props": [
+        {
+          "id": "youxian.prop.1",
+          "label": "线轴"
+        },
+        {
+          "id": "youxian.prop.2",
+          "label": "挂卡"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mianbao",
+    "name": "面包信号",
+    "en": "Breadband",
+    "category": "通信",
+    "zone": "south",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "dengdian",
+      "banjia"
+    ],
+    "mark": "三条烤痕向外扩成声波",
+    "ink": "#A45519",
+    "props": [
+      "话费卡",
+      "信号贴"
+    ],
+    "extensions": [
+      "短途流量包",
+      "镇内通话卡"
+    ],
+    "idea": "宽带念成面包带，信号烤到满格",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "mianbao.type",
+      "logo": "mianbao.mark",
+      "props": [
+        {
+          "id": "mianbao.prop.1",
+          "label": "话费卡"
+        },
+        {
+          "id": "mianbao.prop.2",
+          "label": "信号贴"
+        }
+      ]
+    }
+  },
+  {
+    "id": "weiba",
+    "name": "尾巴有家",
+    "en": "Tail Room",
+    "category": "宠物",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "maoshang",
+      "baijian"
+    ],
+    "mark": "一截尾巴绕出门垫",
+    "ink": "#87603C",
+    "props": [
+      "宠物垫",
+      "粮勺"
+    ],
+    "extensions": [
+      "猫窗垫",
+      "狗狗雨披",
+      "爬宠躲避屋"
+    ],
+    "idea": "门口有家里最先迎客的尾巴",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "weiba.type",
+      "logo": "weiba.mark",
+      "props": [
+        {
+          "id": "weiba.prop.1",
+          "label": "宠物垫"
+        },
+        {
+          "id": "weiba.prop.2",
+          "label": "粮勺"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zhaoying",
+    "name": "照应",
+    "en": "Light Reply",
+    "category": "影像",
+    "zone": "front",
+    "slot": null,
+    "type": "product",
+    "hosts": [
+      "liubai",
+      "baijian"
+    ],
+    "mark": "一张相纸折角托住一束光",
+    "ink": "#465971",
+    "props": [
+      "相纸盒",
+      "冲印夹"
+    ],
+    "extensions": [
+      "一次成像相机",
+      "旧照翻印"
+    ],
+    "idea": "照相也照应老朋友",
+    "status": "proposal",
+    "subtitle": null,
+    "layers": {
+      "wordmark": "zhaoying.type",
+      "logo": "zhaoying.mark",
+      "props": [
+        {
+          "id": "zhaoying.prop.1",
+          "label": "相纸盒"
+        },
+        {
+          "id": "zhaoying.prop.2",
+          "label": "冲印夹"
+        }
+      ]
+    }
+  }
+]
