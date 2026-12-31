@@ -23,4 +23,4 @@
 | 《动森》、同名市售《小生活》与其他生活模拟怎么做 | [生活模拟竞品研究](life-sim-references.md) |
 | 现有玩法、场景、美术和原型在哪 | [高层设计的试玩与原型清单](wutong-gdd.md#试玩与原型) |
 | 梧桐镇双街、两条走廊、东站与公园的场景契约 | [梧桐镇 v0 规划](handoffs/game628-town-circulation-plan-20261201/README.md) |
-| 另一台机器读设计、找程序和恢复试玩依赖 | [跨机交接](cross-machine-handoff.md) |
+| 另一台机器获取当前公开源与核对试玩覆盖 | [单仓跨机指南](single-repo-setup.md) |
