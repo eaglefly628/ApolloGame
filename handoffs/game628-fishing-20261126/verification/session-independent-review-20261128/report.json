@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-28",
+  "reviewState": "PASS_LIFECYCLE_API_BOUNDARY_ONLY",
+  "scope": "session.ts, session-core.ts and ordinary generated lifecycle manifest; mock-renderer mount tests sign API/lifecycle boundary only, no pond or browser/visual acceptance",
+  "sourceSha256": {
+    "session.ts": "dda0bd1f9e38ca9f4d289fef9ad7e2a0ca00fb7543e2a5ec4097f105938e871f",
+    "session-core.ts": "ce3e19395170e5f70dd79104c743a25c29bfe001df091242c9fbc172e6b21fad",
+    "integration-data/fishing-session.json": "08c9436a559cdaa66549517082670fa63a40a02459d814d10fee3239088d2a47",
+    "integration-data/build-lifecycle.ts": "aba2808508d2a46b08096fde2c393683c3b6d88b88f5beb02cd552af25ef234d",
+    "integration-data/read-lifecycle.ts": "77a134365608d878d879d1fed72d0da56ee6d8149d9e2176f84137b30c577e0a"
+  },
+  "runs": {
+    "logic": {
+      "passed": 13,
+      "exitCode": 0,
+      "log": "logic.log"
+    },
+    "integrationData": {
+      "passed": 26,
+      "exitCode": 0,
+      "log": "integration-data.log"
+    },
+    "verificationFinal": {
+      "passed": 12,
+      "exitCode": 0,
+      "log": "verification-fixed.log"
+    },
+    "tscParentConfig": {
+      "exitCode": 0,
+      "log": "tsc-fixed.log"
+    },
+    "buildSessionLibrary": {
+      "write": false,
+      "exitCode": 0,
+      "log": "build-fixed.log",
+      "sourceShaStableDuringBuild": true,
+      "warning": "Jolt node:module browser externalization; no sorting/cycle warning observed"
+    },
+    "extraIndependent": {
+      "passed": 7,
+      "exitCode": 0,
+      "log": "extra-fixed.log",
+      "note": "Independent final test requires abort rejection before resolving controlled loader, then resolves late result and checks private cache clear, no renderer and no callback."
+    }
+  },
+  "mutation": {
+    "method": "Vite enforce:pre in-memory transform; no shared implementation changes",
+    "anchor": "delivered = view.ledger.exits;",
+    "requiredHits": 1,
+    "observedHits": 1,
+    "exitCode": 1,
+    "existingTestFailed": true,
+    "existingFailure": "first receipt sequence stays0 instead of1",
+    "directSecondReceiptProof": {
+      "first": true,
+      "second": true,
+      "firstSequence": 0,
+      "secondSequence": 0
+    },
+    "log": "negative-final.log"
+  },
+  "confirmed": [
+    "Cancelled active rounds increment cancelled only; no forged catch or escape across tested stages. Result-on-transition settlement survives exit/checkpoint resume without recount.",
+    "Closed checkpoint preserves snapshot entity order and ledger; foreign protocol/session and active checkpoint rejected. Returning receipt is delivery idempotency, not a new settlement.",
+    "Exit callback on repeated polling/reentry has unique exit sequence; keyboard disposed on exit, no fishing F interception after return.",
+    "Current prewarm AbortSignal cancels pending RAF, destroys renderer once and rejects mount without advancing a frame. onExit exception cleanup covered by final11 suite.",
+    "Manifest generation equals checked-in JSON, original gameplay SHA guarded, parse/sorting console.warn expectations zero.",
+    "Production module directly imports shared ThreeRenderer; no transform/renderer hook in the original fishing Vite config or static session interface.",
+    "Pond source is required as kind=pond, verified=true, SHA64, source and evidence; there is no generated public/prototype.json or actual pond supplied. Runtime shape validation is caller attestation, not a cryptographic source revalidation. Unit fixture is explicitly labelled and not served as pond.",
+    "Final frozen asset-load abort fix independently passes before releasing the loader; late result is cleared. All pre-fix evidence and report are preserved."
+  ],
+  "openFindings": [
+    {
+      "priority": "integration-contract",
+      "topic": "caller must disable active street input",
+      "reproduction": "A simultaneous real KeyboardInputSource on window receives street.interact from F while fishing also captures F; preventDefault does not suppress another listener.",
+      "impact": "Library does not stop or mutate the street engine. Caller must suspend/remove its keyboard source while fishing is active; after fishing exits its source is correctly removed.",
+      "evidence": "extra-mount.test.ts concurrent street test"
+    }
+  ],
+  "unaccepted": [
+    "actual specified pond provenance",
+    "actual ThreeRenderer water/rod/bob/line integration and visuals",
+    "browser and target-device performance",
+    "automatic isolation of a concurrently active street input source"
+  ],
+  "mutationsWrittenOnlyUnder": "verification/session-independent-review-20261128/",
+  "resolvedFindings": [
+    {
+      "priority": "P2",
+      "file": "session.ts",
+      "topic": "asset-load abort waits indefinitely on unresolved request",
+      "reproduction": "Controlled ModelAssetLoader.load promise remains pending. Abort after load begins: no renderer created but mount promise remains unsettled over3 microtasks. Resolving asset releases await and then mount rejects Fishing mount cancelled.",
+      "impact": "A hung fetch keeps aborted mount pending. Prewarm cancellation fix does not cover asset loading.",
+      "suggestion": "Abort-race the loading await, with late-result disposal/clear; do not edit shared AssetManager in this scope.",
+      "evidence": "extra-mount.test.ts final test; extra-mount-assets.log",
+      "resolution": "Parent added AbortSignal race for private asset-loading await and late-completion clear in each task finally. Independently confirmed with loader still pending: mount promptly rejects; after resolving loader, AssetManager.isLoaded false, at least two clear calls, zero renderer or callback. Network request cancellation is not claimed.",
+      "resolvedAtSourceSha256": "dda0bd1f9e38ca9f4d289fef9ad7e2a0ca00fb7543e2a5ec4097f105938e871f",
+      "evidenceAfter": "extra-fixed.log",
+      "evidenceBefore": "extra-mount-assets.log"
+    }
+  ],
+  "reviewedLimitations": [
+    "Caller must gate/remove street input while fishing is active. Library does not claim stopPropagation, suspend street engine or mutate street state.",
+    "Source signature/evidence fields are required attestations, not runtime proof of pond identity. Parent still must obtain and verify real pond.",
+    "Mock renderer boundary tests do not sign water/rod/line/camera visuals or target device performance.",
+    "Abort rejects mount and discards late private cache; underlying network request continues."
+  ],
+  "finalEvidenceFileSha256": {
+    "logic.log": "08a90084a90d84703594b1c4a9b74369703933280d7147499e4c3a95a430d3cd",
+    "integration-data.log": "c15b114b749d3e5ca5426271e20431ba3ee9ec90c8f6a3dfb601c2e0780741e2",
+    "verification-fixed.log": "359f362d911c094692f371788e8ea84dd988d1b95d53e6c196419a1de3fde32a",
+    "extra-fixed.log": "b433dfc2db7abfb3d59f0dfdfb81d64698a5776b50b5d40ea5c0f764d470dbeb",
+    "negative-final.log": "5d2f6be4fe60769ebeedd4e14d6f6503bb39673140c080b6706a6b3c500fb9cc",
+    "tsc-fixed.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build-fixed.log": "b2badfe6d9d18b8c2d0c78a12924c5f9e74a4aa8d5c3aa0d32a79177d732f4e4"
+  }
+}
